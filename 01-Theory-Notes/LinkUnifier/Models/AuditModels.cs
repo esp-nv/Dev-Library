@@ -31,4 +31,22 @@ public class AuditStats
     public List<string> DeletedLinesLog { get; set; } = new();
     public List<string> NavSyncLog { get; set; } = new();
     public List<string> CrudLog { get; set; } = new();
+
+    public void Reset()
+    {
+        RenamedSyntaxFiles = 0;
+        CreatedReadmes = 0;
+        UpdatedNavFiles = 0;
+
+        ValidRefs.Clear();
+        InProgressRefs.Clear();
+        LastAuditIssues.Clear();
+
+        ApprovedLog.Clear();
+        RejectedLog.Clear();
+        SkippedLog.Clear();
+        DeletedLinesLog.Clear();
+        NavSyncLog.Clear();
+        CrudLog.Clear();
+    }
 }

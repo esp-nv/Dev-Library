@@ -32,21 +32,21 @@ internal static class Program
 
         while (true)
         {
-            Console.WriteLine("\n================================================================================");
-            Console.WriteLine($"🏛️  {toolFolderName.ToUpperInvariant()} — ОДИТОР НА БИБЛИОТЕКАТА (Root: {Path.GetFileName(rootNotesDir)})");
-            Console.WriteLine("================================================================================");
-            Console.WriteLine($"  [1] 🌲 Пълен одит на структурата ({cfg.JsonMapFileName} + визуална таблица/йерархия .md)");
-            Console.WriteLine("  [2] 🛠️  CRUD управление на файлове и папки (подменю: одит, създаване, редакция, преименуване, изтриване)");
-            Console.WriteLine("  [3] 🧭 Синхронизация само на Navbar и Footer в цялата библиотека + репорт");
-            Console.WriteLine("  [4] 🔍 Одит и поправка на ВСИЧКИ счупени линкове и #anchor котви (1/ линкове; 2/ #anchor)");
-            Console.WriteLine("  [5] ⚓ Одит и поправка САМО на вътрешните котви (#anchors)");
-            Console.WriteLine($"  [6] 📊 Генериране на всички отделни отчети в папка {cfg.ReportsFolderName}/");
-            Console.WriteLine("  [7] 🚀 Пълен разширен цикъл (1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 9 с избор на всяка стъпка)");
-            Console.WriteLine("  [8] ⚡ Пълен съкратен цикъл (САМО одит на всичко + генериране на всички отчети)");
-            Console.WriteLine("  [9] 📑 Допълнителни README.md / # 01-00. Intro подмодули с авто-номер и котва");
-            Console.WriteLine(" [10] 🧩 Интерактивен одит САМО на линкове към несъществуващи файлове (текст + път)");
-            Console.WriteLine("  [0] ❌ Изход");
-            Console.Write("\n👉 Избери опция [0-10]: ");
+            Console.WriteLine($"  1. 🌲 Пълен одит на структурата ({cfg.JsonMapFileName} + визуална таблица/йерархия .md)");
+            Console.WriteLine("  2. 🛠️  CRUD управление на файлове и папки (подменю: одит, създаване, редакция, преименуване, изтриване)");
+            Console.WriteLine("  3. 🧭 Синхронизация само на Navbar и Footer в цялата библиотека + репорт");
+            Console.WriteLine("  4. 🔍 Одит и поправка на ВСИЧКИ счупени линкове и #anchor котви (1/ линкове; 2/ #anchor)");
+            Console.WriteLine("  5. ⚓ Одит и поправка САМО на вътрешните котви (#anchors)");
+            Console.WriteLine($"  6. 📊 Генериране на всички отделни отчети в папка {cfg.ReportsFolderName}/");
+            Console.WriteLine("  7. 🚀 Пълен разширен цикъл (1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 9 с избор на всяка стъпка)");
+            Console.WriteLine("  8. ⚡ Пълен съкратен цикъл (САМО одит на всичко + генериране на всички отчети)");
+            Console.WriteLine("  9. 📑 Допълнителни README.md / # 01-00. Intro подмодули с авто-номер и котва");
+            Console.WriteLine(" 10. 🧩 Интерактивен одит САМО на линкове към несъществуващи файлове (текст + път)");
+            Console.WriteLine(" 11. 🧹 Изчистване на историята и отчетите (Reset за нова библиотека / чист старт)");
+            Console.WriteLine(" 12. 🧪 Демо режим (сканиране на samples/demo-library -> samples/demo-reports)");
+            Console.WriteLine("  0. ❌ Изход");
+
+            Console.Write("\n👉 Избери опция [0-12]: ");
 
             string choice = Console.ReadLine()?.Trim() ?? "0";
             if (choice == "0")
@@ -114,8 +114,54 @@ internal static class Program
                     SaveAll(rootNotesDir, jsonMapPath, mdMapPath, reportsDir, stats, cfg);
                     break;
 
+                case "11":
+                    Console.Write("⚠️ Сигурен ли си, че искаш да изтриеш всички отчети, логове и картата? (y/n): ");
+                    if ((Console.ReadLine()?.Trim().ToLowerInvariant() ?? "n") == "y")
+                    {
+                        stats.Reset();
+                        if (File.Exists(jsonMapPath)) File.Delete(jsonMapPath);
+                        if (Directory.Exists(reportsDir))
+                        {
+                            foreach (var file in Directory.GetFiles(reportsDir))
+                            {
+                                if (!Path.GetFileName(file).Equals(".gitkeep", StringComparison.OrdinalIgnoreCase))
+                                    File.Delete(file);
+                            }
+                        }
+                        Directory.CreateDirectory(reportsDir);
+                        rootTree = TreeScanner.BuildAndSaveTree(rootNotesDir, jsonMapPath, mdMapPath, cfg);
+                        DetailReportsWriter.WriteAll(rootTree, stats, reportsDir, cfg);
+                        Console.WriteLine("✅ Историята е изчистена! Генерирана е чиста начална структура за текущата директория.");
+                    }
+                    else
+                    {
+                        Console.WriteLine("ℹ️ Операцията е отменена.");
+                    }
+                    break;
+
+                case "12":
+                {
+                    string demoRoot = Path.Combine(projectDir, "samples", "demo-library");
+                    string demoReports = Path.Combine(projectDir, "samples", "demo-reports");
+                    string demoJson = Path.Combine(demoReports, cfg.JsonMapFileName);
+                    string demoMd = Path.Combine(demoReports, cfg.TreeMapReportFile);
+
+                    if (!Directory.Exists(demoRoot))
+                    {
+                        Console.WriteLine($"⚠️ Демо папката не съществува: {demoRoot}");
+                        break;
+                    }
+
+                    Directory.CreateDirectory(demoReports);
+                    var demoStats = new AuditStats();
+                    LinkScanner.ScanAll(demoRoot, demoStats, cfg);
+                    SaveAll(demoRoot, demoJson, demoMd, demoReports, demoStats, cfg);
+                    Console.WriteLine($"✅ Демо одитът приключи! Виж генерираните примери в: {demoReports}");
+                    break;
+                }
+
                 default:
-                    Console.WriteLine("⚠️ Невалиден избор. Моля, въведи цифра от 0 до 10.");
+                    Console.WriteLine("⚠️ Невалиден избор. Моля, въведи цифра от 0 до 12.");
                     break;
             }
         }
@@ -136,7 +182,7 @@ internal static class Program
             if (dir.GetFiles("*.csproj").Length > 0)
                 return dir.FullName;
 
-            var childWithCsproj = dir.GetDirectories()
+                        var childWithCsproj = dir.GetDirectories()
                 .FirstOrDefault(d => !d.Name.StartsWith(".") && d.GetFiles("*.csproj").Length > 0);
             if (childWithCsproj != null)
                 return childWithCsproj.FullName;

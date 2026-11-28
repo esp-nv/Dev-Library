@@ -1,0 +1,293 @@
+================================================================================
+ГРУПИРАН ОДИТ ПО ФАЙЛ (1/ ЛИНКОВЕ: 208 | 2/ #ANCHOR: 9 | ОБЩО: 217) — събота, 2026-11-28 21:37:59
+================================================================================
+
+📄 00-Learning-Roadmaps/00-Full-Stack-And-QA-Automation-Roadmap.md:
+   1/ Линкове (21):
+      • [#1] ред 1: [📚 Инженерна Библиотека 01-Theory-Notes](../README.md)  (Предложено: **📚 Инженерна Библиотека 01-Theory-Notes** *(в разработка)*)
+      • [#2] ред 1: [🌐 Следващ домейн: ️ 01. Инструменти, Контрол на Версиите и Алгоритми](../01-Core-Tools-And-Fundamentals/README.md)  (Предложено: **🌐 Следващ домейн: ️ 01. Инструменти, Контрол на Версиите и Алгоритми** *(в разработка)*)
+      • [#3] ред 1: [📦 Следващ модул: 01-Core-Tools-And-Fundamentals](../01-Core-Tools-And-Fundamentals/README.md)  (Предложено: **📦 Следващ модул: 01-Core-Tools-And-Fundamentals** *(в разработка)*)
+      • [#4] ред 35: [HTML и CSS](../02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/README.md)  (Предложено: [HTML и CSS](../HTML5-CSS3-And-SASS/README.md))
+      • [#5] ред 35: [02. Responsive Design, Forms & CSS Frameworks](../02-Frontend-And-UI-UX/Responsive-Forms-And-Frameworks/README.md)  (Предложено: **02. Responsive Design, Forms & CSS Frameworks** *(в разработка)*)
+      • [#6] ред 48: [QA-Automation](../06-Cloud-DevOps-And-Architecture/Technical-SEO-And-Web-Vitals/README.md)  (Предложено: **QA-Automation** *(в разработка)*)
+      • [#7] ред 54: [Redis Caching](../04-Databases-And-Caching/Redis-Caching/README.md)  (Предложено: **Redis Caching** *(в разработка)*)
+      • [#8] ред 59: [00. Въведение в курса и инсталация на среди](../01-Core-Tools-And-Fundamentals/Course-Intro-And-Setup/00-00-Intro.md)  (Предложено: **00. Въведение в курса и инсталация на среди** *(в разработка)*)
+      • [#9] ред 60: [01. Въведение в HTML и CSS - Теория и Упражнения](../02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/README.md)  (Предложено: [01. Въведение в HTML и CSS - Теория и Упражнения](../HTML5-CSS3-And-SASS/README.md))
+      • [#10] ред 61: [02. Responsive Design, Forms & CSS Frameworks](../02-Frontend-And-UI-UX/Responsive-Forms-And-Frameworks/README.md)  (Предложено: **02. Responsive Design, Forms & CSS Frameworks** *(в разработка)*)
+      • [#11] ред 62: [03. Въведение в SEO: Бизнес роля, еволюция на алгоритмите и увод в On-Page и Off-Page оптимизацията](../06-Cloud-DevOps-And-Architecture/Technical-SEO-And-Web-Vitals/README.md)  (Предложено: **03. Въведение в SEO: Бизнес роля, еволюция на алгоритмите и увод в On-Page и Off-Page оптимизацията** *(в разработка)*)
+      • [#12] ред 63: [04. Въведение в Redis: Бизнес роля, Еволюция на NoSQL и Кеш нивата](../04-Databases-And-Caching/Redis-Caching/README.md)  (Предложено: **04. Въведение в Redis: Бизнес роля, Еволюция на NoSQL и Кеш нивата** *(в разработка)*)
+      • [#13] ред 103: [QA Automation](../05-QA-And-Test-Automation/README.md)  (Предложено: **QA Automation** *(в разработка)*)
+      • [#14] ред 121: [TypeScript](../02-Frontend-And-UI-UX/TypeScript-Language/README.md)  (Предложено: **TypeScript** *(в разработка)*)
+      • [#15] ред 126: [Python](../03-Backend-Ecosystems/Python-Scripting/README.md)  (Предложено: **Python** *(в разработка)*)
+      • [#16] ред 144: [Java & Spring Boot](../03-Backend-Ecosystems/Java-Ecosystem/README.md)  (Предложено: **Java & Spring Boot** *(в разработка)*)
+      • [#17] ред 149: [01. QA Automation](../05-QA-And-Test-Automation/README.md)  (Предложено: **01. QA Automation** *(в разработка)*)
+      • [#18] ред 150: [02. TypeScript](../02-Frontend-And-UI-UX/TypeScript-Language/README.md)  (Предложено: **02. TypeScript** *(в разработка)*)
+      • [#19] ред 151: [04. Python](../03-Backend-Ecosystems/Python-Scripting/README.md)  (Предложено: **04. Python** *(в разработка)*)
+      • [#20] ред 152: [05. Java & Spring Boot](../03-Backend-Ecosystems/Java-Ecosystem/README.md)  (Предложено: **05. Java & Spring Boot** *(в разработка)*)
+      • [#21] ред 226: [📚 Инженерна Библиотека (01-Theory-Notes)](../README.md)  (Предложено: **📚 Инженерна Библиотека (01-Theory-Notes)** *(в разработка)*)
+
+📄 00-Learning-Roadmaps/01-01-Level-1-The-Quick-Wins.md:
+   1/ Линкове (13):
+      • [#22] ред 1: [🏠 Начало (01-Theory-Notes)](../README.md)  (Предложено: **🏠 Начало (01-Theory-Notes)** *(в разработка)*)
+      • [#23] ред 42: [02-Frontend-And-UI-UX / HTML и CSS](../02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/README.md)  (Предложено: [02-Frontend-And-UI-UX / HTML и CSS](../HTML5-CSS3-And-SASS/README.md))
+      • [#24] ред 94: [02-Frontend-And-UI-UX / 02. Responsive Design, Forms & CSS Frameworks](../02-Frontend-And-UI-UX/Responsive-Forms-And-Frameworks/README.md)  (Предложено: **02-Frontend-And-UI-UX / 02. Responsive Design, Forms & CSS Frameworks** *(в разработка)*)
+      • [#25] ред 144: [06-Cloud-DevOps-And-Architecture/Technical-SEO-And-Web-Vitals](../06-Cloud-DevOps-And-Architecture/Technical-SEO-And-Web-Vitals/README.md)  (Предложено: **06-Cloud-DevOps-And-Architecture/Technical-SEO-And-Web-Vitals** *(в разработка)*)
+      • [#26] ред 183: [04-Databases-And-Caching/Redis Caching](../04-Databases-And-Caching/Redis-Caching/README.md)  (Предложено: **04-Databases-And-Caching/Redis Caching** *(в разработка)*)
+      • [#27] ред 197: [00. Въведение в курса и инсталация на среди](../01-Core-Tools-And-Fundamentals/Course-Intro-And-Setup/00-00-Intro.md)  (Предложено: **00. Въведение в курса и инсталация на среди** *(в разработка)*)
+      • [#28] ред 198: [01. Въведение в HTML и CSS - Теория и Упражнения](../02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/README.md)  (Предложено: [01. Въведение в HTML и CSS - Теория и Упражнения](../HTML5-CSS3-And-SASS/README.md))
+      • [#29] ред 199: [02. Responsive Design, Forms & CSS Frameworks](../02-Frontend-And-UI-UX/Responsive-Forms-And-Frameworks/README.md)  (Предложено: **02. Responsive Design, Forms & CSS Frameworks** *(в разработка)*)
+      • [#30] ред 200: [03. Въведение в SEO: Бизнес роля, еволюция на алгоритмите и увод в On-Page и Off-Page оптимизацията](../06-Cloud-DevOps-And-Architecture/Technical-SEO-And-Web-Vitals/README.md)  (Предложено: **03. Въведение в SEO: Бизнес роля, еволюция на алгоритмите и увод в On-Page и Off-Page оптимизацията** *(в разработка)*)
+      • [#31] ред 201: [04. Въведение в Redis: Бизнес роля, Еволюция на NoSQL и Кеш нивата](../04-Databases-And-Caching/Redis-Caching/README.md)  (Предложено: **04. Въведение в Redis: Бизнес роля, Еволюция на NoSQL и Кеш нивата** *(в разработка)*)
+      • [#32] ред 205: [📚 Инженерна Библиотека 01-Theory-Notes](../README.md)  (Предложено: **📚 Инженерна Библиотека 01-Theory-Notes** *(в разработка)*)
+      • [#33] ред 205: [🌐 Следващ домейн: ️ 01. Инструменти, Контрол на Версиите и Алгоритми](../01-Core-Tools-And-Fundamentals/README.md)  (Предложено: **🌐 Следващ домейн: ️ 01. Инструменти, Контрол на Версиите и Алгоритми** *(в разработка)*)
+      • [#34] ред 205: [📦 Следващ модул: 01-Core-Tools-And-Fundamentals](../01-Core-Tools-And-Fundamentals/README.md)  (Предложено: **📦 Следващ модул: 01-Core-Tools-And-Fundamentals** *(в разработка)*)
+
+📄 00-Learning-Roadmaps/02-01-Level-2-Natural-Extensions.md:
+   1/ Линкове (36):
+      • [#35] ред 1: [📚 Инженерна Библиотека 01-Theory-Notes](../README.md)  (Предложено: **📚 Инженерна Библиотека 01-Theory-Notes** *(в разработка)*)
+      • [#36] ред 1: [🌐 Следващ домейн: ️ 01. Инструменти, Контрол на Версиите и Алгоритми](../01-Core-Tools-And-Fundamentals/README.md)  (Предложено: **🌐 Следващ домейн: ️ 01. Инструменти, Контрол на Версиите и Алгоритми** *(в разработка)*)
+      • [#37] ред 1: [📦 Следващ модул: 01-Core-Tools-And-Fundamentals](../01-Core-Tools-And-Fundamentals/README.md)  (Предложено: **📦 Следващ модул: 01-Core-Tools-And-Fundamentals** *(в разработка)*)
+      • [#38] ред 33: [01-QA-Automation/README.md](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/01-QA-Automation/README.md)  (Предложено: **01-QA-Automation/README.md** *(в разработка)*)
+      • [#39] ред 53: [02-TypeScript-Language/README.md](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/README.md)  (Предложено: **02-TypeScript-Language/README.md** *(в разработка)*)
+      • [#40] ред 73: [03-Python-Scripting/README.md](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/03-Python-Scripting/README.md)  (Предложено: **03-Python-Scripting/README.md** *(в разработка)*)
+      • [#41] ред 95: [04-Java-Ecosystem/README.md](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/04-Java-Ecosystem/README.md)  (Предложено: **04-Java-Ecosystem/README.md** *(в разработка)*)
+      • [#42] ред 103: [Главен индекс на Ниво 2 (README.md)](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/README.md)  (Предложено: **Главен индекс на Ниво 2 (README.md)** *(в разработка)*)
+      • [#43] ред 105: [Индекс на 01-QA-Automation](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/01-QA-Automation/README.md)  (Предложено: **Индекс на 01-QA-Automation** *(в разработка)*)
+      • [#44] ред 106: [01-00. QA Automation And Selenium Basics](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/01-QA-Automation/01-00-QA-Automation-And-Selenium-Basics.md)  (Предложено: [01-00. QA Automation And Selenium Basics](../HTML5-CSS3-And-SASS/01-00-Intro.md))
+      • [#45] ред 107: [01-01. DOM Selectors And XPath Strategies](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/01-QA-Automation/01-01-DOM-Selectors-And-XPath-Strategies.md)  (Предложено: [01-01. DOM Selectors And XPath Strategies](../HTML5-CSS3-And-SASS/01-01-00-HTML5-And-CSS3-Basics.md))
+      • [#46] ред 108: [01-02. Advanced QA Traps And Snippets](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/01-QA-Automation/01-02-Advanced-QA-Traps-And-Snippets.md)  (Предложено: [01-02. Advanced QA Traps And Snippets](../HTML5-CSS3-And-SASS/01-02-00-CSS-Box-Model-And-Typography.md))
+      • [#47] ред 109: [01-03. QA Cheat Sheet And Reference Guide](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/01-QA-Automation/01-03-QA-Cheat-Sheet-And-Reference-Guide.md)  (Предложено: [01-03. QA Cheat Sheet And Reference Guide](../HTML5-CSS3-And-SASS/01-03-00-CSS-Layout-Flexbox.md))
+      • [#48] ред 111: [Индекс на 02-TypeScript-Language](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/README.md)  (Предложено: **Индекс на 02-TypeScript-Language** *(в разработка)*)
+      • [#49] ред 112: [02-00. TypeScript vs JavaScript](../02-Frontend-And-UI-UX/TypeScript-Language/02-00-TypeScript-vs-JavaScript.md)  (Предложено: **02-00. TypeScript vs JavaScript** *(в разработка)*)
+      • [#50] ред 113: [02-01. Introduction to TypeScript](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-01-Introduction-to-TypeScript.md)  (Предложено: [02-01. Introduction to TypeScript](02-01-Level-2-Natural-Extensions.md))
+      • [#51] ред 114: [02-02. Advanced Data Types](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-02-Advanced-Data-Types.md)  (Предложено: **02-02. Advanced Data Types** *(в разработка)*)
+      • [#52] ред 115: [02-03. OOP in TypeScript](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-03-OOP-in-TypeScript.md)  (Предложено: **02-03. OOP in TypeScript** *(в разработка)*)
+      • [#53] ред 116: [02-04. Mastering Generics](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-04-Mastering-Generics.md)  (Предложено: **02-04. Mastering Generics** *(в разработка)*)
+      • [#54] ред 117: [02-05. TypeScript Decorators](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-05-TypeScript-Decorators.md)  (Предложено: **02-05. TypeScript Decorators** *(в разработка)*)
+      • [#55] ред 118: [02-06. TypeScript Traps And Snippets](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-06-TypeScript-Traps-And-Snippets.md)  (Предложено: **02-06. TypeScript Traps And Snippets** *(в разработка)*)
+      • [#56] ред 119: [02-07. TypeScript Cheat Sheet](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-07-TypeScript-Cheat-Sheet.md)  (Предложено: **02-07. TypeScript Cheat Sheet** *(в разработка)*)
+      • [#57] ред 120: [02-08. TypeScript Deep Dive Addendum](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-08-TypeScript-Deep-Dive-Addendum.md)  (Предложено: **02-08. TypeScript Deep Dive Addendum** *(в разработка)*)
+      • [#58] ред 122: [Индекс на 03-Python-Scripting](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/03-Python-Scripting/README.md)  (Предложено: **Индекс на 03-Python-Scripting** *(в разработка)*)
+      • [#59] ред 123: [Module 01: Python Basics](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/03-Python-Scripting/Module-01-Basics/README.md)  (Предложено: **Module 01: Python Basics** *(в разработка)*)
+      • [#60] ред 124: [Module 02: Python Advanced](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/03-Python-Scripting/Module-02-Advanced/README.md)  (Предложено: **Module 02: Python Advanced** *(в разработка)*)
+      • [#61] ред 125: [Module 03: Python OOP](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/03-Python-Scripting/Module-03-OOP/README.md)  (Предложено: **Module 03: Python OOP** *(в разработка)*)
+      • [#62] ред 127: [Индекс на 04-Java-Ecosystem](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/04-Java-Ecosystem/README.md)  (Предложено: **Индекс на 04-Java-Ecosystem** *(в разработка)*)
+      • [#63] ред 128: [Module 01: Java Fundamentals](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/04-Java-Ecosystem/Module-01-Java-Fundamentals/README.md)  (Предложено: **Module 01: Java Fundamentals** *(в разработка)*)
+      • [#64] ред 129: [Module 02: Java OOP](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/04-Java-Ecosystem/Module-02-Java-OOP/README.md)  (Предложено: **Module 02: Java OOP** *(в разработка)*)
+      • [#65] ред 130: [Module 03: Spring Data (Hibernate & JPA)](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/04-Java-Ecosystem/Module-03-Spring-Data/README.md)  (Предложено: **Module 03: Spring Data (Hibernate & JPA)** *(в разработка)*)
+      • [#66] ред 131: [Module 04: Spring Fundamentals (Spring Boot & MVC)](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/04-Java-Ecosystem/Module-04-Spring-Fundamentals/README.md)  (Предложено: **Module 04: Spring Fundamentals (Spring Boot & MVC)** *(в разработка)*)
+      • [#67] ред 132: [Module 05: Spring Advanced (REST APIs, Security, JWT & Docker)](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/04-Java-Ecosystem/Module-05-Spring-Advanced/README.md)  (Предложено: **Module 05: Spring Advanced (REST APIs, Security, JWT & Docker)** *(в разработка)*)
+      • [#68] ред 135: [📚 Инженерна Библиотека 01-Theory-Notes](../README.md)  (Предложено: **📚 Инженерна Библиотека 01-Theory-Notes** *(в разработка)*)
+      • [#69] ред 135: [🌐 Следващ домейн: ️ 01. Инструменти, Контрол на Версиите и Алгоритми](../01-Core-Tools-And-Fundamentals/README.md)  (Предложено: **🌐 Следващ домейн: ️ 01. Инструменти, Контрол на Версиите и Алгоритми** *(в разработка)*)
+      • [#70] ред 135: [📦 Следващ модул: 01-Core-Tools-And-Fundamentals](../01-Core-Tools-And-Fundamentals/README.md)  (Предложено: **📦 Следващ модул: 01-Core-Tools-And-Fundamentals** *(в разработка)*)
+
+📄 00-Learning-Roadmaps/FRAMEWORK-AND-TECH-SELECTION-GUIDE.md:
+   1/ Линкове (6):
+      • [#71] ред 1: [📚 Инженерна Библиотека 01-Theory-Notes](../README.md)  (Предложено: **📚 Инженерна Библиотека 01-Theory-Notes** *(в разработка)*)
+      • [#72] ред 1: [🌐 Следващ домейн: ️ 01. Инструменти, Контрол на Версиите и Алгоритми](../01-Core-Tools-And-Fundamentals/README.md)  (Предложено: **🌐 Следващ домейн: ️ 01. Инструменти, Контрол на Версиите и Алгоритми** *(в разработка)*)
+      • [#73] ред 1: [📦 Следващ модул: 01-Core-Tools-And-Fundamentals](../01-Core-Tools-And-Fundamentals/README.md)  (Предложено: **📦 Следващ модул: 01-Core-Tools-And-Fundamentals** *(в разработка)*)
+      • [#74] ред 123: [📚 Инженерна Библиотека 01-Theory-Notes](../README.md)  (Предложено: **📚 Инженерна Библиотека 01-Theory-Notes** *(в разработка)*)
+      • [#75] ред 123: [🌐 Следващ домейн: ️ 01. Инструменти, Контрол на Версиите и Алгоритми](../01-Core-Tools-And-Fundamentals/README.md)  (Предложено: **🌐 Следващ домейн: ️ 01. Инструменти, Контрол на Версиите и Алгоритми** *(в разработка)*)
+      • [#76] ред 123: [📦 Следващ модул: 01-Core-Tools-And-Fundamentals](../01-Core-Tools-And-Fundamentals/README.md)  (Предложено: **📦 Следващ модул: 01-Core-Tools-And-Fundamentals** *(в разработка)*)
+
+📄 00-Learning-Roadmaps/README.md:
+   1/ Линкове (19):
+      • [#77] ред 1: [📚 Инженерна Библиотека (01-Theory-Notes)](../README.md)  (Предложено: **📚 Инженерна Библиотека (01-Theory-Notes)** *(в разработка)*)
+      • [#78] ред 10: [`01-Theory-Notes/`](../README.md)  (Предложено: **`01-Theory-Notes/`** *(в разработка)*)
+      • [#79] ред 20: [Дневници и Чеклистове на Обучението (`Learning-Roadmaps/map-goal-for-learn.md`)](01-Personal-Checklists/map-goal-for-learn.md)  (Предложено: **Дневници и Чеклистове на Обучението (`Learning-Roadmaps/map-goal-for-learn.md`)** *(в разработка)*)
+      • [#80] ред 32: [`01-Core-Tools`](../01-Core-Tools-And-Fundamentals/README.md)  (Предложено: **`01-Core-Tools`** *(в разработка)*)
+      • [#81] ред 32: [`02-Frontend`](../02-Frontend-And-UI-UX/README.md)  (Предложено: **`02-Frontend`** *(в разработка)*)
+      • [#82] ред 32: [`04-Databases`](../04-Databases-And-Caching/README.md)  (Предложено: **`04-Databases`** *(в разработка)*)
+      • [#83] ред 32: [`06-Cloud-DevOps`](../06-Cloud-DevOps-And-Architecture/README.md)  (Предложено: **`06-Cloud-DevOps`** *(в разработка)*)
+      • [#84] ред 33: [`02-Frontend`](../02-Frontend-And-UI-UX/README.md)  (Предложено: **`02-Frontend`** *(в разработка)*)
+      • [#85] ред 33: [`03-Backend`](../03-Backend-Ecosystems/README.md)  (Предложено: **`03-Backend`** *(в разработка)*)
+      • [#86] ред 33: [`05-QA-Automation`](../05-QA-And-Test-Automation/README.md)  (Предложено: **`05-QA-Automation`** *(в разработка)*)
+      • [#87] ред 34: [`01-Core-Tools`](../01-Core-Tools-And-Fundamentals/README.md)  (Предложено: **`01-Core-Tools`** *(в разработка)*)
+      • [#88] ред 34: [`02-Frontend`](../02-Frontend-And-UI-UX/README.md)  (Предложено: **`02-Frontend`** *(в разработка)*)
+      • [#89] ред 34: [`03-Backend`](../03-Backend-Ecosystems/README.md)  (Предложено: **`03-Backend`** *(в разработка)*)
+      • [#90] ред 34: [`06-Cloud-DevOps`](../06-Cloud-DevOps-And-Architecture/README.md)  (Предложено: **`06-Cloud-DevOps`** *(в разработка)*)
+      • [#91] ред 35: [`02-Frontend`](../02-Frontend-And-UI-UX/README.md)  (Предложено: **`02-Frontend`** *(в разработка)*)
+      • [#92] ред 35: [`04-Databases`](../04-Databases-And-Caching/README.md)  (Предложено: **`04-Databases`** *(в разработка)*)
+      • [#93] ред 35: [`06-Cloud-DevOps`](../06-Cloud-DevOps-And-Architecture/README.md)  (Предложено: **`06-Cloud-DevOps`** *(в разработка)*)
+      • [#94] ред 35: [`07-Game-Dev`](../07-Game-Development/README.md)  (Предложено: **`07-Game-Dev`** *(в разработка)*)
+      • [#95] ред 39: [📚 Инженерна Библиотека (01-Theory-Notes)](../README.md)  (Предложено: **📚 Инженерна Библиотека (01-Theory-Notes)** *(в разработка)*)
+
+📄 00-Learning-Roadmaps/TECH-STACK-COMPARISONS.md:
+   1/ Линкове (8):
+      • [#96] ред 1: [📚 Инженерна Библиотека 01-Theory-Notes](../README.md)  (Предложено: **📚 Инженерна Библиотека 01-Theory-Notes** *(в разработка)*)
+      • [#97] ред 1: [🌐 Следващ домейн: ️ 01. Инструменти, Контрол на Версиите и Алгоритми](../01-Core-Tools-And-Fundamentals/README.md)  (Предложено: **🌐 Следващ домейн: ️ 01. Инструменти, Контрол на Версиите и Алгоритми** *(в разработка)*)
+      • [#98] ред 1: [📦 Следващ модул: 01-Core-Tools-And-Fundamentals](../01-Core-Tools-And-Fundamentals/README.md)  (Предложено: **📦 Следващ модул: 01-Core-Tools-And-Fundamentals** *(в разработка)*)
+      • [#99] ред 1: [📦 Към следващ модул: 01-Core-Tools-And-Fundamentals](../01-Core-Tools-And-Fundamentals/README.md)  (Предложено: **📦 Към следващ модул: 01-Core-Tools-And-Fundamentals** *(в разработка)*)
+      • [#100] ред 108: [📚 Инженерна Библиотека 01-Theory-Notes](../README.md)  (Предложено: **📚 Инженерна Библиотека 01-Theory-Notes** *(в разработка)*)
+      • [#101] ред 108: [🌐 Следващ домейн: ️ 01. Инструменти, Контрол на Версиите и Алгоритми](../01-Core-Tools-And-Fundamentals/README.md)  (Предложено: **🌐 Следващ домейн: ️ 01. Инструменти, Контрол на Версиите и Алгоритми** *(в разработка)*)
+      • [#102] ред 108: [📦 Следващ модул: 01-Core-Tools-And-Fundamentals](../01-Core-Tools-And-Fundamentals/README.md)  (Предложено: **📦 Следващ модул: 01-Core-Tools-And-Fundamentals** *(в разработка)*)
+      • [#103] ред 108: [📦 Към следващ модул: 01-Core-Tools-And-Fundamentals](../01-Core-Tools-And-Fundamentals/README.md)  (Предложено: **📦 Към следващ модул: 01-Core-Tools-And-Fundamentals** *(в разработка)*)
+
+📄 HTML5-CSS3-And-SASS/01-00-Intro.md:
+   1/ Линкове (6):
+      • [#104] ред 1: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#105] ред 1: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#106] ред 1: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+      • [#107] ред 101: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#108] ред 101: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#109] ред 101: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+
+📄 HTML5-CSS3-And-SASS/01-01-00-HTML5-And-CSS3-Basics.md:
+   1/ Линкове (6):
+      • [#110] ред 1: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#111] ред 1: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#112] ред 1: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+      • [#113] ред 82: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#114] ред 82: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#115] ред 82: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+
+📄 HTML5-CSS3-And-SASS/01-01-01-Syntax-HTML5-And-CSS3-Basics.md:
+   1/ Линкове (6):
+      • [#116] ред 1: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#117] ред 1: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#118] ред 1: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+      • [#119] ред 180: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#120] ред 180: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#121] ред 180: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+
+📄 HTML5-CSS3-And-SASS/01-02-00-CSS-Box-Model-And-Typography.md:
+   1/ Линкове (6):
+      • [#122] ред 1: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#123] ред 1: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#124] ред 1: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+      • [#126] ред 95: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#127] ред 95: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#128] ред 95: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+   2/ #anchor котви (1):
+      • [#125] ред 14: [5. Детайлни подмодули към Глава 02](#5-детайлни-подмодули-към-глава-02)  (Предложено: [5. Детайлни подмодули към Глава 02](#-съдържание-на-темата))
+
+📄 HTML5-CSS3-And-SASS/01-02-01-Syntax-CSS-Box-Model-And-Typography.md:
+   1/ Линкове (6):
+      • [#129] ред 1: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#130] ред 1: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#131] ред 1: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+      • [#133] ред 179: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#134] ред 179: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#135] ред 179: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+   2/ #anchor котви (1):
+      • [#132] ред 15: [6. Детайлни подмодули към Глава 02](#6-детайлни-подмодули-към-глава-02)  (Предложено: [6. Детайлни подмодули към Глава 02](#-съдържание-на-темата))
+
+📄 HTML5-CSS3-And-SASS/01-03-00-CSS-Layout-Flexbox.md:
+   1/ Линкове (7):
+      • [#136] ред 1: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#137] ред 1: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#138] ред 1: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+      • [#139] ред 86: [02-00. Intro to Responsive & UI Frameworks](../02-Responsive-Forms-And-Frameworks/02-00-Intro.md)  (Предложено: **02-00. Intro to Responsive & UI Frameworks** *(в разработка)*)
+      • [#140] ред 96: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#141] ред 96: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#142] ред 96: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+
+📄 HTML5-CSS3-And-SASS/01-03-01-Syntax-CSS-Layout-Flexbox.md:
+   1/ Линкове (6):
+      • [#143] ред 1: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#144] ред 1: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#145] ред 1: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+      • [#147] ред 163: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#148] ред 163: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#149] ред 163: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+   2/ #anchor котви (1):
+      • [#146] ред 15: [6. Детайлни подмодули към Глава 03](#6-детайлни-подмодули-към-глава-03)  (Предложено: [6. Детайлни подмодули към Глава 03](#-съдържание-на-темата))
+
+📄 HTML5-CSS3-And-SASS/01-04-00-Sass-And-SCSS-Architecture.md:
+   1/ Линкове (6):
+      • [#150] ред 1: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#151] ред 1: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#152] ред 1: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+      • [#154] ред 78: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#155] ред 78: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#156] ред 78: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+   2/ #anchor котви (1):
+      • [#153] ред 12: [3. Модулна архитектура: Partials (_file.scss), @use и @forward](#3-модулна-архитектура-partials-_filescss-use-и-forward)  (Предложено: [3. Модулна архитектура: Partials (_file.scss), @use и @forward](#3-модулна-архитектура-partials-filescss-use-и-forward))
+
+📄 HTML5-CSS3-And-SASS/01-04-01-Syntax-Sass-And-SCSS-Architecture.md:
+   1/ Линкове (6):
+      • [#157] ред 1: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#158] ред 1: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#159] ред 1: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+      • [#160] ред 168: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#161] ред 168: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#162] ред 168: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+
+📄 HTML5-CSS3-And-SASS/01-05-CSS-Methodologies-And-Frameworks-Comparison.md:
+   1/ Линкове (7):
+      • [#163] ред 1: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#164] ред 1: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#165] ред 1: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+      • [#167] ред 111: [02-00. Intro to Responsive Design & UI Frameworks](../02-Responsive-Forms-And-Frameworks/02-00-Intro.md)  (Предложено: **02-00. Intro to Responsive Design & UI Frameworks** *(в разработка)*)
+      • [#168] ред 121: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#169] ред 121: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#170] ред 121: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+   2/ #anchor котви (1):
+      • [#166] ред 12: [3. Визуална схема на натоварването (Build Time срещу Runtime в браузъра)](#3-визуална-схема-на-натоварването-build-time-срещу-runtime-в-браузъра)  (Предложено: [3. Визуална схема на натоварването (Build Time срещу Runtime в браузъра)](#4-визуална-схема-на-натоварването-build-time-срещу-runtime-в-браузъра))
+
+📄 HTML5-CSS3-And-SASS/01-95-Exam-Preparation-And-Templates.md:
+   1/ Линкове (10):
+      • [#171] ред 1: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#172] ред 1: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#173] ред 1: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+      • [#175] ред 213: [01-96. Performance & Optimizations](../01-96-Performance-And-Optimizations.md)  (Предложено: [01-96. Performance & Optimizations](01-96-Performance-And-Optimizations.md))
+      • [#176] ред 214: [01-97. Category Cheat Sheet](../01-97-Category-Cheat-Sheet.md)  (Предложено: [01-97. Category Cheat Sheet](01-97-Category-Cheat-Sheet.md))
+      • [#177] ред 215: [01-98. Common Errors & Fixes](../01-98-Common-Errors-And-Fixes.md)  (Предложено: [01-98. Common Errors & Fixes](01-98-Common-Errors-And-Fixes.md))
+      • [#178] ред 216: [01-99. Interview Q&A, Traps & Debugging](../01-99-Interview-QA-Traps-And-Debugging.md)  (Предложено: [01-99. Interview Q&A, Traps & Debugging](01-99-Interview-QA-Traps-And-Debugging.md))
+      • [#179] ред 226: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#180] ред 226: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#181] ред 226: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+   2/ #anchor котви (1):
+      • [#174] ред 15: [6. Детайлни подмодули и Следващи стъпки (Инженерни одити 96–99)](#6-детайлни-подмодули-и-следващи-стъпки-инженерни-одити-9699)  (Предложено: [6. Детайлни подмодули и Следващи стъпки (Инженерни одити 96–99)](#6-детайлни-подмодули-и-следващи-съпки-инженерни-одити-9699))
+
+📄 HTML5-CSS3-And-SASS/01-96-Performance-And-Optimizations.md:
+   1/ Линкове (6):
+      • [#182] ред 1: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#183] ред 1: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#184] ред 1: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+      • [#188] ред 136: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#189] ред 136: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#190] ред 136: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+   2/ #anchor котви (3):
+      • [#185] ред 11: [2. Сценарий 1: Critical Rendering Path — Блокиращи скриптове и CSS срещу Defer / Async](#2-сценарий-1-critical-rendering-path--блокиращи-скриптове-и-css-срещу-defer--async)  (Предложено: [2. Сценарий 1: Critical Rendering Path — Блокиращи скриптове и CSS срещу Defer / Async](#2-сценарий-1-critical-rendering-path--блокиращи-скриптове-срещу-defer))
+      • [#186] ред 12: [3. Сценарий 2: CSS Анимации — Layout Reflow (top/left) срещу GPU Composite (transform/opacity)](#3-сценарий-2-css-анимации--layout-reflow-topleft-срещу-gpu-composite-transformopacity)  (Предложено: [3. Сценарий 2: CSS Анимации — Layout Reflow (top/left) срещу GPU Composite (transform/opacity)](#3-сценарий-2-css-анимации--layout-reflow-срещу-gpu-composite))
+      • [#187] ред 13: [4. Сценарий 3: Оптимизация на изображения — Тежки PNG/JPG срещу WebP/AVIF + Lazy Loading](#4-сценарий-3-оптимизация-на-изображения--тежки-pngjpg-срещу-webpavif--lazy-loading)  (Предложено: [4. Сценарий 3: Оптимизация на изображения — Тежки PNG/JPG срещу WebP/AVIF + Lazy Loading](#4-сценарий-3-оптимизация-на-изображения--тежки-pngjpg-срещу-webpavif))
+
+📄 HTML5-CSS3-And-SASS/01-97-Category-Cheat-Sheet.md:
+   1/ Линкове (6):
+      • [#191] ред 1: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#192] ред 1: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#193] ред 1: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+      • [#194] ред 102: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#195] ред 102: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#196] ред 102: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+
+📄 HTML5-CSS3-And-SASS/01-98-Common-Errors-And-Fixes.md:
+   1/ Линкове (6):
+      • [#197] ред 1: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#198] ред 1: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#199] ред 1: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+      • [#200] ред 86: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#201] ред 86: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#202] ред 86: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+
+📄 HTML5-CSS3-And-SASS/01-99-Interview-QA-Traps-And-Debugging.md:
+   1/ Линкове (9):
+      • [#203] ред 1: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#204] ред 1: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#205] ред 1: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+      • [#206] ред 1: [📦 Към следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Към следващ модул: JavaScript-Language** *(в разработка)*)
+      • [#207] ред 110: [01-QA-Automation (Ниво 2)](../02-Level-2-Natural-Extensions-QA-Automation/01-QA-Automation/README.md)  (Предложено: **01-QA-Automation (Ниво 2)** *(в разработка)*)
+      • [#208] ред 120: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#209] ред 120: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#210] ред 120: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+      • [#211] ред 120: [📦 Към следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Към следващ модул: JavaScript-Language** *(в разработка)*)
+
+📄 HTML5-CSS3-And-SASS/README.md:
+   1/ Линкове (6):
+      • [#212] ред 1: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#213] ред 1: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+      • [#214] ред 1: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
+      • [#215] ред 41: [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md)  (Предложено: **🌐 Домейн: 02. Фронтенд и UI/UX Дизайн** *(в разработка)*)
+      • [#216] ред 41: [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md)  (Предложено: **📦 Следващ модул: JavaScript-Language** *(в разработка)*)
+      • [#217] ред 41: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md)  (Предложено: **🌐 Следващ домейн: 03-Backend-Ecosystems** *(в разработка)*)
