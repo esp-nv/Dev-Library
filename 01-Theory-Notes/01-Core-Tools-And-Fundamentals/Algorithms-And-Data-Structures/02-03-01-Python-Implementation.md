@@ -10,6 +10,7 @@ $102--03-01. Sorting Algorithms: Python Имплементация & Cheat Sheet
 * [3. Quick Sort (Lomuto / Hoare Partitioning — \(O(n \log n)\))](#3-quick-sort-lomuto--hoare-partitioning--on-log-n)
 * [4. Вграденият Timsort (`sort` срещу `sorted` и многокритериално сортиране)](#4-вграденият-timsort-sort-срещу-sorted-и-многокритериално-сортиране)
 * [5. Python Специфики & Cheat Sheet](#5-python-специфики--cheat-sheet)
+
 ## 1. BUBBLE SORT И SELECTION SORT (БАЗОВИ O(N²))
 ```python
 # 1. Bubble Sort с оптимизация за ранно спиране

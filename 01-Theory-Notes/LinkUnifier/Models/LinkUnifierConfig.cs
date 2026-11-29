@@ -13,7 +13,13 @@ public sealed class LinkUnifierConfig
     public string ReportsFolderName { get; set; } = "reports";
     public List<string> IgnoredFolders { get; set; } = new() { "assets", "bin", "obj", ".git", ".vs", ".vscode" };
 
-    // Имена на генерираните отчети (променят се само оттук)
+    // Параметри за структура и синхронизация (пазят се в linkunifier.config.json)
+    public string CopyrightText { get; set; } = LibraryConstants.CopyrightMarker;
+    public string InProgressMarker { get; set; } = LibraryConstants.InProgressMarkerUpper;
+    public double HealthyDomainThreshold { get; set; } = LibraryConstants.HealthyDomainThreshold;
+    public string AdditionalFilesSectionHeader { get; set; } = "## 📄 Допълнителни файлове";
+
+    // Имена на генерираните отчети
     public string TreeMapReportFile { get; set; } = "00-library-tree-map.md";
     public string SummaryReportFile { get; set; } = "01-summary-report.txt";
     public string ApprovedReportFile { get; set; } = "02-approved-links.txt";
@@ -24,8 +30,9 @@ public sealed class LinkUnifierConfig
     public string NavSyncReportFile { get; set; } = "07-navbar-footer-sync.txt";
     public string InProgressReportFile { get; set; } = "08-in-progress-to-create.txt";
     public string MissingFilesReportFile { get; set; } = "09-missing-target-files.txt";
-    public string AdditionalFilesSectionHeader { get; set; } = "## 📄 Допълнителни файлове";
 
+    public List<string> SkippedTocFiles { get; set; } = new();
+    public List<string> SkippedMapFiles { get; set; } = new();
 
     public static LinkUnifierConfig LoadOrCreate(string projectDir)
     {

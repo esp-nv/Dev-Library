@@ -28,9 +28,3 @@ public class LessonNode
     public string? PrevLessonFile { get; set; }
     public string? NextLessonFile { get; set; }
 }
-
-public class ValidRefInfo
-{
-    public string RelativeFile { get; set; } = "";
-    public bool IsAnchorOnly { get; set; }
-}

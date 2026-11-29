@@ -126,7 +126,7 @@
   * 📂 [Module 01: Java Fundamentals](../03-Backend-Ecosystems/Java-Ecosystem/Module-01-Java-Fundamentals/README.md)
   * 📂 [Module 02: Java OOP](../03-Backend-Ecosystems/Java-Ecosystem/Module-02-Java-OOP/README.md)
   * 📂 [Module 03: Spring Data (Hibernate & JPA)](../03-Backend-Ecosystems/Java-Ecosystem/Module-03-Spring-Data/README.md)
-  * 📂 [Module 04: Spring Fundamentals (Spring Boot & MVC)](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/04-Java-Ecosystem/Module-04-Spring-Fundamentals/README.md)
+  * 📂 [Module 04: Spring Fundamentals (Spring Boot & MVC)](../03-Backend-Ecosystems/Java-Ecosystem/Module-04-Spring-Fundamentals/README.md)
   * 📂 [Module 05: Spring Advanced (REST APIs, Security, JWT & Docker)](../03-Backend-Ecosystems/Java-Ecosystem/Module-05-Spring-Advanced/README.md)
 
 

@@ -9,6 +9,8 @@
     ".vs",
     ".vscode"
   ],
+  "SkippedTocFiles": [],
+  "SkippedMapFiles": [],
   "TreeMapReportFile": "00-library-tree-map.md",
   "SummaryReportFile": "01-summary-report.txt",
   "ApprovedReportFile": "02-approved-links.txt",

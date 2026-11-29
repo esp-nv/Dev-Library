@@ -1,123 +1,69 @@
 ================================================================================
-ЛИНКОВЕ КЪМ НЕСЪЩЕСТВУВАЩИ ФАЙЛОВЕ (ИМА ЛИНК, НО НЯМА ФАЙЛ: 59) — неделя, 2026-11-29 10:30:54
+ЛИНКОВЕ КЪМ НЕСЪЩЕСТВУВАЩИ ФАЙЛОВЕ (ИМА ЛИНК, НО НЯМА ФАЙЛ: 22) — понеделник, 2026-11-30 00:29:47
 ================================================================================
-📌 Уникални липсващи целеви пътища: 33
+📌 Уникални липсващи целеви пътища: 18
 --------------------------------------------------------------------------------
-   • ../04-Exam-Preparation/README.md  (споменат 4 пъти)
-   • 00-Learning-Roadmaps/Full-Stack-And-QA-Automation-Roadmap/README.md  (споменат 2 пъти)
-   • 01-Core-Tools-And-Fundamentals/Algorithms-Introduction/README.md  (споменат 2 пъти)
-   • 01-Core-Tools-And-Fundamentals/Linux-And-Bash-Scripting/README.md  (споменат 2 пъти)
-   • 02-Frontend-And-UI-UX/UI-UX-Design-And-Figma/README.md  (споменат 2 пъти)
-   • 02-Frontend-And-UI-UX/JavaScript-And-TypeScript/README.md  (споменат 2 пъти)
-   • 02-Frontend-And-UI-UX/Modern-SPA-Frameworks/README.md  (споменат 2 пъти)
-   • 03-Backend-Ecosystems/Node-Express-And-NestJS/README.md  (споменат 2 пъти)
-   • 03-Backend-Ecosystems/PHP-Laravel-And-WordPress/README.md  (споменат 2 пъти)
-   • 03-Backend-Ecosystems/REST-API-And-GraphQL/README.md  (споменат 2 пъти)
-   • 04-Databases-And-Caching/SQL-And-Relational-DBs/README.md  (споменат 2 пъти)
-   • 04-Databases-And-Caching/ORM-Systems/README.md  (споменат 2 пъти)
-   • 04-Databases-And-Caching/NoSQL-And-Redis-Caching/README.md  (споменат 2 пъти)
-   • 04-Databases-And-Caching/Data-Engineering-And-Streaming/README.md  (споменат 2 пъти)
-   • 05-QA-And-Test-Automation/Manual-QA-And-Jira/README.md  (споменат 2 пъти)
-   • 05-QA-And-Test-Automation/Multi-Language-Unit-Testing/README.md  (споменат 2 пъти)
-   • 05-QA-And-Test-Automation/UI-And-Mobile-Automation/README.md  (споменат 2 пъти)
-   • 05-QA-And-Test-Automation/API-And-Performance-Testing/README.md  (споменат 2 пъти)
-   • 06-Cloud-DevOps-And-Architecture/System-Design-And-Architecture/README.md  (споменат 2 пъти)
-   • 06-Cloud-DevOps-And-Architecture/Docker-And-Kubernetes/README.md  (споменат 2 пъти)
-   • 06-Cloud-DevOps-And-Architecture/Cloud-Platforms-AWS-And-Azure/README.md  (споменат 2 пъти)
-   • 06-Cloud-DevOps-And-Architecture/CI-CD-And-SEO/README.md  (споменат 2 пъти)
-   • 07-Game-Development/Unity-And-C-Sharp-Scripting/README.md  (споменат 2 пъти)
-   • 07-Game-Development/Game-Design-Patterns/README.md  (споменат 2 пъти)
-   • Linux-And-Bash-Scripting/README.md  (споменат 1 пъти)
-   • ../../03-Backend-Ecosystems/Node-Express-And-NestJS/README.md  (споменат 1 пъти)
-   • UI-UX-Design-And-Figma/README.md  (споменат 1 пъти)
-   • JavaScript-And-SPA-Frameworks/README.md  (споменат 1 пъти)
-   • 00-Learning-Roadmaps/Study-Checklists-And-Logs/README.md  (споменат 1 пъти)
-   • Security-And-Penetration-Testing/README.md  (споменат 1 пъти)
-   • Docker-And-Kubernetes/README.md  (споменат 1 пъти)
-   • Cloud-Platforms-AWS-And-Azure/README.md  (споменат 1 пъти)
-   • 03-Backend-Ecosystems/Java-Scripting/README.md  (споменат 1 пъти)
+   • 02-04-Multi-Database-Provider-Switch.md  (споменат 2 пъти)
+   • 02-00-EF-CORE-AND-CODE-FIRST-INTRO-AND-CRUD.md  (споменат 2 пъти)
+   • ../Architecture-And-Cross-Stack/  (споменат 2 пъти)
+   • път  (споменат 2 пъти)
+   • ../Databases-SQL-And-NoSQL/  (споменат 1 пъти)
+   • ../Databases-And-EF-Core/  (споменат 1 пъти)
+   • Module-05-Spring-Advanced/05-06-00-Cloud-Docker-Kafka.md  (споменат 1 пъти)
+   • 03-01-SQL-Joins.md  (споменат 1 пъти)
+   • ./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/01-QA-Automation/01-00-QA-Automation-And-Selenium-Basics.md  (споменат 1 пъти)
+   • ./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/01-QA-Automation/01-01-DOM-Selectors-And-XPath-Strategies.md  (споменат 1 пъти)
+   • ./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/01-QA-Automation/01-02-Advanced-QA-Traps-And-Snippets.md  (споменат 1 пъти)
+   • ./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/01-QA-Automation/01-03-QA-Cheat-Sheet-And-Reference-Guide.md  (споменат 1 пъти)
+   • ./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-01-Introduction-to-TypeScript.md  (споменат 1 пъти)
+   • ./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-02-Advanced-Data-Types.md  (споменат 1 пъти)
+   • ./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-05-TypeScript-Decorators.md  (споменат 1 пъти)
+   • ./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-06-TypeScript-Traps-And-Snippets.md  (споменат 1 пъти)
+   • ./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-07-TypeScript-Cheat-Sheet.md  (споменат 1 пъти)
+   • ./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-08-TypeScript-Deep-Dive-Addendum.md  (споменат 1 пъти)
 
 --------------------------------------------------------------------------------
 📂 РАЗБИВКА ПО ИЗХОДЕН ФАЙЛ (КЪДЕ СЕ НАМИРА ЛИНКЪТ):
 --------------------------------------------------------------------------------
 
-📄 01-Core-Tools-And-Fundamentals/README.md (1):
-   • [#8] ред 32: [03. Linux, Terminal & Bash Scripting (`Linux-And-Bash-Scripting/`)](Linux-And-Bash-Scripting/README.md)
+📄 03-Backend-Ecosystems/C-Sharp-And-ASP-NET/ASP-NET/README.md (2):
+   • [#55] ред 80: [Бази данни (SQL & NoSQL)](../Databases-SQL-And-NoSQL/)
+   • [#56] ред 80: [Entity Framework Core](../Databases-And-EF-Core/)
 
-📄 02-Frontend-And-UI-UX/JavaScript-Language/02-06-Browser-JS-vs-NodeJS-Runtime-Comparison.md (1):
-   • [#25] ред 79: [📦 Node.js, Express & NestJS](../../03-Backend-Ecosystems/Node-Express-And-NestJS/README.md)
+📄 03-Backend-Ecosystems/Java-Ecosystem/README.md (1):
+   • [#64] ред 68: [Теория & Капани](Module-05-Spring-Advanced/05-06-00-Cloud-Docker-Kafka.md)
 
-📄 02-Frontend-And-UI-UX/README.md (2):
-   • [#26] ред 38: [04. UI/UX Design, Figma & Accessibility (`UI-UX-Design-And-Figma/`)](UI-UX-Design-And-Figma/README.md)
-   • [#27] ред 41: [05. JavaScript (ES6+) & Модерни SPA Рамки (`JavaScript-And-SPA-Frameworks/`)](JavaScript-And-SPA-Frameworks/README.md)
+📄 04-Databases-And-Caching/Databases-And-EF-Core/02-00-EF-CORE-AND-CODE-FIRST-INTRO.md (1):
+   • [#147] ред 63: [02-04. Мулти-провайдър Превключване](02-04-Multi-Database-Provider-Switch.md)
 
-📄 03-Backend-Ecosystems/README.md (24):
-   • [#111] ред 18: [Full-Stack & QA Automation Roadmap (Нива 1–4)](00-Learning-Roadmaps/Full-Stack-And-QA-Automation-Roadmap/README.md)
-   • [#112] ред 19: [Дневници и Чеклистове на Обучението](00-Learning-Roadmaps/Study-Checklists-And-Logs/README.md)
-   • [#115] ред 24: [Алгоритми и Структури от Данни (Algorithms)](01-Core-Tools-And-Fundamentals/Algorithms-Introduction/README.md)
-   • [#116] ред 25: [Linux, Terminal & Bash Scripting](01-Core-Tools-And-Fundamentals/Linux-And-Bash-Scripting/README.md)
-   • [#118] ред 29: [UI/UX Design & Figma](02-Frontend-And-UI-UX/UI-UX-Design-And-Figma/README.md)
-   • [#120] ред 31: [JavaScript (ES6+) & TypeScript](02-Frontend-And-UI-UX/JavaScript-And-TypeScript/README.md)
-   • [#121] ред 32: [Модерни SPA Рамки (React, Vue 3, Angular)](02-Frontend-And-UI-UX/Modern-SPA-Frameworks/README.md)
-   • [#126] ред 39: [Node.js, Express & NestJS](03-Backend-Ecosystems/Node-Express-And-NestJS/README.md)
-   • [#127] ред 40: [Modern PHP 8.3+, Laravel & WordPress](03-Backend-Ecosystems/PHP-Laravel-And-WordPress/README.md)
-   • [#128] ред 41: [REST API, RESTful & GraphQL (API Архитектура)](03-Backend-Ecosystems/REST-API-And-GraphQL/README.md)
-   • [#130] ред 46: [Релационни Бази Данни (SQL Server & PostgreSQL)](04-Databases-And-Caching/SQL-And-Relational-DBs/README.md)
-   • [#131] ред 47: [ORM Системи (EF Core & Hibernate/JPA)](04-Databases-And-Caching/ORM-Systems/README.md)
-   • [#132] ред 48: [NoSQL и Кеширане в Паметта (Redis & MongoDB)](04-Databases-And-Caching/NoSQL-And-Redis-Caching/README.md)
-   • [#133] ред 49: [Event Streaming и Опашки (Apache Kafka & RabbitMQ)](04-Databases-And-Caching/Data-Engineering-And-Streaming/README.md)
-   • [#135] ред 53: [Manual QA, Test Design & Jira](05-QA-And-Test-Automation/Manual-QA-And-Jira/README.md)
-   • [#136] ред 54: [Unit Testing & Mocking (C#, Java, TS, Python)](05-QA-And-Test-Automation/Multi-Language-Unit-Testing/README.md)
-   • [#137] ред 55: [Web UI & Mobile Автоматизация](05-QA-And-Test-Automation/UI-And-Mobile-Automation/README.md)
-   • [#138] ред 56: [API, Contract & Performance Тестване](05-QA-And-Test-Automation/API-And-Performance-Testing/README.md)
-   • [#140] ред 60: [System Design & Software Architecture](06-Cloud-DevOps-And-Architecture/System-Design-And-Architecture/README.md)
-   • [#141] ред 61: [Docker & Kubernetes (Контейнеризация)](06-Cloud-DevOps-And-Architecture/Docker-And-Kubernetes/README.md)
-   • [#142] ред 62: [Cloud Платформи (AWS & Microsoft Azure)](06-Cloud-DevOps-And-Architecture/Cloud-Platforms-AWS-And-Azure/README.md)
-   • [#143] ред 63: [CI/CD, Observability & Technical SEO](06-Cloud-DevOps-And-Architecture/CI-CD-And-SEO/README.md)
-   • [#145] ред 67: [Unity Engine & C# Game Scripting](07-Game-Development/Unity-And-C-Sharp-Scripting/README.md)
-   • [#146] ред 68: [Game Design Patterns & Архитектура](07-Game-Development/Game-Design-Patterns/README.md)
+📄 04-Databases-And-Caching/Databases-And-EF-Core/03-00-ADVANCED-DBCONTEXT-PROTECTIONS-INTRO.md (1):
+   • [#155] ред 67: [⏪ Глава 02-00. Основи на EF Core](02-00-EF-CORE-AND-CODE-FIRST-INTRO-AND-CRUD.md)
 
-📄 04-Databases-And-Caching/Redis-Caching/03-02-00-Redis-Caching-Architecture.md (1):
-   • [#181] ред 81: [📂 Следваща папка: 04. Exam Preparation & Judge Simulations](../04-Exam-Preparation/README.md)
+📄 04-Databases-And-Caching/Databases-And-EF-Core/README.md (3):
+   • [#156] ред 26: [Главен справочник на темата](02-00-EF-CORE-AND-CODE-FIRST-INTRO-AND-CRUD.md)
+   • [#157] ред 38: [Превключване на провайдъри](02-04-Multi-Database-Provider-Switch.md)
+   • [#158] ред 72: [Архитектура и Cross-Stack](../Architecture-And-Cross-Stack/)
 
-📄 04-Databases-And-Caching/Redis-Caching/03-02-01-Syntax-Redis.md (1):
-   • [#185] ред 137: [📂 Следваща папка: 04. Exam Preparation & Judge Simulations](../04-Exam-Preparation/README.md)
+📄 04-Databases-And-Caching/Databases-SQL-And-NoSQL/03-00-SQL-QUERIES-OVERVIEW.md (1):
+   • [#164] ред 51: [➡️ 03-01. Joins](03-01-SQL-Joins.md)
 
-📄 05-QA-And-Test-Automation/README.md (1):
-   • [#191] ред 21: [02. Security & Penetration Testing (OWASP Top 10)](Security-And-Penetration-Testing/README.md)
+📄 04-Databases-And-Caching/Databases-SQL-And-NoSQL/README.md (1):
+   • [#174] ред 117: [Архитектурен Атлас](../Architecture-And-Cross-Stack/)
 
-📄 06-Cloud-DevOps-And-Architecture/README.md (2):
-   • [#192] ред 26: [03. Docker & Kubernetes (Контейнеризация)](Docker-And-Kubernetes/README.md)
-   • [#193] ред 29: [04. Cloud Платформи (AWS & Microsoft Azure)](Cloud-Platforms-AWS-And-Azure/README.md)
+📄 LinkUnifier/README.md (1):
+   • [#251] ред 11: [текст](път)
 
-📄 06-Cloud-DevOps-And-Architecture/Technical-SEO-And-Web-Vitals/03-01-00-Technical-SEO-And-Meta-Tags.md (1):
-   • [#201] ред 88: [📂 Следваща папка: 04. Exam Preparation & Judge Simulations](../04-Exam-Preparation/README.md)
+📄 LinkUnifier/samples/demo-library/00-Learning-Roadmaps/02-01-Level-2-Natural-Extensions.md (10):
+   • [#295] ред 106: [01-00. QA Automation And Selenium Basics](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/01-QA-Automation/01-00-QA-Automation-And-Selenium-Basics.md)
+   • [#296] ред 107: [01-01. DOM Selectors And XPath Strategies](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/01-QA-Automation/01-01-DOM-Selectors-And-XPath-Strategies.md)
+   • [#297] ред 108: [01-02. Advanced QA Traps And Snippets](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/01-QA-Automation/01-02-Advanced-QA-Traps-And-Snippets.md)
+   • [#298] ред 109: [01-03. QA Cheat Sheet And Reference Guide](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/01-QA-Automation/01-03-QA-Cheat-Sheet-And-Reference-Guide.md)
+   • [#301] ред 113: [02-01. Introduction to TypeScript](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-01-Introduction-to-TypeScript.md)
+   • [#302] ред 114: [02-02. Advanced Data Types](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-02-Advanced-Data-Types.md)
+   • [#305] ред 117: [02-05. TypeScript Decorators](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-05-TypeScript-Decorators.md)
+   • [#306] ред 118: [02-06. TypeScript Traps And Snippets](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-06-TypeScript-Traps-And-Snippets.md)
+   • [#307] ред 119: [02-07. TypeScript Cheat Sheet](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-07-TypeScript-Cheat-Sheet.md)
+   • [#308] ред 120: [02-08. TypeScript Deep Dive Addendum](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-08-TypeScript-Deep-Dive-Addendum.md)
 
-📄 06-Cloud-DevOps-And-Architecture/Technical-SEO-And-Web-Vitals/03-01-01-Syntax-SEO.md (1):
-   • [#204] ред 153: [📂 Следваща папка: 04. Exam Preparation & Judge Simulations](../04-Exam-Preparation/README.md)
-
-📄 07-Game-Development/README.md (24):
-   • [#209] ред 18: [Full-Stack & QA Automation Roadmap (Нива 1–4)](00-Learning-Roadmaps/Full-Stack-And-QA-Automation-Roadmap/README.md)
-   • [#213] ред 24: [Алгоритми и Структури от Данни (Algorithms)](01-Core-Tools-And-Fundamentals/Algorithms-Introduction/README.md)
-   • [#214] ред 25: [Linux, Terminal & Bash Scripting](01-Core-Tools-And-Fundamentals/Linux-And-Bash-Scripting/README.md)
-   • [#216] ред 29: [UI/UX Design & Figma](02-Frontend-And-UI-UX/UI-UX-Design-And-Figma/README.md)
-   • [#218] ред 31: [JavaScript (ES6+) & TypeScript](02-Frontend-And-UI-UX/JavaScript-And-TypeScript/README.md)
-   • [#219] ред 32: [Модерни SPA Рамки (React, Vue 3, Angular)](02-Frontend-And-UI-UX/Modern-SPA-Frameworks/README.md)
-   • [#222] ред 37: [Java 21+ & Spring Boot 3](03-Backend-Ecosystems/Java-Scripting/README.md)
-   • [#224] ред 39: [Node.js, Express & NestJS](03-Backend-Ecosystems/Node-Express-And-NestJS/README.md)
-   • [#225] ред 40: [Modern PHP 8.3+, Laravel & WordPress](03-Backend-Ecosystems/PHP-Laravel-And-WordPress/README.md)
-   • [#226] ред 41: [REST API, RESTful & GraphQL (API Архитектура)](03-Backend-Ecosystems/REST-API-And-GraphQL/README.md)
-   • [#228] ред 46: [Релационни Бази Данни (SQL Server & PostgreSQL)](04-Databases-And-Caching/SQL-And-Relational-DBs/README.md)
-   • [#229] ред 47: [ORM Системи (EF Core & Hibernate/JPA)](04-Databases-And-Caching/ORM-Systems/README.md)
-   • [#230] ред 48: [NoSQL и Кеширане в Паметта (Redis & MongoDB)](04-Databases-And-Caching/NoSQL-And-Redis-Caching/README.md)
-   • [#231] ред 49: [Event Streaming и Опашки (Apache Kafka & RabbitMQ)](04-Databases-And-Caching/Data-Engineering-And-Streaming/README.md)
-   • [#233] ред 53: [Manual QA, Test Design & Jira](05-QA-And-Test-Automation/Manual-QA-And-Jira/README.md)
-   • [#234] ред 54: [Unit Testing & Mocking (C#, Java, TS, Python)](05-QA-And-Test-Automation/Multi-Language-Unit-Testing/README.md)
-   • [#235] ред 55: [Web UI & Mobile Автоматизация](05-QA-And-Test-Automation/UI-And-Mobile-Automation/README.md)
-   • [#236] ред 56: [API, Contract & Performance Тестване](05-QA-And-Test-Automation/API-And-Performance-Testing/README.md)
-   • [#238] ред 60: [System Design & Software Architecture](06-Cloud-DevOps-And-Architecture/System-Design-And-Architecture/README.md)
-   • [#239] ред 61: [Docker & Kubernetes (Контейнеризация)](06-Cloud-DevOps-And-Architecture/Docker-And-Kubernetes/README.md)
-   • [#240] ред 62: [Cloud Платформи (AWS & Microsoft Azure)](06-Cloud-DevOps-And-Architecture/Cloud-Platforms-AWS-And-Azure/README.md)
-   • [#241] ред 63: [CI/CD, Observability & Technical SEO](06-Cloud-DevOps-And-Architecture/CI-CD-And-SEO/README.md)
-   • [#243] ред 67: [Unity Engine & C# Game Scripting](07-Game-Development/Unity-And-C-Sharp-Scripting/README.md)
-   • [#244] ред 68: [Game Design Patterns & Архитектура](07-Game-Development/Game-Design-Patterns/README.md)
+📄 LinkUnifier/samples/README.md (1):
+   • [#489] ред 11: [текст](път)

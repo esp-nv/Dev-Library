@@ -1,6 +1,6 @@
 # 🌲 Визуална Карта и Йерархия на Библиотеката (`01-Theory-Notes`)
 
-> **Генерирано на:** `неделя, 2026-11-29 10:30:54` | **Общо домейни:** `10`
+> **Генерирано на:** `понеделник, 2026-11-30 00:30:53` | **Общо домейни:** `11`
 
 ---
 
@@ -17,8 +17,9 @@
 | 7 | **☁️ 06. Облачна Инфраструктура, DevOps и Системна Архитектура** | `06-Cloud-DevOps-And-Architecture` | 2 | 11 | ✅ Активен |
 | 8 | **📚 Инженерна Библиотека и Технологичен Архив (`01-Theory-Notes`)** | `07-Game-Development` | 0 | 0 | 🟡 Празен / Планиран |
 | 9 | **Architecture & Cross-Stack — Фундаментален Архитектурен Атлас** | `Architecture-And-Cross-Stack` | 0 | 9 | ✅ Активен |
-| 10 | **📦 Web-Development** | `Web-Development` | 0 | 4 | ✅ Активен |
-| — | **ОБЩО ЗА БИБЛИОТЕКАТА** | `01-Theory-Notes` | **30** | **457** | — |
+| 10 | **🔗 LinkUnifier — Markdown Library Auditor & Link Synchronizer** | `LinkUnifier` | 16 | 25 | ✅ Активен |
+| 11 | **📦 Web-Development** | `Web-Development` | 0 | 4 | ✅ Активен |
+| — | **ОБЩО ЗА БИБЛИОТЕКАТА** | `01-Theory-Notes` | **46** | **482** | — |
 
 ---
 
@@ -516,6 +517,48 @@
   * 📄 [02-01. Архитектурни стилове: Монолит, Микроуслуги и Serverless](../../Architecture-And-Cross-Stack/02-01-Architectural-Styles-Monolith-Microservices-Serverless.md) (`02-01-Architectural-Styles-Monolith-Microservices-Serverless.md`)
   * 📄 [02-02. SQL срещу NoSQL: Cross-Stack Сравнение на Концепциите](../../Architecture-And-Cross-Stack/02-02-SQL-Vs-NoSQL-Cross-Stack-Comparison.md) (`02-02-SQL-Vs-NoSQL-Cross-Stack-Comparison.md`)
   * 📄 [02-03. Сравнение на Бази Данни: SQL срещу NoSQL (Бърз справочник)](../../Architecture-And-Cross-Stack/02-03-SQL-Vs-NoSQL-Interview-CheatSheet.md) (`02-03-SQL-Vs-NoSQL-Interview-CheatSheet.md`)
+* 🌐 **🔗 LinkUnifier — Markdown Library Auditor & Link Synchronizer** (`LinkUnifier/`) — *2 урока*
+  * 📄 [📜 История на одитите и поправките по дати (LinkUnifier)](../../LinkUnifier/audit-history.md) (`audit-history.md`)
+  * 📄 [notes](../../LinkUnifier/notes.md) (`notes.md`)
+  * 📦 **Auditing** (`Auditing/`) — *0 урока*
+  * 📦 **Core** (`Core/`) — *0 урока*
+  * 📦 **Management** (`Management/`) — *0 урока*
+  * 📦 **Models** (`Models/`) — *0 урока*
+  * 📦 **Navigation** (`Navigation/`) — *0 урока*
+  * 📦 **Reporting** (`Reporting/`) — *0 урока*
+    * 📦 **Metrics** (`Metrics/`) — *0 урока*
+    * 📦 **Sections** (`Sections/`) — *0 урока*
+  * 📦 **reports** (`reports/`) — *2 урока*
+    * 📄 [🌲 Визуална Карта и Йерархия на Библиотеката (`01-Theory-Notes`)](../../LinkUnifier/reports/00-library-tree-map.md) (`00-library-tree-map.md`)
+    * 📄 [🧭 Одит на 'Съдържание на темата' и 'Карта на Подмодулите'](../../LinkUnifier/reports/SectionMapAudit.md) (`SectionMapAudit.md`)
+  * 📦 **🔗 LinkUnifier — Markdown Library Auditor & Link Synchronizer** (`samples/`) — *0 урока*
+    * 📦 **demo-library** (`demo-library/`) — *0 урока*
+      * 📦 **🧭 Примерни Пътеки за Учене и Инженерни Сравнения (`00-Learning-Roadmaps`)** (`00-Learning-Roadmaps/`) — *5 урока*
+        * 📄 [01-00. Глобален уеб атлас и Път за учене (Roadmap) за C# разработчици](../../LinkUnifier/samples/demo-library/00-Learning-Roadmaps/00-Full-Stack-And-QA-Automation-Roadmap.md) (`00-Full-Stack-And-QA-Automation-Roadmap.md`)
+        * 📄 [01-01. Ниво 1: Бързите победи](../../LinkUnifier/samples/demo-library/00-Learning-Roadmaps/01-01-Level-1-The-Quick-Wins.md) (`01-01-Level-1-The-Quick-Wins.md`)
+        * 📄 [02-01. Ниво 2: Естествени разширения (QA Automation, TypeScript, Python, Java & Spring Boot)](../../LinkUnifier/samples/demo-library/00-Learning-Roadmaps/02-01-Level-2-Natural-Extensions.md) (`02-01-Level-2-Natural-Extensions.md`)
+        * 📄 [🧭 Инженерен Наръчник: Как да изберем правилния Език, Технология или Framework](../../LinkUnifier/samples/demo-library/00-Learning-Roadmaps/FRAMEWORK-AND-TECH-SELECTION-GUIDE.md) (`FRAMEWORK-AND-TECH-SELECTION-GUIDE.md`)
+        * 📄 [🧭 Бързо Сравнение на Модерния Tech Stack (Разлики за Лесно Разбиране)](../../LinkUnifier/samples/demo-library/00-Learning-Roadmaps/TECH-STACK-COMPARISONS.md) (`TECH-STACK-COMPARISONS.md`)
+      * 📦 **01. HTML5 & CSS3 Foundations** (`HTML5-CSS3-And-SASS/`) — *15 урока*
+        * 📄 [01-00. Intro to HTML5 & CSS3 Architecture](../../LinkUnifier/samples/demo-library/HTML5-CSS3-And-SASS/01-00-Intro.md) (`01-00-Intro.md`)
+        * 📄 [01-01-00. Въведение в HTML5 и CSS3 (Теория, Упражнения и Изпитни Тактики)](../../LinkUnifier/samples/demo-library/HTML5-CSS3-And-SASS/01-01-00-HTML5-And-CSS3-Basics.md) (`01-01-00-HTML5-And-CSS3-Basics.md`)
+        * 📄 [01-01-01. Syntax-From-Scratch & Semantic Cheat Sheet (HTML5 & CSS3 Основи)](../../LinkUnifier/samples/demo-library/HTML5-CSS3-And-SASS/01-01-01-Syntax-HTML5-And-CSS3-Basics.md) (`01-01-01-Syntax-HTML5-And-CSS3-Basics.md`)
+        * 📄 [01-02-00. CSS Box Model и Типография (Теория, Упражнения и Диагностика)](../../LinkUnifier/samples/demo-library/HTML5-CSS3-And-SASS/01-02-00-CSS-Box-Model-And-Typography.md) (`01-02-00-CSS-Box-Model-And-Typography.md`)
+        * 📄 [01-02-01. Syntax-From-Scratch & UI Card Snippets (CSS Box Model и Типография)](../../LinkUnifier/samples/demo-library/HTML5-CSS3-And-SASS/01-02-01-Syntax-CSS-Box-Model-And-Typography.md) (`01-02-01-Syntax-CSS-Box-Model-And-Typography.md`)
+        * 📄 [01-03-00. CSS Layout — Flexbox Архитектура (Теория, Оси и Капани)](../../LinkUnifier/samples/demo-library/HTML5-CSS3-And-SASS/01-03-00-CSS-Layout-Flexbox.md) (`01-03-00-CSS-Layout-Flexbox.md`)
+        * 📄 [01-03-01. Syntax-From-Scratch & Flexbox Cheat Sheet (Адаптивни подредби и Navbar Snippets)](../../LinkUnifier/samples/demo-library/HTML5-CSS3-And-SASS/01-03-01-Syntax-CSS-Layout-Flexbox.md) (`01-03-01-Syntax-CSS-Layout-Flexbox.md`)
+        * 📄 [01-04-00. Sass и SCSS Архитектура (Препроцесори, Модули и Капани)](../../LinkUnifier/samples/demo-library/HTML5-CSS3-And-SASS/01-04-00-Sass-And-SCSS-Architecture.md) (`01-04-00-Sass-And-SCSS-Architecture.md`)
+        * 📄 [01-04-01. Syntax-From-Scratch & SCSS Cheat Sheet (Променливи, Mixins и Цикли)](../../LinkUnifier/samples/demo-library/HTML5-CSS3-And-SASS/01-04-01-Syntax-Sass-And-SCSS-Architecture.md) (`01-04-01-Syntax-Sass-And-SCSS-Architecture.md`)
+        * 📄 [01-05. Архитектурно и Хардуерно Сравнение на Стиловете (CSS3, SCSS, Tailwind, Bootstrap 5, CSS-in-JS)](../../LinkUnifier/samples/demo-library/HTML5-CSS3-And-SASS/01-05-CSS-Methodologies-And-Frameworks-Comparison.md) (`01-05-CSS-Methodologies-And-Frameworks-Comparison.md`)
+        * 📄 [04-00. Пълен Изпитен Наръчник, Стратегия за Judge & Готови Шаблони](../../LinkUnifier/samples/demo-library/HTML5-CSS3-And-SASS/01-95-Exam-Preparation-And-Templates.md) (`01-95-Exam-Preparation-And-Templates.md`)
+        * 📄 [01-96. Performance & Optimizations (HTML5, CSS3, Core Web Vitals & Redis)](../../LinkUnifier/samples/demo-library/HTML5-CSS3-And-SASS/01-96-Performance-And-Optimizations.md) (`01-96-Performance-And-Optimizations.md`)
+        * 📄 [01-97. Category Cheat Sheet (Пълен Справочник на Ниво 1 по Категории)](../../LinkUnifier/samples/demo-library/HTML5-CSS3-And-SASS/01-97-Category-Cheat-Sheet.md) (`01-97-Category-Cheat-Sheet.md`)
+        * 📄 [01-98. Common Errors & Fixes (Каталог на Грешките, Edge Cases и Решения)](../../LinkUnifier/samples/demo-library/HTML5-CSS3-And-SASS/01-98-Common-Errors-And-Fixes.md) (`01-98-Common-Errors-And-Fixes.md`)
+        * 📄 [01-99. Interview Q&A, Traps & Debugging (HTML5, CSS3, SEO & Redis)](../../LinkUnifier/samples/demo-library/HTML5-CSS3-And-SASS/01-99-Interview-QA-Traps-And-Debugging.md) (`01-99-Interview-QA-Traps-And-Debugging.md`)
+    * 📦 **demo-reports** (`demo-reports/`) — *1 урока*
+      * 📄 [🌲 Визуална Карта и Йерархия на Библиотеката (`demo-library`)](../../LinkUnifier/samples/demo-reports/00-library-tree-map.md) (`00-library-tree-map.md`)
+  * 📦 **Scanning** (`Scanning/`) — *0 урока*
+  * 📦 **StructureCrud** (`StructureCrud/`) — *0 урока*
 * 🌐 **📦 Web-Development** (`Web-Development/`) — *4 урока*
   * 📄 [📘 Глава 6: Архитектура на ASP.NET Core MVC (Пълен Учебник)](../../Web-Development/2026-11-03_ASP-NET-Core-MVC-Architecture.md) (`2026-11-03_ASP-NET-Core-MVC-Architecture.md`)
   * 📄 [📘 Глава 6: Жизнен цикъл и Архитектура на ASP.NET Core MVC](../../Web-Development/2026-11-03_ASP-NET-Core-MVC-Complete-Map.md) (`2026-11-03_ASP-NET-Core-MVC-Complete-Map.md`)

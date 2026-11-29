@@ -9,7 +9,7 @@ $102--02-04. Searching Algorithms: Java Имплементация & Cheat Sheet
 ## 🧭 Съдържание на файла
 * [1. Linear Search (Линейно търсене)](#1-linear-search-линейно-търсене)
 * [2. Binary Search без Integer Overflow (`left + (right - left) / 2`)](#2-binary-search-без-integer-overflow-left--right---left--2)
-* [3. Вграденият `Arrays.binarySearch` и отрицателният индекс `-(insertionPoint) - 1`](#3-вграденият-arraysbinarysearch-и-отрицателният-индекс--insertionpoint---1)
+* [3. Вграденият `Arrays.binarySearch` и отрицателният индекс `-(insertionPoint) - 1`](#3-вграденият-arraysbinarysearch-и-отрицателният-индекс)
 * [4. Java Специфики & Cheat Sheet](#4-java-специфики--cheat-sheet)
 
 ---

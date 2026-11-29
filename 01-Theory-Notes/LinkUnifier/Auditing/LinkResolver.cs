@@ -2,14 +2,16 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
-using System.Text.RegularExpressions;
 
 namespace LinkUnifier;
 
 public static class LinkResolver
 {
+    public static string MakeRelative(string fromDir, string toFullPath)
+        => Path.GetRelativePath(fromDir, toFullPath).Replace('\\', '/');
+
     public static string FindBestReplacement(
-        string currentFile,
+        string sourceFileFullPath,
         string linkText,
         string rawTarget,
         string rootNotesDir,
@@ -17,137 +19,124 @@ public static class LinkResolver
         out string reason)
     {
         string[] parts = rawTarget.Split('#');
-        string targetPathPart = parts.First().Trim();
-        string anchorPart = parts.Length > 1 ? "#" + parts.ElementAt(1) : "";
-        string currentDir = Path.GetDirectoryName(currentFile) ?? rootNotesDir;
+        string targetPathPart = Uri.UnescapeDataString(parts.First().Trim());
+        string anchorSuffix = parts.Length > 1 ? "#" + parts.ElementAt(1).Trim() : "";
 
-        if (targetPathPart.Contains("README.md", StringComparison.OrdinalIgnoreCase) &&
-            (linkText.Contains("Начало", StringComparison.OrdinalIgnoreCase) || rawTarget.Contains("../../../README.md")))
+        string targetFileName = Path.GetFileName(targetPathPart);
+        string baseDir = Path.GetDirectoryName(sourceFileFullPath) ?? rootNotesDir;
+
+        if (!string.IsNullOrEmpty(targetFileName))
         {
-            string rootReadme = Path.Combine(rootNotesDir, "README.md");
-            if (File.Exists(rootReadme))
+            // 1. Точно съвпадение по име на файл в библиотеката
+            var exactMatches = allValidFiles
+                .Where(f => Path.GetFileName(f).Equals(targetFileName, StringComparison.OrdinalIgnoreCase))
+                .ToList();
+
+            if (exactMatches.Count == 1)
             {
-                reason = "Коригиран път към главния README.md";
-                return $"[{linkText}]({MakeRelative(currentDir, rootReadme)}{anchorPart})";
+                string rel = MakeRelative(baseDir, exactMatches.First());
+                reason = "Грешен относителен път (файлът е намерен на друго място)";
+                return $"[{linkText}]({rel}{anchorSuffix})";
             }
-        }
 
-        bool isFolderLink = targetPathPart.EndsWith("/") || targetPathPart.EndsWith("\\");
-        string normalizedPath = targetPathPart.Replace('\\', '/').TrimEnd('/');
-        string lastSegment = normalizedPath.Split('/').LastOrDefault() ?? "";
-
-        if (isFolderLink || lastSegment.Equals("README.md", StringComparison.OrdinalIgnoreCase))
-        {
-            string folderName = lastSegment.Equals("README.md", StringComparison.OrdinalIgnoreCase)
-                ? normalizedPath.Split('/').Reverse().Skip(1).FirstOrDefault() ?? ""
-                : lastSegment;
-
-            if (!string.IsNullOrEmpty(folderName) && folderName != "." && folderName != "..")
+            if (exactMatches.Count > 1)
             {
-                string strippedTargetFolder = StripNumericPrefix(folderName);
-                var allReadmes = allValidFiles
-                    .Where(f => Path.GetFileName(f).Equals("README.md", StringComparison.OrdinalIgnoreCase))
+                string sourceDirNorm = baseDir.Replace('\\', '/');
+                var closest = exactMatches
+                    .OrderByDescending(f => GetCommonPrefixLength(sourceDirNorm, f.Replace('\\', '/')))
+                    .First();
+
+                string rel = MakeRelative(baseDir, closest);
+                reason = $"Грешен относителен път (избран най-близък от {exactMatches.Count} съвпадения)";
+                return $"[{linkText}]({rel}{anchorSuffix})";
+            }
+
+            // 2. Частично съвпадение (ако номерът на файла е сменен, напр. 01-02-... -> 01-03-...)
+            string cleanStem = StripNumericPrefix(Path.GetFileNameWithoutExtension(targetFileName));
+            if (cleanStem.Length >= 5)
+            {
+                var stemMatches = allValidFiles
+                    .Where(f => StripNumericPrefix(Path.GetFileNameWithoutExtension(f))
+                        .Equals(cleanStem, StringComparison.OrdinalIgnoreCase))
                     .ToList();
 
-                var folderMatch = allReadmes.FirstOrDefault(f =>
-                    Path.GetFileName(Path.GetDirectoryName(f) ?? "").Equals(folderName, StringComparison.OrdinalIgnoreCase) ||
-                    StripNumericPrefix(Path.GetFileName(Path.GetDirectoryName(f) ?? "")).Equals(strippedTargetFolder, StringComparison.OrdinalIgnoreCase));
-
-                if (folderMatch == null)
+                if (stemMatches.Count == 1)
                 {
-                    var modPrefix = Regex.Match(folderName, @"^(Module-\d{2}-)", RegexOptions.IgnoreCase);
-                    if (modPrefix.Success)
-                    {
-                        string prefix = modPrefix.Groups.Cast<Group>().ElementAt(1).Value;
-                        var modCandidates = allReadmes
-                            .Where(f => Path.GetFileName(Path.GetDirectoryName(f) ?? "").StartsWith(prefix, StringComparison.OrdinalIgnoreCase))
-                            .OrderBy(f => AnchorHelper.LevenshteinDistance(Path.GetFileName(Path.GetDirectoryName(f) ?? ""), folderName))
-                            .ToList();
-
-                        if (modCandidates.Count > 0 &&
-                            AnchorHelper.LevenshteinDistance(Path.GetFileName(Path.GetDirectoryName(modCandidates.First()) ?? ""), folderName) <= 18)
-                        {
-                            folderMatch = modCandidates.First();
-                        }
-                    }
-                }
-
-                if (folderMatch != null)
-                {
-                    reason = $"Намерена папка и нейният README.md ('{Path.GetFileName(Path.GetDirectoryName(folderMatch))}')";
-                    return $"[{linkText}]({MakeRelative(currentDir, folderMatch)}{anchorPart})";
-                }
-            }
-        }
-        else if (!string.IsNullOrEmpty(lastSegment))
-        {
-            var exact = allValidFiles.FirstOrDefault(f => Path.GetFileName(f).Equals(lastSegment, StringComparison.OrdinalIgnoreCase));
-            if (exact != null)
-            {
-                reason = "Файлът е намерен на нов път в библиотеката";
-                return $"[{linkText}]({MakeRelative(currentDir, exact)}{anchorPart})";
-            }
-
-            var prefixMatch = Regex.Match(lastSegment, @"^(\d{2}-\d{2}(?:-\d{2})?)");
-            if (prefixMatch.Success)
-            {
-                string prefix = prefixMatch.Groups.Cast<Group>().ElementAt(1).Value;
-                var candidates = allValidFiles
-                    .Where(f => Path.GetFileName(f).StartsWith(prefix, StringComparison.OrdinalIgnoreCase))
-                    .ToList();
-
-                if (candidates.Count == 1)
-                {
-                    reason = $"Намерен файл с префикс '{prefix}'";
-                    return $"[{linkText}]({MakeRelative(currentDir, candidates.First())}{anchorPart})";
-                }
-                if (candidates.Count > 1)
-                {
-                    var best = candidates.OrderBy(c => AnchorHelper.LevenshteinDistance(Path.GetFileName(c), lastSegment)).First();
-                    reason = $"Намерен най-близък файл с префикс '{prefix}'";
-                    return $"[{linkText}]({MakeRelative(currentDir, best)}{anchorPart})";
+                    string rel = MakeRelative(baseDir, stemMatches.First());
+                    reason = "Грешен относителен път (файлът е преномериран/преместен)";
+                    return $"[{linkText}]({rel}{anchorSuffix})";
                 }
             }
         }
 
-        reason = "Целевият файл не съществува -> маркиране като *(в разработка)*";
-        return $"**{linkText}** *(в разработка)*";
+        reason = "Целевият файл не съществува в библиотеката";
+        return $"- [{linkText}]({rawTarget}) *(в разработка)*";
     }
 
-    public static List<string> FindTopSuggestions(string currentFile, string rawTarget, string rootNotesDir, LinkUnifierConfig? cfg = null)
+    public static List<string> FindTopSuggestions(
+        string sourceFileFullPath,
+        string rawTarget,
+        string rootNotesDir,
+        int maxCount = 5)
     {
-        cfg ??= new LinkUnifierConfig();
-        string currentDir = Path.GetDirectoryName(currentFile) ?? rootNotesDir;
-        string targetPathPart = rawTarget.Split('#').First().Trim().Replace('\\', '/').TrimEnd('/');
-        string searchKey = targetPathPart.EndsWith("/README.md", StringComparison.OrdinalIgnoreCase)
-            ? targetPathPart.Substring(0, targetPathPart.Length - "/README.md".Length).Split('/').LastOrDefault() ?? "README.md"
-            : targetPathPart.Split('/').LastOrDefault() ?? targetPathPart;
+        string[] parts = rawTarget.Split('#');
+        string targetPathPart = Uri.UnescapeDataString(parts.First().Trim());
+        string targetFileName = Path.GetFileName(targetPathPart);
+        string cleanStem = StripNumericPrefix(Path.GetFileNameWithoutExtension(targetFileName));
+        string baseDir = Path.GetDirectoryName(sourceFileFullPath) ?? rootNotesDir;
 
-        var allMd = Directory.GetFiles(rootNotesDir, "*.md", SearchOption.AllDirectories)
-            .Where(f =>
-            {
-                var relParts = Path.GetRelativePath(rootNotesDir, f)
-                    .Split(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar);
-                return !relParts.Any(p => p.StartsWith(".") || cfg.IgnoredFolders.Contains(p, StringComparer.OrdinalIgnoreCase));
-            })
+        var allValidFiles = Directory.GetFiles(rootNotesDir, "*.md", SearchOption.AllDirectories)
+            .Where(f => !LibraryPathHelper.IsIgnoredPath(f, rootNotesDir, new LinkUnifierConfig()))
             .ToList();
 
-        return allMd
-            .OrderBy(f =>
+        var tokens = cleanStem
+            .Split(new[] { '-', '_', ' ' }, StringSplitOptions.RemoveEmptyEntries)
+            .Where(t => t.Length >= 3)
+            .ToHashSet(StringComparer.OrdinalIgnoreCase);
+
+        return allValidFiles
+            .Select(f =>
             {
-                string compareName = Path.GetFileName(f).Equals("README.md", StringComparison.OrdinalIgnoreCase)
-                    ? Path.GetFileName(Path.GetDirectoryName(f) ?? "")
-                    : Path.GetFileName(f);
-                return AnchorHelper.LevenshteinDistance(compareName.ToLowerInvariant(), searchKey.ToLowerInvariant());
+                string fName = Path.GetFileNameWithoutExtension(f);
+                int score = 0;
+
+                if (Path.GetFileName(f).Equals(targetFileName, StringComparison.OrdinalIgnoreCase))
+                    score += 100;
+
+                if (!string.IsNullOrEmpty(cleanStem) &&
+                    fName.Contains(cleanStem, StringComparison.OrdinalIgnoreCase))
+                    score += 50;
+
+                foreach (var tok in tokens)
+                {
+                    if (fName.Contains(tok, StringComparison.OrdinalIgnoreCase))
+                        score += 10;
+                }
+
+                return (File: f, Score: score);
             })
-            .Take(5)
-            .Select(f => MakeRelative(currentDir, f))
+            .Where(x => x.Score > 0)
+            .OrderByDescending(x => x.Score)
+            .ThenBy(x => x.File, StringComparer.OrdinalIgnoreCase)
+            .Take(maxCount)
+            .Select(x => MakeRelative(baseDir, x.File))
             .ToList();
     }
 
     private static string StripNumericPrefix(string name)
-        => Regex.Replace(name, @"^\d{2}-", "").Trim();
+    {
+        int idx = 0;
+        while (idx < name.Length && (char.IsDigit(name[idx]) || name[idx] == '-'))
+            idx++;
+        return name[idx..];
+    }
 
-    public static string MakeRelative(string fromDir, string toFile)
-        => Path.GetRelativePath(fromDir, toFile).Replace('\\', '/');
+    private static int GetCommonPrefixLength(string a, string b)
+    {
+        int len = Math.Min(a.Length, b.Length);
+        int i = 0;
+        while (i < len && char.ToLowerInvariant(a[i]) == char.ToLowerInvariant(b[i]))
+            i++;
+        return i;
+    }
 }

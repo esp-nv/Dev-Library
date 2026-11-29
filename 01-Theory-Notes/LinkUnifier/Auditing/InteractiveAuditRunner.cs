@@ -224,7 +224,8 @@ public static class InteractiveAuditRunner
 
     private static void OpenInVsCode(string file, int line)
     {
-        try
+        return; // Disabled for now due to potential issues with multiple VS Code instances
+       /* try
         {
             var vsCodeExe = Process.GetProcessesByName("Code")
                 .Select(p => { try { return p.MainModule?.FileName; } catch { return null; } })
@@ -240,7 +241,7 @@ public static class InteractiveAuditRunner
                 });
             }
         }
-        catch { }
+        catch { }*/
     }
 }
 
