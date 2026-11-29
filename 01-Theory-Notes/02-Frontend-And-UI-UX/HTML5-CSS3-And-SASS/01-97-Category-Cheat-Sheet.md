@@ -1,4 +1,4 @@
-[⬅️ 01-96. Performance & Optimizations](01-96-Performance-And-Optimizations.md) | [📂 Назад към 01. HTML5 & CSS3 Foundations Хъба](README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01. HTML5 & CSS3 Foundations](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md) | [➡️ 01-98. Common Errors & Fixes](01-98-Common-Errors-And-Fixes.md)
+[⬅️ 01-96. Performance & Optimizations](01-96-Performance-And-Optimizations.md) | [📂 Назад към 01. HTML5 & CSS3 Foundations Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01. HTML5 & CSS3 Foundations](README.md) | [➡️ 01-98. Common Errors & Fixes](01-98-Common-Errors-And-Fixes.md)
 
 ---
 
@@ -97,8 +97,13 @@
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 01-96. Performance & Optimizations](01-96-Performance-And-Optimizations.md) | [📂 Назад към 01. HTML5 & CSS3 Foundations Хъба](README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01. HTML5 & CSS3 Foundations](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md) | [➡️ 01-98. Common Errors & Fixes](01-98-Common-Errors-And-Fixes.md)
+[⬅️ 01-96. Performance & Optimizations](01-96-Performance-And-Optimizations.md) | [📂 Назад към 01. HTML5 & CSS3 Foundations Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01. HTML5 & CSS3 Foundations](README.md) | [➡️ 01-98. Common Errors & Fixes](01-98-Common-Errors-And-Fixes.md)
 
 © 2026 Dev-Library / 01-97. Category Cheat Sheet (Пълен Справочник на Ниво 1 по Категории)

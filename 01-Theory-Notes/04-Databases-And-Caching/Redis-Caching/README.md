@@ -1,4 +1,4 @@
-[📦 Предишен модул: Databases-SQL-And-NoSQL](../Databases-SQL-And-NoSQL/README.md) | [🌐 Домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Кеширане в Паметта с Redis](README.md) | [🌐 Следващ домейн: 05. QA и Автоматизирано Тестване](../../05-QA-And-Test-Automation/README.md) | [▶️ Започни от 03-02-00. Redis Caching Архитектура и Структури от д...](03-02-00-Redis-Caching-Architecture.md)
+[🌐 Домейн: 🗄️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: ⚡ Кеширане в Паметта с Redis](README.md) | [▶️ Започни от 03-02-00. Redis Caching Архитектура и Структури от д...](03-02-00-Redis-Caching-Architecture.md)
 
 ---
 
@@ -18,8 +18,13 @@
 
 
 
+
+
+
+
+
 ---
 
-[📦 Предишен модул: Databases-SQL-And-NoSQL](../Databases-SQL-And-NoSQL/README.md) | [🌐 Домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Кеширане в Паметта с Redis](README.md) | [🌐 Следващ домейн: 05. QA и Автоматизирано Тестване](../../05-QA-And-Test-Automation/README.md) | [▶️ Започни от 03-02-00. Redis Caching Архитектура и Структури от д...](03-02-00-Redis-Caching-Architecture.md)
+[🌐 Домейн: 🗄️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: ⚡ Кеширане в Паметта с Redis](README.md) | [▶️ Започни от 03-02-00. Redis Caching Архитектура и Структури от д...](03-02-00-Redis-Caching-Architecture.md)
 
-© 2026 Dev-Library / Кеширане в Паметта с Redis (`Redis-Caching`)
+© 2026 Dev-Library / ⚡ Кеширане в Паметта с Redis (`Redis-Caching`)

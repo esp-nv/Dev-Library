@@ -1,4 +1,4 @@
-[🏛️ Главен Портал (Dev-Library)](../README.md) | [🧭 Пътеводител за Учене (00-Learning-Roadmaps)](00-Learning-Roadmaps/README.md) | [▶️ Започни от 03-00. Intro: Въведение в Python OOP & Архитектурен Roadmap](Python-Scripting/Module-03-OOP/03-00-Intro.md)
+[⬅️ Назад към Инженерната Библиотека (01-Theory-Notes)](../README.md) | [🏠 Начало](../../README.md) | [▶️ Започни от 📦 C-Sharp-And-ASP-NET](C-Sharp-And-ASP-NET/README.md)
 
 ---
 
@@ -67,8 +67,10 @@
   1. **[Unity Engine & C# Game Scripting](07-Game-Development/Unity-And-C-Sharp-Scripting/README.md):** Game Loop, компонентна архитектура, физика, колизии и оптимизация на кадри (FPS).
   2. **[Game Design Patterns & Архитектура](07-Game-Development/Game-Design-Patterns/README.md):** State Machine, Object Pooling, Observer и управление на игрови сцени.
 
+
+
 ---
 
-[🏛️ Главен Портал (Dev-Library)](../README.md) | [🧭 Пътеводител за Учене (00-Learning-Roadmaps)](00-Learning-Roadmaps/README.md) | [▶️ Започни от 03-00. Intro: Въведение в Python OOP & Архитектурен Roadmap](Python-Scripting/Module-03-OOP/03-00-Intro.md)
+[⬅️ Назад към Инженерната Библиотека (01-Theory-Notes)](../README.md) | [🏠 Начало](../../README.md) | [▶️ Започни от 📦 C-Sharp-And-ASP-NET](C-Sharp-And-ASP-NET/README.md)
 
-© 2026 Dev-Library / Инженерна Библиотека и Технологичен Архив (`01-Theory-Notes`)
+© 2026 Dev-Library / 📚 Инженерна Библиотека и Технологичен Архив (`01-Theory-Notes`)

@@ -1,4 +1,4 @@
-[⬅️ 01-06-01. Dictionaries: Синтаксис от нулата & Cheat ...](01-06-01-Syntax-Dictionaries.md) | [📂 Назад към Module 01: Python Basic and Fundamentals Хъба](README.md) | [📂 Родителски модул: Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Python Basic and Fundamentals](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-02-Advance](../Module-02-Advance/README.md) | [➡️ 01-07-01. Bitwise Operations: Синтаксис от нулата & ...](01-07-01-Syntax-Bitwise-Operations.md)
+[⬅️ 01-06-01. Dictionaries: Синтаксис от нулата & Cheat ...](01-06-01-Syntax-Dictionaries.md) | [📂 Назад към Module 01: Python Basic and Fundamentals Хъба](README.md) | [📂 Родителски модул: 🐍 Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Python Basic and Fundamentals](README.md) | [➡️ 01-07-01. Bitwise Operations: Синтаксис от нулата & ...](01-07-01-Syntax-Bitwise-Operations.md)
 
 ---
 
@@ -125,8 +125,13 @@ print(f"Може ли да пише (след):  {(user_permissions & WRITE) != 
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 01-06-01. Dictionaries: Синтаксис от нулата & Cheat ...](01-06-01-Syntax-Dictionaries.md) | [📂 Назад към Module 01: Python Basic and Fundamentals Хъба](README.md) | [📂 Родителски модул: Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Python Basic and Fundamentals](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-02-Advance](../Module-02-Advance/README.md) | [➡️ 01-07-01. Bitwise Operations: Синтаксис от нулата & ...](01-07-01-Syntax-Bitwise-Operations.md)
+[⬅️ 01-06-01. Dictionaries: Синтаксис от нулата & Cheat ...](01-06-01-Syntax-Dictionaries.md) | [📂 Назад към Module 01: Python Basic and Fundamentals Хъба](README.md) | [📂 Родителски модул: 🐍 Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Python Basic and Fundamentals](README.md) | [➡️ 01-07-01. Bitwise Operations: Синтаксис от нулата & ...](01-07-01-Syntax-Bitwise-Operations.md)
 
 © 2026 Dev-Library / 01-07-00. Bitwise Operations (Теория, Двоична логика & Интервю Капани)

@@ -1,4 +1,4 @@
-[⬅️ 01-01. Еволюция на архитектурата: Класически .NET Fr...](01-01-ASP-NET-Framework-Vs-Core-Evolution-Deep-Dive.md) | [📂 Назад към ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас Хъба](README.md) | [📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: C-Sharp-Fundamentals](../C-Sharp-Fundamentals/README.md) | [➡️ 01-03. Model Binding и Валидация на данни в ASP.NET ...](01-03-Model-Binding-And-Data-Validation.md)
+[⬅️ 01-01. Еволюция на архитектурата: Класически .NET Fr...](01-01-ASP-NET-Framework-Vs-Core-Evolution-Deep-Dive.md) | [📂 Назад към ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас Хъба](README.md) | [📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас](README.md) | [➡️ 01-03. Model Binding и Валидация на данни в ASP.NET ...](01-03-Model-Binding-And-Data-Validation.md)
 
 ---
 
@@ -146,8 +146,13 @@ Status: 401 Unauthorized
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 01-01. Еволюция на архитектурата: Класически .NET Fr...](01-01-ASP-NET-Framework-Vs-Core-Evolution-Deep-Dive.md) | [📂 Назад към ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас Хъба](README.md) | [📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: C-Sharp-Fundamentals](../C-Sharp-Fundamentals/README.md) | [➡️ 01-03. Model Binding и Валидация на данни в ASP.NET ...](01-03-Model-Binding-And-Data-Validation.md)
+[⬅️ 01-01. Еволюция на архитектурата: Класически .NET Fr...](01-01-ASP-NET-Framework-Vs-Core-Evolution-Deep-Dive.md) | [📂 Назад към ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас Хъба](README.md) | [📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас](README.md) | [➡️ 01-03. Model Binding и Валидация на данни в ASP.NET ...](01-03-Model-Binding-And-Data-Validation.md)
 
 © 2026 Dev-Library / 01-02. Жизнен цикъл и Middleware компоненти в ASP.NET Core

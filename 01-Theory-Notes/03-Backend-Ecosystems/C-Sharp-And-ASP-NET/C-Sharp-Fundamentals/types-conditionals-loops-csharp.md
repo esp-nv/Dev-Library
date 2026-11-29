@@ -1,4 +1,4 @@
-[⬅️ Учебник: Разширено Мокинг Ядро и Test-Driven Develop...](tdd-mocking-advanced-csharp.md) | [📂 Назад към C# Basic, Fundamentals, Advanced & OOP – Архитектурн... Хъба](README.md) | [📦 Предишен модул: ASP-NET](../ASP-NET/README.md) | [📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: C# Basic, Fundamentals, Advanced & OOP – Архитектурн...](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [➡️ unit-testing-mocking-csharp](unit-testing-mocking-csharp.md)
+[⬅️ 📘 Учебник: Разширено Мокинг Ядро и Test-Driven Deve...](tdd-mocking-advanced-csharp.md) | [📂 Назад към 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект... Хъба](README.md) | [📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект...](README.md) | [➡️ unit-testing-mocking-csharp](unit-testing-mocking-csharp.md)
 
 ---
 
@@ -267,8 +267,13 @@ public class LoopsDeepDive
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ Учебник: Разширено Мокинг Ядро и Test-Driven Develop...](tdd-mocking-advanced-csharp.md) | [📂 Назад към C# Basic, Fundamentals, Advanced & OOP – Архитектурн... Хъба](README.md) | [📦 Предишен модул: ASP-NET](../ASP-NET/README.md) | [📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: C# Basic, Fundamentals, Advanced & OOP – Архитектурн...](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [➡️ unit-testing-mocking-csharp](unit-testing-mocking-csharp.md)
+[⬅️ 📘 Учебник: Разширено Мокинг Ядро и Test-Driven Deve...](tdd-mocking-advanced-csharp.md) | [📂 Назад към 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект... Хъба](README.md) | [📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект...](README.md) | [➡️ unit-testing-mocking-csharp](unit-testing-mocking-csharp.md)
 
-© 2026 Dev-Library / Учебник: Типове данни, Управление на паметта, Условни конструкции и Цикли в C#
+© 2026 Dev-Library / 📘 Учебник: Типове данни, Управление на паметта, Условни конструкции и Цикли в C#

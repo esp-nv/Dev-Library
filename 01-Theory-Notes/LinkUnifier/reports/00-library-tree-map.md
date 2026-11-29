@@ -1,6 +1,6 @@
 # 🌲 Визуална Карта и Йерархия на Библиотеката (`01-Theory-Notes`)
 
-> **Генерирано на:** `събота, 2026-11-28 21:37:55` | **Общо домейни:** `10`
+> **Генерирано на:** `неделя, 2026-11-29 10:30:54` | **Общо домейни:** `10`
 
 ---
 
@@ -9,7 +9,7 @@
 | № | Домейн | Папка | Модули | Уроци (`.md`) | Статус |
 | :--- | :--- | :--- | :---: | :---: | :--- |
 | 1 | **🧭 Примерни Пътеки за Учене и Инженерни Сравнения (`00-Learning-Roadmaps`)** | `00-Learning-Roadmaps` | 1 | 10 | ✅ Активен |
-| 2 | **🛠️ 01. Инструменти, Контрол на Версиите и Алгоритми (Core Tools & Fundamentals)** | `01-Core-Tools-And-Fundamentals` | 3 | 38 | ✅ Активен |
+| 2 | **🛠️ 01. Инструменти, Контрол на Версиите и Алгоритми (Core Tools & Fundamentals)** | `01-Core-Tools-And-Fundamentals` | 3 | 39 | ✅ Активен |
 | 3 | **🎨 02. Фронтенд и UI/UX Дизайн (Frontend & UI/UX Engineering)** | `02-Frontend-And-UI-UX` | 4 | 61 | ✅ Активен |
 | 4 | **📚 Инженерна Библиотека и Технологичен Архив (`01-Theory-Notes`)** | `03-Backend-Ecosystems` | 16 | 257 | ✅ Активен |
 | 5 | **🗄️ 04. Бази Данни, ORM Системи и Кеширане (Databases & Caching)** | `04-Databases-And-Caching` | 3 | 49 | ✅ Активен |
@@ -17,8 +17,8 @@
 | 7 | **☁️ 06. Облачна Инфраструктура, DevOps и Системна Архитектура** | `06-Cloud-DevOps-And-Architecture` | 2 | 11 | ✅ Активен |
 | 8 | **📚 Инженерна Библиотека и Технологичен Архив (`01-Theory-Notes`)** | `07-Game-Development` | 0 | 0 | 🟡 Празен / Планиран |
 | 9 | **Architecture & Cross-Stack — Фундаментален Архитектурен Атлас** | `Architecture-And-Cross-Stack` | 0 | 9 | ✅ Активен |
-| 10 | **Web-Development** | `Web-Development` | 0 | 4 | ✅ Активен |
-| — | **ОБЩО ЗА БИБЛИОТЕКАТА** | `01-Theory-Notes` | **30** | **456** | — |
+| 10 | **📦 Web-Development** | `Web-Development` | 0 | 4 | ✅ Активен |
+| — | **ОБЩО ЗА БИБЛИОТЕКАТА** | `01-Theory-Notes` | **30** | **457** | — |
 
 ---
 
@@ -36,39 +36,40 @@
     * 📄 [14-09-checklist](../../00-Learning-Roadmaps/01-Personal-Checklists/14-09-checklist.md) (`14-09-checklist.md`)
     * 📄 [Технически одит и оценка: TECH-STACK-COMPARISONS.md](../../00-Learning-Roadmaps/01-Personal-Checklists/25-11-2026.md) (`25-11-2026.md`)
     * 📄 [C# → SQL → EF Core → ASP.NET — План за учене](../../00-Learning-Roadmaps/01-Personal-Checklists/map-goal-for-learn.md) (`map-goal-for-learn.md`)
-* 🌐 **🛠️ 01. Инструменти, Контрол на Версиите и Алгоритми (Core Tools & Fundamentals)** (`01-Core-Tools-And-Fundamentals/`) — *0 урока*
+* 🌐 **🛠️ 01. Инструменти, Контрол на Версиите и Алгоритми (Core Tools & Fundamentals)** (`01-Core-Tools-And-Fundamentals/`) — *1 урока*
+  * 📄 [💻 Основни CLI команди за разработчици (.NET, PowerShell, Git & VS Code)](../../01-Core-Tools-And-Fundamentals/01-01-Essential-CLI-Commands.md) (`01-01-Essential-CLI-Commands.md`)
   * 📦 **🧠 Module 02: Algorithms Introduction (Python, C#, JavaScript & Java Multi-Language Atlas)** (`Algorithms-And-Data-Structures/`) — *31 урока*
-    * 📄 [00-00. Intro & Big O Notation (Анализ на сложността по време и памет)](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-00-Intro-And-Big-O.md) (`00-00-Intro-And-Big-O.md`)
-    * 📄 [00-01-00. Recursion and Backtracking (Теория, Call Stack, Дърво & Капани)](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-01-00-Recursion-And-Backtracking.md) (`00-01-00-Recursion-And-Backtracking.md`)
-    * 📄 [00-01-01. Recursion & Backtracking: Python Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-01-01-Python-Implementation.md) (`00-01-01-Python-Implementation.md`)
-    * 📄 [00-01-02. Recursion & Backtracking: C# (.NET) Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-01-02-CSharp-Implementation.md) (`00-01-02-CSharp-Implementation.md`)
-    * 📄 [00-01-03. Recursion & Backtracking: JavaScript (ES6+) Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-01-03-JavaScript-Implementation.md) (`00-01-03-JavaScript-Implementation.md`)
-    * 📄 [00-01-04. Recursion & Backtracking: Java Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-01-04-Java-Implementation.md) (`00-01-04-Java-Implementation.md`)
-    * 📄 [00-02-00. Searching Algorithms (Теория, Binary Search, Big O & Капани)](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-02-00-Searching-Algorithms.md) (`00-02-00-Searching-Algorithms.md`)
-    * 📄 [00-02-01. Searching Algorithms: Python Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-02-01-Python-Implementation.md) (`00-02-01-Python-Implementation.md`)
-    * 📄 [00-02-02. Searching Algorithms: C# (.NET) Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-02-02-CSharp-Implementation.md) (`00-02-02-CSharp-Implementation.md`)
-    * 📄 [00-02-03. Searching Algorithms: JavaScript (ES6+) Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-02-03-JavaScript-Implementation.md) (`00-02-03-JavaScript-Implementation.md`)
-    * 📄 [00-02-04. Searching Algorithms: Java Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-02-04-Java-Implementation.md) (`00-02-04-Java-Implementation.md`)
-    * 📄 [00-03-00. Sorting Algorithms (Теория, Стабилност, Big O & Капани)](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-03-00-Sorting-Algorithms.md) (`00-03-00-Sorting-Algorithms.md`)
-    * 📄 [00-03-01. Sorting Algorithms: Python Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-03-01-Python-Implementation.md) (`00-03-01-Python-Implementation.md`)
-    * 📄 [00-03-02. Sorting Algorithms: C# (.NET) Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-03-02-CSharp-Implementation.md) (`00-03-02-CSharp-Implementation.md`)
-    * 📄 [00-03-03. Sorting Algorithms: JavaScript (ES6+) Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-03-03-JavaScript-Implementation.md) (`00-03-03-JavaScript-Implementation.md`)
-    * 📄 [00-03-04. Sorting Algorithms: Java Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-03-04-Java-Implementation.md) (`00-03-04-Java-Implementation.md`)
-    * 📄 [00-04-00. Greedy Algorithms (Теория, Локален vs Глобален Оптимум & Капани)](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-04-00-Greedy-Algorithms.md) (`00-04-00-Greedy-Algorithms.md`)
-    * 📄 [00-04-01. Greedy Algorithms: Python Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-04-01-Python-Implementation.md) (`00-04-01-Python-Implementation.md`)
-    * 📄 [00-04-02. Greedy Algorithms: C# (.NET) Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-04-02-CSharp-Implementation.md) (`00-04-02-CSharp-Implementation.md`)
-    * 📄 [00-04-03. Greedy Algorithms: JavaScript (ES6+) Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-04-03-JavaScript-Implementation.md) (`00-04-03-JavaScript-Implementation.md`)
-    * 📄 [00-04-04. Greedy Algorithms: Java Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-04-04-Java-Implementation.md) (`00-04-04-Java-Implementation.md`)
-    * 📄 [00-05-00. Graphs and Traversal (Теория, BFS, DFS, Топологично сортиране & Капани)](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-05-00-Graphs-And-Traversal.md) (`00-05-00-Graphs-And-Traversal.md`)
-    * 📄 [00-05-01. Graphs and Traversal: Python Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-05-01-Python-Implementation.md) (`00-05-01-Python-Implementation.md`)
-    * 📄 [00-05-02. Graphs and Traversal: C# (.NET) Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-05-02-CSharp-Implementation.md) (`00-05-02-CSharp-Implementation.md`)
-    * 📄 [00-05-03. Graphs and Traversal: JavaScript (ES6+) Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-05-03-JavaScript-Implementation.md) (`00-05-03-JavaScript-Implementation.md`)
-    * 📄 [00-05-04. Graphs and Traversal: Java Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-05-04-Java-Implementation.md) (`00-05-04-Java-Implementation.md`)
-    * 📄 [00-06-00. Dynamic Programming (Теория, Memoization vs Tabulation & Капани)](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-06-00-Dynamic-Programming.md) (`00-06-00-Dynamic-Programming.md`)
-    * 📄 [00-06-01. Dynamic Programming: Python Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-06-01-Python-Implementation.md) (`00-06-01-Python-Implementation.md`)
-    * 📄 [00-06-02. Dynamic Programming: C# (.NET) Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-06-02-CSharp-Implementation.md) (`00-06-02-CSharp-Implementation.md`)
-    * 📄 [00-06-03. Dynamic Programming: JavaScript (ES6+) Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-06-03-JavaScript-Implementation.md) (`00-06-03-JavaScript-Implementation.md`)
-    * 📄 [00-06-04. Dynamic Programming: Java Имплементация & Cheat Sheet](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/00-06-04-Java-Implementation.md) (`00-06-04-Java-Implementation.md`)
+    * 📄 [🧭 Съдържание на темата](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-00-Intro-And-Big-O.md) (`02-00-Intro-And-Big-O.md`)
+    * 📄 [🧭 Съдържание на темата](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-01-00-Recursion-And-Backtracking.md) (`02-01-00-Recursion-And-Backtracking.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-01-01-Python-Implementation.md) (`02-01-01-Python-Implementation.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-01-02-CSharp-Implementation.md) (`02-01-02-CSharp-Implementation.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-01-03-JavaScript-Implementation.md) (`02-01-03-JavaScript-Implementation.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-01-04-Java-Implementation.md) (`02-01-04-Java-Implementation.md`)
+    * 📄 [🧭 Съдържание на темата](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-02-00-Searching-Algorithms.md) (`02-02-00-Searching-Algorithms.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-02-01-Python-Implementation.md) (`02-02-01-Python-Implementation.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-02-02-CSharp-Implementation.md) (`02-02-02-CSharp-Implementation.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-02-03-JavaScript-Implementation.md) (`02-02-03-JavaScript-Implementation.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-02-04-Java-Implementation.md) (`02-02-04-Java-Implementation.md`)
+    * 📄 [🧭 Съдържание на темата](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-03-00-Sorting-Algorithms.md) (`02-03-00-Sorting-Algorithms.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-03-01-Python-Implementation.md) (`02-03-01-Python-Implementation.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-03-02-CSharp-Implementation.md) (`02-03-02-CSharp-Implementation.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-03-03-JavaScript-Implementation.md) (`02-03-03-JavaScript-Implementation.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-03-04-Java-Implementation.md) (`02-03-04-Java-Implementation.md`)
+    * 📄 [🧭 Съдържание на темата](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-04-00-Greedy-Algorithms.md) (`02-04-00-Greedy-Algorithms.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-04-01-Python-Implementation.md) (`02-04-01-Python-Implementation.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-04-02-CSharp-Implementation.md) (`02-04-02-CSharp-Implementation.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-04-03-JavaScript-Implementation.md) (`02-04-03-JavaScript-Implementation.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-04-04-Java-Implementation.md) (`02-04-04-Java-Implementation.md`)
+    * 📄 [🧭 Съдържание на темата](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-05-00-Graphs-And-Traversal.md) (`02-05-00-Graphs-And-Traversal.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-05-01-Python-Implementation.md) (`02-05-01-Python-Implementation.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-05-02-CSharp-Implementation.md) (`02-05-02-CSharp-Implementation.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-05-03-JavaScript-Implementation.md) (`02-05-03-JavaScript-Implementation.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-05-04-Java-Implementation.md) (`02-05-04-Java-Implementation.md`)
+    * 📄 [🧭 Съдържание на темата](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-06-00-Dynamic-Programming.md) (`02-06-00-Dynamic-Programming.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-06-01-Python-Implementation.md) (`02-06-01-Python-Implementation.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-06-02-CSharp-Implementation.md) (`02-06-02-CSharp-Implementation.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-06-03-JavaScript-Implementation.md) (`02-06-03-JavaScript-Implementation.md`)
+    * 📄 [🧭 Съдържание на файла](../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-06-04-Java-Implementation.md) (`02-06-04-Java-Implementation.md`)
   * 📦 **Module 00: Course Intro & Development Environment Setup** (`Course-Intro-And-Setup/`) — *5 урока*
     * 📄 [00-00. Intro to Web Ecosystem & Development Environments](../../01-Core-Tools-And-Fundamentals/Course-Intro-And-Setup/00-00-Intro.md) (`00-00-Intro.md`)
     * 📄 [00-01-00. Увод в уеб екосистемата и Сравнение на 10-те IDE среди](../../01-Core-Tools-And-Fundamentals/Course-Intro-And-Setup/00-01-00-Web-Ecosystem-And-IDEs.md) (`00-01-00-Web-Ecosystem-And-IDEs.md`)
@@ -515,7 +516,7 @@
   * 📄 [02-01. Архитектурни стилове: Монолит, Микроуслуги и Serverless](../../Architecture-And-Cross-Stack/02-01-Architectural-Styles-Monolith-Microservices-Serverless.md) (`02-01-Architectural-Styles-Monolith-Microservices-Serverless.md`)
   * 📄 [02-02. SQL срещу NoSQL: Cross-Stack Сравнение на Концепциите](../../Architecture-And-Cross-Stack/02-02-SQL-Vs-NoSQL-Cross-Stack-Comparison.md) (`02-02-SQL-Vs-NoSQL-Cross-Stack-Comparison.md`)
   * 📄 [02-03. Сравнение на Бази Данни: SQL срещу NoSQL (Бърз справочник)](../../Architecture-And-Cross-Stack/02-03-SQL-Vs-NoSQL-Interview-CheatSheet.md) (`02-03-SQL-Vs-NoSQL-Interview-CheatSheet.md`)
-* 🌐 **Web-Development** (`Web-Development/`) — *4 урока*
+* 🌐 **📦 Web-Development** (`Web-Development/`) — *4 урока*
   * 📄 [📘 Глава 6: Архитектура на ASP.NET Core MVC (Пълен Учебник)](../../Web-Development/2026-11-03_ASP-NET-Core-MVC-Architecture.md) (`2026-11-03_ASP-NET-Core-MVC-Architecture.md`)
   * 📄 [📘 Глава 6: Жизнен цикъл и Архитектура на ASP.NET Core MVC](../../Web-Development/2026-11-03_ASP-NET-Core-MVC-Complete-Map.md) (`2026-11-03_ASP-NET-Core-MVC-Complete-Map.md`)
   * 📄 [asp-net-core-mvc](../../Web-Development/asp-net-core-mvc.md) (`asp-net-core-mvc.md`)

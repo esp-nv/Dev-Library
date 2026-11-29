@@ -1,4 +1,4 @@
-[⬅️ 01-05-00. List Advanced](01-05-00-List-Advanced.md) | [📂 Назад към Module 01: Python Basic and Fundamentals Хъба](README.md) | [📂 Родителски модул: Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Python Basic and Fundamentals](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-02-Advance](../Module-02-Advance/README.md) | [➡️ 01-06-00. Dictionaries](01-06-00-Dictionaries.md)
+[⬅️ 01-05-00. List Advanced](01-05-00-List-Advanced.md) | [📂 Назад към Module 01: Python Basic and Fundamentals Хъба](README.md) | [📂 Родителски модул: 🐍 Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Python Basic and Fundamentals](README.md) | [➡️ 01-06-00. Dictionaries](01-06-00-Dictionaries.md)
 
 ---
 
@@ -100,8 +100,13 @@ flat = [num for sublist in nested for num in sublist]
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 01-05-00. List Advanced](01-05-00-List-Advanced.md) | [📂 Назад към Module 01: Python Basic and Fundamentals Хъба](README.md) | [📂 Родителски модул: Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Python Basic and Fundamentals](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-02-Advance](../Module-02-Advance/README.md) | [➡️ 01-06-00. Dictionaries](01-06-00-Dictionaries.md)
+[⬅️ 01-05-00. List Advanced](01-05-00-List-Advanced.md) | [📂 Назад към Module 01: Python Basic and Fundamentals Хъба](README.md) | [📂 Родителски модул: 🐍 Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Python Basic and Fundamentals](README.md) | [➡️ 01-06-00. Dictionaries](01-06-00-Dictionaries.md)
 
 © 2026 Dev-Library / 01-05-01. List Advanced: Синтаксис от нулата & Cheat Sheet

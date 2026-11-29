@@ -1,4 +1,4 @@
-[⬅️ 01-02-01. JQL, Jira Automation, CI/CD & Cheat Sheet](01-02-01-Syntax-Test-Design-Jira-And-MS-Project.md) | [📂 Назад към QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: QA Automation & SDET Engineering](README.md) | [🌐 Следващ домейн: ️ 06. Облачна Инфраструктура, DevOps и Системна Архи...](../../06-Cloud-DevOps-And-Architecture/README.md) | [➡️ 01-03-01. NUnit, JUnit 5, Vitest & pytest: Синтаксис...](01-03-01-Syntax-Multi-Language-Unit-Testing.md)
+[⬅️ 01-02-01. JQL, Jira Automation, CI/CD & Cheat Sheet](01-02-01-Syntax-Test-Design-Jira-And-MS-Project.md) | [📂 Назад към 🧪 QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 🧪 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🧪 QA Automation & SDET Engineering](README.md) | [➡️ 01-03-01. NUnit, JUnit 5, Vitest & pytest: Синтаксис...](01-03-01-Syntax-Multi-Language-Unit-Testing.md)
 
 ---
 
@@ -135,8 +135,13 @@ public class DiscountService(TimeProvider timeProvider, ICustomerRepository repo
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 01-02-01. JQL, Jira Automation, CI/CD & Cheat Sheet](01-02-01-Syntax-Test-Design-Jira-And-MS-Project.md) | [📂 Назад към QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: QA Automation & SDET Engineering](README.md) | [🌐 Следващ домейн: ️ 06. Облачна Инфраструктура, DevOps и Системна Архи...](../../06-Cloud-DevOps-And-Architecture/README.md) | [➡️ 01-03-01. NUnit, JUnit 5, Vitest & pytest: Синтаксис...](01-03-01-Syntax-Multi-Language-Unit-Testing.md)
+[⬅️ 01-02-01. JQL, Jira Automation, CI/CD & Cheat Sheet](01-02-01-Syntax-Test-Design-Jira-And-MS-Project.md) | [📂 Назад към 🧪 QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 🧪 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🧪 QA Automation & SDET Engineering](README.md) | [➡️ 01-03-01. NUnit, JUnit 5, Vitest & pytest: Синтаксис...](01-03-01-Syntax-Multi-Language-Unit-Testing.md)
 
 © 2026 Dev-Library / 01-03-00. Unit Testing & Mocking (Теория, AAA, Тестови Двойници & Капани)

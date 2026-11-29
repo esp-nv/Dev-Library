@@ -1838,3 +1838,10 @@ Program.cs → Controller → Service → DbContext → Entity → ViewModel →
 и да изградим един цял CRUD проект от нулата. Официалната MVC документация
 също разглежда тези механизми като свързана система, а EF Core tutorial-ът
 ги проследява до database слоя. 
+
+
+---
+
+[⬅️ asp-net-core-mvc](asp-net-core-mvc.md) | [📂 Назад към 📦 Web-Development Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md)
+
+© 2026 Dev-Library / asp-net

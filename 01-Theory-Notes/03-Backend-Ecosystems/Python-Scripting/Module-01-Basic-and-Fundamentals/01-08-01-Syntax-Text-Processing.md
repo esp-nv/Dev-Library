@@ -1,4 +1,4 @@
-[⬅️ 01-08-00. Text Processing](01-08-00-Text-Processing.md) | [📂 Назад към Module 01: Python Basic and Fundamentals Хъба](README.md) | [📂 Родителски модул: Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Python Basic and Fundamentals](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-02-Advance](../Module-02-Advance/README.md) | [➡️ 01-09-00. Regular Expressions](01-09-00-Regular-Expressions.md)
+[⬅️ 01-08-00. Text Processing](01-08-00-Text-Processing.md) | [📂 Назад към Module 01: Python Basic and Fundamentals Хъба](README.md) | [📂 Родителски модул: 🐍 Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Python Basic and Fundamentals](README.md) | [➡️ 01-09-00. Regular Expressions](01-09-00-Regular-Expressions.md)
 
 ---
 
@@ -110,8 +110,13 @@ character = chr(65)             # ASCII число -> Буква ('A')
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 01-08-00. Text Processing](01-08-00-Text-Processing.md) | [📂 Назад към Module 01: Python Basic and Fundamentals Хъба](README.md) | [📂 Родителски модул: Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Python Basic and Fundamentals](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-02-Advance](../Module-02-Advance/README.md) | [➡️ 01-09-00. Regular Expressions](01-09-00-Regular-Expressions.md)
+[⬅️ 01-08-00. Text Processing](01-08-00-Text-Processing.md) | [📂 Назад към Module 01: Python Basic and Fundamentals Хъба](README.md) | [📂 Родителски модул: 🐍 Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Python Basic and Fundamentals](README.md) | [➡️ 01-09-00. Regular Expressions](01-09-00-Regular-Expressions.md)
 
 © 2026 Dev-Library / 01-08-01. Text Processing: Синтаксис от нулата & Cheat Sheet

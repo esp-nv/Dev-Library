@@ -1,4 +1,4 @@
-[⬅️ 01-00-a. Базов Синтаксис на Python от нулата](01-01-01-Syntax-Basic-Syntax-Conditional-Statements-And-Loops.md) | [📂 Назад към Module 01: Python Basic and Fundamentals Хъба](README.md) | [📂 Родителски модул: Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Python Basic and Fundamentals](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-02-Advance](../Module-02-Advance/README.md) | [➡️ 01-02-01. Data Types and Variables: Синтаксис от нул...](01-02-01-Syntax-Data-Types-And-Variables.md)
+[⬅️ 01-00-a. Базов Синтаксис на Python от нулата](01-01-01-Syntax-Basic-Syntax-Conditional-Statements-And-Loops.md) | [📂 Назад към Module 01: Python Basic and Fundamentals Хъба](README.md) | [📂 Родителски модул: 🐍 Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Python Basic and Fundamentals](README.md) | [➡️ 01-02-01. Data Types and Variables: Синтаксис от нул...](01-02-01-Syntax-Data-Types-And-Variables.md)
 
 ---
 
@@ -123,8 +123,13 @@ print(f"Цяла част: {rounded_int}")
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 01-00-a. Базов Синтаксис на Python от нулата](01-01-01-Syntax-Basic-Syntax-Conditional-Statements-And-Loops.md) | [📂 Назад към Module 01: Python Basic and Fundamentals Хъба](README.md) | [📂 Родителски модул: Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Python Basic and Fundamentals](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-02-Advance](../Module-02-Advance/README.md) | [➡️ 01-02-01. Data Types and Variables: Синтаксис от нул...](01-02-01-Syntax-Data-Types-And-Variables.md)
+[⬅️ 01-00-a. Базов Синтаксис на Python от нулата](01-01-01-Syntax-Basic-Syntax-Conditional-Statements-And-Loops.md) | [📂 Назад към Module 01: Python Basic and Fundamentals Хъба](README.md) | [📂 Родителски модул: 🐍 Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Python Basic and Fundamentals](README.md) | [➡️ 01-02-01. Data Types and Variables: Синтаксис от нул...](01-02-01-Syntax-Data-Types-And-Variables.md)
 
 © 2026 Dev-Library / 01-02-00. Data Types and Variables (Теория, Памет & Интервю Капани)

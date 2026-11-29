@@ -1,4 +1,602 @@
 ================================================================================
-ГРУПИРАН ОДИТ ПО ФАЙЛ (1/ ЛИНКОВЕ: 0 | 2/ #ANCHOR: 0 | ОБЩО: 0) — събота, 2026-11-28 21:36:03
+ГРУПИРАН ОДИТ ПО ФАЙЛ (1/ ЛИНКОВЕ: 133 | 2/ #ANCHOR: 120 | ОБЩО: 253) — неделя, 2026-11-29 10:30:54
 ================================================================================
-🎉 Няма открити счупени линкове или невалидни котви!
+
+📄 00-Learning-Roadmaps/02-01-Level-2-Natural-Extensions.md:
+   1/ Линкове (1):
+      • [#1] ред 129: [Module 04: Spring Fundamentals (Spring Boot & MVC)](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/04-Java-Ecosystem/Module-04-Spring-Fundamentals/README.md)  (Предложено: [Module 04: Spring Fundamentals (Spring Boot & MVC)](../03-Backend-Ecosystems/Java-Ecosystem/Module-04-Spring-Fundamentals/README.md))
+
+📄 01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-00-Intro-And-Big-O.md:
+   2/ #anchor котви (1):
+      • [#2] ред 14: [5. Кодов одит: O(n²) срещу O(n) на практика](#5-кодов-одит-on2-срещу-on-на-практика)  (Предложено: [5. Кодов одит: O(n²) срещу O(n) на практика](#5-кодов-одит-on-срещу-on-на-практика))
+
+📄 01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-02-04-Java-Implementation.md:
+   2/ #anchor котви (1):
+      • [#3] ред 12: [3. Вграденият `Arrays.binarySearch` и отрицателният индекс `-(insertionPoint) - 1`](#3-вграденият-arraysbinarysearch-и-отрицателният-индекс--insertionpoint---1)  (Предложено: [3. Вграденият `Arrays.binarySearch` и отрицателният индекс `-(insertionPoint) - 1`](#3-вграденият-arraysbinarysearch-и-отрицателният-индекс))
+
+📄 01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-03-01-Python-Implementation.md:
+   2/ #anchor котви (2):
+      • [#4] ред 8: [1. Bubble Sort и Selection Sort (Базови O(n²))](#1-bubble-sort-и-selection-sort-базови-on2)  (Предложено: [1. Bubble Sort и Selection Sort (Базови O(n²))](#1-bubble-sort-и-selection-sort-базови-on))
+      • [#5] ред 10: [3. Quick Sort (Lomuto / Hoare Partitioning — \(O(n \log n)\))](#3-quick-sort-lomuto--hoare-partitioning--on-log-n)  (Предложено: [3. Quick Sort (Lomuto / Hoare Partitioning — \(O(n \log n)\))](#3-quick-sort-in-place-partitioning--on-log-n))
+
+📄 01-Core-Tools-And-Fundamentals/Course-Intro-And-Setup/00-02-01-DevTools-Audit.md:
+   1/ Линкове (1):
+      • [#6] ред 107: [01-00. Intro to HTML5 & CSS3](../Module-01-HTML-And-CSS-Foundations/01-00-Intro.md)  (Предложено: [01-00. Intro to HTML5 & CSS3](../../02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/01-00-Intro.md))
+
+📄 01-Core-Tools-And-Fundamentals/Git-And-GitHub/01-00-Git-And-GitHub-Architecture.md:
+   2/ #anchor котви (1):
+      • [#7] ред 14: [5. Кодов одит: Грешен (Качване на пароли и `node_modules`) срещу Правилен (`.gitignore` & Feature Branch)](#5-кодов-одит-грешен-качване-на-пароли-и-node_modules-срещу-правилен-gitignore--feature-branch)  (Предложено: [5. Кодов одит: Грешен (Качване на пароли и `node_modules`) срещу Правилен (`.gitignore` & Feature Branch)](#5-кодов-одит-грешен-качване-на-пароли-и-nodemodules-срещу-правилен-gitignore--feature-branch))
+
+📄 01-Core-Tools-And-Fundamentals/README.md:
+   1/ Линкове (1):
+      • [#8] ред 32: [03. Linux, Terminal & Bash Scripting (`Linux-And-Bash-Scripting/`)](Linux-And-Bash-Scripting/README.md)  (Предложено: **03. Linux, Terminal & Bash Scripting (`Linux-And-Bash-Scripting/`)** *(в разработка)*)
+
+📄 02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/01-02-00-CSS-Box-Model-And-Typography.md:
+   2/ #anchor котви (1):
+      • [#9] ред 14: [5. Детайлни подмодули към Глава 02](#5-детайлни-подмодули-към-глава-02)  (Предложено: [5. Детайлни подмодули към Глава 02](#-съдържание-на-темата))
+
+📄 02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/01-02-01-Syntax-CSS-Box-Model-And-Typography.md:
+   2/ #anchor котви (1):
+      • [#10] ред 15: [6. Детайлни подмодули към Глава 02](#6-детайлни-подмодули-към-глава-02)  (Предложено: [6. Детайлни подмодули към Глава 02](#-съдържание-на-темата))
+
+📄 02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/01-03-00-CSS-Layout-Flexbox.md:
+   1/ Линкове (1):
+      • [#11] ред 86: [02-00. Intro to Responsive & UI Frameworks](../02-Responsive-Forms-And-Frameworks/02-00-Intro.md)  (Предложено: [02-00. Intro to Responsive & UI Frameworks](../Responsive-Forms-And-Frameworks/02-00-Intro.md))
+
+📄 02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/01-03-01-Syntax-CSS-Layout-Flexbox.md:
+   2/ #anchor котви (1):
+      • [#12] ред 15: [6. Детайлни подмодули към Глава 03](#6-детайлни-подмодули-към-глава-03)  (Предложено: [6. Детайлни подмодули към Глава 03](#-съдържание-на-темата))
+
+📄 02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/01-04-00-Sass-And-SCSS-Architecture.md:
+   2/ #anchor котви (1):
+      • [#13] ред 12: [3. Модулна архитектура: Partials (_file.scss), @use и @forward](#3-модулна-архитектура-partials-_filescss-use-и-forward)  (Предложено: [3. Модулна архитектура: Partials (_file.scss), @use и @forward](#3-модулна-архитектура-partials-filescss-use-и-forward))
+
+📄 02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/01-05-CSS-Methodologies-And-Frameworks-Comparison.md:
+   1/ Линкове (1):
+      • [#15] ред 111: [02-00. Intro to Responsive Design & UI Frameworks](../02-Responsive-Forms-And-Frameworks/02-00-Intro.md)  (Предложено: [02-00. Intro to Responsive Design & UI Frameworks](../Responsive-Forms-And-Frameworks/02-00-Intro.md))
+   2/ #anchor котви (1):
+      • [#14] ред 12: [3. Визуална схема на натоварването (Build Time срещу Runtime в браузъра)](#3-визуална-схема-на-натоварването-build-time-срещу-runtime-в-браузъра)  (Предложено: [3. Визуална схема на натоварването (Build Time срещу Runtime в браузъра)](#4-визуална-схема-на-натоварването-build-time-срещу-runtime-в-браузъра))
+
+📄 02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/01-95-Exam-Preparation-And-Templates.md:
+   1/ Линкове (4):
+      • [#17] ред 213: [01-96. Performance & Optimizations](../01-96-Performance-And-Optimizations.md)  (Предложено: [01-96. Performance & Optimizations](01-96-Performance-And-Optimizations.md))
+      • [#18] ред 214: [01-97. Category Cheat Sheet](../01-97-Category-Cheat-Sheet.md)  (Предложено: [01-97. Category Cheat Sheet](01-97-Category-Cheat-Sheet.md))
+      • [#19] ред 215: [01-98. Common Errors & Fixes](../01-98-Common-Errors-And-Fixes.md)  (Предложено: [01-98. Common Errors & Fixes](01-98-Common-Errors-And-Fixes.md))
+      • [#20] ред 216: [01-99. Interview Q&A, Traps & Debugging](../01-99-Interview-QA-Traps-And-Debugging.md)  (Предложено: [01-99. Interview Q&A, Traps & Debugging](01-99-Interview-QA-Traps-And-Debugging.md))
+   2/ #anchor котви (1):
+      • [#16] ред 15: [6. Детайлни подмодули и Следващи стъпки (Инженерни одити 96–99)](#6-детайлни-подмодули-и-следващи-стъпки-инженерни-одити-9699)  (Предложено: [6. Детайлни подмодули и Следващи стъпки (Инженерни одити 96–99)](#6-детайлни-подмодули-и-следващи-съпки-инженерни-одити-9699))
+
+📄 02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/01-96-Performance-And-Optimizations.md:
+   2/ #anchor котви (3):
+      • [#21] ред 11: [2. Сценарий 1: Critical Rendering Path — Блокиращи скриптове и CSS срещу Defer / Async](#2-сценарий-1-critical-rendering-path--блокиращи-скриптове-и-css-срещу-defer--async)  (Предложено: [2. Сценарий 1: Critical Rendering Path — Блокиращи скриптове и CSS срещу Defer / Async](#2-сценарий-1-critical-rendering-path--блокиращи-скриптове-срещу-defer))
+      • [#22] ред 12: [3. Сценарий 2: CSS Анимации — Layout Reflow (top/left) срещу GPU Composite (transform/opacity)](#3-сценарий-2-css-анимации--layout-reflow-topleft-срещу-gpu-composite-transformopacity)  (Предложено: [3. Сценарий 2: CSS Анимации — Layout Reflow (top/left) срещу GPU Composite (transform/opacity)](#3-сценарий-2-css-анимации--layout-reflow-срещу-gpu-composite))
+      • [#23] ред 13: [4. Сценарий 3: Оптимизация на изображения — Тежки PNG/JPG срещу WebP/AVIF + Lazy Loading](#4-сценарий-3-оптимизация-на-изображения--тежки-pngjpg-срещу-webpavif--lazy-loading)  (Предложено: [4. Сценарий 3: Оптимизация на изображения — Тежки PNG/JPG срещу WebP/AVIF + Lazy Loading](#4-сценарий-3-оптимизация-на-изображения--тежки-pngjpg-срещу-webpavif))
+
+📄 02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/01-99-Interview-QA-Traps-And-Debugging.md:
+   1/ Линкове (1):
+      • [#24] ред 110: [01-QA-Automation (Ниво 2)](../02-Level-2-Natural-Extensions-QA-Automation/01-QA-Automation/README.md)  (Предложено: [01-QA-Automation (Ниво 2)](../../05-QA-And-Test-Automation/01-QA-Automation/README.md))
+
+📄 02-Frontend-And-UI-UX/JavaScript-Language/02-06-Browser-JS-vs-NodeJS-Runtime-Comparison.md:
+   1/ Линкове (1):
+      • [#25] ред 79: [📦 Node.js, Express & NestJS](../../03-Backend-Ecosystems/Node-Express-And-NestJS/README.md)  (Предложено: **📦 Node.js, Express & NestJS** *(в разработка)*)
+
+📄 02-Frontend-And-UI-UX/README.md:
+   1/ Линкове (2):
+      • [#26] ред 38: [04. UI/UX Design, Figma & Accessibility (`UI-UX-Design-And-Figma/`)](UI-UX-Design-And-Figma/README.md)  (Предложено: **04. UI/UX Design, Figma & Accessibility (`UI-UX-Design-And-Figma/`)** *(в разработка)*)
+      • [#27] ред 41: [05. JavaScript (ES6+) & Модерни SPA Рамки (`JavaScript-And-SPA-Frameworks/`)](JavaScript-And-SPA-Frameworks/README.md)  (Предложено: **05. JavaScript (ES6+) & Модерни SPA Рамки (`JavaScript-And-SPA-Frameworks/`)** *(в разработка)*)
+
+📄 02-Frontend-And-UI-UX/Responsive-Forms-And-Frameworks/02-01-00-Responsive-Design-And-Media-Queries.md:
+   1/ Линкове (1):
+      • [#28] ред 80: [🌐 Следващ домейн: 03-Backend-Ecosystems](../03-Backend-Ecosystems/README.md)  (Предложено: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md))
+
+📄 02-Frontend-And-UI-UX/Responsive-Forms-And-Frameworks/02-01-01-Syntax-Responsive-Design-And-Media-Queries.md:
+   1/ Линкове (1):
+      • [#29] ред 173: [🌐 Следващ домейн: 03-Backend-Ecosystems](../03-Backend-Ecosystems/README.md)  (Предложено: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md))
+
+📄 02-Frontend-And-UI-UX/Responsive-Forms-And-Frameworks/02-02-00-Working-With-Forms-And-Validation.md:
+   1/ Линкове (1):
+      • [#30] ред 74: [🌐 Следващ домейн: 03-Backend-Ecosystems](../03-Backend-Ecosystems/README.md)  (Предложено: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md))
+
+📄 02-Frontend-And-UI-UX/Responsive-Forms-And-Frameworks/02-02-01-Syntax-Working-With-Forms-And-Validation.md:
+   1/ Линкове (1):
+      • [#31] ред 229: [🌐 Следващ домейн: 03-Backend-Ecosystems](../03-Backend-Ecosystems/README.md)  (Предложено: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md))
+
+📄 02-Frontend-And-UI-UX/Responsive-Forms-And-Frameworks/02-03-00-Tailwind-CSS-Utility-First.md:
+   1/ Линкове (1):
+      • [#32] ред 85: [🌐 Следващ домейн: 03-Backend-Ecosystems](../03-Backend-Ecosystems/README.md)  (Предложено: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md))
+
+📄 02-Frontend-And-UI-UX/Responsive-Forms-And-Frameworks/02-03-01-Syntax-Tailwind-CSS-Utility-First.md:
+   1/ Линкове (1):
+      • [#33] ред 135: [🌐 Следващ домейн: 03-Backend-Ecosystems](../03-Backend-Ecosystems/README.md)  (Предложено: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md))
+
+📄 02-Frontend-And-UI-UX/Responsive-Forms-And-Frameworks/02-04-00-Bootstrap-5-Grid-And-Components.md:
+   1/ Линкове (1):
+      • [#34] ред 73: [🌐 Следващ домейн: 03-Backend-Ecosystems](../03-Backend-Ecosystems/README.md)  (Предложено: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md))
+
+📄 02-Frontend-And-UI-UX/Responsive-Forms-And-Frameworks/02-04-01-Syntax-Bootstrap-5-Grid-And-Components.md:
+   1/ Линкове (2):
+      • [#36] ред 157: [🌐 Следващ домейн: 03-Backend-Ecosystems](../03-Backend-Ecosystems/README.md)  (Предложено: [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md))
+      • [#37] ред 157: [➡️ 03-00. Intro to Web Visibility & Caching](../03-SEO-And-Redis-Caching/03-00-Intro.md)  (Предложено: [➡️ 03-00. Intro to Web Visibility & Caching](../../03-Backend-Ecosystems/Java-Ecosystem/Module-03-Spring-Data/03-00-Intro.md))
+   2/ #anchor котви (1):
+      • [#35] ред 15: [6. Детайлни подмодули към Тема 02-04](#6-детайлни-подмодули-към-тема-02-04)  (Предложено: [6. Детайлни подмодули към Тема 02-04](#-съдържание-на-темата))
+
+📄 02-Frontend-And-UI-UX/TypeScript-Language/02-00-Intro-To-TypeScript-And-Compiler.md:
+   2/ #anchor котви (1):
+      • [#38] ред 13: [4. Плюсове, минуси и критичните настройки в tsconfig.json](#4-плюсове-минус-и-критичните-настройки-в-tsconfigjson)  (Предложено: [4. Плюсове, минуси и критичните настройки в tsconfig.json](#4-плюсове-минуси-и-критичните-настройки-в-tsconfigjson))
+
+📄 02-Frontend-And-UI-UX/TypeScript-Language/02-01-01-Syntax-Basic-Types-And-Interfaces.md:
+   2/ #anchor котви (1):
+      • [#39] ред 12: [3. Интерфейси (Обекти, Наследяване, Функции и Index Signatures)](#3-интерфейси-обекти-наследяване-функции-и-index-signatures)  (Предложено: [3. Интерфейси (Обекти, Наследяване, Функции и Index Signatures)](#3-интерфейси-обтекти-наследяване-функции-и-index-signatures))
+
+📄 02-Frontend-And-UI-UX/TypeScript-Language/02-03-00-OOP-In-TypeScript.md:
+   2/ #anchor котви (1):
+      • [#40] ред 10: [1. Как да се запомни по-лесно (Мнемоника: 4-те стълба на ООП, TS private vs JS # & Duck Typing)](#1-как-да-се-запомни-по-лесно-мнемоника-4-те-стълба-на-ооп-ts-private-vs-js--duck-typing)  (Предложено: [1. Как да се запомни по-лесно (Мнемоника: 4-те стълба на ООП, TS private vs JS # & Duck Typing)](#1-как-да-се-запомни-по-лесно-мнемоника-4-те-стълба-на-ооп-ts-private-vs-js---duck-typing))
+
+📄 02-Frontend-And-UI-UX/TypeScript-Language/02-04-00-Mastering-Generics.md:
+   2/ #anchor котви (1):
+      • [#41] ред 12: [3. Сравнителни матрици: Generics срещу `any` срещу Function Overloads & Паралел с C#](#3-сравнителни-матрици-generics-срещу-any-срещу-function-overloads--паралел-с-c)  (Предложено: [3. Сравнителни матрици: Generics срещу `any` срещу Function Overloads & Паралел с C#](#3-сравнителни-матрици-generics-срещу-any-срещу-overloads--паралел-с-c))
+
+📄 02-Frontend-And-UI-UX/TypeScript-Language/02-05-00-Decorators-Modules-And-Async.md:
+   2/ #anchor котви (1):
+      • [#42] ред 14: [5. Кодов одит: Грешен (Дублиран лог спам в бизнес метода) срещу Правилен (`@LogTransaction` AOP)](#5-кодов-одит-грешен-дублиран-лог-спам-в-бизнес-метода-срещу-правилен-logtransaction-aop)  (Предложено: [5. Кодов одит: Грешен (Дублиран лог спам в бизнес метода) срещу Правилен (`@LogTransaction` AOP)](#5-кодов-одит-грешен-дублиран-лог-спам-срещу-правилен-logtransaction-aop))
+
+📄 02-Frontend-And-UI-UX/TypeScript-Language/02-96-Performance-And-Optimizations.md:
+   2/ #anchor котви (1):
+      • [#43] ред 10: [1. Оптимизация 1: Търсене в цикъл (`Array.find` / `includes`) срещу `Set` и `Map` (O(n²) срещу O(n))](#1-оптимизация-1-търсене-в-цикъл-arrayfind--includes-срещу-set-и-map-on2-срещу-on)  (Предложено: [1. Оптимизация 1: Търсене в цикъл (`Array.find` / `includes`) срещу `Set` и `Map` (O(n²) срещу O(n))](#1-оптимизация-1-търсене-в-цикъл-arrayfind--includes-срещу-set-и-map-on-срещу-on))
+
+📄 02-Frontend-And-UI-UX/TypeScript-Language/02-99-Interview-QA-Traps-And-Debugging.md:
+   2/ #anchor котви (2):
+      • [#44] ред 12: [3. Професионално управление на изключения (Custom Errors & Exception Chaining с `cause`)](#3-професионално-управление-на-изключения-custom-errors--exception-chaining-с-cause)  (Предложено: [3. Професионално управление на изключения (Custom Errors & Exception Chaining с `cause`)](#1-интервю-въпросник-top-6-въпроса-с-точни-senior-отговори))
+      • [#45] ред 13: [4. Debugging Techniques в TypeScript (VS Code Breakpoints, Source Maps & Chrome DevTools)](#4-debugging-techniques-в-typescript-vs-code-breakpoints-source-maps--chrome-devtools)  (Предложено: [4. Debugging Techniques в TypeScript (VS Code Breakpoints, Source Maps & Chrome DevTools)](#3-debugging-techniques-в-typescript-vs-code-breakpoints-source-maps--chrome-devtools))
+
+📄 03-Backend-Ecosystems/C-Sharp-And-ASP-NET/ASP-NET/00-01-Internet-Protocols-And-HTTP-Fundamentals.md:
+   2/ #anchor котви (3):
+      • [#46] ред 10: [1. Как пътуват данните: Пакетна комуникация, IP и DNS](#1-как-пътуват-данните-пакетна-комуникация-ип-и-dns)  (Предложено: [1. Как пътуват данните: Пакетна комуникация, IP и DNS](#1-как-пътуват-данните-пакетна-комуникация-ip-и-dns))
+      • [#47] ред 11: [2. Транспортният слой: ТСР срещу UDP и мрежовите модели](#2-транспортният-слой-тср-срещу-udp-и-мрежовите-модели)  (Предложено: [2. Транспортният слой: ТСР срещу UDP и мрежовите модели](#2-транспортният-слой-tcp-срещу-udp-и-мрежовите-модели))
+      • [#48] ред 14: [5. Сривове в мрежата: Чести грешки, Ексепшъни и Корекция](#5-сривове-в-мрежата-чести-грешки-ексепшъни-и-корекция)  (Предложено: [5. Сривове в мрежата: Чести грешки, Ексепшъни и Корекция](#5-сривове-в-мрежата-чести-грешки-експешъни-и-корекция))
+
+📄 03-Backend-Ecosystems/C-Sharp-And-ASP-NET/ASP-NET/00-04-State-Management-And-Asynchronous-Processing.md:
+   2/ #anchor котви (1):
+      • [#49] ред 10: [1. Проблемът Stateless: Какво е State Management?](#1-проблемът-stateless-какво-е-state-management)  (Предложено: [1. Проблемът Stateless: Какво е State Management?](#1-прoблемът-stateless-каkво-е-state-management))
+
+📄 03-Backend-Ecosystems/C-Sharp-And-ASP-NET/ASP-NET/00-06-HTTP-Status-Codes-Full-Reference.md:
+   2/ #anchor котви (1):
+      • [#50] ред 10: [1. Какво представляват HTTP статус кодовете и къде живеят?](#1-какво-представлява-http-статус-кодовете-и-къде-живеят)  (Предложено: [1. Какво представляват HTTP статус кодовете и къде живеят?](#1-какво-представляват-http-статус-кодовете-и-къде-живеят))
+
+📄 03-Backend-Ecosystems/C-Sharp-And-ASP-NET/ASP-NET/01-04-ASP-NET-Core-Dependency-Injection-Deep-Dive.md:
+   2/ #anchor котви (1):
+      • [#51] ред 10: [1. Какво е Dependency Injection и какъв проблем решава?](#1-какво-е-dependency-injection-и-какъв-проблем-решава)  (Предложено: [1. Какво е Dependency Injection и какъв проблем решава?](#1-каkво-е-dependency-injection-и-какъв-проблем-решава))
+
+📄 03-Backend-Ecosystems/C-Sharp-And-ASP-NET/ASP-NET/01-07-ASP-NET-Core-Application-Architecture-Steps.md:
+   2/ #anchor котви (2):
+      • [#52] ред 12: [3. Сигурност на формите: Патернът Post-Redirect-Get (PRG)](#3-сигърност-на-формите-патернът-post-redirect-get-prg)  (Предложено: [3. Сигурност на формите: Патернът Post-Redirect-Get (PRG)](#3-сигурност-на-формите-патернът-post-redirect-get-prg))
+      • [#53] ред 13: [4. Системни капани: Грешки при първоначален старт на жизнения цикъл](#3-системни-капани-грешки-при-първоначален-старт-на-жизнения-цикъл)  (Предложено: [4. Системни капани: Грешки при първоначален старт на жизнения цикъл](#4-системни-капани-грешки-при-първоначален-старт-на-жизнения-цикъл))
+
+📄 03-Backend-Ecosystems/C-Sharp-And-ASP-NET/ASP-NET/02-00-ASP-NET-CORE-ADVANCED-INTRO.md:
+   1/ Линкове (1):
+      • [#55] ред 55: [02-06. Глобална Софтуерна Сигурност](02-06-Global-Web-Security-XSS-SQL-Injection-And-CSRF.md)  (Предложено: [02-06. Глобална Софтуерна Сигурност](../../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-06-03-JavaScript-Implementation.md))
+   2/ #anchor котви (1):
+      • [#54] ред 12: [3. Трите основни стълба на напредналата уеб архитектура](#3-трите-основни-стълба-на-напредналата-уеб-архитектура)  (Предложено: [3. Трите основни стълба на напредналата уеб архитектура](#3-трите-основни-стълба-на-напреднатата-уеб-архитектура))
+
+📄 03-Backend-Ecosystems/C-Sharp-And-ASP-NET/ASP-NET/02-08-Cross-Origin-Resource-Sharing-CORS-Infrastructure.md:
+   2/ #anchor котви (1):
+      • [#56] ред 11: [2. Спасителният клапан: Как работи CORS и Preflight заявките (OPTIONS)](#2-спасителният-клапан-как-работи-cors-и-preflight-заявките-options)  (Предложено: [2. Спасителният клапан: Как работи CORS и Preflight заявките (OPTIONS)](#2-как-работи-cors-и-preflight-заявките-options))
+
+📄 03-Backend-Ecosystems/C-Sharp-And-ASP-NET/ASP-NET/README.md:
+   1/ Линкове (3):
+      • [#57] ред 68: [02-06. Глобална Софтуерна Сигурност](02-06-Global-Web-Security-XSS-SQL-Injection-And-CSRF.md)  (Предложено: [02-06. Глобална Софтуерна Сигурност](../../../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-06-03-JavaScript-Implementation.md))
+      • [#58] ред 80: [Бази данни (SQL & NoSQL)](../Databases-SQL-And-NoSQL/)  (Предложено: [Бази данни (SQL & NoSQL)](../../../04-Databases-And-Caching/Databases-SQL-And-NoSQL/README.md))
+      • [#59] ред 80: [Entity Framework Core](../Databases-And-EF-Core/)  (Предложено: [Entity Framework Core](../../../04-Databases-And-Caching/Databases-And-EF-Core/README.md))
+
+📄 03-Backend-Ecosystems/Java-Ecosystem/04-98-Common-Errors-And-Fixes.md:
+   2/ #anchor котви (1):
+      • [#60] ред 10: [1. Фундаментални Java изключения (`NullPointerException` / `ConcurrentModificationException` / `IndexOutOfBoundsException`)](#1-фундаментални-java-изключения-nullpointerexception--concurrentmodificationexception--indexoutofboundsexception)  (Предложено: [1. Фундаментални Java изключения (`NullPointerException` / `ConcurrentModificationException` / `IndexOutOfBoundsException`)](#1-фундаментални-java-изключения-nullpointerexception--concurrentmodificationexception))
+
+📄 03-Backend-Ecosystems/Java-Ecosystem/Module-03-Spring-Data/03-00-Intro.md:
+   2/ #anchor котви (2):
+      • [#61] ред 11: [2. Архитектурна карта на Модул 03 (Блок-схема)](#2-архитектурна- карта-на-модул-03-блок-схема)  (Предложено: [2. Архитектурна карта на Модул 03 (Блок-схема)](#2-архитектурна-карта-на-модул-03-блок-схема))
+      • [#62] ред 14: [5. Кодов одит: Правилен срещу Грешен код](#5-кодов-одит-правилен-срещу-грешен-код)  (Предложено: [5. Кодов одит: Правилен срещу Грешен код](#5-кодов-одит-правилен-срещу-грешен-код-връщане-на-entity-срещу-dto))
+
+📄 03-Backend-Ecosystems/Java-Ecosystem/Module-03-Spring-Data/03-04-00-Spring-Data-Repositories.md:
+   2/ #anchor котви (1):
+      • [#63] ред 14: [5. Кодов одит: Правилен срещу Грешен код (`deleteAll()` срещу `deleteAllInBatch()` и чудовищни имена на методи)](#5-кодов-одит-правилен-срещу-грешен-код-deleteall-срещу-deleteallinbatch-и-чудовищни-имена-на-методи)  (Предложено: [5. Кодов одит: Правилен срещу Грешен код (`deleteAll()` срещу `deleteAllInBatch()` и чудовищни имена на методи)](#5-кодов-одит-правилен-срещу-грешен-код-deleteall-срещу-deleteallinbatch-и-чудовищни-имена))
+
+📄 03-Backend-Ecosystems/Java-Ecosystem/Module-03-Spring-Data/03-05-00-Advanced-Querying.md:
+   2/ #anchor котви (1):
+      • [#64] ред 14: [5. Кодов одит: Правилен срещу Грешен код (Забравен `clearAutomatically = true` при `@Modifying` и `JOIN FETCH` с `Pageable`)](#5-кодов-одит-правилен-срещу-грешен-код-забравен-clearautomatically--true-при-modifying-и-join-fetch-с-pageable)  (Предложено: [5. Кодов одит: Правилен срещу Грешен код (Забравен `clearAutomatically = true` при `@Modifying` и `JOIN FETCH` с `Pageable`)](#5-кодов-одит-правилен-срещу-грешен-код-забравен-clearautomatically-при-modifying-и-join-fetch-с-pageable))
+
+📄 03-Backend-Ecosystems/Java-Ecosystem/Module-03-Spring-Data/03-07-00-JSON-And-XML-Processing.md:
+   2/ #anchor котви (1):
+      • [#65] ред 11: [2. Архитектура на Jackson `ObjectMapper` (Serialization & Deserialization Блок-схема)](#2-архитектура-на-jackson-objectmapper-serialization--deserialization-блок-схема)  (Предложено: [2. Архитектура на Jackson `ObjectMapper` (Serialization & Deserialization Блок-схема)](#2-архитектурен-поток-на-jackson-objectmapper-блок-схема))
+
+📄 03-Backend-Ecosystems/Java-Ecosystem/Module-05-Spring-Advanced/05-01-00-REST-And-Error-Handling.md:
+   2/ #anchor котви (1):
+      • [#66] ред 11: [2. Архитектура на Global Exception Handling (`@RestControllerAdvice` Блок-схема)](#2-архитектура-на-global-exception-handling-restcontrolleradvice-блок-схема)  (Предложено: [2. Архитектура на Global Exception Handling (`@RestControllerAdvice` Блок-схема)](#2-архитектурен-поток-на-global-exception-handling-restcontrolleradvice-блок-схема))
+
+📄 03-Backend-Ecosystems/Java-Ecosystem/README.md:
+   1/ Линкове (2):
+      • [#67] ред 68: [Теория & Капани](Module-05-Spring-Advanced/05-06-00-Cloud-Docker-Kafka.md)  (Предложено: [Теория & Капани](../Python-Scripting/Module-05-Django-Fundamentals/05-06-00-Django-Admin.md))
+      • [#68] ред 68: [Syntax & Cheat Sheet](Module-05-Spring-Advanced/05-06-01-Syntax.md)  (Предложено: [Syntax & Cheat Sheet](../Python-Scripting/Module-05-Django-Fundamentals/05-06-01-Syntax-Django-Admin.md))
+
+📄 03-Backend-Ecosystems/Python-Scripting/03-96-Performance-And-Optimizations.md:
+   2/ #anchor котви (2):
+      • [#69] ред 10: [1. Оптимизация 1: Конкатенация на низове в цикъл (`+=`) срещу `"".join()` (O(n²) срещу O(n))](#1-оптимизация-1-конкатенация-на-низове-в-цикъл--срещу-join-on2-срещу-on)  (Предложено: [1. Оптимизация 1: Конкатенация на низове в цикъл (`+=`) срещу `"".join()` (O(n²) срещу O(n))](#1-оптимизация-1-конкатенация-на-низове-в-цикъл--срещу-join-on-срещу-on))
+      • [#70] ред 13: [4. Оптимизация 4: Олекотяване на класове с `__slots__` (До 60% по-малко RAM)](#4-оптимизация-4-олекотяване-на-класове-с-__slots__-до-60-по-малко-ram)  (Предложено: [4. Оптимизация 4: Олекотяване на класове с `__slots__` (До 60% по-малко RAM)](#4-оптимизация-4-олекотяване-на-класове-с-slots-до-60-по-малко-ram))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-01-Basic-and-Fundamentals/01-01-00-Basic-Syntax-Conditional-Statements-And-Loops.md:
+   2/ #anchor котви (2):
+      • [#71] ред 11: [2. ЕТАПИ НА ИЗПЪЛНЕНИЕ НА КОДА И БЛОК-СХЕМА](#2-етапи-на-изпълнение-на-кода-и-блок-схема)  (Предложено: [2. ЕТАПИ НА ИЗПЪЛНЕНИЕ НА КОДА И БЛОК-СХЕМА](#2-етапи-на-изпълнение-на-цикъл-и-блок-схема))
+      • [#72] ред 13: [4. ПЛЮСОВЕ И МИНУСИ НА ЕКОСИСТЕМАТА](#4-плюсове-и-минуси-на-екосистемата)  (Предложено: [4. ПЛЮСОВЕ И МИНУСИ НА ЕКОСИСТЕМАТА](#4-плюсове-и-минуси-на-синтаксиса))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-01-Basic-and-Fundamentals/01-05-00-List-Advanced.md:
+   2/ #anchor котви (1):
+      • [#73] ред 13: [4. Плюсове и минуси на List Comprehensions и Slicing](#4-плюсове-и-минуси-на-list-comprehensions-и-slicing)  (Предложено: [4. Плюсове и минуси на List Comprehensions и Slicing](#4-плюсове-и-минуси-на-list-comprehensions))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-01-Basic-and-Fundamentals/01-08-00-Text-Processing.md:
+   2/ #anchor котви (1):
+      • [#74] ред 13: [4. Плюсове и минуси на текстовите низове в Python](#4-плюсове-и-минуси-на-текстовите-низове-в-python)  (Предложено: [4. Плюсове и минуси на текстовите низове в Python](#4-плюсове-и-минуси-на-текстообработката-в-python))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-02-Advance/02-04-00-Functions-Advanced.md:
+   2/ #anchor котви (1):
+      • [#75] ред 13: [4. Плюсове и минуси на напредналите функции](#4-плюсове-и-минуси-на-напредналите-инструменти)  (Предложено: [4. Плюсове и минуси на напредналите функции](#4-плюсове-и-минуси-на-напредналите-функции))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-01-01-Syntax-Classes-And-Objects.md:
+   2/ #anchor котви (2):
+      • [#76] ред 10: [1. Създаване на клас и инстанция (`__init__` и `self`)](#1-създаване-на-клас-и-инстанция-__init__-и-self)  (Предложено: [1. Създаване на клас и инстанция (`__init__` и `self`)](#1-създаване-на-клас-и-инстанция-init-и-self))
+      • [#77] ред 12: [3. Магически методи (`__str__`, `__repr__`, `__eq__`, `__len__`)](#3-магически-методи-__str__-__repr__-__eq__-__len__)  (Предложено: [3. Магически методи (`__str__`, `__repr__`, `__eq__`, `__len__`)](#3-магически-методи-str-repr-eq-len))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-03-01-Syntax-Encapsulation.md:
+   2/ #anchor котви (2):
+      • [#78] ред 10: [1. Нива на видимост (`public`, `_protected`, `__private`)](#1-нива-на-видимост-public-_protected-__private)  (Предложено: [1. Нива на видимост (`public`, `_protected`, `__private`)](#1-нива-на-видимост-public-protected-private))
+      • [#79] ред 13: [4. Частни методи (`def __helper_method(self):`)](#4-частни-методи-def-__helper_methodself)  (Предложено: [4. Частни методи (`def __helper_method(self):`)](#4-частни-методи-def-helpermethodself))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-05-00-Polymorphism-And-Abstraction.md:
+   2/ #anchor котви (1):
+      • [#80] ред 13: [4. Плюсове и минуси на Полиморфизма и Абстракцията в Python](#4-плюсове-и-минуси-на-полиморфизма-и-абстракцията-в-python)  (Предложено: [4. Плюсове и минуси на Полиморфизма и Абстракцията в Python](#4-плюсове-и-минуси-на-полиморфизма-и-абстракцията))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-05-01-Syntax-Polymorphism-And-Abstraction.md:
+   2/ #anchor котви (1):
+      • [#81] ред 13: [4. Полиморфизъм чрез оператори (`__add__`, `__gt__`)](#4-полиморфизъм-чрез-оператори-__add__-__gt__)  (Предложено: [4. Полиморфизъм чрез оператори (`__add__`, `__gt__`)](#4-полиморфизъм-чрез-оператори-add-gt))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-07-01-Syntax-Iterators-And-Generators.md:
+   2/ #anchor котви (1):
+      • [#82] ред 12: [3. Създаване на собствен класов Итератор (`__iter__` и `__next__`)](#3-създаване-на-собствен-класов-итератор-__iter__-и-__next__)  (Предложено: [3. Създаване на собствен класов Итератор (`__iter__` и `__next__`)](#3-създаване-на-собствен-класов-итератор-iter-и-next))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-08-01-Syntax-Decorators.md:
+   2/ #anchor котви (2):
+      • [#83] ред 12: [3. Вградени мощни декоратори в стандартната библиотека (`@lru_cache`)](#3-вградени-мощни-декоратори-в-стандартната-библиотека-lru_cache)  (Предложено: [3. Вградени мощни декоратори в стандартната библиотека (`@lru_cache`)](#3-вградени-мощни-декоратори-в-стандартната-библиотека-lrucache))
+      • [#84] ред 13: [4. Класов декоратор (Използване на `__call__`)](#4-класов-декоратор-използване-на-__call__)  (Предложено: [4. Класов декоратор (Използване на `__call__`)](#4-класов-декоратор-използване-на-call))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-09-01-Syntax-Testing.md:
+   2/ #anchor котви (1):
+      • [#85] ред 12: [3. Проверка за хвърлена грешка (`assertRaises`)](#3-проверка-за-хвърлена-грешка-assertraises)  (Предложено: [3. Проверка за хвърлена грешка (`assertRaises`)](#3-проверка-за-хвърлена-грешка-assertrases))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-04-Python-ORM/04-01-01-Syntax-Django-ORM.md:
+   2/ #anchor котви (1):
+      • [#86] ред 14: [4.1. ПРЕОБРАЗУВАНЕ В JSON, XML И NOSQL (MONGODB) СТЪПКА ПО СТЪПКА](#41-преобразуване-в-json-xml-и-nosql-mongodb-стъпка-по-стъпка)  (Предложено: [4.1. ПРЕОБРАЗУВАНЕ В JSON, XML И NOSQL (MONGODB) СТЪПКА ПО СТЪПКА](#41-преобразуване-на-django-модел-в-json-и-xml-стъпка-по-стъпка))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-04-Python-ORM/04-03-01-Syntax-Django-ORM.md:
+   2/ #anchor котви (1):
+      • [#87] ред 11: [2. READ (Четене, филтриране и оператори `__`)](#2-read-четене-филтриране-и-оператори-__)  (Предложено: [2. READ (Четене, филтриране и оператори `__`)](#2-read-четене-филтриране-и-оператори-))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-04-Python-ORM/04-03-02-Syntax-SQLAlchemy.md:
+   2/ #anchor котви (2):
+      • [#88] ред 12: [3. Сложни условия (`and_`, `or_`, `not_`) и сортиране](#3-сложни-условия-and_-or_-not_-и-сортиране)  (Предложено: [3. Сложни условия (`and_`, `or_`, `not_`) и сортиране](#3-сложни-условия-and-or-not-и-сортиране))
+      • [#89] ред 14: [4.1. CRUD ОПЕРАЦИИ ПРИ ПРЕНОС В JSON И XML (СТЪПКА ПО СТЪПКА)](#41-crud-операции-при-пренос-в-json-и-xml-стъпка-по-стъпка)  (Предложено: [4.1. CRUD ОПЕРАЦИИ ПРИ ПРЕНОС В JSON И XML (СТЪПКА ПО СТЪПКА)](#41-crud-операции-в-nosql-бази-mongodb-beanie-и-redis))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-04-Python-ORM/04-04-01-Syntax-Django-ORM.md:
+   2/ #anchor котви (1):
+      • [#90] ред 12: [3. Навигация в двете посоки (`related_name` и `__`)](#3-навигация-в-двете-посоки-related_name-и-__)  (Предложено: [3. Навигация в двете посоки (`related_name` и `__`)](#3-навигация-в-двете-посоки-relatedname-и-))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-04-Python-ORM/04-05-01-Syntax-Django-ORM.md:
+   2/ #anchor котви (3):
+      • [#91] ред 10: [1. `select_related` (За 1:1 и ForeignKey — SQL JOIN)](#1-select_related-за-11-и-foreignkey--sql-join)  (Предложено: [1. `select_related` (За 1:1 и ForeignKey — SQL JOIN)](#1-selectrelated-за-11-и-foreignkey--sql-join))
+      • [#92] ред 11: [2. `prefetch_related` и `Prefetch` (За ManyToMany и обратни връзки)](#2-prefetch_related-и-prefetch-за-manytomany-и-обратни-връзки)  (Предложено: [2. `prefetch_related` и `Prefetch` (За ManyToMany и обратни връзки)](#2-prefetchrelated-и-prefetch-за-manytomany-и-обратни-връзки))
+      • [#93] ред 12: [3. Ограничаване на колоните (`only`, `defer`, `values`, `values_list`)](#3-ограничаване-на-колоните-only-defer-values-values_list)  (Предложено: [3. Ограничаване на колоните (`only`, `defer`, `values`, `values_list`)](#3-ограничаване-на-колоните-only-defer-values-valueslist))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-04-Python-ORM/04-05-02-Syntax-SQLAlchemy.md:
+   2/ #anchor котви (1):
+      • [#94] ред 12: [3. Ограничаване на колоните (`load_only`) и защита против N+1 (`raiseload`)](#3-ограничаване-на-колоните-load_only-и-защита-против-n1-raiseload)  (Предложено: [3. Ограничаване на колоните (`load_only`) и защита против N+1 (`raiseload`)](#3-ограничаване-на-колоните-loadonly-и-защита-против-n1-raiseload))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-04-Python-ORM/04-06-01-Syntax-Django-ORM.md:
+   2/ #anchor котви (2):
+      • [#95] ред 10: [1. Трансакции с `transaction.atomic` и `transaction.on_commit`](#1-трансакции-с-transactionatomic-и-transactionon_commit)  (Предложено: [1. Трансакции с `transaction.atomic` и `transaction.on_commit`](#1-трансакции-с-transactionatomic-и-transactiononcommit))
+      • [#96] ред 12: [3. Асинхронни заявки в Django 5+ (`aget`, `acreate`, `async for`)](#3-асинхронни-заявки-в-django-5-aget-acreate-async-for)  (Предложено: [3. Асинхронни заявки в Django 5+ (`aget`, `acreate`, `async for`)](#3-асинхронни-заявки-в-джанго-5-aget-acreate-async-for))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-04-Python-ORM/04-06-02-Syntax-SQLAlchemy.md:
+   2/ #anchor котви (3):
+      • [#97] ред 10: [1. Атомарни трансакции с `session.begin()` и `with_for_update()`](#1-атомарни-трансакции-с-sessionbegin-и-with_for_update)  (Предложено: [1. Атомарни трансакции с `session.begin()` и `with_for_update()`](#1-атомарни-трансакции-с-sessionbegin-и-withforupdate))
+      • [#98] ред 12: [3. Асинхронен SQLAlchemy (`create_async_engine` и `AsyncSession`)](#3-асинхронен-sqlalchemy-create_async_engine-и-asyncsession)  (Предложено: [3. Асинхронен SQLAlchemy (`create_async_engine` и `AsyncSession`)](#3-асинхронен-sqlalchemy-createasyncengine-и-asyncsession))
+      • [#99] ред 13: [4. Трансакции в NoSQL бази: MongoDB (`start_transaction`) и Redis (`pipeline`)](#4-трансакции-в-nosql-бази-mongodb-start_transaction-и-redis-pipeline)  (Предложено: [4. Трансакции в NoSQL бази: MongoDB (`start_transaction`) и Redis (`pipeline`)](#4-трансакции-в-nosql-бази-mongodb-starttransaction-и-redis-pipeline))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-05-Django-Fundamentals/05-03-01-Syntax-Templates-Static-Media.md:
+   2/ #anchor котви (2):
+      • [#100] ред 12: [3. Настройка на Статични файлове (`STATIC_URL` и `STATICFILES_DIRS`)](#3-настройка-на-статични-файлове-static_url-и-staticfiles_dirs)  (Предложено: [3. Настройка на Статични файлове (`STATIC_URL` и `STATICFILES_DIRS`)](#3-настройка-на-статични-файлове-staticurl-и-staticfilesdirs))
+      • [#101] ред 13: [4. Настройка на Медийни файлове (`MEDIA_URL`, `MEDIA_ROOT` и `ImageField`)](#4-настройка-на-медийни-файлове-media_url-media_root-и-imagefield)  (Предложено: [4. Настройка на Медийни файлове (`MEDIA_URL`, `MEDIA_ROOT` и `ImageField`)](#4-настройка-на-медийни-файлове-mediaurl-mediaroot-и-imagefield))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-05-Django-Fundamentals/05-04-01-Syntax-Forms-And-ModelForms.md:
+   2/ #anchor котви (2):
+      • [#102] ред 12: [3. Валидация на едно поле (`clean_<field>`) и на цялата форма (`clean`)](#3-валидация-на-едно-поле-clean_field-и-на-цялата-форма-clean)  (Предложено: [3. Валидация на едно поле (`clean_<field>`) и на цялата форма (`clean`)](#3-валидация-на-едно-поле-cleanfield-и-на-цялата-форма-clean))
+      • [#103] ред 13: [4. Рендиране на формата в HTML шаблон (`{% csrf_token %}`)](#4-рендиране-на-формата-в-html-шаблон--csrf_token-)  (Предложено: [4. Рендиране на формата в HTML шаблон (`{% csrf_token %}`)](#4-рендиране-на-формата-в-html-шаблон--csrftoken-))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-05-Django-Fundamentals/05-06-01-Syntax-Django-Admin.md:
+   2/ #anchor котви (1):
+      • [#104] ред 10: [1. Базова регистрация и конфигурация на таблицата (`list_display`)](#1-базова-регистрация-и-конфигурация-на-таблицата-list_display)  (Предложено: [1. Базова регистрация и конфигурация на таблицата (`list_display`)](#1-базова-регистрация-и-конфигурация-на-таблицата-listdisplay))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-06-Django-Advanced/06-02-01-Syntax-User-Model-And-Signals.md:
+   2/ #anchor котви (1):
+      • [#105] ред 13: [4. Писане и активиране на Django Signals (`post_save`, `pre_delete`)](#4-писане-и-активиране-на-django-signals-post_save-pre_delete)  (Предложено: [4. Писане и активиране на Django Signals (`post_save`, `pre_delete`)](#4-писане-и-активиране-на-django-signals-postsave-predelete))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-06-Django-Advanced/06-03-01-Syntax-Middlewares-And-Sessions.md:
+   2/ #anchor котви (1):
+      • [#106] ред 12: [3. Работа с Бисквитки (`request.COOKIES` и `response.set_cookie`)](#3-работа-с-бисквитки-requestcookies-и-responseset_cookie)  (Предложено: [3. Работа с Бисквитки (`request.COOKIES` и `response.set_cookie`)](#3-работа-с-бисквитки-requestcookies-и-responsesetcookie))
+
+📄 03-Backend-Ecosystems/Python-Scripting/Module-06-Django-Advanced/06-05-01-Syntax-Celery-And-Redis.md:
+   2/ #anchor котви (2):
+      • [#107] ред 11: [2. Настройки в `config/settings.py` и `config/__init__.py`](#2-настройки-в-configsettingspy-и-config__init__py)  (Предложено: [2. Настройки в `config/settings.py` и `config/__init__.py`](#2-настройки-в-configsettingspy-и-configinitpy))
+      • [#108] ред 12: [3. Писане и викане на фонови задачи (`@shared_task`)](#3-писане-и-викане-на-фонови-задачи-shared_task)  (Предложено: [3. Писане и викане на фонови задачи (`@shared_task`)](#3-писане-и-викане-на-фонови-задачи-sharedtask))
+
+📄 03-Backend-Ecosystems/README.md:
+   1/ Линкове (38):
+      • [#109] ред 10: [00. Примерни Пътеки за Учене (`00-Learning-Roadmaps/`)](00-Learning-Roadmaps/README.md)  (Предложено: [00. Примерни Пътеки за Учене (`00-Learning-Roadmaps/`)](../00-Learning-Roadmaps/README.md))
+      • [#110] ред 16: [00. Примерни Пътеки за Учене и Дневници (Learning Roadmaps)](00-Learning-Roadmaps/README.md)  (Предложено: [00. Примерни Пътеки за Учене и Дневници (Learning Roadmaps)](../00-Learning-Roadmaps/README.md))
+      • [#111] ред 18: [Full-Stack & QA Automation Roadmap (Нива 1–4)](00-Learning-Roadmaps/Full-Stack-And-QA-Automation-Roadmap/README.md)  (Предложено: **Full-Stack & QA Automation Roadmap (Нива 1–4)** *(в разработка)*)
+      • [#112] ред 19: [Дневници и Чеклистове на Обучението](00-Learning-Roadmaps/Study-Checklists-And-Logs/README.md)  (Предложено: **Дневници и Чеклистове на Обучението** *(в разработка)*)
+      • [#113] ред 21: [01. Инструменти, Контрол на Версиите и Алгоритми (Core Tools)](01-Core-Tools-And-Fundamentals/README.md)  (Предложено: [01. Инструменти, Контрол на Версиите и Алгоритми (Core Tools)](../01-Core-Tools-And-Fundamentals/README.md))
+      • [#114] ред 23: [Git & GitHub (CLI, GitHub Desktop & TortoiseGit)](01-Core-Tools-And-Fundamentals/Git-And-GitHub/README.md)  (Предложено: [Git & GitHub (CLI, GitHub Desktop & TortoiseGit)](../01-Core-Tools-And-Fundamentals/Git-And-GitHub/README.md))
+      • [#115] ред 24: [Алгоритми и Структури от Данни (Algorithms)](01-Core-Tools-And-Fundamentals/Algorithms-Introduction/README.md)  (Предложено: **Алгоритми и Структури от Данни (Algorithms)** *(в разработка)*)
+      • [#116] ред 25: [Linux, Terminal & Bash Scripting](01-Core-Tools-And-Fundamentals/Linux-And-Bash-Scripting/README.md)  (Предложено: **Linux, Terminal & Bash Scripting** *(в разработка)*)
+      • [#117] ред 27: [02. Фронтенд и UI/UX Дизайн (Frontend & UI/UX)](02-Frontend-And-UI-UX/README.md)  (Предложено: [02. Фронтенд и UI/UX Дизайн (Frontend & UI/UX)](../02-Frontend-And-UI-UX/README.md))
+      • [#118] ред 29: [UI/UX Design & Figma](02-Frontend-And-UI-UX/UI-UX-Design-And-Figma/README.md)  (Предложено: **UI/UX Design & Figma** *(в разработка)*)
+      • [#119] ред 30: [HTML5, CSS3, Sass/SCSS & Responsive](02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/README.md)  (Предложено: [HTML5, CSS3, Sass/SCSS & Responsive](../02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/README.md))
+      • [#120] ред 31: [JavaScript (ES6+) & TypeScript](02-Frontend-And-UI-UX/JavaScript-And-TypeScript/README.md)  (Предложено: **JavaScript (ES6+) & TypeScript** *(в разработка)*)
+      • [#121] ред 32: [Модерни SPA Рамки (React, Vue 3, Angular)](02-Frontend-And-UI-UX/Modern-SPA-Frameworks/README.md)  (Предложено: **Модерни SPA Рамки (React, Vue 3, Angular)** *(в разработка)*)
+      • [#122] ред 34: [03. Бекенд Екосистеми (Backend Ecosystems)](03-Backend-Ecosystems/README.md)  (Предложено: [03. Бекенд Екосистеми (Backend Ecosystems)](README.md))
+      • [#123] ред 36: [C# & ASP.NET Core](03-Backend-Ecosystems/C-Sharp-And-ASP-NET/README.md)  (Предложено: [C# & ASP.NET Core](C-Sharp-And-ASP-NET/README.md))
+      • [#124] ред 37: [Java 21+ & Spring Boot 3](03-Backend-Ecosystems/Java-Ecosystem/README.md)  (Предложено: [Java 21+ & Spring Boot 3](Java-Ecosystem/README.md))
+      • [#125] ред 38: [Python 3.x, Django & FastAPI](03-Backend-Ecosystems/Python-Scripting/README.md)  (Предложено: [Python 3.x, Django & FastAPI](Python-Scripting/README.md))
+      • [#126] ред 39: [Node.js, Express & NestJS](03-Backend-Ecosystems/Node-Express-And-NestJS/README.md)  (Предложено: **Node.js, Express & NestJS** *(в разработка)*)
+      • [#127] ред 40: [Modern PHP 8.3+, Laravel & WordPress](03-Backend-Ecosystems/PHP-Laravel-And-WordPress/README.md)  (Предложено: **Modern PHP 8.3+, Laravel & WordPress** *(в разработка)*)
+      • [#128] ред 41: [REST API, RESTful & GraphQL (API Архитектура)](03-Backend-Ecosystems/REST-API-And-GraphQL/README.md)  (Предложено: **REST API, RESTful & GraphQL (API Архитектура)** *(в разработка)*)
+      • [#129] ред 44: [04. Бази Данни, Кеширане и Потоци (Databases & Data)](04-Databases-And-Caching/README.md)  (Предложено: [04. Бази Данни, Кеширане и Потоци (Databases & Data)](../04-Databases-And-Caching/README.md))
+      • [#130] ред 46: [Релационни Бази Данни (SQL Server & PostgreSQL)](04-Databases-And-Caching/SQL-And-Relational-DBs/README.md)  (Предложено: **Релационни Бази Данни (SQL Server & PostgreSQL)** *(в разработка)*)
+      • [#131] ред 47: [ORM Системи (EF Core & Hibernate/JPA)](04-Databases-And-Caching/ORM-Systems/README.md)  (Предложено: **ORM Системи (EF Core & Hibernate/JPA)** *(в разработка)*)
+      • [#132] ред 48: [NoSQL и Кеширане в Паметта (Redis & MongoDB)](04-Databases-And-Caching/NoSQL-And-Redis-Caching/README.md)  (Предложено: **NoSQL и Кеширане в Паметта (Redis & MongoDB)** *(в разработка)*)
+      • [#133] ред 49: [Event Streaming и Опашки (Apache Kafka & RabbitMQ)](04-Databases-And-Caching/Data-Engineering-And-Streaming/README.md)  (Предложено: **Event Streaming и Опашки (Apache Kafka & RabbitMQ)** *(в разработка)*)
+      • [#134] ред 51: [05. QA и Автоматизирано Тестване (QA Automation & SDET)](05-QA-And-Test-Automation/README.md)  (Предложено: [05. QA и Автоматизирано Тестване (QA Automation & SDET)](../05-QA-And-Test-Automation/README.md))
+      • [#135] ред 53: [Manual QA, Test Design & Jira](05-QA-And-Test-Automation/Manual-QA-And-Jira/README.md)  (Предложено: **Manual QA, Test Design & Jira** *(в разработка)*)
+      • [#136] ред 54: [Unit Testing & Mocking (C#, Java, TS, Python)](05-QA-And-Test-Automation/Multi-Language-Unit-Testing/README.md)  (Предложено: **Unit Testing & Mocking (C#, Java, TS, Python)** *(в разработка)*)
+      • [#137] ред 55: [Web UI & Mobile Автоматизация](05-QA-And-Test-Automation/UI-And-Mobile-Automation/README.md)  (Предложено: **Web UI & Mobile Автоматизация** *(в разработка)*)
+      • [#138] ред 56: [API, Contract & Performance Тестване](05-QA-And-Test-Automation/API-And-Performance-Testing/README.md)  (Предложено: **API, Contract & Performance Тестване** *(в разработка)*)
+      • [#139] ред 58: [06. Облачна Инфраструктура, DevOps и Архитектура](06-Cloud-DevOps-And-Architecture/README.md)  (Предложено: [06. Облачна Инфраструктура, DevOps и Архитектура](../06-Cloud-DevOps-And-Architecture/README.md))
+      • [#140] ред 60: [System Design & Software Architecture](06-Cloud-DevOps-And-Architecture/System-Design-And-Architecture/README.md)  (Предложено: **System Design & Software Architecture** *(в разработка)*)
+      • [#141] ред 61: [Docker & Kubernetes (Контейнеризация)](06-Cloud-DevOps-And-Architecture/Docker-And-Kubernetes/README.md)  (Предложено: **Docker & Kubernetes (Контейнеризация)** *(в разработка)*)
+      • [#142] ред 62: [Cloud Платформи (AWS & Microsoft Azure)](06-Cloud-DevOps-And-Architecture/Cloud-Platforms-AWS-And-Azure/README.md)  (Предложено: **Cloud Платформи (AWS & Microsoft Azure)** *(в разработка)*)
+      • [#143] ред 63: [CI/CD, Observability & Technical SEO](06-Cloud-DevOps-And-Architecture/CI-CD-And-SEO/README.md)  (Предложено: **CI/CD, Observability & Technical SEO** *(в разработка)*)
+      • [#144] ред 65: [07. Разработка на Игри (Game Development)](07-Game-Development/README.md)  (Предложено: [07. Разработка на Игри (Game Development)](../07-Game-Development/README.md))
+      • [#145] ред 67: [Unity Engine & C# Game Scripting](07-Game-Development/Unity-And-C-Sharp-Scripting/README.md)  (Предложено: **Unity Engine & C# Game Scripting** *(в разработка)*)
+      • [#146] ред 68: [Game Design Patterns & Архитектура](07-Game-Development/Game-Design-Patterns/README.md)  (Предложено: **Game Design Patterns & Архитектура** *(в разработка)*)
+
+📄 04-Databases-And-Caching/Databases-And-EF-Core/01-00-SQL-SERVER-AND-RELATIONS-INTRO.md:
+   2/ #anchor котви (1):
+      • [#147] ред 10: [1. Мостът между световете (SQL Server ➔ C#)](#1-мостът-между-световете-sql-server-➔-c)  (Предложено: [1. Мостът между световете (SQL Server ➔ C#)](#1-мостът-между-световете-sql-server--c))
+
+📄 04-Databases-And-Caching/Databases-And-EF-Core/01-02-SQL-Server-Joins-And-Transactions-Deep-Dive.md:
+   2/ #anchor котви (1):
+      • [#148] ред 11: [2. Трансакции в действие (Практически пищов за безопасно изтриване)](#2-трансакции-в-действие-практически-пищов-за-безопасно-изтриване)  (Предложено: [2. Трансакции в действие (Практически пищов за безопасно изтриване)](#2-трансакции-в-действие-безопасно-изтриване))
+
+📄 04-Databases-And-Caching/Databases-And-EF-Core/02-00-EF-CORE-AND-CODE-FIRST-INTRO.md:
+   1/ Линкове (1):
+      • [#150] ред 63: [02-04. Мулти-провайдър Превключване](02-04-Multi-Database-Provider-Switch.md)  (Предложено: [02-04. Мулти-провайдър Превключване](02-04-Multi-Database-Configuration-And-Switching.md))
+   2/ #anchor котви (1):
+      • [#149] ред 11: [2. Аналогията от реалния живот (Тефтерът на преводача)](#2-аналогията-от-реалния-живот-тефтерът-на-преводача)  (Предложено: [2. Аналогията от реалния живот (Тефтерът на преводача)](#2-аналогия-от-реалния-живот-тефтерът-на-преводача))
+
+📄 04-Databases-And-Caching/Databases-And-EF-Core/02-02-ApplicationDbContext-And-Fluent-API-Configuration.md:
+   2/ #anchor котви (1):
+      • [#151] ред 12: [3. LINQ вериги и разглобяване на Lambda изразите](#3-linq-вериги-и-разглобяване-на-ламбда-изразите)  (Предложено: [3. LINQ вериги и разглобяване на Lambda изразите](#3-linq-вериги-и-разглобяване-на-lambda-изразите))
+
+📄 04-Databases-And-Caching/Databases-And-EF-Core/02-03-EF-Core-Fluent-API-And-Migrations-CheatSheet.md:
+   2/ #anchor котви (4):
+      • [#152] ред 11: [2. Двупосочен превод (Съпоставка в таблица)](#2-двупосочен-превод-съпоставка-в-таблица)  (Предложено: [2. Двупосочен превод (Съпоставка в таблица)](#2-синтаксис-на-релациите-връзки-между-таблици))
+      • [#153] ред 12: [3. Синтаксис на релациите (Връзки между таблици)](#3-синтаксис-на-релациите-връзки-между-таблици)  (Предложено: [3. Синтаксис на релациите (Връзки между таблици)](#2-синтаксис-на-релациите-връзки-между-таблици))
+      • [#154] ред 13: [4. Желязна защита: Спиране на каскадното триене](#4-желязна-защита-спиране-на-каскадното-триене)  (Предложено: [4. Желязна защита: Спиране на каскадното триене](#3-желязна-защита-спиране-на-каскадното-триене))
+      • [#155] ред 14: [5. Кратък CLI дневник на миграциите (PMC команди)](#5-кратък-cli-дневник-на-миграциите-pmc-команди)  (Предложено: [5. Кратък CLI дневник на миграциите (PMC команди)](#-4-кратък-cli-дневник-на-миграциите-pmc-команди))
+
+📄 04-Databases-And-Caching/Databases-And-EF-Core/02-05-AdoNet-Vs-EfCore-And-Change-Tracking.md:
+   2/ #anchor котви (1):
+      • [#156] ред 10: [1. Традиционен достъп до данни: Свързан модел в ADO.NET](#1-традиционен-достъп-до-данни-свързан-модел-в-adonet)  (Предложено: [1. Традиционен достъп до данни: Свързан модел в ADO.NET](#1-традционен-достъп-до-данни-свързан-модел-в-adonet))
+
+📄 04-Databases-And-Caching/Databases-And-EF-Core/03-00-ADVANCED-DBCONTEXT-PROTECTIONS-INTRO.md:
+   1/ Линкове (1):
+      • [#158] ред 67: [⏪ Глава 02-00. Основи на EF Core](02-00-EF-CORE-AND-CODE-FIRST-INTRO-AND-CRUD.md)  (Предложено: [⏪ Глава 02-00. Основи на EF Core](02-00-EF-CORE-AND-CODE-FIRST-INTRO.md))
+   2/ #anchor котви (1):
+      • [#157] ред 12: [3. Трите стълба на напредналата DbContext защита](#3-трите-стълба-на-напредналата-dbcontext-защита)  (Предложено: [3. Трите стълба на напредналата DbContext защита](#3-трите-стълба-на-напреднатата-dbcontext-защита))
+
+📄 04-Databases-And-Caching/Databases-And-EF-Core/README.md:
+   1/ Линкове (3):
+      • [#159] ред 26: [Главен справочник на темата](02-00-EF-CORE-AND-CODE-FIRST-INTRO-AND-CRUD.md)  (Предложено: [Главен справочник на темата](02-00-EF-CORE-AND-CODE-FIRST-INTRO.md))
+      • [#160] ред 38: [Превключване на провайдъри](02-04-Multi-Database-Provider-Switch.md)  (Предложено: [Превключване на провайдъри](02-04-Multi-Database-Configuration-And-Switching.md))
+      • [#161] ред 72: [Архитектура и Cross-Stack](../Architecture-And-Cross-Stack/)  (Предложено: [Архитектура и Cross-Stack](../../Architecture-And-Cross-Stack/README.md))
+
+📄 04-Databases-And-Caching/Databases-SQL-And-NoSQL/01-04-NoSQL-Documents-And-WideColumn-Mongo-Cassandra.md:
+   2/ #anchor котви (1):
+      • [#162] ред 13: [4. Кога избираме MongoDB и кога Cassandra?](#-4-кога-избираме-mongodb-и-кога-cassandra)  (Предложено: [4. Кога избираме MongoDB и кога Cassandra?](#-4-кога-избираме-mongodb-и-кога-cassandra-и-капани))
+
+📄 04-Databases-And-Caching/Databases-SQL-And-NoSQL/01-05-NoSQL-InMemory-Cache-Redis.md:
+   2/ #anchor котви (1):
+      • [#163] ред 11: [2. Redis в C# — Cache-Aside шаблон](#-2-redis-в-c--cache-aside-шаблон)  (Предложено: [2. Redis в C# — Cache-Aside шаблон](#-2-redis-в-c--cache-aside-шаблон-stackexchangeredis))
+
+📄 04-Databases-And-Caching/Databases-SQL-And-NoSQL/01-06-Data-Formats-JSON-And-XML.md:
+   2/ #anchor котви (2):
+      • [#164] ред 11: [2. JSON в SQL Server (OPENJSON / JSON_VALUE) и PostgreSQL (JSONB)](#-2-json-в-sql-server-openjson--json_value-и-postgresql-jsonb)  (Предложено: [2. JSON в SQL Server (OPENJSON / JSON_VALUE) и PostgreSQL (JSONB)](#-2-json-в-sql-server-и-postgresql))
+      • [#165] ред 12: [3. XML в SQL Server (XQuery основи)](#-3-xml-в-sql-server-xquery-основи)  (Предложено: [3. XML в SQL Server (XQuery основи)](#-3-xml-в-sql-server-основи))
+
+📄 04-Databases-And-Caching/Databases-SQL-And-NoSQL/01-08-Specialized-Databases-Vector-Search-Graph.md:
+   2/ #anchor котви (1):
+      • [#166] ред 13: [4. Graph БД (Neo4j) и Time-Series БД (InfluxDB / TimescaleDB)](#-4-graph-бд-neo4j-и-time-series-бд-influxdb--timescaledb)  (Предложено: [4. Graph БД (Neo4j) и Time-Series БД (InfluxDB / TimescaleDB)](#-4-graph-бд-neo4j-и-time-series-бд-timescaledb))
+
+📄 04-Databases-And-Caching/Databases-SQL-And-NoSQL/03-00-SQL-QUERIES-OVERVIEW.md:
+   1/ Линкове (1):
+      • [#167] ред 51: [➡️ 03-01. Joins](03-01-SQL-Joins.md)  (Предложено: [➡️ 03-01. Joins](../../06-Cloud-DevOps-And-Architecture/Technical-SEO-And-Web-Vitals/03-01-01-Syntax-SEO.md))
+
+📄 04-Databases-And-Caching/Databases-SQL-And-NoSQL/03-03-SQL-Grouping-Aggregations-Window-Functions.md:
+   2/ #anchor котви (1):
+      • [#168] ред 13: [4. Сравнение на функциите за ранг: ROW_NUMBER, RANK и DENSE_RANK](#4-сравнение-на-функциите-за-ранг-row_number-rank-и-dense_rank)  (Предложено: [4. Сравнение на функциите за ранг: ROW_NUMBER, RANK и DENSE_RANK](#4-сравнение-на-функциите-за-ранг-rownumber-rank-и-denserank))
+
+📄 04-Databases-And-Caching/Databases-SQL-And-NoSQL/04-02-SQL-Query-And-Architecture-Optimization.md:
+   2/ #anchor котви (2):
+      • [#169] ред 12: [3. Оптимизация на таблици и архитектура (Partitioning, Archiving, Read Replicas)](#3-оптимизация-на-таблици-и-архитектура-partitioning-archiving-read-replicas)  (Предложено: [3. Оптимизация на таблици и архитектура (Partitioning, Archiving, Read Replicas)](#3-оптимизация-на-таблици-и-архитектура))
+      • [#170] ред 13: [4. Оптимизация на връзката с C# / EF Core (N+1 проблем и AsNoTracking)](#4-оптимизация-на-връзката-с-c--ef-core-n1-проблем-и-asnotracking)  (Предложено: [4. Оптимизация на връзката с C# / EF Core (N+1 проблем и AsNoTracking)](#4-оптимизация-на-връзката-с-c--ef-core))
+
+📄 04-Databases-And-Caching/Databases-SQL-And-NoSQL/04-03-Transactions-ACID-And-Isolation-Levels.md:
+   2/ #anchor котви (2):
+      • [#171] ред 11: [2. Синтаксис на транзакциите в SQL и C# (BEGIN TRAN, COMMIT, ROLLBACK)](#2-синтаксис-на-транзакциите-в-sql-и-c-begin-tran-commit-rollback)  (Предложено: [2. Синтаксис на транзакциите в SQL и C# (BEGIN TRAN, COMMIT, ROLLBACK)](#2-синтаксис-на-транзакциите-в-sql-и-c))
+      • [#172] ред 12: [3. Проблеми при паралелен достъп (Dirty, Non-Repeatable и Phantom Reads)](#3-проблеми-при-паралелен-достъп-dirty-non-repeatable-и-phantom-reads)  (Предложено: [3. Проблеми при паралелен достъп (Dirty, Non-Repeatable и Phantom Reads)](#3-проблеми-при-паралелен-достъп))
+
+📄 04-Databases-And-Caching/Databases-SQL-And-NoSQL/04-04-Views-Functions-Procedures-Triggers.md:
+   2/ #anchor котви (3):
+      • [#173] ред 11: [2. Views (Изгледи) — Кога се пишат и Видове (Standard vs Materialized)](#2-views-изгледи--кога-се-пишат-и-видове-standard-vs-materialized)  (Предложено: [2. Views (Изгледи) — Кога се пишат и Видове (Standard vs Materialized)](#2-views-изгледи--кога-се-пишат-и-видове))
+      • [#174] ред 13: [4. Stored Procedures (Съхранени процедури) с параметри и TRY...CATCH](#4-stored-procedures-съхранени-процедури-с-параметри-и-trycatch)  (Предложено: [4. Stored Procedures (Съхранени процедури) с параметри и TRY...CATCH](#4-stored-procedures-съхранени-процедури))
+      • [#175] ред 14: [5. Triggers (Тригери) — Автоматичен одит при INSERT / UPDATE / DELETE](#5-triggers-тригери--автоматичен-одит-при-insert--update--delete)  (Предложено: [5. Triggers (Тригери) — Автоматичен одит при INSERT / UPDATE / DELETE](#5-triggers-тригери--автоматичен-одит-при-промяна))
+
+📄 04-Databases-And-Caching/Databases-SQL-And-NoSQL/04-05-CSharp-Data-Access-ADONET-Dapper-Intro.md:
+   2/ #anchor котви (1):
+      • [#176] ред 10: [1. Пирамидата на достъпа до данни в .NET (ADO.NET ➔ Dapper ➔ EF Core)](#1-пирамидата-на-достъпа-до-данни-в-net-adonet--dapper--ef-core)  (Предложено: [1. Пирамидата на достъпа до данни в .NET (ADO.NET ➔ Dapper ➔ EF Core)](#04-05-достъп-до-данни-в-c-adonet--dapper--ef-core))
+
+📄 04-Databases-And-Caching/Databases-SQL-And-NoSQL/README.md:
+   1/ Линкове (1):
+      • [#177] ред 117: [Архитектурен Атлас](../Architecture-And-Cross-Stack/)  (Предложено: [Архитектурен Атлас](../../Architecture-And-Cross-Stack/README.md))
+
+📄 04-Databases-And-Caching/Redis-Caching/03-02-00-Redis-Caching-Architecture.md:
+   1/ Линкове (4):
+      • [#178] ред 81: [⬅️ 03-01-01. Syntax-From-Scratch & SEO Audit Checklist](03-01-01-Syntax.md)  (Предложено: [⬅️ 03-01-01. Syntax-From-Scratch & SEO Audit Checklist](../../06-Cloud-DevOps-And-Architecture/Technical-SEO-And-Web-Vitals/03-01-01-Syntax-SEO.md))
+      • [#179] ред 81: [📂 Предишна папка: 02. Responsive, Forms & Frameworks](../02-Responsive-Forms-And-Frameworks/README.md)  (Предложено: [📂 Предишна папка: 02. Responsive, Forms & Frameworks](../../02-Frontend-And-UI-UX/Responsive-Forms-And-Frameworks/README.md))
+      • [#180] ред 81: [🏠 Начало](../../../../README.md)  (Предложено: [🏠 Начало](../../README.md))
+      • [#181] ред 81: [📂 Следваща папка: 04. Exam Preparation & Judge Simulations](../04-Exam-Preparation/README.md)  (Предложено: **📂 Следваща папка: 04. Exam Preparation & Judge Simulations** *(в разработка)*)
+
+📄 04-Databases-And-Caching/Redis-Caching/03-02-01-Syntax-Redis.md:
+   1/ Линкове (4):
+      • [#183] ред 137: [📂 Предишна папка: 02. Responsive, Forms & Frameworks](../02-Responsive-Forms-And-Frameworks/README.md)  (Предложено: [📂 Предишна папка: 02. Responsive, Forms & Frameworks](../../02-Frontend-And-UI-UX/Responsive-Forms-And-Frameworks/README.md))
+      • [#184] ред 137: [🏠 Начало](../../../../README.md)  (Предложено: [🏠 Начало](../../README.md))
+      • [#185] ред 137: [📂 Следваща папка: 04. Exam Preparation & Judge Simulations](../04-Exam-Preparation/README.md)  (Предложено: **📂 Следваща папка: 04. Exam Preparation & Judge Simulations** *(в разработка)*)
+      • [#186] ред 137: [➡️ 04-00. Intro & Judge Exam Strategy](../04-Exam-Preparation/04-00-Intro.md)  (Предложено: [➡️ 04-00. Intro & Judge Exam Strategy](../../03-Backend-Ecosystems/Java-Ecosystem/Module-04-Spring-Fundamentals/04-00-Intro.md))
+   2/ #anchor котви (1):
+      • [#182] ред 15: [6. Детайлни подмодули към Тема 03-02](#6-детайлни-подмодули-към-тема-03-02)  (Предложено: [6. Детайлни подмодули към Тема 03-02](#-съдържание-на-темата))
+
+📄 05-QA-And-Test-Automation/01-QA-Automation/01-03-00-Multi-Language-Unit-Testing.md:
+   2/ #anchor котви (1):
+      • [#187] ред 14: [5. Кодов одит: Грешен (Силно обвързан) срещу Правилен (Изолиран с Dependency Injection) тест](#5-кодов-одит-грешен-силно-обвързан-срещу-правилен-изолиран-с-dependency-injection-тест)  (Предложено: [5. Кодов одит: Грешен (Силно обвързан) срещу Правилен (Изолиран с Dependency Injection) тест](#5-кодов-одит-грешен-силно-обвързан-срещу-правилен-изолиран-тест))
+
+📄 05-QA-And-Test-Automation/01-QA-Automation/01-05-00-Playwright-AJAX-And-Appium.md:
+   2/ #anchor котви (2):
+      • [#188] ред 12: [3. Сравнителни матрици: Playwright срещу Selenium & Мобилни стратегии (Native / Hybrid / Web)](#3-сравнителни-матрици-playwright-срещу-selenium--мобилни-стратегии-native--hybrid--web)  (Предложено: [3. Сравнителни матрици: Playwright срещу Selenium & Мобилни стратегии (Native / Hybrid / Web)](#3-сравнителни-матрици-playwright-срещу-selenium--мобилни-стратегии))
+      • [#189] ред 14: [5. Кодов одит: Грешен (Ръчни изчаквания и счупен Shadow DOM) срещу Правилен Playwright тест](#5-кодов-одит-грешен-ръчни-изчаквания-и-счупен-shadow-dom-срещу-правилен-playwright-тест)  (Предложено: [5. Кодов одит: Грешен (Ръчни изчаквания и счупен Shadow DOM) срещу Правилен Playwright тест](#5-кодов-одит-грешен-срещу-правилен-playwright-тест))
+
+📄 05-QA-And-Test-Automation/01-QA-Automation/01-98-Common-Errors-And-Fixes.md:
+   2/ #anchor котви (1):
+      • [#190] ред 11: [2. API & GraphQL тестови грешки (`401` / `415` / `CORS` / Фалшиво-положителни `200 OK` при GraphQL)](#2-api--graphql-тестови-грешки-401--415--cors--фалшиво-положителни-200-ok-при-graphql)  (Предложено: [2. API & GraphQL тестови грешки (`401` / `415` / `CORS` / Фалшиво-положителни `200 OK` при GraphQL)](#2-api--graphql-тестови-грешки-401--415--cors--фалшиво-положителни-200-ok))
+
+📄 05-QA-And-Test-Automation/README.md:
+   1/ Линкове (1):
+      • [#191] ред 21: [02. Security & Penetration Testing (OWASP Top 10)](Security-And-Penetration-Testing/README.md)  (Предложено: **02. Security & Penetration Testing (OWASP Top 10)** *(в разработка)*)
+
+📄 06-Cloud-DevOps-And-Architecture/README.md:
+   1/ Линкове (2):
+      • [#192] ред 26: [03. Docker & Kubernetes (Контейнеризация)](Docker-And-Kubernetes/README.md)  (Предложено: **03. Docker & Kubernetes (Контейнеризация)** *(в разработка)*)
+      • [#193] ред 29: [04. Cloud Платформи (AWS & Microsoft Azure)](Cloud-Platforms-AWS-And-Azure/README.md)  (Предложено: **04. Cloud Платформи (AWS & Microsoft Azure)** *(в разработка)*)
+
+📄 06-Cloud-DevOps-And-Architecture/System-Design-And-Software-Architecture/01-02-Scalability-And-Load-Balancing.md:
+   2/ #anchor котви (1):
+      • [#194] ред 10: [1. Вертикално срещу Хоризонтално мащабиране (Scale-up vs. Scale-out)](#1-вертикално-срещу-хоризонтално-мащабиране-scale-up-vs-scale-out)  (Предложено: [1. Вертикално срещу Хоризонтално мащабиране (Scale-up vs. Scale-out)](#1-вертикално-срещу-хоризонтално-мащабируемост-scale-up-vs-scale-out))
+
+📄 06-Cloud-DevOps-And-Architecture/System-Design-And-Software-Architecture/01-03-Architectural-Attributes-And-TradeOffs.md:
+   2/ #anchor котви (1):
+      • [#195] ред 12: [3. Дълбоко гмуркане в САР Теоремата (Consistency vs. Availability)](#3-дълбоко-гмуркане-в-сар-теоремата-consistency-vs-availability)  (Предложено: [3. Дълбоко гмуркане в САР Теоремата (Consistency vs. Availability)](#3-дълбоко-гмуркане-в-cap-теоремата-consistency-vs-availability))
+
+📄 06-Cloud-DevOps-And-Architecture/System-Design-And-Software-Architecture/01-05-Deep-Dive-Microservices-Communication.md:
+   2/ #anchor котви (2):
+      • [#196] ред 12: [3. Асинхронен Еvent-Driven модел с RabbitMQ (Publisher/Subscriber)](#3-асинхронен-еvent-driven-модел-с-rabbitmq-publishersubscriber)  (Предложено: [3. Асинхронен Еvent-Driven модел с RabbitMQ (Publisher/Subscriber)](#3-асинхронен-event-driven-модел-с-rabbitmq-publishersubscriber))
+      • [#197] ред 13: [4. Системни капани: Сривове при липсващи опашки и Версии на Прототипи](#4-системни-капани-спиране-на-работа-при-липсващи-опашки)  (Предложено: [4. Системни капани: Сривове при липсващи опашки и Версии на Прототипи](#4-системни-капани-сриване-при-липсващи-опашки))
+
+📄 06-Cloud-DevOps-And-Architecture/Technical-SEO-And-Web-Vitals/03-01-00-Technical-SEO-And-Meta-Tags.md:
+   1/ Линкове (4):
+      • [#198] ред 88: [⬅️ 03-00. Intro to Web Visibility & In-Memory Caching](03-00-Intro.md)  (Предложено: [⬅️ 03-00. Intro to Web Visibility & In-Memory Caching](../../03-Backend-Ecosystems/Java-Ecosystem/Module-03-Spring-Data/03-00-Intro.md))
+      • [#199] ред 88: [📂 Предишна папка: 02. Responsive, Forms & Frameworks](../02-Responsive-Forms-And-Frameworks/README.md)  (Предложено: [📂 Предишна папка: 02. Responsive, Forms & Frameworks](../../02-Frontend-And-UI-UX/Responsive-Forms-And-Frameworks/README.md))
+      • [#200] ред 88: [🏠 Начало](../../../../README.md)  (Предложено: [🏠 Начало](../../README.md))
+      • [#201] ред 88: [📂 Следваща папка: 04. Exam Preparation & Judge Simulations](../04-Exam-Preparation/README.md)  (Предложено: **📂 Следваща папка: 04. Exam Preparation & Judge Simulations** *(в разработка)*)
+
+📄 06-Cloud-DevOps-And-Architecture/Technical-SEO-And-Web-Vitals/03-01-01-Syntax-SEO.md:
+   1/ Линкове (3):
+      • [#202] ред 153: [📂 Предишна папка: 02. Responsive, Forms & Frameworks](../02-Responsive-Forms-And-Frameworks/README.md)  (Предложено: [📂 Предишна папка: 02. Responsive, Forms & Frameworks](../../02-Frontend-And-UI-UX/Responsive-Forms-And-Frameworks/README.md))
+      • [#203] ред 153: [🏠 Начало](../../../../README.md)  (Предложено: [🏠 Начало](../../README.md))
+      • [#204] ред 153: [📂 Следваща папка: 04. Exam Preparation & Judge Simulations](../04-Exam-Preparation/README.md)  (Предложено: **📂 Следваща папка: 04. Exam Preparation & Judge Simulations** *(в разработка)*)
+
+📄 07-Game-Development/README.md:
+   1/ Линкове (42):
+      • [#205] ред 1: [🧭 Пътеводител за Учене (00-Learning-Roadmaps)](00-Learning-Roadmaps/README.md)  (Предложено: [🧭 Пътеводител за Учене (00-Learning-Roadmaps)](../00-Learning-Roadmaps/README.md))
+      • [#206] ред 1: [▶️ Започни от Git & GitHub](01-Core-Tools-And-Fundamentals/Git-And-GitHub/README.md)  (Предложено: [▶️ Започни от Git & GitHub](../01-Core-Tools-And-Fundamentals/Git-And-GitHub/README.md))
+      • [#207] ред 10: [00. Примерни Пътеки за Учене (`00-Learning-Roadmaps/`)](00-Learning-Roadmaps/README.md)  (Предложено: [00. Примерни Пътеки за Учене (`00-Learning-Roadmaps/`)](../00-Learning-Roadmaps/README.md))
+      • [#208] ред 16: [00. Примерни Пътеки за Учене и Дневници (Learning Roadmaps)](00-Learning-Roadmaps/README.md)  (Предложено: [00. Примерни Пътеки за Учене и Дневници (Learning Roadmaps)](../00-Learning-Roadmaps/README.md))
+      • [#209] ред 18: [Full-Stack & QA Automation Roadmap (Нива 1–4)](00-Learning-Roadmaps/Full-Stack-And-QA-Automation-Roadmap/README.md)  (Предложено: **Full-Stack & QA Automation Roadmap (Нива 1–4)** *(в разработка)*)
+      • [#210] ред 19: [Дневници и Чеклистове на Обучението](00-Learning-Roadmaps/01-Personal-Checklists/README.md)  (Предложено: [Дневници и Чеклистове на Обучението](../00-Learning-Roadmaps/01-Personal-Checklists/README.md))
+      • [#211] ред 21: [01. Инструменти, Контрол на Версиите и Алгоритми (Core Tools)](01-Core-Tools-And-Fundamentals/README.md)  (Предложено: [01. Инструменти, Контрол на Версиите и Алгоритми (Core Tools)](../01-Core-Tools-And-Fundamentals/README.md))
+      • [#212] ред 23: [Git & GitHub (CLI, GitHub Desktop & TortoiseGit)](01-Core-Tools-And-Fundamentals/Git-And-GitHub/README.md)  (Предложено: [Git & GitHub (CLI, GitHub Desktop & TortoiseGit)](../01-Core-Tools-And-Fundamentals/Git-And-GitHub/README.md))
+      • [#213] ред 24: [Алгоритми и Структури от Данни (Algorithms)](01-Core-Tools-And-Fundamentals/Algorithms-Introduction/README.md)  (Предложено: **Алгоритми и Структури от Данни (Algorithms)** *(в разработка)*)
+      • [#214] ред 25: [Linux, Terminal & Bash Scripting](01-Core-Tools-And-Fundamentals/Linux-And-Bash-Scripting/README.md)  (Предложено: **Linux, Terminal & Bash Scripting** *(в разработка)*)
+      • [#215] ред 27: [02. Фронтенд и UI/UX Дизайн (Frontend & UI/UX)](02-Frontend-And-UI-UX/README.md)  (Предложено: [02. Фронтенд и UI/UX Дизайн (Frontend & UI/UX)](../02-Frontend-And-UI-UX/README.md))
+      • [#216] ред 29: [UI/UX Design & Figma](02-Frontend-And-UI-UX/UI-UX-Design-And-Figma/README.md)  (Предложено: **UI/UX Design & Figma** *(в разработка)*)
+      • [#217] ред 30: [HTML5, CSS3, Sass/SCSS & Responsive](02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/README.md)  (Предложено: [HTML5, CSS3, Sass/SCSS & Responsive](../02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/README.md))
+      • [#218] ред 31: [JavaScript (ES6+) & TypeScript](02-Frontend-And-UI-UX/JavaScript-And-TypeScript/README.md)  (Предложено: **JavaScript (ES6+) & TypeScript** *(в разработка)*)
+      • [#219] ред 32: [Модерни SPA Рамки (React, Vue 3, Angular)](02-Frontend-And-UI-UX/Modern-SPA-Frameworks/README.md)  (Предложено: **Модерни SPA Рамки (React, Vue 3, Angular)** *(в разработка)*)
+      • [#220] ред 34: [03. Бекенд Екосистеми (Backend Ecosystems)](03-Backend-Ecosystems/README.md)  (Предложено: [03. Бекенд Екосистеми (Backend Ecosystems)](../03-Backend-Ecosystems/README.md))
+      • [#221] ред 36: [C# & ASP.NET Core](03-Backend-Ecosystems/C-Sharp-And-ASP-NET/README.md)  (Предложено: [C# & ASP.NET Core](../03-Backend-Ecosystems/C-Sharp-And-ASP-NET/README.md))
+      • [#222] ред 37: [Java 21+ & Spring Boot 3](03-Backend-Ecosystems/Java-Scripting/README.md)  (Предложено: **Java 21+ & Spring Boot 3** *(в разработка)*)
+      • [#223] ред 38: [Python 3.x, Django & FastAPI](03-Backend-Ecosystems/Python-Scripting/README.md)  (Предложено: [Python 3.x, Django & FastAPI](../03-Backend-Ecosystems/Python-Scripting/README.md))
+      • [#224] ред 39: [Node.js, Express & NestJS](03-Backend-Ecosystems/Node-Express-And-NestJS/README.md)  (Предложено: **Node.js, Express & NestJS** *(в разработка)*)
+      • [#225] ред 40: [Modern PHP 8.3+, Laravel & WordPress](03-Backend-Ecosystems/PHP-Laravel-And-WordPress/README.md)  (Предложено: **Modern PHP 8.3+, Laravel & WordPress** *(в разработка)*)
+      • [#226] ред 41: [REST API, RESTful & GraphQL (API Архитектура)](03-Backend-Ecosystems/REST-API-And-GraphQL/README.md)  (Предложено: **REST API, RESTful & GraphQL (API Архитектура)** *(в разработка)*)
+      • [#227] ред 44: [04. Бази Данни, Кеширане и Потоци (Databases & Data)](04-Databases-And-Caching/README.md)  (Предложено: [04. Бази Данни, Кеширане и Потоци (Databases & Data)](../04-Databases-And-Caching/README.md))
+      • [#228] ред 46: [Релационни Бази Данни (SQL Server & PostgreSQL)](04-Databases-And-Caching/SQL-And-Relational-DBs/README.md)  (Предложено: **Релационни Бази Данни (SQL Server & PostgreSQL)** *(в разработка)*)
+      • [#229] ред 47: [ORM Системи (EF Core & Hibernate/JPA)](04-Databases-And-Caching/ORM-Systems/README.md)  (Предложено: **ORM Системи (EF Core & Hibernate/JPA)** *(в разработка)*)
+      • [#230] ред 48: [NoSQL и Кеширане в Паметта (Redis & MongoDB)](04-Databases-And-Caching/NoSQL-And-Redis-Caching/README.md)  (Предложено: **NoSQL и Кеширане в Паметта (Redis & MongoDB)** *(в разработка)*)
+      • [#231] ред 49: [Event Streaming и Опашки (Apache Kafka & RabbitMQ)](04-Databases-And-Caching/Data-Engineering-And-Streaming/README.md)  (Предложено: **Event Streaming и Опашки (Apache Kafka & RabbitMQ)** *(в разработка)*)
+      • [#232] ред 51: [05. QA и Автоматизирано Тестване (QA Automation & SDET)](05-QA-And-Test-Automation/README.md)  (Предложено: [05. QA и Автоматизирано Тестване (QA Automation & SDET)](../05-QA-And-Test-Automation/README.md))
+      • [#233] ред 53: [Manual QA, Test Design & Jira](05-QA-And-Test-Automation/Manual-QA-And-Jira/README.md)  (Предложено: **Manual QA, Test Design & Jira** *(в разработка)*)
+      • [#234] ред 54: [Unit Testing & Mocking (C#, Java, TS, Python)](05-QA-And-Test-Automation/Multi-Language-Unit-Testing/README.md)  (Предложено: **Unit Testing & Mocking (C#, Java, TS, Python)** *(в разработка)*)
+      • [#235] ред 55: [Web UI & Mobile Автоматизация](05-QA-And-Test-Automation/UI-And-Mobile-Automation/README.md)  (Предложено: **Web UI & Mobile Автоматизация** *(в разработка)*)
+      • [#236] ред 56: [API, Contract & Performance Тестване](05-QA-And-Test-Automation/API-And-Performance-Testing/README.md)  (Предложено: **API, Contract & Performance Тестване** *(в разработка)*)
+      • [#237] ред 58: [06. Облачна Инфраструктура, DevOps и Архитектура](06-Cloud-DevOps-And-Architecture/README.md)  (Предложено: [06. Облачна Инфраструктура, DevOps и Архитектура](../06-Cloud-DevOps-And-Architecture/README.md))
+      • [#238] ред 60: [System Design & Software Architecture](06-Cloud-DevOps-And-Architecture/System-Design-And-Architecture/README.md)  (Предложено: **System Design & Software Architecture** *(в разработка)*)
+      • [#239] ред 61: [Docker & Kubernetes (Контейнеризация)](06-Cloud-DevOps-And-Architecture/Docker-And-Kubernetes/README.md)  (Предложено: **Docker & Kubernetes (Контейнеризация)** *(в разработка)*)
+      • [#240] ред 62: [Cloud Платформи (AWS & Microsoft Azure)](06-Cloud-DevOps-And-Architecture/Cloud-Platforms-AWS-And-Azure/README.md)  (Предложено: **Cloud Платформи (AWS & Microsoft Azure)** *(в разработка)*)
+      • [#241] ред 63: [CI/CD, Observability & Technical SEO](06-Cloud-DevOps-And-Architecture/CI-CD-And-SEO/README.md)  (Предложено: **CI/CD, Observability & Technical SEO** *(в разработка)*)
+      • [#242] ред 65: [07. Разработка на Игри (Game Development)](07-Game-Development/README.md)  (Предложено: [07. Разработка на Игри (Game Development)](README.md))
+      • [#243] ред 67: [Unity Engine & C# Game Scripting](07-Game-Development/Unity-And-C-Sharp-Scripting/README.md)  (Предложено: **Unity Engine & C# Game Scripting** *(в разработка)*)
+      • [#244] ред 68: [Game Design Patterns & Архитектура](07-Game-Development/Game-Design-Patterns/README.md)  (Предложено: **Game Design Patterns & Архитектура** *(в разработка)*)
+      • [#245] ред 72: [🧭 Пътеводител за Учене (00-Learning-Roadmaps)](00-Learning-Roadmaps/README.md)  (Предложено: [🧭 Пътеводител за Учене (00-Learning-Roadmaps)](../00-Learning-Roadmaps/README.md))
+      • [#246] ред 72: [▶️ Започни от Git & GitHub](01-Core-Tools-And-Fundamentals/Git-And-GitHub/README.md)  (Предложено: [▶️ Започни от Git & GitHub](../01-Core-Tools-And-Fundamentals/Git-And-GitHub/README.md))
+
+📄 Architecture-And-Cross-Stack/01-00-ARCHITECTURE-AND-MEMORY-INTRO.md:
+   2/ #anchor котви (1):
+      • [#247] ред 13: [Детайлни подмодули към Глава 01](#детайлни-подмодули-към-глава-01)  (Предложено: [Детайлни подмодули към Глава 01](#съдържание-на-темата))
+
+📄 Architecture-And-Cross-Stack/01-01-Cross-Stack-Types-And-Ecosystem.md:
+   2/ #anchor котви (2):
+      • [#248] ред 11: [1. Матрица на типовете данни (База данни ➔ Бекенд ➔ Фронтенд)](#1-матрица-на-типовете-данни-база-данни-➔-бекенд-➔-фронтенд)  (Предложено: [1. Матрица на типовете данни (База данни ➔ Бекенд ➔ Фронтенд)](#1-матрица-на-типовете-данни-база-данни--бекенд--фронтенд))
+      • [#249] ред 13: [3. Превод на заявки: SQL ➔ C# LINQ ➔ JS / TypeScript ➔ Python](#3-превод-на-заявки-sql-➔-c-linq-➔-js--typescript-➔-python)  (Предложено: [3. Превод на заявки: SQL ➔ C# LINQ ➔ JS / TypeScript ➔ Python](#3-превод-на-заявки-sql--c-linq--js--typescript--python))
+
+📄 Architecture-And-Cross-Stack/01-03-Ecosystems-Comparison-DotNet-JVM-Node.md:
+   2/ #anchor котви (1):
+      • [#250] ред 11: [2. Управление на нишките: Мултинишковост срещу Single-Thread Event Loop](#2-управление-на-нишките-мултинишковост-срещу-single-thread-event-loop)  (Предложено: [2. Управление на нишките: Мултинишковост срещу Single-Thread Event Loop](#2-управление-на-нишките-мултинишковост-срещу-event-loop))
+
+📄 Architecture-And-Cross-Stack/01-04-Compilers-Interpreters-And-Runtime.md:
+   2/ #anchor котви (1):
+      • [#251] ред 10: [1. Нива на абстракция: От С# до Машинен код](#1-нива-на-абстракция-от-с-до-машинен-код)  (Предложено: [1. Нива на абстракция: От С# до Машинен код](#1-нива-на-абстракция-от-c-до-машинен-код))
+
+📄 Architecture-And-Cross-Stack/02-01-Architectural-Styles-Monolith-Microservices-Serverless.md:
+   2/ #anchor котви (1):
+      • [#252] ред 10: [1. Дълбоко сравнение на архитектурните стилове](#1-дълбоко-сравнение-на-архитектурните-стилове)  (Предложено: [1. Дълбоко сравнение на архитектурните стилове](#1-дълбоко-сравнение-на-архитектурних-стилове))
+
+📄 Architecture-And-Cross-Stack/02-02-SQL-Vs-NoSQL-Cross-Stack-Comparison.md:
+   2/ #anchor котви (1):
+      • [#253] ред 10: [1. Златното правило за избор (Матрица за бърза диагностика)](#1-златното-правило за-избор-матрица-за-бърза-диагностика)  (Предложено: [1. Златното правило за избор (Матрица за бърза диагностика)](#1-златното-правило-за-избор-матрица-за-бърза-диагностика))

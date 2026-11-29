@@ -1,4 +1,4 @@
-[🌐 Домейн: ️ 06. Облачна Инфраструктура, DevOps и Системна Архи...](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Системен Дизайн и Софтуерна Архитектура](README.md) | [📦 Следващ модул: Technical-SEO-And-Web-Vitals](../Technical-SEO-And-Web-Vitals/README.md) | [🌐 Следващ домейн: 07-Game-Development](../../07-Game-Development/README.md) | [▶️ Започни от 01-01. Архитектурни стилове и софтуерни шаблони](01-01-Architectural-Styles-And-Patterns.md)
+[🌐 Домейн: ☁️ 06. Облачна Инфраструктура, DevOps и Системна Арх...](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Системен Дизайн и Софтуерна Архитектура](README.md) | [▶️ Започни от 01-01. Архитектурни стилове и софтуерни шаблони](01-01-Architectural-Styles-And-Patterns.md)
 
 ---
 
@@ -32,8 +32,13 @@
 
 
 
+
+
+
+
+
 ---
 
-[🌐 Домейн: ️ 06. Облачна Инфраструктура, DevOps и Системна Архи...](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Системен Дизайн и Софтуерна Архитектура](README.md) | [📦 Следващ модул: Technical-SEO-And-Web-Vitals](../Technical-SEO-And-Web-Vitals/README.md) | [🌐 Следващ домейн: 07-Game-Development](../../07-Game-Development/README.md) | [▶️ Започни от 01-01. Архитектурни стилове и софтуерни шаблони](01-01-Architectural-Styles-And-Patterns.md)
+[🌐 Домейн: ☁️ 06. Облачна Инфраструктура, DevOps и Системна Арх...](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Системен Дизайн и Софтуерна Архитектура](README.md) | [▶️ Започни от 01-01. Архитектурни стилове и софтуерни шаблони](01-01-Architectural-Styles-And-Patterns.md)
 
 © 2026 Dev-Library / Системен Дизайн и Софтуерна Архитектура (System Design & Architecture)

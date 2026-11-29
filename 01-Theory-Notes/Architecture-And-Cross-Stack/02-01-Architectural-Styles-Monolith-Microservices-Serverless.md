@@ -1,4 +1,4 @@
-📂 [Глава 02-00. Софтуерни архитектури и Бази данни (Кратък справочник)](02-00-SOFTWARE-ARCHITECTURE-OVERVIEW.md) | ➡️ [02-02. SQL срещу NoSQL](02-02-SQL-Vs-NoSQL-Cross-Stack-Comparison.md)
+[⬅️ 02-00. Софтуерни архитектури и Бази данни](02-00-SOFTWARE-ARCHITECTURE-OVERVIEW.md) | [📂 Назад към Architecture & Cross-Stack — Фундаментален Архитекту... Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md) | [➡️ 02-02. SQL срещу NoSQL: Cross-Stack Сравнение на Кон...](02-02-SQL-Vs-NoSQL-Cross-Stack-Comparison.md)
 
 ---
 
@@ -44,7 +44,10 @@
 * **Какво се случва:** Стартираш нов проект директно с 15 микроуслуги, преди да си разбрал точните бизнес изисквания. Вместо да пишеш код, прекарваш 90% от времето в конфигуриране на мрежи, Docker контейнери, CI/CD кутии и дебъгване на мрежови забавяния.
 * **Как да избегнеш:** Започни с добре структуриран Монолит (Monolith First подход). Когато даден модул нарасне твърде много или изисква различно мащабиране, го изнеси в самостоятелна микроуслуга.
 
+
+
 ---
- 📂 [Глава 02-00. Софтуерни архитектури и Бази данни (Кратък справочник)](02-00-SOFTWARE-ARCHITECTURE-OVERVIEW.md) | ➡️ [02-02. SQL срещу NoSQL](02-02-SQL-Vs-NoSQL-Cross-Stack-Comparison.md)
+
+[⬅️ 02-00. Софтуерни архитектури и Бази данни](02-00-SOFTWARE-ARCHITECTURE-OVERVIEW.md) | [📂 Назад към Architecture & Cross-Stack — Фундаментален Архитекту... Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md) | [➡️ 02-02. SQL срещу NoSQL: Cross-Stack Сравнение на Кон...](02-02-SQL-Vs-NoSQL-Cross-Stack-Comparison.md)
 
 © 2026 Dev-Library / 02-01. Архитектурни стилове: Монолит, Микроуслуги и Serverless

@@ -1,4 +1,4 @@
-[⬅️ Назад към Инженерната Библиотека (01-Theory-Notes)](../README.md) | [📂 Предишен домейн: 05. QA & Test Automation](../05-QA-And-Test-Automation/README.md) | [🏠 Начало](../../README.md) | [🌐 Следващ домейн: 07. Game Development](../07-Game-Development/README.md) | [▶️ Започни от System Design](System-Design-And-Software-Architecture/README.md)
+[⬅️ Назад към Инженерната Библиотека (01-Theory-Notes)](../README.md) | [🏠 Начало](../../README.md) | [▶️ Започни от Системен Дизайн и Софтуерна Архитектура](System-Design-And-Software-Architecture/README.md)
 
 ---
 
@@ -29,8 +29,10 @@
 * **[04. Cloud Платформи (AWS & Microsoft Azure)](Cloud-Platforms-AWS-And-Azure/README.md)** *(Планирано разширение)*
   * *Обхваща:* Изчислителни услуги (EC2 / Azure App Service), S3 / Blob Storage, Serverless функции, управлявани бази данни и IAM сигурност.
 
+
+
 ---
 
-[⬅️ Назад към Инженерната Библиотека (01-Theory-Notes)](../README.md) | [📂 Предишен домейн: 05. QA & Test Automation](../05-QA-And-Test-Automation/README.md) | [🏠 Начало](../../README.md) | [🌐 Следващ домейн: 07. Game Development](../07-Game-Development/README.md) | [▶️ Започни от System Design](System-Design-And-Software-Architecture/README.md)
+[⬅️ Назад към Инженерната Библиотека (01-Theory-Notes)](../README.md) | [🏠 Начало](../../README.md) | [▶️ Започни от Системен Дизайн и Софтуерна Архитектура](System-Design-And-Software-Architecture/README.md)
 
-© 2026 Dev-Library / ️ 06. Облачна Инфраструктура, DevOps и Системна Архитектура
+© 2026 Dev-Library / ☁️ 06. Облачна Инфраструктура, DevOps и Системна Архитектура

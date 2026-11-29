@@ -1,4 +1,4 @@
-[⬅️ Глава 13: Потоци (Streams / I/O), Файлове и Директор...](13-STREAMS-FILES-DIRECTORIES.md) | [📂 Назад към C# Basic, Fundamentals, Advanced & OOP – Архитектурн... Хъба](README.md) | [📦 Предишен модул: ASP-NET](../ASP-NET/README.md) | [📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: C# Basic, Fundamentals, Advanced & OOP – Архитектурн...](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [➡️ colections-csharp](colections-csharp.md)
+[⬅️ 📘 Глава 13: Потоци (Streams / I/O), Файлове и Дирек...](13-STREAMS-FILES-DIRECTORIES.md) | [📂 Назад към 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект... Хъба](README.md) | [📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект...](README.md) | [➡️ colections-csharp](colections-csharp.md)
 
 ---
 
@@ -97,8 +97,13 @@
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ Глава 13: Потоци (Streams / I/O), Файлове и Директор...](13-STREAMS-FILES-DIRECTORIES.md) | [📂 Назад към C# Basic, Fundamentals, Advanced & OOP – Архитектурн... Хъба](README.md) | [📦 Предишен модул: ASP-NET](../ASP-NET/README.md) | [📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: C# Basic, Fundamentals, Advanced & OOP – Архитектурн...](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [➡️ colections-csharp](colections-csharp.md)
+[⬅️ 📘 Глава 13: Потоци (Streams / I/O), Файлове и Дирек...](13-STREAMS-FILES-DIRECTORIES.md) | [📂 Назад към 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект... Хъба](README.md) | [📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект...](README.md) | [➡️ colections-csharp](colections-csharp.md)
 
-© 2026 Dev-Library / Глава 14: Шаблони за проектиране (Design Patterns) в C# OOP
+© 2026 Dev-Library / 📘 Глава 14: Шаблони за проектиране (Design Patterns) в C# OOP

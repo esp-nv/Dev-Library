@@ -1,4 +1,4 @@
-[📦 Предишен модул: HTML5-CSS3-And-SASS](../HTML5-CSS3-And-SASS/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: JavaScript Language & Architecture](README.md) | [📦 Следващ модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [▶️ Започни от 02-00. Intro to JavaScript, V8 Engine & Architecture](02-00-Intro-To-JavaScript-And-V8-Engine.md)
+[🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🟨 JavaScript Language & Architecture](README.md) | [▶️ Започни от 🟨 02-00. Intro to JavaScript, V8 Engine & Architecture](02-00-Intro-To-JavaScript-And-V8-Engine.md)
 
 ---
 
@@ -65,8 +65,13 @@
 
 
 
+
+
+
+
+
 ---
 
-[📦 Предишен модул: HTML5-CSS3-And-SASS](../HTML5-CSS3-And-SASS/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: JavaScript Language & Architecture](README.md) | [📦 Следващ модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [▶️ Започни от 02-00. Intro to JavaScript, V8 Engine & Architecture](02-00-Intro-To-JavaScript-And-V8-Engine.md)
+[🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🟨 JavaScript Language & Architecture](README.md) | [▶️ Започни от 🟨 02-00. Intro to JavaScript, V8 Engine & Architecture](02-00-Intro-To-JavaScript-And-V8-Engine.md)
 
-© 2026 Dev-Library / JavaScript Language & Architecture (ES2025+)
+© 2026 Dev-Library / 🟨 JavaScript Language & Architecture (ES2025+)

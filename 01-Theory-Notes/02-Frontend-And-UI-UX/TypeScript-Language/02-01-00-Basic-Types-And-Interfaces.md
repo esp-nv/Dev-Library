@@ -1,4 +1,4 @@
-[⬅️ 02-00. TypeScript срещу JavaScript: Архитектурно сра...](02-00-TypeScript-vs-JavaScript.md) | [📂 Назад към TypeScript Language Хъба](README.md) | [📦 Предишен модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: TypeScript Language](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [➡️ 02-01-01. Basic Types & Interfaces: Синтаксис от Нул...](02-01-01-Syntax-Basic-Types-And-Interfaces.md)
+[⬅️ 02-00. TypeScript срещу JavaScript: Архитектурно сра...](02-00-TypeScript-vs-JavaScript.md) | [📂 Назад към 🔷 TypeScript Language Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🔷 TypeScript Language](README.md) | [➡️ 02-01-01. Basic Types & Interfaces: Синтаксис от Нул...](02-01-01-Syntax-Basic-Types-And-Interfaces.md)
 
 ---
 
@@ -127,8 +127,13 @@ console.log(`Крайна цена: ${applyDiscountSecure(validItem)} лв.`); /
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 02-00. TypeScript срещу JavaScript: Архитектурно сра...](02-00-TypeScript-vs-JavaScript.md) | [📂 Назад към TypeScript Language Хъба](README.md) | [📦 Предишен модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: TypeScript Language](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [➡️ 02-01-01. Basic Types & Interfaces: Синтаксис от Нул...](02-01-01-Syntax-Basic-Types-And-Interfaces.md)
+[⬅️ 02-00. TypeScript срещу JavaScript: Архитектурно сра...](02-00-TypeScript-vs-JavaScript.md) | [📂 Назад към 🔷 TypeScript Language Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🔷 TypeScript Language](README.md) | [➡️ 02-01-01. Basic Types & Interfaces: Синтаксис от Нул...](02-01-01-Syntax-Basic-Types-And-Interfaces.md)
 
 © 2026 Dev-Library / 02-01-00. Basic Types, Interfaces & Type Aliases (Теория, Safety & Капани)

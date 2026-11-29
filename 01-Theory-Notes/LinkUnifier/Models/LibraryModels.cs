@@ -15,11 +15,11 @@ public class FolderNode
     public string? PrevSiblingFolder { get; set; }
     public string? NextSiblingFolder { get; set; }
     public List<FolderNode> SubFolders { get; set; } = new();
-    public List<LessonInfo> Lessons { get; set; } = new();
+    public List<LessonNode> Lessons { get; set; } = new();
     public bool IsEmpty => SubFolders.Count == 0 && Lessons.Count == 0;
 }
 
-public class LessonInfo
+public class LessonNode
 {
     public string FullPath { get; set; } = "";
     public string RelativePath { get; set; } = "";

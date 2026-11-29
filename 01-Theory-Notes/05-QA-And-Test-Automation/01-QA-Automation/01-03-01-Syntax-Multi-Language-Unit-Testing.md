@@ -1,4 +1,4 @@
-[⬅️ 01-03-00. Unit Testing & Mocking](01-03-00-Multi-Language-Unit-Testing.md) | [📂 Назад към QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: QA Automation & SDET Engineering](README.md) | [🌐 Следващ домейн: ️ 06. Облачна Инфраструктура, DevOps и Системна Архи...](../../06-Cloud-DevOps-And-Architecture/README.md) | [➡️ 01-04-00. Selenium WebDriver, DOM Locators, Explicit...](01-04-00-Selenium-WebDriver-And-POM.md)
+[⬅️ 01-03-00. Unit Testing & Mocking](01-03-00-Multi-Language-Unit-Testing.md) | [📂 Назад към 🧪 QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 🧪 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🧪 QA Automation & SDET Engineering](README.md) | [➡️ 01-04-00. Selenium WebDriver, DOM Locators, Explicit...](01-04-00-Selenium-WebDriver-And-POM.md)
 
 ---
 
@@ -196,8 +196,13 @@ def test_create_invoice_zero_amount_raises_value_error(billing_setup):
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 01-03-00. Unit Testing & Mocking](01-03-00-Multi-Language-Unit-Testing.md) | [📂 Назад към QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: QA Automation & SDET Engineering](README.md) | [🌐 Следващ домейн: ️ 06. Облачна Инфраструктура, DevOps и Системна Архи...](../../06-Cloud-DevOps-And-Architecture/README.md) | [➡️ 01-04-00. Selenium WebDriver, DOM Locators, Explicit...](01-04-00-Selenium-WebDriver-And-POM.md)
+[⬅️ 01-03-00. Unit Testing & Mocking](01-03-00-Multi-Language-Unit-Testing.md) | [📂 Назад към 🧪 QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 🧪 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🧪 QA Automation & SDET Engineering](README.md) | [➡️ 01-04-00. Selenium WebDriver, DOM Locators, Explicit...](01-04-00-Selenium-WebDriver-And-POM.md)
 
 © 2026 Dev-Library / 01-03-01. NUnit, JUnit 5, Vitest & pytest: Синтаксис от Нулата & Cheat Sheet

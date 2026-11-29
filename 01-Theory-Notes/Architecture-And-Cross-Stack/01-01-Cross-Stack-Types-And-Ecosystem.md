@@ -1,7 +1,8 @@
-| 📂 [Глава 01-00. Архитектура на езиците и Управление на паметта (Кратък справочник)](01-00-ARCHITECTURE-AND-MEMORY-INTRO.md) | ➡️ [01-02. Стек и Купчина](01-02-Stack-Vs-Heap-Memory-Deep-Dive.md)
+[⬅️ 01-00. Архитектура на езиците и Управление на паметта](01-00-ARCHITECTURE-AND-MEMORY-INTRO.md) | [📂 Назад към Architecture & Cross-Stack — Фундаментален Архитекту... Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md) | [➡️ 01-02. Дълбоко гмуркане в паметта: Stack срещу Heap](01-02-Stack-Vs-Heap-Memory-Deep-Dive.md)
 
 ---
 
+| 📂 [Глава 01-00. Архитектура на езиците и Управление на паметта (Кратък справочник)](01-00-ARCHITECTURE-AND-MEMORY-INTRO.md) | ➡️ [01-02. Стек и Купчина](01-02-Stack-Vs-Heap-Memory-Deep-Dive.md)
 # 01-01. Cross-Stack Карта: SQL ➔ C# ➔ JS / TypeScript ➔ Python
 
 **Цел:** Превод на типове данни, заявки и уеб архитектури между SQL, .NET, JavaScript, TypeScript, Python и Java.
@@ -143,5 +144,10 @@ export interface OrderResponse {
 | 📂 [Глава 01-00. Архитектура на езиците и Управление на паметта (Кратък справочник)](01-00-ARCHITECTURE-AND-MEMORY-INTRO.md) |  ➡️ [01-02. Стек и Купчина](01-02-Stack-Vs-Heap-Memory-Deep-Dive.md)
 
 
+
+
 ---
+
+[⬅️ 01-00. Архитектура на езиците и Управление на паметта](01-00-ARCHITECTURE-AND-MEMORY-INTRO.md) | [📂 Назад към Architecture & Cross-Stack — Фундаментален Архитекту... Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md) | [➡️ 01-02. Дълбоко гмуркане в паметта: Stack срещу Heap](01-02-Stack-Vs-Heap-Memory-Deep-Dive.md)
+
 © 2026 Dev-Library / 01-01. Cross-Stack Карта: SQL ➔ C# ➔ JS / TypeScript ➔ Python

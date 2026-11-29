@@ -1,4 +1,4 @@
-[⬅️ 04-02. Оптимизация на заявки, таблици и архитектура](04-02-SQL-Query-And-Architecture-Optimization.md) | [📂 Назад към ️ Databases (SQL & NoSQL) – Архитектурна Библиотека Хъба](README.md) | [📦 Предишен модул: Databases-And-EF-Core](../Databases-And-EF-Core/README.md) | [🌐 Домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: ️ Databases (SQL & NoSQL) – Архитектурна Библиотека](README.md) | [🌐 Следващ домейн: 05. QA и Автоматизирано Тестване](../../05-QA-And-Test-Automation/README.md) | [📦 Следващ модул: Redis-Caching](../Redis-Caching/README.md) | [➡️ 04-04. Views, Functions, Stored Procedures и Triggers](04-04-Views-Functions-Procedures-Triggers.md)
+[⬅️ 04-02. Оптимизация на заявки, таблици и архитектура](04-02-SQL-Query-And-Architecture-Optimization.md) | [📂 Назад към 🗄️ Databases (SQL & NoSQL) – Архитектурна Библиотека Хъба](README.md) | [🌐 Домейн: 🗄️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🗄️ Databases (SQL & NoSQL) – Архитектурна Библиотека](README.md) | [➡️ 04-04. Views, Functions, Stored Procedures и Triggers](04-04-Views-Functions-Procedures-Triggers.md)
 
 ---
 
@@ -176,8 +176,13 @@ catch
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 04-02. Оптимизация на заявки, таблици и архитектура](04-02-SQL-Query-And-Architecture-Optimization.md) | [📂 Назад към ️ Databases (SQL & NoSQL) – Архитектурна Библиотека Хъба](README.md) | [📦 Предишен модул: Databases-And-EF-Core](../Databases-And-EF-Core/README.md) | [🌐 Домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: ️ Databases (SQL & NoSQL) – Архитектурна Библиотека](README.md) | [🌐 Следващ домейн: 05. QA и Автоматизирано Тестване](../../05-QA-And-Test-Automation/README.md) | [📦 Следващ модул: Redis-Caching](../Redis-Caching/README.md) | [➡️ 04-04. Views, Functions, Stored Procedures и Triggers](04-04-Views-Functions-Procedures-Triggers.md)
+[⬅️ 04-02. Оптимизация на заявки, таблици и архитектура](04-02-SQL-Query-And-Architecture-Optimization.md) | [📂 Назад към 🗄️ Databases (SQL & NoSQL) – Архитектурна Библиотека Хъба](README.md) | [🌐 Домейн: 🗄️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🗄️ Databases (SQL & NoSQL) – Архитектурна Библиотека](README.md) | [➡️ 04-04. Views, Functions, Stored Procedures и Triggers](04-04-Views-Functions-Procedures-Triggers.md)
 
 © 2026 Dev-Library / 04-03. Транзакции, ACID свойства и Нива на изолация (Isolation Levels)

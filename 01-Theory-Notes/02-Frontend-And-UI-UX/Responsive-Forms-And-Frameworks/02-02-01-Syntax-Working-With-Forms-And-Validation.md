@@ -1,4 +1,4 @@
-[⬅️ 02-02-00. Работа с HTML форми и клиентска валидация](02-02-00-Working-With-Forms-And-Validation.md) | [📂 Назад към 02. Responsive Design, Forms & CSS Frameworks Хъба](README.md) | [📦 Предишен модул: JavaScript-Language](../JavaScript-Language/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 02. Responsive Design, Forms & CSS Frameworks](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: TypeScript-Language](../TypeScript-Language/README.md) | [➡️ 02-03-00. Tailwind CSS](02-03-00-Tailwind-CSS-Utility-First.md)
+[⬅️ 02-02-00. Работа с HTML форми и клиентска валидация](02-02-00-Working-With-Forms-And-Validation.md) | [📂 Назад към 02. Responsive Design, Forms & CSS Frameworks Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 02. Responsive Design, Forms & CSS Frameworks](README.md) | [➡️ 02-03-00. Tailwind CSS](02-03-00-Tailwind-CSS-Utility-First.md)
 
 ---
 
@@ -233,8 +233,13 @@
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 02-02-00. Работа с HTML форми и клиентска валидация](02-02-00-Working-With-Forms-And-Validation.md) | [📂 Назад към 02. Responsive Design, Forms & CSS Frameworks Хъба](README.md) | [📦 Предишен модул: JavaScript-Language](../JavaScript-Language/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 02. Responsive Design, Forms & CSS Frameworks](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: TypeScript-Language](../TypeScript-Language/README.md) | [➡️ 02-03-00. Tailwind CSS](02-03-00-Tailwind-CSS-Utility-First.md)
+[⬅️ 02-02-00. Работа с HTML форми и клиентска валидация](02-02-00-Working-With-Forms-And-Validation.md) | [📂 Назад към 02. Responsive Design, Forms & CSS Frameworks Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 02. Responsive Design, Forms & CSS Frameworks](README.md) | [➡️ 02-03-00. Tailwind CSS](02-03-00-Tailwind-CSS-Utility-First.md)
 
 © 2026 Dev-Library / 02-02-01. Syntax-From-Scratch & Validated Form Snippets + Cheat Sheet

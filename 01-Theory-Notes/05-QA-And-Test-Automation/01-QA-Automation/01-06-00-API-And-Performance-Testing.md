@@ -1,4 +1,4 @@
-[⬅️ 01-05-01. Playwright & Appium Cheat Sheet](01-05-01-Syntax-Playwright-AJAX-And-Appium.md) | [📂 Назад към QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: QA Automation & SDET Engineering](README.md) | [🌐 Следващ домейн: ️ 06. Облачна Инфраструктура, DevOps и Системна Архи...](../../06-Cloud-DevOps-And-Architecture/README.md) | [➡️ 01-06-01. Postman, RestSharp, REST Assured & K6: Син...](01-06-01-Syntax-API-And-Performance-Testing.md)
+[⬅️ 01-05-01. Playwright & Appium Cheat Sheet](01-05-01-Syntax-Playwright-AJAX-And-Appium.md) | [📂 Назад към 🧪 QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 🧪 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🧪 QA Automation & SDET Engineering](README.md) | [➡️ 01-06-01. Postman, RestSharp, REST Assured & K6: Син...](01-06-01-Syntax-API-And-Performance-Testing.md)
 
 ---
 
@@ -125,8 +125,13 @@ public async Task CreateOrder_ValidPayload_Returns201AndPersistsOrder()
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 01-05-01. Playwright & Appium Cheat Sheet](01-05-01-Syntax-Playwright-AJAX-And-Appium.md) | [📂 Назад към QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: QA Automation & SDET Engineering](README.md) | [🌐 Следващ домейн: ️ 06. Облачна Инфраструктура, DevOps и Системна Архи...](../../06-Cloud-DevOps-And-Architecture/README.md) | [➡️ 01-06-01. Postman, RestSharp, REST Assured & K6: Син...](01-06-01-Syntax-API-And-Performance-Testing.md)
+[⬅️ 01-05-01. Playwright & Appium Cheat Sheet](01-05-01-Syntax-Playwright-AJAX-And-Appium.md) | [📂 Назад към 🧪 QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 🧪 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🧪 QA Automation & SDET Engineering](README.md) | [➡️ 01-06-01. Postman, RestSharp, REST Assured & K6: Син...](01-06-01-Syntax-API-And-Performance-Testing.md)
 
 © 2026 Dev-Library / 01-06-00. REST API, GraphQL, Contract & Load Testing (K6 & JMeter)

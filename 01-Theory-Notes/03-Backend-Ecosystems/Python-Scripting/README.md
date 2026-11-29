@@ -1,4 +1,4 @@
-[📦 Предишен модул: Java-Ecosystem](../Java-Ecosystem/README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Python Scripting & Software Engineering](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../04-Databases-And-Caching/README.md) | [▶️ Започни от 03-96. Python Оптимизации: Кое е грешно, защо и как ...](03-96-Performance-And-Optimizations.md)
+[🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🐍 Python Scripting & Software Engineering](README.md) | [▶️ Започни от Module 01: Python Basic and Fundamentals](Module-01-Basic-and-Fundamentals/README.md)
 
 ---
 
@@ -88,8 +88,13 @@
 
 
 
+
+
+
+
+
 ---
 
-[📦 Предишен модул: Java-Ecosystem](../Java-Ecosystem/README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Python Scripting & Software Engineering](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../04-Databases-And-Caching/README.md) | [▶️ Започни от 03-96. Python Оптимизации: Кое е грешно, защо и как ...](03-96-Performance-And-Optimizations.md)
+[🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🐍 Python Scripting & Software Engineering](README.md) | [▶️ Започни от Module 01: Python Basic and Fundamentals](Module-01-Basic-and-Fundamentals/README.md)
 
-© 2026 Dev-Library / Python Scripting & Software Engineering (Пълен Архитектурен Справочник)
+© 2026 Dev-Library / 🐍 Python Scripting & Software Engineering (Пълен Архитектурен Справочник)

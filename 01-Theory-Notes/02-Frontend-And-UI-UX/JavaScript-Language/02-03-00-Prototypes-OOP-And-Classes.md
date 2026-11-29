@@ -1,4 +1,4 @@
-[⬅️ 02-02-01. Functions, Closures & Array Methods — Synt...](02-02-01-Syntax-Functions-Closures-And-This.md) | [📂 Назад към JavaScript Language & Architecture Хъба](README.md) | [📦 Предишен модул: HTML5-CSS3-And-SASS](../HTML5-CSS3-And-SASS/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: JavaScript Language & Architecture](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [➡️ 02-03-01. Classes, Inheritance & Prototypes — Syntax...](02-03-01-Syntax-Prototypes-OOP-And-Classes.md)
+[⬅️ 🟨 02-02-01. Functions, Closures & Array Methods — S...](02-02-01-Syntax-Functions-Closures-And-This.md) | [📂 Назад към 🟨 JavaScript Language & Architecture Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🟨 JavaScript Language & Architecture](README.md) | [➡️ 🟨 02-03-01. Classes, Inheritance & Prototypes — Syn...](02-03-01-Syntax-Prototypes-OOP-And-Classes.md)
 
 ---
 
@@ -93,8 +93,13 @@
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 02-02-01. Functions, Closures & Array Methods — Synt...](02-02-01-Syntax-Functions-Closures-And-This.md) | [📂 Назад към JavaScript Language & Architecture Хъба](README.md) | [📦 Предишен модул: HTML5-CSS3-And-SASS](../HTML5-CSS3-And-SASS/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: JavaScript Language & Architecture](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [➡️ 02-03-01. Classes, Inheritance & Prototypes — Syntax...](02-03-01-Syntax-Prototypes-OOP-And-Classes.md)
+[⬅️ 🟨 02-02-01. Functions, Closures & Array Methods — S...](02-02-01-Syntax-Functions-Closures-And-This.md) | [📂 Назад към 🟨 JavaScript Language & Architecture Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🟨 JavaScript Language & Architecture](README.md) | [➡️ 🟨 02-03-01. Classes, Inheritance & Prototypes — Syn...](02-03-01-Syntax-Prototypes-OOP-And-Classes.md)
 
-© 2026 Dev-Library / 02-03-00. Prototypes, Prototype Chain & Modern ES6+ Classes
+© 2026 Dev-Library / 🟨 02-03-00. Prototypes, Prototype Chain & Modern ES6+ Classes

@@ -1,4 +1,4 @@
-[⬅️ 06-06-01. Testing in Django: Синтаксис от нулата & C...](06-06-01-Syntax-Testing-In-Django.md) | [📂 Назад към Module 06: Django Advanced Хъба](README.md) | [📦 Предишен модул: Module-05-Django-Fundamentals](../Module-05-Django-Fundamentals/README.md) | [📂 Родителски модул: Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 06: Django Advanced](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [➡️ 06-07-01. Deployment Setup: Синтаксис от нулата & Ch...](06-07-01-Syntax-Deployment-Setup.md)
+[⬅️ 06-06-01. Testing in Django: Синтаксис от нулата & C...](06-06-01-Syntax-Testing-In-Django.md) | [📂 Назад към Module 06: Django Advanced Хъба](README.md) | [📂 Родителски модул: 🐍 Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 06: Django Advanced](README.md) | [➡️ 06-07-01. Deployment Setup: Синтаксис от нулата & Ch...](06-07-01-Syntax-Deployment-Setup.md)
 
 ---
 
@@ -134,8 +134,13 @@ SECURE_HSTS_INCLUDE_SUBDOMAINS = True
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 06-06-01. Testing in Django: Синтаксис от нулата & C...](06-06-01-Syntax-Testing-In-Django.md) | [📂 Назад към Module 06: Django Advanced Хъба](README.md) | [📦 Предишен модул: Module-05-Django-Fundamentals](../Module-05-Django-Fundamentals/README.md) | [📂 Родителски модул: Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 06: Django Advanced](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [➡️ 06-07-01. Deployment Setup: Синтаксис от нулата & Ch...](06-07-01-Syntax-Deployment-Setup.md)
+[⬅️ 06-06-01. Testing in Django: Синтаксис от нулата & C...](06-06-01-Syntax-Testing-In-Django.md) | [📂 Назад към Module 06: Django Advanced Хъба](README.md) | [📂 Родителски модул: 🐍 Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 06: Django Advanced](README.md) | [➡️ 06-07-01. Deployment Setup: Синтаксис от нулата & Ch...](06-07-01-Syntax-Deployment-Setup.md)
 
 © 2026 Dev-Library / 06-07-00. Deployment Setup (Теория, Gunicorn, Nginx, WhiteNoise & Капани)

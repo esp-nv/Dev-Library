@@ -1,4 +1,4 @@
-[⬅️ 05-02-01. Spring Security 6+ & Authentication: Синта...](05-02-01-Syntax-Spring-Security.md) | [📂 Назад към Module 05: Spring Advanced Хъба](README.md) | [📦 Предишен модул: Module-04-Spring-Fundamentals](../Module-04-Spring-Fundamentals/README.md) | [📂 Родителски модул: Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 05: Spring Advanced](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [➡️ 05-03-01. Stateless Security with JWT & Refresh Toke...](05-03-01-Syntax-JWT-Authentication.md)
+[⬅️ 05-02-01. Spring Security 6+ & Authentication: Синта...](05-02-01-Syntax-Spring-Security.md) | [📂 Назад към Module 05: Spring Advanced Хъба](README.md) | [📂 Родителски модул: ☕ Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 05: Spring Advanced](README.md) | [➡️ 05-03-01. Stateless Security with JWT & Refresh Toke...](05-03-01-Syntax-JWT-Authentication.md)
 
 ---
 
@@ -135,8 +135,13 @@ public SecurityFilterChain securityFilterChain(HttpSecurity http,
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 05-02-01. Spring Security 6+ & Authentication: Синта...](05-02-01-Syntax-Spring-Security.md) | [📂 Назад към Module 05: Spring Advanced Хъба](README.md) | [📦 Предишен модул: Module-04-Spring-Fundamentals](../Module-04-Spring-Fundamentals/README.md) | [📂 Родителски модул: Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 05: Spring Advanced](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [➡️ 05-03-01. Stateless Security with JWT & Refresh Toke...](05-03-01-Syntax-JWT-Authentication.md)
+[⬅️ 05-02-01. Spring Security 6+ & Authentication: Синта...](05-02-01-Syntax-Spring-Security.md) | [📂 Назад към Module 05: Spring Advanced Хъба](README.md) | [📂 Родителски модул: ☕ Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 05: Spring Advanced](README.md) | [➡️ 05-03-01. Stateless Security with JWT & Refresh Toke...](05-03-01-Syntax-JWT-Authentication.md)
 
 © 2026 Dev-Library / 05-03-00. Stateless Security with JWT & Refresh Tokens (Теория & Капани)

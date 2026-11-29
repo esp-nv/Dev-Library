@@ -1,4 +1,4 @@
-[⬅️ 02-05. Моделиране в Graph, Time-Series и Vector (AI)...](02-05-Graph-TimeSeries-Vector-Modeling.md) | [📂 Назад към ️ Databases (SQL & NoSQL) – Архитектурна Библиотека Хъба](README.md) | [📦 Предишен модул: Databases-And-EF-Core](../Databases-And-EF-Core/README.md) | [🌐 Домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: ️ Databases (SQL & NoSQL) – Архитектурна Библиотека](README.md) | [🌐 Следващ домейн: 05. QA и Автоматизирано Тестване](../../05-QA-And-Test-Automation/README.md) | [📦 Следващ модул: Redis-Caching](../Redis-Caching/README.md) | [➡️ 03-01. SQL Joins — Визуално и с Код](03-01-SQL-Joins-Visual-And-Code.md)
+[⬅️ 02-05. Моделиране в Graph, Time-Series и Vector (AI)...](02-05-Graph-TimeSeries-Vector-Modeling.md) | [📂 Назад към 🗄️ Databases (SQL & NoSQL) – Архитектурна Библиотека Хъба](README.md) | [🌐 Домейн: 🗄️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🗄️ Databases (SQL & NoSQL) – Архитектурна Библиотека](README.md) | [➡️ 03-01. SQL Joins — Визуално и с Код](03-01-SQL-Joins-Visual-And-Code.md)
 
 ---
 
@@ -56,8 +56,13 @@
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 02-05. Моделиране в Graph, Time-Series и Vector (AI)...](02-05-Graph-TimeSeries-Vector-Modeling.md) | [📂 Назад към ️ Databases (SQL & NoSQL) – Архитектурна Библиотека Хъба](README.md) | [📦 Предишен модул: Databases-And-EF-Core](../Databases-And-EF-Core/README.md) | [🌐 Домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: ️ Databases (SQL & NoSQL) – Архитектурна Библиотека](README.md) | [🌐 Следващ домейн: 05. QA и Автоматизирано Тестване](../../05-QA-And-Test-Automation/README.md) | [📦 Следващ модул: Redis-Caching](../Redis-Caching/README.md) | [➡️ 03-01. SQL Joins — Визуално и с Код](03-01-SQL-Joins-Visual-And-Code.md)
+[⬅️ 02-05. Моделиране в Graph, Time-Series и Vector (AI)...](02-05-Graph-TimeSeries-Vector-Modeling.md) | [📂 Назад към 🗄️ Databases (SQL & NoSQL) – Архитектурна Библиотека Хъба](README.md) | [🌐 Домейн: 🗄️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🗄️ Databases (SQL & NoSQL) – Архитектурна Библиотека](README.md) | [➡️ 03-01. SQL Joins — Визуално и с Код](03-01-SQL-Joins-Visual-And-Code.md)
 
 © 2026 Dev-Library / 03-00. Дълбок SQL: Свързване, Подзаявки, Агрегации и Функции

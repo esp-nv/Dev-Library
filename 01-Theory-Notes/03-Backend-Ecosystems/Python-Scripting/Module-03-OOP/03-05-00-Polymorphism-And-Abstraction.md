@@ -1,4 +1,4 @@
-[⬅️ 03-04-01. Static and Class Methods: Синтаксис от нул...](03-04-01-Syntax-Static-And-Class-Methods.md) | [📂 Назад към Module 03: Python OOP Хъба](README.md) | [📦 Предишен модул: Module-02-Advance](../Module-02-Advance/README.md) | [📂 Родителски модул: Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 03: Python OOP](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-04-Python-ORM](../Module-04-Python-ORM/README.md) | [➡️ 03-05-01. Polymorphism and Abstraction: Синтаксис от...](03-05-01-Syntax-Polymorphism-And-Abstraction.md)
+[⬅️ 03-04-01. Static and Class Methods: Синтаксис от нул...](03-04-01-Syntax-Static-And-Class-Methods.md) | [📂 Назад към Module 03: Python OOP Хъба](README.md) | [📂 Родителски модул: 🐍 Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 03: Python OOP](README.md) | [➡️ 03-05-01. Polymorphism and Abstraction: Синтаксис от...](03-05-01-Syntax-Polymorphism-And-Abstraction.md)
 
 ---
 
@@ -149,8 +149,13 @@ notify_all(active_channels, "elizabeth@softuni.bg", "Модул 03 напред�
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 03-04-01. Static and Class Methods: Синтаксис от нул...](03-04-01-Syntax-Static-And-Class-Methods.md) | [📂 Назад към Module 03: Python OOP Хъба](README.md) | [📦 Предишен модул: Module-02-Advance](../Module-02-Advance/README.md) | [📂 Родителски модул: Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 03: Python OOP](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-04-Python-ORM](../Module-04-Python-ORM/README.md) | [➡️ 03-05-01. Polymorphism and Abstraction: Синтаксис от...](03-05-01-Syntax-Polymorphism-And-Abstraction.md)
+[⬅️ 03-04-01. Static and Class Methods: Синтаксис от нул...](03-04-01-Syntax-Static-And-Class-Methods.md) | [📂 Назад към Module 03: Python OOP Хъба](README.md) | [📂 Родителски модул: 🐍 Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 03: Python OOP](README.md) | [➡️ 03-05-01. Polymorphism and Abstraction: Синтаксис от...](03-05-01-Syntax-Polymorphism-And-Abstraction.md)
 
 © 2026 Dev-Library / 03-05-00. Polymorphism and Abstraction (Теория, Duck Typing, ABC & Капани)

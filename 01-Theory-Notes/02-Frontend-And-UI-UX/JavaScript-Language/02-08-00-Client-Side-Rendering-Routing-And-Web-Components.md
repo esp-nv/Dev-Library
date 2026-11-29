@@ -1,4 +1,4 @@
-[⬅️ 02-07-01. API Requester, Auth & ES Modules — Syntax ...](02-07-01-Syntax-Remote-Data-Auth-And-SPA-Architecture.md) | [📂 Назад към JavaScript Language & Architecture Хъба](README.md) | [📦 Предишен модул: HTML5-CSS3-And-SASS](../HTML5-CSS3-And-SASS/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: JavaScript Language & Architecture](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [➡️ 02-08-01. `lit-html`, `page.js` & Web Components — S...](02-08-01-Syntax-Client-Side-Rendering-Routing-And-Web-Components.md)
+[⬅️ 🟨 02-07-01. API Requester, Auth & ES Modules — Synt...](02-07-01-Syntax-Remote-Data-Auth-And-SPA-Architecture.md) | [📂 Назад към 🟨 JavaScript Language & Architecture Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🟨 JavaScript Language & Architecture](README.md) | [➡️ 🟨 02-08-01. `lit-html`, `page.js` & Web Components ...](02-08-01-Syntax-Client-Side-Rendering-Routing-And-Web-Components.md)
 
 ---
 
@@ -101,8 +101,13 @@ protocol    hostname    port    pathname        search        hash
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 02-07-01. API Requester, Auth & ES Modules — Syntax ...](02-07-01-Syntax-Remote-Data-Auth-And-SPA-Architecture.md) | [📂 Назад към JavaScript Language & Architecture Хъба](README.md) | [📦 Предишен модул: HTML5-CSS3-And-SASS](../HTML5-CSS3-And-SASS/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: JavaScript Language & Architecture](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [➡️ 02-08-01. `lit-html`, `page.js` & Web Components — S...](02-08-01-Syntax-Client-Side-Rendering-Routing-And-Web-Components.md)
+[⬅️ 🟨 02-07-01. API Requester, Auth & ES Modules — Synt...](02-07-01-Syntax-Remote-Data-Auth-And-SPA-Architecture.md) | [📂 Назад към 🟨 JavaScript Language & Architecture Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🟨 JavaScript Language & Architecture](README.md) | [➡️ 🟨 02-08-01. `lit-html`, `page.js` & Web Components ...](02-08-01-Syntax-Client-Side-Rendering-Routing-And-Web-Components.md)
 
-© 2026 Dev-Library / 02-08-00. Client-Side Rendering, Browser Routing & Web Components
+© 2026 Dev-Library / 🟨 02-08-00. Client-Side Rendering, Browser Routing & Web Components

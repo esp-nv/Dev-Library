@@ -1,4 +1,4 @@
-[📦 Предишен модул: Databases-And-EF-Core](../Databases-And-EF-Core/README.md) | [🌐 Домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: ️ Databases (SQL & NoSQL) – Архитектурна Библиотека](README.md) | [📦 Следващ модул: Redis-Caching](../Redis-Caching/README.md) | [🌐 Следващ домейн: 05. QA и Автоматизирано Тестване](../../05-QA-And-Test-Automation/README.md) | [▶️ Започни от 00-01. Архитектура на СУБД, Инструменти, Бекъпи и Ми...](00-01-DBMS-Architecture-Backups-And-Tools.md)
+[🌐 Домейн: 🗄️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🗄️ Databases (SQL & NoSQL) – Архитектурна Библиотека](README.md) | [▶️ Започни от 00-01. Архитектура на СУБД, Инструменти, Бекъпи и Ми...](00-01-DBMS-Architecture-Backups-And-Tools.md)
 
 ---
 
@@ -122,8 +122,13 @@
 
 
 
+
+
+
+
+
 ---
 
-[📦 Предишен модул: Databases-And-EF-Core](../Databases-And-EF-Core/README.md) | [🌐 Домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: ️ Databases (SQL & NoSQL) – Архитектурна Библиотека](README.md) | [📦 Следващ модул: Redis-Caching](../Redis-Caching/README.md) | [🌐 Следващ домейн: 05. QA и Автоматизирано Тестване](../../05-QA-And-Test-Automation/README.md) | [▶️ Започни от 00-01. Архитектура на СУБД, Инструменти, Бекъпи и Ми...](00-01-DBMS-Architecture-Backups-And-Tools.md)
+[🌐 Домейн: 🗄️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🗄️ Databases (SQL & NoSQL) – Архитектурна Библиотека](README.md) | [▶️ Започни от 00-01. Архитектура на СУБД, Инструменти, Бекъпи и Ми...](00-01-DBMS-Architecture-Backups-And-Tools.md)
 
-© 2026 Dev-Library / ️ Databases (SQL & NoSQL) – Архитектурна Библиотека
+© 2026 Dev-Library / 🗄️ Databases (SQL & NoSQL) – Архитектурна Библиотека

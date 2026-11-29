@@ -1,4 +1,4 @@
-[⬅️ 01-00. Intro: Въведение в Python & Технологичен Road...](01-00-Intro.md) | [📂 Назад към Module 01: Python Basic and Fundamentals Хъба](README.md) | [📂 Родителски модул: Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Python Basic and Fundamentals](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-02-Advance](../Module-02-Advance/README.md) | [➡️ 01-00-a. Базов Синтаксис на Python от нулата](01-01-01-Syntax-Basic-Syntax-Conditional-Statements-And-Loops.md)
+[⬅️ 01-00. Intro: Въведение в Python & Технологичен Road...](01-00-Intro.md) | [📂 Назад към Module 01: Python Basic and Fundamentals Хъба](README.md) | [📂 Родителски модул: 🐍 Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Python Basic and Fundamentals](README.md) | [➡️ 01-00-a. Базов Синтаксис на Python от нулата](01-01-01-Syntax-Basic-Syntax-Conditional-Statements-And-Loops.md)
 
 ---
 
@@ -129,8 +129,13 @@ else:
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 01-00. Intro: Въведение в Python & Технологичен Road...](01-00-Intro.md) | [📂 Назад към Module 01: Python Basic and Fundamentals Хъба](README.md) | [📂 Родителски модул: Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Python Basic and Fundamentals](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-02-Advance](../Module-02-Advance/README.md) | [➡️ 01-00-a. Базов Синтаксис на Python от нулата](01-01-01-Syntax-Basic-Syntax-Conditional-Statements-And-Loops.md)
+[⬅️ 01-00. Intro: Въведение в Python & Технологичен Road...](01-00-Intro.md) | [📂 Назад към Module 01: Python Basic and Fundamentals Хъба](README.md) | [📂 Родителски модул: 🐍 Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Python Basic and Fundamentals](README.md) | [➡️ 01-00-a. Базов Синтаксис на Python от нулата](01-01-01-Syntax-Basic-Syntax-Conditional-Statements-And-Loops.md)
 
 © 2026 Dev-Library / 01-01. Basic Syntax, Conditional Statements and Loops

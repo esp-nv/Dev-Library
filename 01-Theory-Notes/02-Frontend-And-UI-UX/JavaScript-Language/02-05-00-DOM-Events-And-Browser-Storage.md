@@ -1,4 +1,4 @@
-[⬅️ 02-04-01. Promises, Async/Await & Fetch API — Syntax...](02-04-01-Syntax-Event-Loop-And-Asynchronous-JS.md) | [📂 Назад към JavaScript Language & Architecture Хъба](README.md) | [📦 Предишен модул: HTML5-CSS3-And-SASS](../HTML5-CSS3-And-SASS/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: JavaScript Language & Architecture](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [➡️ 02-05-01. DOM Manipulation & Event Delegation — Synt...](02-05-01-Syntax-DOM-Events-And-Browser-Storage.md)
+[⬅️ 🟨 02-04-01. Promises, Async/Await & Fetch API — Syn...](02-04-01-Syntax-Event-Loop-And-Asynchronous-JS.md) | [📂 Назад към 🟨 JavaScript Language & Architecture Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🟨 JavaScript Language & Architecture](README.md) | [➡️ 🟨 02-05-01. DOM Manipulation & Event Delegation — S...](02-05-01-Syntax-DOM-Events-And-Browser-Storage.md)
 
 ---
 
@@ -89,8 +89,13 @@ CSS парсване  ──► CSSOM Tree ─┘
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 02-04-01. Promises, Async/Await & Fetch API — Syntax...](02-04-01-Syntax-Event-Loop-And-Asynchronous-JS.md) | [📂 Назад към JavaScript Language & Architecture Хъба](README.md) | [📦 Предишен модул: HTML5-CSS3-And-SASS](../HTML5-CSS3-And-SASS/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: JavaScript Language & Architecture](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [➡️ 02-05-01. DOM Manipulation & Event Delegation — Synt...](02-05-01-Syntax-DOM-Events-And-Browser-Storage.md)
+[⬅️ 🟨 02-04-01. Promises, Async/Await & Fetch API — Syn...](02-04-01-Syntax-Event-Loop-And-Asynchronous-JS.md) | [📂 Назад към 🟨 JavaScript Language & Architecture Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🟨 JavaScript Language & Architecture](README.md) | [➡️ 🟨 02-05-01. DOM Manipulation & Event Delegation — S...](02-05-01-Syntax-DOM-Events-And-Browser-Storage.md)
 
-© 2026 Dev-Library / 02-05-00. DOM Manipulation, Event Delegation & Web Storage API
+© 2026 Dev-Library / 🟨 02-05-00. DOM Manipulation, Event Delegation & Web Storage API

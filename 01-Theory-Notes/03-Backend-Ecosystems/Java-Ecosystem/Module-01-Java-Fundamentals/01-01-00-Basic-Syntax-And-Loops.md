@@ -1,4 +1,4 @@
-[⬅️ 01-00. Intro: Въведение в Java, JVM Архитектура & Ср...](01-00-Intro-And-JVM.md) | [📂 Назад към Module 01: Java Fundamentals Хъба](README.md) | [📂 Родителски модул: Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Java Fundamentals](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-02-Java-OOP](../Module-02-Java-OOP/README.md) | [➡️ 01-01-01. Basic Syntax, Conditionals & Loops: Синтак...](01-01-01-Syntax-Basic-Syntax-And-Loops.md)
+[⬅️ 01-00. Intro: Въведение в Java, JVM Архитектура & Ср...](01-00-Intro-And-JVM.md) | [📂 Назад към Module 01: Java Fundamentals Хъба](README.md) | [📂 Родителски модул: ☕ Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Java Fundamentals](README.md) | [➡️ 01-01-01. Basic Syntax, Conditionals & Loops: Синтак...](01-01-01-Syntax-Basic-Syntax-And-Loops.md)
 
 ---
 
@@ -120,8 +120,13 @@ public class CleanSyntaxDemo {
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 01-00. Intro: Въведение в Java, JVM Архитектура & Ср...](01-00-Intro-And-JVM.md) | [📂 Назад към Module 01: Java Fundamentals Хъба](README.md) | [📂 Родителски модул: Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Java Fundamentals](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-02-Java-OOP](../Module-02-Java-OOP/README.md) | [➡️ 01-01-01. Basic Syntax, Conditionals & Loops: Синтак...](01-01-01-Syntax-Basic-Syntax-And-Loops.md)
+[⬅️ 01-00. Intro: Въведение в Java, JVM Архитектура & Ср...](01-00-Intro-And-JVM.md) | [📂 Назад към Module 01: Java Fundamentals Хъба](README.md) | [📂 Родителски модул: ☕ Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Java Fundamentals](README.md) | [➡️ 01-01-01. Basic Syntax, Conditionals & Loops: Синтак...](01-01-01-Syntax-Basic-Syntax-And-Loops.md)
 
 © 2026 Dev-Library / 01-01-00. Basic Syntax, Conditional Statements & Loops (Теория, Сравнение & Капани)

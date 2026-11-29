@@ -1,4 +1,4 @@
-[🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01. HTML5 & CSS3 Foundations](README.md) | [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [▶️ Започни от 01-00. Intro to HTML5 & CSS3 Architecture](01-00-Intro.md)
+[🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01. HTML5 & CSS3 Foundations](README.md) | [▶️ Започни от 01-00. Intro to HTML5 & CSS3 Architecture](01-00-Intro.md)
 
 ---
 
@@ -36,8 +36,22 @@
 
 
 
+
+
+
+
+## 📄 Допълнителни файлове
+
+* **[04-00. Пълен Изпитен Наръчник, Стратегия за Judge & Готови Шаблони](01-95-Exam-Preparation-And-Templates.md)**
+* **[01-96. Performance & Optimizations (HTML5, CSS3, Core Web Vitals & Redis)](01-96-Performance-And-Optimizations.md)**
+* **[01-97. Category Cheat Sheet (Пълен Справочник на Ниво 1 по Категории)](01-97-Category-Cheat-Sheet.md)**
+* **[01-98. Common Errors & Fixes (Каталог на Грешките, Edge Cases и Решения)](01-98-Common-Errors-And-Fixes.md)**
+* **[01-99. Interview Q&A, Traps & Debugging (HTML5, CSS3, SEO & Redis)](01-99-Interview-QA-Traps-And-Debugging.md)**
+
+
+
 ---
 
-[🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01. HTML5 & CSS3 Foundations](README.md) | [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [▶️ Започни от 01-00. Intro to HTML5 & CSS3 Architecture](01-00-Intro.md)
+[🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01. HTML5 & CSS3 Foundations](README.md) | [▶️ Започни от 01-00. Intro to HTML5 & CSS3 Architecture](01-00-Intro.md)
 
 © 2026 Dev-Library / 01. HTML5 & CSS3 Foundations

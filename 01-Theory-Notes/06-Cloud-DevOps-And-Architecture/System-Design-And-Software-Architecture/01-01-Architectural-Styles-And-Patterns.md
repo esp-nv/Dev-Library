@@ -1,4 +1,4 @@
-[📂 Назад към Системен Дизайн и Софтуерна Архитектура Хъба](README.md) | [🌐 Домейн: ️ 06. Облачна Инфраструктура, DevOps и Системна Архи...](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Системен Дизайн и Софтуерна Архитектура](README.md) | [🌐 Следващ домейн: 07-Game-Development](../../07-Game-Development/README.md) | [📦 Следващ модул: Technical-SEO-And-Web-Vitals](../Technical-SEO-And-Web-Vitals/README.md) | [➡️ 01-02. Ключови концепции за мащабируемост и балансир...](01-02-Scalability-And-Load-Balancing.md)
+[📂 Назад към Системен Дизайн и Софтуерна Архитектура Хъба](README.md) | [🌐 Домейн: ☁️ 06. Облачна Инфраструктура, DevOps и Системна Арх...](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Системен Дизайн и Софтуерна Архитектура](README.md) | [➡️ 01-02. Ключови концепции за мащабируемост и балансир...](01-02-Scalability-And-Load-Balancing.md)
 
 ---
 
@@ -116,8 +116,13 @@ public class OrderApiController : ControllerBase
 
 
 
+
+
+
+
+
 ---
 
-[📂 Назад към Системен Дизайн и Софтуерна Архитектура Хъба](README.md) | [🌐 Домейн: ️ 06. Облачна Инфраструктура, DevOps и Системна Архи...](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Системен Дизайн и Софтуерна Архитектура](README.md) | [🌐 Следващ домейн: 07-Game-Development](../../07-Game-Development/README.md) | [📦 Следващ модул: Technical-SEO-And-Web-Vitals](../Technical-SEO-And-Web-Vitals/README.md) | [➡️ 01-02. Ключови концепции за мащабируемост и балансир...](01-02-Scalability-And-Load-Balancing.md)
+[📂 Назад към Системен Дизайн и Софтуерна Архитектура Хъба](README.md) | [🌐 Домейн: ☁️ 06. Облачна Инфраструктура, DevOps и Системна Арх...](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Системен Дизайн и Софтуерна Архитектура](README.md) | [➡️ 01-02. Ключови концепции за мащабируемост и балансир...](01-02-Scalability-And-Load-Balancing.md)
 
 © 2026 Dev-Library / 01-01. Архитектурни стилове и софтуерни шаблони (Patterns)

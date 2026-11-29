@@ -1,4 +1,4 @@
-[⬅️ Глава 01-01: Типове данни, Условни конструкции и Цикли](01-01-TYPES-CONDITIONALS-LOOPS.md) | [📂 Назад към C# Basic, Fundamentals, Advanced & OOP – Архитектурн... Хъба](README.md) | [📦 Предишен модул: ASP-NET](../ASP-NET/README.md) | [📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: C# Basic, Fundamentals, Advanced & OOP – Архитектурн...](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [➡️ Глава 1: C# Fundamentals — Архитектурен Справочник](01-C-SHARP-FUND-SHORT.md)
+[⬅️ 📘 Глава 01-01: Типове данни, Условни конструкции и ...](01-01-TYPES-CONDITIONALS-LOOPS.md) | [📂 Назад към 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект... Хъба](README.md) | [📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект...](README.md) | [➡️ 📘 Глава 1: C# Fundamentals — Архитектурен Справочник](01-C-SHARP-FUND-SHORT.md)
 
 ---
 
@@ -97,8 +97,13 @@ public class ModernExample
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ Глава 01-01: Типове данни, Условни конструкции и Цикли](01-01-TYPES-CONDITIONALS-LOOPS.md) | [📂 Назад към C# Basic, Fundamentals, Advanced & OOP – Архитектурн... Хъба](README.md) | [📦 Предишен модул: ASP-NET](../ASP-NET/README.md) | [📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: C# Basic, Fundamentals, Advanced & OOP – Архитектурн...](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [➡️ Глава 1: C# Fundamentals — Архитектурен Справочник](01-C-SHARP-FUND-SHORT.md)
+[⬅️ 📘 Глава 01-01: Типове данни, Условни конструкции и ...](01-01-TYPES-CONDITIONALS-LOOPS.md) | [📂 Назад към 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект... Хъба](README.md) | [📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект...](README.md) | [➡️ 📘 Глава 1: C# Fundamentals — Архитектурен Справочник](01-C-SHARP-FUND-SHORT.md)
 
-© 2026 Dev-Library / Справочник: Стар срещу Нов C# Синтаксис (C# 7/8 ➔ C# 12/14)
+© 2026 Dev-Library / 🔄 Справочник: Стар срещу Нов C# Синтаксис (C# 7/8 ➔ C# 12/14)

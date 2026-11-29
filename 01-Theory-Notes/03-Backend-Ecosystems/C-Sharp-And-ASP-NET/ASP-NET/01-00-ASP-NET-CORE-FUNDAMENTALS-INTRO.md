@@ -1,4 +1,4 @@
-[⬅️ 00-03. Пълен диагностичен наръчник за Postman](00-Postman-API-Testing-Fundamentals.md) | [📂 Назад към ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас Хъба](README.md) | [📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: C-Sharp-Fundamentals](../C-Sharp-Fundamentals/README.md) | [➡️ 01-01. Еволюция на архитектурата: Класически .NET Fr...](01-01-ASP-NET-Framework-Vs-Core-Evolution-Deep-Dive.md)
+[⬅️ 00-03. Пълен диагностичен наръчник за Postman](00-Postman-API-Testing-Fundamentals.md) | [📂 Назад към ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас Хъба](README.md) | [📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас](README.md) | [➡️ 01-01. Еволюция на архитектурата: Класически .NET Fr...](01-01-ASP-NET-Framework-Vs-Core-Evolution-Deep-Dive.md)
 
 ---
 
@@ -143,8 +143,13 @@ public class ProductsController : Controller
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 00-03. Пълен диагностичен наръчник за Postman](00-Postman-API-Testing-Fundamentals.md) | [📂 Назад към ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас Хъба](README.md) | [📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: C-Sharp-Fundamentals](../C-Sharp-Fundamentals/README.md) | [➡️ 01-01. Еволюция на архитектурата: Класически .NET Fr...](01-01-ASP-NET-Framework-Vs-Core-Evolution-Deep-Dive.md)
+[⬅️ 00-03. Пълен диагностичен наръчник за Postman](00-Postman-API-Testing-Fundamentals.md) | [📂 Назад към ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас Хъба](README.md) | [📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас](README.md) | [➡️ 01-01. Еволюция на архитектурата: Класически .NET Fr...](01-01-ASP-NET-Framework-Vs-Core-Evolution-Deep-Dive.md)
 
 © 2026 Dev-Library / 01-00. ASP.NET Core Fundamentals (Кратък справочник)

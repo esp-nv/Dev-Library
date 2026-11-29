@@ -1,4 +1,4 @@
-[⬅️ 01-98. Common Errors & Fixes](01-98-Common-Errors-And-Fixes.md) | [📂 Назад към 01. HTML5 & CSS3 Foundations Хъба](README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01. HTML5 & CSS3 Foundations](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md) | [📦 Към следващ модул: JavaScript-Language](../JavaScript-Language/README.md)
+[⬅️ 01-98. Common Errors & Fixes](01-98-Common-Errors-And-Fixes.md) | [📂 Назад към 01. HTML5 & CSS3 Foundations Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01. HTML5 & CSS3 Foundations](README.md)
 
 ---
 
@@ -115,8 +115,13 @@ docker exec -it dev-redis redis-cli INFO stats | grep keyspace
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 01-98. Common Errors & Fixes](01-98-Common-Errors-And-Fixes.md) | [📂 Назад към 01. HTML5 & CSS3 Foundations Хъба](README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01. HTML5 & CSS3 Foundations](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md) | [📦 Към следващ модул: JavaScript-Language](../JavaScript-Language/README.md)
+[⬅️ 01-98. Common Errors & Fixes](01-98-Common-Errors-And-Fixes.md) | [📂 Назад към 01. HTML5 & CSS3 Foundations Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01. HTML5 & CSS3 Foundations](README.md)
 
 © 2026 Dev-Library / 01-99. Interview Q&A, Traps & Debugging (HTML5, CSS3, SEO & Redis)

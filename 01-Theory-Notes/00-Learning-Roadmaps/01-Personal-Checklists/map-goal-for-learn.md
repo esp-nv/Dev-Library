@@ -1,4 +1,4 @@
-[⬅️ Технически одит и оценка: TECH-STACK-COMPARISONS.md](25-11-2026.md) | [📂 Назад към 01-Personal-Checklists Хъба](README.md) | [🌐 Домейн: Примерни Пътеки за Учене и Инженерни Сравнения](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01-Personal-Checklists](README.md) | [🌐 Следващ домейн: ️ 01. Инструменти, Контрол на Версиите и Алгоритми](../../01-Core-Tools-And-Fundamentals/README.md)
+[⬅️ Технически одит и оценка: TECH-STACK-COMPARISONS.md](25-11-2026.md) | [📂 Назад към 📦 01-Personal-Checklists Хъба](README.md) | [🌐 Домейн: 🧭 Примерни Пътеки за Учене и Инженерни Сравнения](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 📦 01-Personal-Checklists](README.md)
 
 ---
 
@@ -550,8 +550,13 @@ Collections са вече изучени.
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ Технически одит и оценка: TECH-STACK-COMPARISONS.md](25-11-2026.md) | [📂 Назад към 01-Personal-Checklists Хъба](README.md) | [🌐 Домейн: Примерни Пътеки за Учене и Инженерни Сравнения](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01-Personal-Checklists](README.md) | [🌐 Следващ домейн: ️ 01. Инструменти, Контрол на Версиите и Алгоритми](../../01-Core-Tools-And-Fundamentals/README.md)
+[⬅️ Технически одит и оценка: TECH-STACK-COMPARISONS.md](25-11-2026.md) | [📂 Назад към 📦 01-Personal-Checklists Хъба](README.md) | [🌐 Домейн: 🧭 Примерни Пътеки за Учене и Инженерни Сравнения](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 📦 01-Personal-Checklists](README.md)
 
 © 2026 Dev-Library / C# → SQL → EF Core → ASP.NET — План за учене

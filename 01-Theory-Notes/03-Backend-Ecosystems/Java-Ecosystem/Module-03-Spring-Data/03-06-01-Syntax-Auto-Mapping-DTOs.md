@@ -1,4 +1,4 @@
-[⬅️ 03-06-00. Java Auto Mapping Objects](03-06-00-Auto-Mapping-DTOs.md) | [📂 Назад към Module 03: Spring Data Хъба](README.md) | [📦 Предишен модул: Module-02-Java-OOP](../Module-02-Java-OOP/README.md) | [📂 Родителски модул: Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 03: Spring Data](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-04-Spring-Fundamentals](../Module-04-Spring-Fundamentals/README.md) | [➡️ 03-07-00. JSON and XML Processing](03-07-00-JSON-And-XML-Processing.md)
+[⬅️ 03-06-00. Java Auto Mapping Objects](03-06-00-Auto-Mapping-DTOs.md) | [📂 Назад към Module 03: Spring Data Хъба](README.md) | [📂 Родителски модул: ☕ Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 03: Spring Data](README.md) | [➡️ 03-07-00. JSON and XML Processing](03-07-00-JSON-And-XML-Processing.md)
 
 ---
 
@@ -135,8 +135,13 @@ public record EmployeeDto(Long id, String fullName, String department) {
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 03-06-00. Java Auto Mapping Objects](03-06-00-Auto-Mapping-DTOs.md) | [📂 Назад към Module 03: Spring Data Хъба](README.md) | [📦 Предишен модул: Module-02-Java-OOP](../Module-02-Java-OOP/README.md) | [📂 Родителски модул: Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 03: Spring Data](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-04-Spring-Fundamentals](../Module-04-Spring-Fundamentals/README.md) | [➡️ 03-07-00. JSON and XML Processing](03-07-00-JSON-And-XML-Processing.md)
+[⬅️ 03-06-00. Java Auto Mapping Objects](03-06-00-Auto-Mapping-DTOs.md) | [📂 Назад към Module 03: Spring Data Хъба](README.md) | [📂 Родителски модул: ☕ Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 03: Spring Data](README.md) | [➡️ 03-07-00. JSON and XML Processing](03-07-00-JSON-And-XML-Processing.md)
 
 © 2026 Dev-Library / 03-06-01. Java Auto Mapping Objects (`MapStruct` & `ModelMapper`): Синтаксис от нулата & Cheat Sheet

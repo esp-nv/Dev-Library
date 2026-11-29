@@ -1,4 +1,4 @@
-[⬅️ Учебник: Потоци (Streams / I/O), Буфери в RAM, Файло...](streams-files-directories-csharp.md) | [📂 Назад към C# Basic, Fundamentals, Advanced & OOP – Архитектурн... Хъба](README.md) | [📦 Предишен модул: ASP-NET](../ASP-NET/README.md) | [📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: C# Basic, Fundamentals, Advanced & OOP – Архитектурн...](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [➡️ Учебник: Разширено Мокинг Ядро и Test-Driven Develop...](tdd-mocking-advanced-csharp.md)
+[⬅️ 📘 Учебник: Потоци (Streams / I/O), Буфери в RAM, Фа...](streams-files-directories-csharp.md) | [📂 Назад към 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект... Хъба](README.md) | [📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект...](README.md) | [➡️ 📘 Учебник: Разширено Мокинг Ядро и Test-Driven Deve...](tdd-mocking-advanced-csharp.md)
 
 ---
 
@@ -190,8 +190,13 @@ public class SpanOptimizationDemo
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ Учебник: Потоци (Streams / I/O), Буфери в RAM, Файло...](streams-files-directories-csharp.md) | [📂 Назад към C# Basic, Fundamentals, Advanced & OOP – Архитектурн... Хъба](README.md) | [📦 Предишен модул: ASP-NET](../ASP-NET/README.md) | [📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: C# Basic, Fundamentals, Advanced & OOP – Архитектурн...](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [➡️ Учебник: Разширено Мокинг Ядро и Test-Driven Develop...](tdd-mocking-advanced-csharp.md)
+[⬅️ 📘 Учебник: Потоци (Streams / I/O), Буфери в RAM, Фа...](streams-files-directories-csharp.md) | [📂 Назад към 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект... Хъба](README.md) | [📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект...](README.md) | [➡️ 📘 Учебник: Разширено Мокинг Ядро и Test-Driven Deve...](tdd-mocking-advanced-csharp.md)
 
-© 2026 Dev-Library / Учебник: Текстообработка, String Immutability, StringBuilder и Span<char> в C#
+© 2026 Dev-Library / 📘 Учебник: Текстообработка, String Immutability, StringBuilder и Span<char> в C#

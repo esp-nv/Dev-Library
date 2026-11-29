@@ -1,4 +1,4 @@
-[⬅️ 02-04-00. Event Loop, Microtasks, Promises & `async/...](02-04-00-Event-Loop-And-Asynchronous-JS.md) | [📂 Назад към JavaScript Language & Architecture Хъба](README.md) | [📦 Предишен модул: HTML5-CSS3-And-SASS](../HTML5-CSS3-And-SASS/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: JavaScript Language & Architecture](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [➡️ 02-05-00. DOM Manipulation, Event Delegation & Web S...](02-05-00-DOM-Events-And-Browser-Storage.md)
+[⬅️ 🟨 02-04-00. Event Loop, Microtasks, Promises & `asy...](02-04-00-Event-Loop-And-Asynchronous-JS.md) | [📂 Назад към 🟨 JavaScript Language & Architecture Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🟨 JavaScript Language & Architecture](README.md) | [➡️ 🟨 02-05-00. DOM Manipulation, Event Delegation & We...](02-05-00-DOM-Events-And-Browser-Storage.md)
 
 ---
 
@@ -153,8 +153,13 @@ controller.abort(); // Прекъсва HTTP заявката веднага (х
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 02-04-00. Event Loop, Microtasks, Promises & `async/...](02-04-00-Event-Loop-And-Asynchronous-JS.md) | [📂 Назад към JavaScript Language & Architecture Хъба](README.md) | [📦 Предишен модул: HTML5-CSS3-And-SASS](../HTML5-CSS3-And-SASS/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: JavaScript Language & Architecture](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [➡️ 02-05-00. DOM Manipulation, Event Delegation & Web S...](02-05-00-DOM-Events-And-Browser-Storage.md)
+[⬅️ 🟨 02-04-00. Event Loop, Microtasks, Promises & `asy...](02-04-00-Event-Loop-And-Asynchronous-JS.md) | [📂 Назад към 🟨 JavaScript Language & Architecture Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🟨 JavaScript Language & Architecture](README.md) | [➡️ 🟨 02-05-00. DOM Manipulation, Event Delegation & We...](02-05-00-DOM-Events-And-Browser-Storage.md)
 
-© 2026 Dev-Library / 02-04-01. Promises, Async/Await & Fetch API — Syntax & Cheat Sheet
+© 2026 Dev-Library / 🟨 02-04-01. Promises, Async/Await & Fetch API — Syntax & Cheat Sheet

@@ -302,8 +302,13 @@ GetCustomAttribute<T>() T (Attribute)    Извличане на прикаче�
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ Учебник: Обектно-Ориентирано Програмиране (OOP) и Па...](OOP-Concepts-And-Keywords.md) | [📂 Назад към C# Basic, Fundamentals, Advanced & OOP – Архитектурн... Хъба](README.md) | [📦 Предишен модул: ASP-NET](../ASP-NET/README.md) | [📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: C# Basic, Fundamentals, Advanced & OOP – Архитектурн...](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [➡️ Учебник: Регулярни изрази (Regex), Групи, Lookaround...](regular-expressions-csharp.md)
+[⬅️ 📘 Учебник: Обектно-Ориентирано Програмиране (OOP) и...](OOP-Concepts-And-Keywords.md) | [📂 Назад към 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект... Хъба](README.md) | [📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект...](README.md) | [➡️ 📘 Учебник: Регулярни изрази (Regex), Групи, Lookaro...](regular-expressions-csharp.md)
 
 © 2026 Dev-Library / reflection-attributes-csharp

@@ -1,4 +1,4 @@
-[⬅️ 04-02-02. SQLAlchemy (Alembic) Migrations: Синтаксис...](04-02-02-Syntax-SQLAlchemy.md) | [📂 Назад към Module 04: Python ORM Хъба](README.md) | [📦 Предишен модул: Module-03-OOP](../Module-03-OOP/README.md) | [📂 Родителски модул: Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 04: Python ORM](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-05-Django-Fundamentals](../Module-05-Django-Fundamentals/README.md) | [➡️ 04-03-01. Django ORM CRUD: Синтаксис от нулата & Che...](04-03-01-Syntax-Django-ORM.md)
+[⬅️ 04-02-02. SQLAlchemy (Alembic) Migrations: Синтаксис...](04-02-02-Syntax-SQLAlchemy.md) | [📂 Назад към Module 04: Python ORM Хъба](README.md) | [📂 Родителски модул: 🐍 Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 04: Python ORM](README.md) | [➡️ 04-03-01. Django ORM CRUD: Синтаксис от нулата & Che...](04-03-01-Syntax-Django-ORM.md)
 
 ---
 
@@ -129,8 +129,13 @@ User.objects.filter(id=1).update(points=F("points") + 50)
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 04-02-02. SQLAlchemy (Alembic) Migrations: Синтаксис...](04-02-02-Syntax-SQLAlchemy.md) | [📂 Назад към Module 04: Python ORM Хъба](README.md) | [📦 Предишен модул: Module-03-OOP](../Module-03-OOP/README.md) | [📂 Родителски модул: Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 04: Python ORM](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-05-Django-Fundamentals](../Module-05-Django-Fundamentals/README.md) | [➡️ 04-03-01. Django ORM CRUD: Синтаксис от нулата & Che...](04-03-01-Syntax-Django-ORM.md)
+[⬅️ 04-02-02. SQLAlchemy (Alembic) Migrations: Синтаксис...](04-02-02-Syntax-SQLAlchemy.md) | [📂 Назад към Module 04: Python ORM Хъба](README.md) | [📂 Родителски модул: 🐍 Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 04: Python ORM](README.md) | [➡️ 04-03-01. Django ORM CRUD: Синтаксис от нулата & Che...](04-03-01-Syntax-Django-ORM.md)
 
 © 2026 Dev-Library / 04-03-00. CRUD Operations and Queries (Теория, `QuerySet` срещу `Session` & Капани)

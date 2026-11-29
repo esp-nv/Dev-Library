@@ -1,4 +1,4 @@
-[⬅️ Глава 3: Свещеният граал на LINQ и Отложено Изпълнение](03-LINQ-Deep-Dive-And-Deferred-Execution.md) | [📂 Назад към C# Basic, Fundamentals, Advanced & OOP – Архитектурн... Хъба](README.md) | [📦 Предишен модул: ASP-NET](../ASP-NET/README.md) | [📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: C# Basic, Fundamentals, Advanced & OOP – Архитектурн...](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [➡️ Глава 4: Анатомия на Колекциите и Управление на Паметта](04-COLECTIONS.md)
+[⬅️ 📘 Глава 3: Свещеният граал на LINQ и Отложено Изпъл...](03-LINQ-Deep-Dive-And-Deferred-Execution.md) | [📂 Назад към 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект... Хъба](README.md) | [📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект...](README.md) | [➡️ 📘 Глава 4: Анатомия на Колекциите и Управление на П...](04-COLECTIONS.md)
 
 ---
 
@@ -108,8 +108,13 @@ Dictionary<string, int> emptyDict = [];
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ Глава 3: Свещеният граал на LINQ и Отложено Изпълнение](03-LINQ-Deep-Dive-And-Deferred-Execution.md) | [📂 Назад към C# Basic, Fundamentals, Advanced & OOP – Архитектурн... Хъба](README.md) | [📦 Предишен модул: ASP-NET](../ASP-NET/README.md) | [📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: C# Basic, Fundamentals, Advanced & OOP – Архитектурн...](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [➡️ Глава 4: Анатомия на Колекциите и Управление на Паметта](04-COLECTIONS.md)
+[⬅️ 📘 Глава 3: Свещеният граал на LINQ и Отложено Изпъл...](03-LINQ-Deep-Dive-And-Deferred-Execution.md) | [📂 Назад към 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект... Хъба](README.md) | [📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект...](README.md) | [➡️ 📘 Глава 4: Анатомия на Колекциите и Управление на П...](04-COLECTIONS.md)
 
-© 2026 Dev-Library / Cheat Sheet: Колекции и Структури от данни в C#
+© 2026 Dev-Library / 📋 Cheat Sheet: Колекции и Структури от данни в C#

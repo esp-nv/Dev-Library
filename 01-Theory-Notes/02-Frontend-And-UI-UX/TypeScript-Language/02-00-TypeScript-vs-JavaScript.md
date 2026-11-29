@@ -1,4 +1,4 @@
-[⬅️ 02-00. Intro to TypeScript, Compiler (tsc) & Archite...](02-00-Intro-To-TypeScript-And-Compiler.md) | [📂 Назад към TypeScript Language Хъба](README.md) | [📦 Предишен модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: TypeScript Language](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [➡️ 02-01-00. Basic Types, Interfaces & Type Aliases](02-01-00-Basic-Types-And-Interfaces.md)
+[⬅️ 02-00. Intro to TypeScript, Compiler (tsc) & Archite...](02-00-Intro-To-TypeScript-And-Compiler.md) | [📂 Назад към 🔷 TypeScript Language Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🔷 TypeScript Language](README.md) | [➡️ 02-01-00. Basic Types, Interfaces & Type Aliases](02-01-00-Basic-Types-And-Interfaces.md)
 
 ---
 
@@ -194,8 +194,13 @@ npx ts-node index.ts          # Директно изпълнение без р�
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 02-00. Intro to TypeScript, Compiler (tsc) & Archite...](02-00-Intro-To-TypeScript-And-Compiler.md) | [📂 Назад към TypeScript Language Хъба](README.md) | [📦 Предишен модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: TypeScript Language](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [➡️ 02-01-00. Basic Types, Interfaces & Type Aliases](02-01-00-Basic-Types-And-Interfaces.md)
+[⬅️ 02-00. Intro to TypeScript, Compiler (tsc) & Archite...](02-00-Intro-To-TypeScript-And-Compiler.md) | [📂 Назад към 🔷 TypeScript Language Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🔷 TypeScript Language](README.md) | [➡️ 02-01-00. Basic Types, Interfaces & Type Aliases](02-01-00-Basic-Types-And-Interfaces.md)
 
 © 2026 Dev-Library / 02-00. TypeScript срещу JavaScript: Архитектурно сравнение, Предимства, Недостатъци и Приложение

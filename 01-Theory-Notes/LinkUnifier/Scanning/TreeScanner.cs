@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Text;
+using System.Text.Encodings.Web;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 using System.Text.RegularExpressions;
@@ -11,8 +12,6 @@ namespace LinkUnifier;
 
 public static class TreeScanner
 {
-    private static readonly Encoding Utf8NoBom = new UTF8Encoding(false);
-
     public static FolderNode BuildAndSaveTree(
         string rootNotesDir,
         string jsonOutputPath,
@@ -20,15 +19,17 @@ public static class TreeScanner
         LinkUnifierConfig? cfg = null)
     {
         cfg ??= new LinkUnifierConfig();
-        var root = ScanNode(rootNotesDir, rootNotesDir, 0, null, cfg);
+        Encoding enc = ResolveEncoding(cfg.FileEncoding);
+        var root = ScanNode(rootNotesDir, rootNotesDir, 0, null, cfg, enc);
 
         var options = new JsonSerializerOptions
         {
             WriteIndented = true,
-            ReferenceHandler = ReferenceHandler.IgnoreCycles
+            ReferenceHandler = ReferenceHandler.IgnoreCycles,
+            Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping
         };
         string json = JsonSerializer.Serialize(root, options);
-        File.WriteAllText(jsonOutputPath, json, Utf8NoBom);
+        File.WriteAllText(jsonOutputPath, json, enc);
 
         if (!string.IsNullOrWhiteSpace(mdOutputPath))
         {
@@ -39,12 +40,33 @@ public static class TreeScanner
         return root;
     }
 
+    public static Encoding ResolveEncoding(string? encodingName)
+    {
+        if (string.IsNullOrWhiteSpace(encodingName) ||
+            encodingName.Equals("utf-8", StringComparison.OrdinalIgnoreCase) ||
+            encodingName.Equals("utf8", StringComparison.OrdinalIgnoreCase))
+        {
+            return new UTF8Encoding(encoderShouldEmitUTF8Identifier: false);
+        }
+
+        try
+        {
+            Encoding.RegisterProvider(CodePagesEncodingProvider.Instance);
+            return Encoding.GetEncoding(encodingName);
+        }
+        catch
+        {
+            return new UTF8Encoding(encoderShouldEmitUTF8Identifier: false);
+        }
+    }
+
     private static FolderNode ScanNode(
         string dirPath,
         string rootNotesDir,
         int depth,
         FolderNode? parent,
-        LinkUnifierConfig cfg)
+        LinkUnifierConfig cfg,
+        Encoding enc)
     {
         string relPath = Path.GetRelativePath(rootNotesDir, dirPath).Replace('\\', '/');
         if (relPath == ".") relPath = "";
@@ -52,7 +74,7 @@ public static class TreeScanner
         string readmePath = Path.Combine(dirPath, "README.md");
         bool hasReadme = File.Exists(readmePath);
         string title = hasReadme
-            ? ExtractTitle(readmePath, Path.GetFileName(dirPath))
+            ? ExtractTitle(readmePath, Path.GetFileName(dirPath), enc)
             : Path.GetFileName(dirPath);
 
         var node = new FolderNode
@@ -75,8 +97,15 @@ public static class TreeScanner
             {
                 FileName = fileName,
                 RelativePath = Path.GetRelativePath(rootNotesDir, file).Replace('\\', '/'),
-                Title = ExtractTitle(file, Path.GetFileNameWithoutExtension(file))
+                Title = ExtractTitle(file, Path.GetFileNameWithoutExtension(file), enc)
             });
+        }
+
+        // Свързване на PrevLessonFile и NextLessonFile в рамките на папката
+        for (int i = 0; i < node.Lessons.Count; i++)
+        {
+            node.Lessons[i].PrevLessonFile = i > 0 ? node.Lessons[i - 1].FileName : null;
+            node.Lessons[i].NextLessonFile = i < node.Lessons.Count - 1 ? node.Lessons[i + 1].FileName : null;
         }
 
         foreach (var subDir in Directory.GetDirectories(dirPath).OrderBy(d => d, StringComparer.OrdinalIgnoreCase))
@@ -85,16 +114,17 @@ public static class TreeScanner
             if (name.StartsWith(".") || cfg.IgnoredFolders.Contains(name, StringComparer.OrdinalIgnoreCase))
                 continue;
 
-            node.SubFolders.Add(ScanNode(subDir, rootNotesDir, depth + 1, node, cfg));
+            node.SubFolders.Add(ScanNode(subDir, rootNotesDir, depth + 1, node, cfg, enc));
         }
 
         return node;
     }
 
-    public static string ExtractTitle(string mdPath, string fallback)
+    public static string ExtractTitle(string mdPath, string fallback, Encoding? enc = null)
     {
         if (!File.Exists(mdPath)) return fallback;
-        foreach (var line in File.ReadLines(mdPath).Take(30))
+        enc ??= new UTF8Encoding(false);
+        foreach (var line in File.ReadLines(mdPath, enc).Take(30))
         {
             var m = Regex.Match(line.Trim(), @"^#{1,2}\s+(.+)$");
             if (m.Success)

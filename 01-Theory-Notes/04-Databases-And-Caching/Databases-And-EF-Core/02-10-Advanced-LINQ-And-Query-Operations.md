@@ -1,4 +1,4 @@
-[⬅️ 02-09. Валидации с Data Annotations и Специфични Атр...](02-09-Data-Annotations-Validation-And-Attributes.md) | [📂 Назад към Databases & Entity Framework Core — Пълен Архитектур... Хъба](README.md) | [🌐 Домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Databases & Entity Framework Core — Пълен Архитектур...](README.md) | [🌐 Следващ домейн: 05. QA и Автоматизирано Тестване](../../05-QA-And-Test-Automation/README.md) | [📦 Следващ модул: Databases-SQL-And-NoSQL](../Databases-SQL-And-NoSQL/README.md) | [➡️ 03-00. Напреднали защити в DbContext, Глобални филтр...](03-00-ADVANCED-DBCONTEXT-PROTECTIONS-INTRO.md)
+[⬅️ 02-09. Валидации с Data Annotations и Специфични Атр...](02-09-Data-Annotations-Validation-And-Attributes.md) | [📂 Назад към Databases & Entity Framework Core — Пълен Архитектур... Хъба](README.md) | [🌐 Домейн: 🗄️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Databases & Entity Framework Core — Пълен Архитектур...](README.md) | [➡️ 03-00. Напреднали защити в DbContext, Глобални филтр...](03-00-ADVANCED-DBCONTEXT-PROTECTIONS-INTRO.md)
 
 ---
 
@@ -97,8 +97,13 @@ public class Product
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 02-09. Валидации с Data Annotations и Специфични Атр...](02-09-Data-Annotations-Validation-And-Attributes.md) | [📂 Назад към Databases & Entity Framework Core — Пълен Архитектур... Хъба](README.md) | [🌐 Домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Databases & Entity Framework Core — Пълен Архитектур...](README.md) | [🌐 Следващ домейн: 05. QA и Автоматизирано Тестване](../../05-QA-And-Test-Automation/README.md) | [📦 Следващ модул: Databases-SQL-And-NoSQL](../Databases-SQL-And-NoSQL/README.md) | [➡️ 03-00. Напреднали защити в DbContext, Глобални филтр...](03-00-ADVANCED-DBCONTEXT-PROTECTIONS-INTRO.md)
+[⬅️ 02-09. Валидации с Data Annotations и Специфични Атр...](02-09-Data-Annotations-Validation-And-Attributes.md) | [📂 Назад към Databases & Entity Framework Core — Пълен Архитектур... Хъба](README.md) | [🌐 Домейн: 🗄️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Databases & Entity Framework Core — Пълен Архитектур...](README.md) | [➡️ 03-00. Напреднали защити в DbContext, Глобални филтр...](03-00-ADVANCED-DBCONTEXT-PROTECTIONS-INTRO.md)
 
 © 2026 Dev-Library / 02-10. Напреднал LINQ, Стратегии за зареждане и Конкурентност

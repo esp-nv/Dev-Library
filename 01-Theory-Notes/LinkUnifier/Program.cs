@@ -44,9 +44,10 @@ internal static class Program
             Console.WriteLine(" 10. 🧩 Интерактивен одит САМО на линкове към несъществуващи файлове (текст + път)");
             Console.WriteLine(" 11. 🧹 Изчистване на историята и отчетите (Reset за нова библиотека / чист старт)");
             Console.WriteLine(" 12. 🧪 Демо режим (сканиране на samples/demo-library -> samples/demo-reports)");
+            Console.WriteLine(" 13. 📜 История на одитите и поправките по дати (преглед, търсене и прогрес във времето)");
             Console.WriteLine("  0. ❌ Изход");
 
-            Console.Write("\n👉 Избери опция [0-12]: ");
+            Console.Write("\n👉 Избери опция [0-13]: ");
 
             string choice = Console.ReadLine()?.Trim() ?? "0";
             if (choice == "0")
@@ -92,17 +93,33 @@ internal static class Program
 
                 case "7":
                     rootTree = TreeScanner.BuildAndSaveTree(rootNotesDir, jsonMapPath, mdMapPath, cfg);
-                    NavigationSyncer.SyncAll(rootTree, rootNotesDir, stats);
-                    InteractiveAuditRunner.Run(rootNotesDir, stats, cfg, anchorsOnly: false);
-                    ScaffoldGenerator.RunInteractiveScaffolding(rootNotesDir, jsonMapPath, stats, ref rootTree);
+                    Console.Write("👉 Стъпка 2/5: Да стартирам ли CRUD управление (Опция 2)? (y/n): ");
+                    if ((Console.ReadLine()?.Trim().ToLowerInvariant() ?? "n") == "y")
+                        CrudManager.RunCrudSubmenu(rootNotesDir, jsonMapPath, mdMapPath, stats, ref rootTree);
+
+                    Console.Write("👉 Стъпка 3/5: Да синхронизирам ли Navbar и Footer (Опция 3)? (y/n): ");
+                    if ((Console.ReadLine()?.Trim().ToLowerInvariant() ?? "n") == "y")
+                        NavigationSyncer.SyncAll(rootTree!, rootNotesDir, stats);
+
+                    Console.Write("👉 Стъпка 4/5: Да пусна ли интерактивен одит на счупени линкове и котви (Опция 4)? (y/n): ");
+                    if ((Console.ReadLine()?.Trim().ToLowerInvariant() ?? "n") == "y")
+                        InteractiveAuditRunner.Run(rootNotesDir, stats, cfg, anchorsOnly: false);
+
+                    Console.Write("👉 Стъпка 5/5: Да отворя ли генератора за нови секции/файлове Scaffolding (Опция 9)? (y/n): ");
+                    if ((Console.ReadLine()?.Trim().ToLowerInvariant() ?? "n") == "y")
+                        ScaffoldGenerator.RunInteractiveScaffolding(rootNotesDir, jsonMapPath, stats, ref rootTree);
+
                     SaveAll(rootNotesDir, jsonMapPath, mdMapPath, reportsDir, stats, cfg);
                     break;
 
+
                 case "8":
+                    Console.WriteLine("⚡ Стартиране на пълен САМО-ОДИТ цикъл (Read-Only — без промяна на файлове)...");
                     LinkScanner.ScanAll(rootNotesDir, stats, cfg);
                     SaveAll(rootNotesDir, jsonMapPath, mdMapPath, reportsDir, stats, cfg);
-                    Console.WriteLine($"✅ Съкратеният одит приключи! Виж {toolFolderName}/{cfg.ReportsFolderName}/{cfg.SummaryReportFile} и {cfg.MissingFilesReportFile}.");
+                    Console.WriteLine("✅ Съкратеният Read-Only одит завърши! Нито един файл в библиотеката не е променен.");
                     break;
+
 
                 case "9":
                     ScaffoldGenerator.RunInteractiveScaffolding(rootNotesDir, jsonMapPath, stats, ref rootTree);
@@ -140,25 +157,30 @@ internal static class Program
                     break;
 
                 case "12":
-                {
-                    string demoRoot = Path.Combine(projectDir, "samples", "demo-library");
-                    string demoReports = Path.Combine(projectDir, "samples", "demo-reports");
-                    string demoJson = Path.Combine(demoReports, cfg.JsonMapFileName);
-                    string demoMd = Path.Combine(demoReports, cfg.TreeMapReportFile);
-
-                    if (!Directory.Exists(demoRoot))
                     {
-                        Console.WriteLine($"⚠️ Демо папката не съществува: {demoRoot}");
+                        string demoRoot = Path.Combine(projectDir, "samples", "demo-library");
+                        string demoReports = Path.Combine(projectDir, "samples", "demo-reports");
+                        string demoJson = Path.Combine(demoReports, cfg.JsonMapFileName);
+                        string demoMd = Path.Combine(demoReports, cfg.TreeMapReportFile);
+
+                        if (!Directory.Exists(demoRoot))
+                        {
+                            Console.WriteLine($"⚠️ Демо папката не съществува: {demoRoot}");
+                            break;
+                        }
+
+                        Directory.CreateDirectory(demoReports);
+                        var demoStats = new AuditStats();
+                        LinkScanner.ScanAll(demoRoot, demoStats, cfg);
+                        SaveAll(demoRoot, demoJson, demoMd, demoReports, demoStats, cfg);
+                        Console.WriteLine($"✅ Демо одитът приключи! Виж генерираните примери в: {demoReports}");
                         break;
                     }
-
-                    Directory.CreateDirectory(demoReports);
-                    var demoStats = new AuditStats();
-                    LinkScanner.ScanAll(demoRoot, demoStats, cfg);
-                    SaveAll(demoRoot, demoJson, demoMd, demoReports, demoStats, cfg);
-                    Console.WriteLine($"✅ Демо одитът приключи! Виж генерираните примери в: {demoReports}");
+                case "13":
+                    AuditHistoryManager.RunInteractiveHistoryMenu(projectDir, rootNotesDir, stats);
                     break;
-                }
+
+
 
                 default:
                     Console.WriteLine("⚠️ Невалиден избор. Моля, въведи цифра от 0 до 12.");
@@ -182,8 +204,8 @@ internal static class Program
             if (dir.GetFiles("*.csproj").Length > 0)
                 return dir.FullName;
 
-                        var childWithCsproj = dir.GetDirectories()
-                .FirstOrDefault(d => !d.Name.StartsWith(".") && d.GetFiles("*.csproj").Length > 0);
+            var childWithCsproj = dir.GetDirectories()
+    .FirstOrDefault(d => !d.Name.StartsWith(".") && d.GetFiles("*.csproj").Length > 0);
             if (childWithCsproj != null)
                 return childWithCsproj.FullName;
 

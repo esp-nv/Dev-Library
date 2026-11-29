@@ -500,8 +500,13 @@ LINQ → почти приключен; остават малко задачи �
 
 
 
+
+
+
+
+
 ---
 
-[📂 Назад към 01-Personal-Checklists Хъба](README.md) | [🌐 Домейн: Примерни Пътеки за Учене и Инженерни Сравнения](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01-Personal-Checklists](README.md) | [🌐 Следващ домейн: ️ 01. Инструменти, Контрол на Версиите и Алгоритми](../../01-Core-Tools-And-Fundamentals/README.md) | [➡️ 14-09-all](14-09-all.md)
+[📂 Назад към 📦 01-Personal-Checklists Хъба](README.md) | [🌐 Домейн: 🧭 Примерни Пътеки за Учене и Инженерни Сравнения](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 📦 01-Personal-Checklists](README.md) | [➡️ 14-09-all](14-09-all.md)
 
 © 2026 Dev-Library / 11-09-for-tommorow

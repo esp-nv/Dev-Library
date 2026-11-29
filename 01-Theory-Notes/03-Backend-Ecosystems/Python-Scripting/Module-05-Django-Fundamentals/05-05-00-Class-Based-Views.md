@@ -1,4 +1,4 @@
-[⬅️ 05-04-01. Django Forms and ModelForms: Синтаксис от ...](05-04-01-Syntax-Forms-And-ModelForms.md) | [📂 Назад към Module 05: Django Fundamentals Хъба](README.md) | [📦 Предишен модул: Module-04-Python-ORM](../Module-04-Python-ORM/README.md) | [📂 Родителски модул: Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 05: Django Fundamentals](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-06-Django-Advanced](../Module-06-Django-Advanced/README.md) | [➡️ 05-05-01. Class-Based Views (CBV): Синтаксис от нула...](05-05-01-Syntax-Class-Based-Views.md)
+[⬅️ 05-04-01. Django Forms and ModelForms: Синтаксис от ...](05-04-01-Syntax-Forms-And-ModelForms.md) | [📂 Назад към Module 05: Django Fundamentals Хъба](README.md) | [📂 Родителски модул: 🐍 Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 05: Django Fundamentals](README.md) | [➡️ 05-05-01. Class-Based Views (CBV): Синтаксис от нула...](05-05-01-Syntax-Class-Based-Views.md)
 
 ---
 
@@ -135,8 +135,13 @@ class BookCreateView(LoginRequiredMixin, CreateView):
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 05-04-01. Django Forms and ModelForms: Синтаксис от ...](05-04-01-Syntax-Forms-And-ModelForms.md) | [📂 Назад към Module 05: Django Fundamentals Хъба](README.md) | [📦 Предишен модул: Module-04-Python-ORM](../Module-04-Python-ORM/README.md) | [📂 Родителски модул: Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 05: Django Fundamentals](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-06-Django-Advanced](../Module-06-Django-Advanced/README.md) | [➡️ 05-05-01. Class-Based Views (CBV): Синтаксис от нула...](05-05-01-Syntax-Class-Based-Views.md)
+[⬅️ 05-04-01. Django Forms and ModelForms: Синтаксис от ...](05-04-01-Syntax-Forms-And-ModelForms.md) | [📂 Назад към Module 05: Django Fundamentals Хъба](README.md) | [📂 Родителски модул: 🐍 Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 05: Django Fundamentals](README.md) | [➡️ 05-05-01. Class-Based Views (CBV): Синтаксис от нула...](05-05-01-Syntax-Class-Based-Views.md)
 
 © 2026 Dev-Library / 05-05-00. Class-Based Views (Теория, Generic Views, Mixins & Капани)

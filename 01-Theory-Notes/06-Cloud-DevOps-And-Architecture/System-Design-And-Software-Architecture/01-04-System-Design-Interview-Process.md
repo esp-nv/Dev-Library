@@ -1,4 +1,4 @@
-[⬅️ 01-03. Архитектурни принципи, Качества и Търговски к...](01-03-Architectural-Attributes-And-TradeOffs.md) | [📂 Назад към Системен Дизайн и Софтуерна Архитектура Хъба](README.md) | [🌐 Домейн: ️ 06. Облачна Инфраструктура, DevOps и Системна Архи...](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Системен Дизайн и Софтуерна Архитектура](README.md) | [🌐 Следващ домейн: 07-Game-Development](../../07-Game-Development/README.md) | [📦 Следващ модул: Technical-SEO-And-Web-Vitals](../Technical-SEO-And-Web-Vitals/README.md) | [➡️ 01-05. Дълбоко гмуркане: Комуникация между Микроуслуги](01-05-Deep-Dive-Microservices-Communication.md)
+[⬅️ 01-03. Архитектурни принципи, Качества и Търговски к...](01-03-Architectural-Attributes-And-TradeOffs.md) | [📂 Назад към Системен Дизайн и Софтуерна Архитектура Хъба](README.md) | [🌐 Домейн: ☁️ 06. Облачна Инфраструктура, DevOps и Системна Арх...](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Системен Дизайн и Софтуерна Архитектура](README.md) | [➡️ 01-05. Дълбоко гмуркане: Комуникация между Микроуслуги](01-05-Deep-Dive-Microservices-Communication.md)
 
 ---
 
@@ -87,8 +87,13 @@
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 01-03. Архитектурни принципи, Качества и Търговски к...](01-03-Architectural-Attributes-And-TradeOffs.md) | [📂 Назад към Системен Дизайн и Софтуерна Архитектура Хъба](README.md) | [🌐 Домейн: ️ 06. Облачна Инфраструктура, DevOps и Системна Архи...](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Системен Дизайн и Софтуерна Архитектура](README.md) | [🌐 Следващ домейн: 07-Game-Development](../../07-Game-Development/README.md) | [📦 Следващ модул: Technical-SEO-And-Web-Vitals](../Technical-SEO-And-Web-Vitals/README.md) | [➡️ 01-05. Дълбоко гмуркане: Комуникация между Микроуслуги](01-05-Deep-Dive-Microservices-Communication.md)
+[⬅️ 01-03. Архитектурни принципи, Качества и Търговски к...](01-03-Architectural-Attributes-And-TradeOffs.md) | [📂 Назад към Системен Дизайн и Софтуерна Архитектура Хъба](README.md) | [🌐 Домейн: ☁️ 06. Облачна Инфраструктура, DevOps и Системна Арх...](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Системен Дизайн и Софтуерна Архитектура](README.md) | [➡️ 01-05. Дълбоко гмуркане: Комуникация между Микроуслуги](01-05-Deep-Dive-Microservices-Communication.md)
 
 © 2026 Dev-Library / 01-04. Процес на проектиране: Алгоритъм за изграждане на системи от нулата

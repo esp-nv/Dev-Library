@@ -1,4 +1,4 @@
-[⬅️ 00-07. Архитектурни карти и софтуерни потоци на данни](00-05-System-Architecture-And-Data-Flow-Blueprints.md) | [📂 Назад към ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас Хъба](README.md) | [📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: C-Sharp-Fundamentals](../C-Sharp-Fundamentals/README.md) | [➡️ 00-04. Пълен диагностичен наръчник за Chrome DevTools](00-Chrome-DevTools-Full-Diagnostic-Guide.md)
+[⬅️ 00-07. Архитектурни карти и софтуерни потоци на данни](00-05-System-Architecture-And-Data-Flow-Blueprints.md) | [📂 Назад към ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас Хъба](README.md) | [📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас](README.md) | [➡️ 00-04. Пълен диагностичен наръчник за Chrome DevTools](00-Chrome-DevTools-Full-Diagnostic-Guide.md)
 
 ---
 
@@ -130,8 +130,13 @@ public class StockController : ControllerBase
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 00-07. Архитектурни карти и софтуерни потоци на данни](00-05-System-Architecture-And-Data-Flow-Blueprints.md) | [📂 Назад към ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас Хъба](README.md) | [📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: C-Sharp-Fundamentals](../C-Sharp-Fundamentals/README.md) | [➡️ 00-04. Пълен диагностичен наръчник за Chrome DevTools](00-Chrome-DevTools-Full-Diagnostic-Guide.md)
+[⬅️ 00-07. Архитектурни карти и софтуерни потоци на данни](00-05-System-Architecture-And-Data-Flow-Blueprints.md) | [📂 Назад към ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас Хъба](README.md) | [📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас](README.md) | [➡️ 00-04. Пълен диагностичен наръчник за Chrome DevTools](00-Chrome-DevTools-Full-Diagnostic-Guide.md)
 
 © 2026 Dev-Library / 00-06. Глобален уеб справочник за HTTP статус кодове в ASP.NET Core

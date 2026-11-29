@@ -1,3 +1,7 @@
+[📂 Назад към 📦 Web-Development Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md) | [➡️ 📘 Глава 6: Жизнен цикъл и Архитектура на ASP.NET Co...](2026-11-03_ASP-NET-Core-MVC-Complete-Map.md)
+
+---
+
 # 📘 Глава 6: Архитектура на ASP.NET Core MVC (Пълен Учебник)
 **Статус:** Актуализиран учебен материал | **Цел:** Пълен мисловен модел на потока данни от Базата до Екрана
 
@@ -39,3 +43,10 @@
 За мапиране на големи обекти се използва библиотеката `AutoMapper` с методи като `_mapper.Map<Product>(model)` или LINQ разширението `ProjectTo` за максимална бързина.
 
 Пълната софтуерна архитектурна карта и примерен код за ASP.NET Core MVC, включващ слоевете Model, View, Controller, конфигурациите с EF Core и примерите за структуриране на проекта, можете да намерите директно в приложената документация [Dev-Library/01-Theory-Notes/Web-Development/asp-net-core-mvc.md]
+
+
+---
+
+[📂 Назад към 📦 Web-Development Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md) | [➡️ 📘 Глава 6: Жизнен цикъл и Архитектура на ASP.NET Co...](2026-11-03_ASP-NET-Core-MVC-Complete-Map.md)
+
+© 2026 Dev-Library / 📘 Глава 6: Архитектура на ASP.NET Core MVC (Пълен Учебник)

@@ -1,4 +1,4 @@
-[⬅️ Cheat Sheet: Регулярни изрази (Regex) в C#](12-01-Regex-Cheat-Sheet.md) | [📂 Назад към C# Basic, Fundamentals, Advanced & OOP – Архитектурн... Хъба](README.md) | [📦 Предишен модул: ASP-NET](../ASP-NET/README.md) | [📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: C# Basic, Fundamentals, Advanced & OOP – Архитектурн...](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [➡️ Глава 13: Потоци (Streams / I/O), Файлове и Директор...](13-STREAMS-FILES-DIRECTORIES.md)
+[⬅️ 📋 Cheat Sheet: Регулярни изрази (Regex) в C#](12-01-Regex-Cheat-Sheet.md) | [📂 Назад към 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект... Хъба](README.md) | [📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект...](README.md) | [➡️ 📘 Глава 13: Потоци (Streams / I/O), Файлове и Дирек...](13-STREAMS-FILES-DIRECTORIES.md)
 
 ---
 
@@ -102,8 +102,13 @@ if (match.Success)
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ Cheat Sheet: Регулярни изрази (Regex) в C#](12-01-Regex-Cheat-Sheet.md) | [📂 Назад към C# Basic, Fundamentals, Advanced & OOP – Архитектурн... Хъба](README.md) | [📦 Предишен модул: ASP-NET](../ASP-NET/README.md) | [📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: C# Basic, Fundamentals, Advanced & OOP – Архитектурн...](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [➡️ Глава 13: Потоци (Streams / I/O), Файлове и Директор...](13-STREAMS-FILES-DIRECTORIES.md)
+[⬅️ 📋 Cheat Sheet: Регулярни изрази (Regex) в C#](12-01-Regex-Cheat-Sheet.md) | [📂 Назад към 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект... Хъба](README.md) | [📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект...](README.md) | [➡️ 📘 Глава 13: Потоци (Streams / I/O), Файлове и Дирек...](13-STREAMS-FILES-DIRECTORIES.md)
 
-© 2026 Dev-Library / Глава 12: Регулярни изрази (Regular Expressions / Regex)
+© 2026 Dev-Library / 📘 Глава 12: Регулярни изрази (Regular Expressions / Regex)

@@ -1,4 +1,4 @@
-[⬅️ 03-00. Intro: Въведение в Spring Data, Hibernate & А...](03-00-Intro.md) | [📂 Назад към Module 03: Spring Data Хъба](README.md) | [📦 Предишен модул: Module-02-Java-OOP](../Module-02-Java-OOP/README.md) | [📂 Родителски модул: Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 03: Spring Data](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-04-Spring-Fundamentals](../Module-04-Spring-Fundamentals/README.md) | [➡️ 03-01-01. DB Apps Introduction (JDBC): Синтаксис от ...](03-01-01-Syntax-JDBC-Introduction.md)
+[⬅️ 03-00. Intro: Въведение в Spring Data, Hibernate & А...](03-00-Intro.md) | [📂 Назад към Module 03: Spring Data Хъба](README.md) | [📂 Родителски модул: ☕ Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 03: Spring Data](README.md) | [➡️ 03-01-01. DB Apps Introduction (JDBC): Синтаксис от ...](03-01-01-Syntax-JDBC-Introduction.md)
 
 ---
 
@@ -80,8 +80,13 @@ public class SafeJdbcQuery {
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 03-00. Intro: Въведение в Spring Data, Hibernate & А...](03-00-Intro.md) | [📂 Назад към Module 03: Spring Data Хъба](README.md) | [📦 Предишен модул: Module-02-Java-OOP](../Module-02-Java-OOP/README.md) | [📂 Родителски модул: Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 03: Spring Data](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-04-Spring-Fundamentals](../Module-04-Spring-Fundamentals/README.md) | [➡️ 03-01-01. DB Apps Introduction (JDBC): Синтаксис от ...](03-01-01-Syntax-JDBC-Introduction.md)
+[⬅️ 03-00. Intro: Въведение в Spring Data, Hibernate & А...](03-00-Intro.md) | [📂 Назад към Module 03: Spring Data Хъба](README.md) | [📂 Родителски модул: ☕ Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 03: Spring Data](README.md) | [➡️ 03-01-01. DB Apps Introduction (JDBC): Синтаксис от ...](03-01-01-Syntax-JDBC-Introduction.md)
 
 © 2026 Dev-Library / 03-01-00. DB Apps Introduction (JDBC, `PreparedStatement` & HikariCP — Теория & Капани)

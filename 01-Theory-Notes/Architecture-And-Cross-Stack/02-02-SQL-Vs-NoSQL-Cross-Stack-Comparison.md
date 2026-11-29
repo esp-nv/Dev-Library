@@ -1,4 +1,4 @@
-⬅️ [02-01. Архитектурни стилове: Монолит, Микроуслуги и Serverless](02-01-Architectural-Styles-Monolith-Microservices-Serverless.md) | 📂 [Глава 02-00. Софтуерни архитектури и Бази данни (Кратък справочник)](02-00-SOFTWARE-ARCHITECTURE-OVERVIEW.md) | [02-03. Интервю Справочник](02-03-SQL-Vs-NoSQL-Interview-CheatSheet.md)
+[⬅️ 02-01. Архитектурни стилове: Монолит, Микроуслуги и ...](02-01-Architectural-Styles-Monolith-Microservices-Serverless.md) | [📂 Назад към Architecture & Cross-Stack — Фундаментален Архитекту... Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md) | [➡️ 02-03. Сравнение на Бази Данни: SQL срещу NoSQL](02-03-SQL-Vs-NoSQL-Interview-CheatSheet.md)
 
 ---
 
@@ -87,7 +87,10 @@ GET user:101
 * **Какво се случва:** Създаваш таблица с име `Users` (с главна буква) в PostgreSQL през C# код. Когато се опиташ да пуснеш сурова SQL заявка `SELECT * FROM Users`, Postgres хвърля грешка, че таблицата не съществува, защото по подразбиране превръща всичко в малки букви (`users`).
 * **Как да избегнеш:** В PostgreSQL винаги използвай `snake_case` конвенция за именуване на таблици и колони (напр. `user_orders`, `is_active`).
 
+
+
 ---
-⬅️ [02-01. Архитектурни стилове: Монолит, Микроуслуги и Serverless](02-01-Architectural-Styles-Monolith-Microservices-Serverless.md) | 📂 [Глава 02-00. Софтуерни архитектури и Бази данни (Кратък справочник)](02-00-SOFTWARE-ARCHITECTURE-OVERVIEW.md) | [02-03. Интервю Справочник](02-03-SQL-Vs-NoSQL-Interview-CheatSheet.md)
+
+[⬅️ 02-01. Архитектурни стилове: Монолит, Микроуслуги и ...](02-01-Architectural-Styles-Monolith-Microservices-Serverless.md) | [📂 Назад към Architecture & Cross-Stack — Фундаментален Архитекту... Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md) | [➡️ 02-03. Сравнение на Бази Данни: SQL срещу NoSQL](02-03-SQL-Vs-NoSQL-Interview-CheatSheet.md)
 
 © 2026 Dev-Library / 02-02. SQL срещу NoSQL: Cross-Stack Сравнение на Концепциите

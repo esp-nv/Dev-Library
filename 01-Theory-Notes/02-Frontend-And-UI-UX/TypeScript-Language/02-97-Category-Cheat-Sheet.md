@@ -1,4 +1,4 @@
-[⬅️ 02-09. TypeScript Оптимизации: Кое е грешно, защо и ...](02-96-Performance-And-Optimizations.md) | [📂 Назад към TypeScript Language Хъба](README.md) | [📦 Предишен модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: TypeScript Language](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [➡️ 02-11. TypeScript Common Errors, Edge Cases & Fixes](02-98-Common-Errors-And-Fixes.md)
+[⬅️ 02-09. TypeScript Оптимизации: Кое е грешно, защо и ...](02-96-Performance-And-Optimizations.md) | [📂 Назад към 🔷 TypeScript Language Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🔷 TypeScript Language](README.md) | [➡️ 02-11. TypeScript Common Errors, Edge Cases & Fixes](02-98-Common-Errors-And-Fixes.md)
 
 ---
 
@@ -128,8 +128,13 @@ const HTTP_STATUS = {
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 02-09. TypeScript Оптимизации: Кое е грешно, защо и ...](02-96-Performance-And-Optimizations.md) | [📂 Назад към TypeScript Language Хъба](README.md) | [📦 Предишен модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: TypeScript Language](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [➡️ 02-11. TypeScript Common Errors, Edge Cases & Fixes](02-98-Common-Errors-And-Fixes.md)
+[⬅️ 02-09. TypeScript Оптимизации: Кое е грешно, защо и ...](02-96-Performance-And-Optimizations.md) | [📂 Назад към 🔷 TypeScript Language Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🔷 TypeScript Language](README.md) | [➡️ 02-11. TypeScript Common Errors, Edge Cases & Fixes](02-98-Common-Errors-And-Fixes.md)
 
 © 2026 Dev-Library / 02-10. TypeScript Category Cheat Sheet: Пълно обобщение по категории

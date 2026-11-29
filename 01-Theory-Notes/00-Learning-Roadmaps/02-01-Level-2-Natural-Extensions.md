@@ -1,4 +1,4 @@
-[⬅️ 01-01-Level-1-The-Quick-Wins](01-01-Level-1-The-Quick-Wins.md) | [📂 Назад към Примерни Пътеки за Учене и Инженерни Сравнения Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md) | [📂 Текуща папка: Примерни Пътеки за Учене и Инженерни Сравнения](README.md) | [🌐 Следващ домейн: ️ 01. Инструменти, Контрол на Версиите и Алгоритми](../01-Core-Tools-And-Fundamentals/README.md) | [📦 Следващ модул: 01-Core-Tools-And-Fundamentals](../01-Core-Tools-And-Fundamentals/README.md) | [➡️ Инженерен Наръчник: Как да изберем правилния Език, Т...](FRAMEWORK-AND-TECH-SELECTION-GUIDE.md)
+[⬅️ 01-01. Ниво 1: Бързите победи](01-01-Level-1-The-Quick-Wins.md) | [📂 Назад към 🧭 Примерни Пътеки за Учене и Инженерни Сравнения Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md) | [➡️ 🧭 Инженерен Наръчник: Как да изберем правилния Език...](FRAMEWORK-AND-TECH-SELECTION-GUIDE.md)
 
 ---
 
@@ -30,7 +30,7 @@
     ```
 *   **Системен капан и решение:** `NoSuchElementException` или `StaleElementReferenceException` заради `Thread.Sleep()`. Винаги използвайте **`WebDriverWait`** с `ExpectedConditions` и стабилни `data-testid` атрибути.
 
-👉 **За повече информация и пълни лекции:** Вижте главния навигационен индекс в [01-QA-Automation/README.md](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/01-QA-Automation/README.md).
+👉 **За повече информация и пълни лекции:** Вижте главния навигационен индекс в [01-QA-Automation/README.md](../05-QA-And-Test-Automation/01-QA-Automation/README.md).
 
 ---
 
@@ -50,7 +50,7 @@
     ```
 *   **Системен капан и решение:** Използване на типа `any`, който изключва компилатора на TypeScript. Винаги използвайте **`unknown`** с Type Guards или строги интерфейси.
 
-👉 **За повече информация и пълни лекции:** Вижте главния навигационен индекс в [02-TypeScript-Language/README.md](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/README.md).
+👉 **За повече информация и пълни лекции:** Вижте главния навигационен индекс в [02-TypeScript-Language/README.md](../02-Frontend-And-UI-UX/TypeScript-Language/README.md).
 
 ---
 
@@ -70,7 +70,7 @@
     ```
 *   **Системен капан и решение:** Мутируем аргумент по подразбиране (`def add(item, items=[])`) или споделен списък на ниво клас. Винаги използвайте `items: list[str] | None = None` и инициализирайте `self.items = []` вътре в `__init__`.
 
-👉 **За повече информация и пълни лекции:** Вижте главния навигационен индекс в [03-Python-Scripting/README.md](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/03-Python-Scripting/README.md).
+👉 **За повече информация и пълни лекции:** Вижте главния навигационен индекс в [03-Python-Scripting/README.md](../03-Backend-Ecosystems/Python-Scripting/README.md).
 
 ---
 
@@ -92,7 +92,7 @@
     ```
 *   **Системен капан и решение:** `NullPointerException`, `LazyInitializationException` извън `@Transactional` или N+1 заявки при `@OneToMany`. Винаги използвайте `Optional<T>`, `FetchType.LAZY` с `JOIN FETCH` и мапинг към неизменяеми `record` DTO обекти.
 
-👉 **За повече информация и пълни лекции:** Вижте главния навигационен индекс (с всички 5 модула: Java Fundamentals, Java OOP, Spring Data, Spring Fundamentals и Spring Advanced) в [04-Java-Ecosystem/README.md](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/04-Java-Ecosystem/README.md).
+👉 **За повече информация и пълни лекции:** Вижте главния навигационен индекс (с всички 5 модула: Java Fundamentals, Java OOP, Spring Data, Spring Fundamentals и Spring Advanced) в [04-Java-Ecosystem/README.md](../03-Backend-Ecosystems/Java-Ecosystem/README.md).
 
 ---
 
@@ -100,39 +100,39 @@
 
 Директна навигация към всички папки, модули и файлове в **`02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/`**:
 
-* 📂 **[Главен индекс на Ниво 2 (README.md)](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/README.md)**
 * **01. QA Automation (C# + Selenium WebDriver + NUnit)**
-  * 📂 **[Индекс на 01-QA-Automation](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/01-QA-Automation/README.md)**
-  * 📄 [01-00. QA Automation And Selenium Basics](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/01-QA-Automation/01-00-QA-Automation-And-Selenium-Basics.md)
-  * 📄 [01-01. DOM Selectors And XPath Strategies](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/01-QA-Automation/01-01-DOM-Selectors-And-XPath-Strategies.md)
-  * 📄 [01-02. Advanced QA Traps And Snippets](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/01-QA-Automation/01-02-Advanced-QA-Traps-And-Snippets.md)
-  * 📄 [01-03. QA Cheat Sheet And Reference Guide](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/01-QA-Automation/01-03-QA-Cheat-Sheet-And-Reference-Guide.md)
+  * 📄 [01-00. QA Automation And Selenium Basics](../03-Backend-Ecosystems/Java-Ecosystem/Module-01-Java-Fundamentals/01-00-Intro-And-JVM.md)
+  * 📄 [01-01. DOM Selectors And XPath Strategies](../02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/01-01-00-HTML5-And-CSS3-Basics.md)
+  * 📄 [01-02. Advanced QA Traps And Snippets](../03-Backend-Ecosystems/Java-Ecosystem/Module-01-Java-Fundamentals/01-02-00-Data-Types-And-Variables.md)
+  * 📄 [01-03. QA Cheat Sheet And Reference Guide](../03-Backend-Ecosystems/C-Sharp-And-ASP-NET/ASP-NET/01-03-Model-Binding-And-Data-Validation.md)
 * **02. TypeScript Language**
-  * 📂 **[Индекс на 02-TypeScript-Language](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/README.md)**
+  * 📂 **[Индекс на 02-TypeScript-Language](../02-Frontend-And-UI-UX/TypeScript-Language/README.md)**
   * 📄 [02-00. TypeScript vs JavaScript](../02-Frontend-And-UI-UX/TypeScript-Language/02-00-TypeScript-vs-JavaScript.md)
-  * 📄 [02-01. Introduction to TypeScript](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-01-Introduction-to-TypeScript.md)
-  * 📄 [02-02. Advanced Data Types](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-02-Advanced-Data-Types.md)
-  * 📄 [02-03. OOP in TypeScript](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-03-OOP-in-TypeScript.md)
-  * 📄 [02-04. Mastering Generics](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-04-Mastering-Generics.md)
-  * 📄 [02-05. TypeScript Decorators](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-05-TypeScript-Decorators.md)
-  * 📄 [02-06. TypeScript Traps And Snippets](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-06-TypeScript-Traps-And-Snippets.md)
-  * 📄 [02-07. TypeScript Cheat Sheet](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-07-TypeScript-Cheat-Sheet.md)
-  * 📄 [02-08. TypeScript Deep Dive Addendum](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/02-TypeScript-Language/02-08-TypeScript-Deep-Dive-Addendum.md)
+  * 📄 [02-01. Introduction to TypeScript](../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-01-00-Recursion-And-Backtracking.md)
+  * 📄 [02-02. Advanced Data Types](../03-Backend-Ecosystems/Java-Ecosystem/Module-02-Java-OOP/02-02-00-Encapsulation.md)
+  * 📄 [02-03. OOP in TypeScript](../02-Frontend-And-UI-UX/TypeScript-Language/02-03-00-OOP-In-TypeScript.md)
+  * 📄 [02-04. Mastering Generics](../02-Frontend-And-UI-UX/TypeScript-Language/02-04-00-Mastering-Generics.md)
+  * 📄 [02-05. TypeScript Decorators](../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-05-00-Graphs-And-Traversal.md)
+  * 📄 [02-06. TypeScript Traps And Snippets](../03-Backend-Ecosystems/Java-Ecosystem/Module-02-Java-OOP/02-06-00-SOLID-Principles.md)
+  * 📄 [02-07. TypeScript Cheat Sheet](../03-Backend-Ecosystems/Java-Ecosystem/Module-02-Java-OOP/02-07-00-Reflection-And-Annotations.md)
+  * 📄 [02-08. TypeScript Deep Dive Addendum](../03-Backend-Ecosystems/Java-Ecosystem/Module-02-Java-OOP/02-08-00-Exceptions-Handling.md)
 * **03. Python Scripting & OOP**
-  * 📂 **[Индекс на 03-Python-Scripting](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/03-Python-Scripting/README.md)**
-  * 📂 [Module 01: Python Basics](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/03-Python-Scripting/Module-01-Basics/README.md)
-  * 📂 [Module 02: Python Advanced](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/03-Python-Scripting/Module-02-Advanced/README.md)
-  * 📂 [Module 03: Python OOP](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/03-Python-Scripting/Module-03-OOP/README.md)
+  * 📂 **[Индекс на 03-Python-Scripting](../03-Backend-Ecosystems/Python-Scripting/README.md)**
+  * 📂 [Module 01: Python Basics](../03-Backend-Ecosystems/Java-Ecosystem/Module-01-Java-Fundamentals/README.md)
+  * 📂 [Module 02: Python Advanced](../03-Backend-Ecosystems/Python-Scripting/Module-02-Advance/README.md)
+  * 📂 [Module 03: Python OOP](../03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/README.md)
 * **04. Java Ecosystem (Java 21+ & Spring Boot 3)**
-  * 📂 **[Индекс на 04-Java-Ecosystem](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/04-Java-Ecosystem/README.md)**
-  * 📂 [Module 01: Java Fundamentals](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/04-Java-Ecosystem/Module-01-Java-Fundamentals/README.md)
-  * 📂 [Module 02: Java OOP](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/04-Java-Ecosystem/Module-02-Java-OOP/README.md)
-  * 📂 [Module 03: Spring Data (Hibernate & JPA)](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/04-Java-Ecosystem/Module-03-Spring-Data/README.md)
+  * 📂 **[Индекс на 04-Java-Ecosystem](../03-Backend-Ecosystems/Java-Ecosystem/README.md)**
+  * 📂 [Module 01: Java Fundamentals](../03-Backend-Ecosystems/Java-Ecosystem/Module-01-Java-Fundamentals/README.md)
+  * 📂 [Module 02: Java OOP](../03-Backend-Ecosystems/Java-Ecosystem/Module-02-Java-OOP/README.md)
+  * 📂 [Module 03: Spring Data (Hibernate & JPA)](../03-Backend-Ecosystems/Java-Ecosystem/Module-03-Spring-Data/README.md)
   * 📂 [Module 04: Spring Fundamentals (Spring Boot & MVC)](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/04-Java-Ecosystem/Module-04-Spring-Fundamentals/README.md)
-  * 📂 [Module 05: Spring Advanced (REST APIs, Security, JWT & Docker)](./02-Level-2-Natural-Extensions-QA-Automation-TypeScript-Python-Java/04-Java-Ecosystem/Module-05-Spring-Advanced/README.md)
+  * 📂 [Module 05: Spring Advanced (REST APIs, Security, JWT & Docker)](../03-Backend-Ecosystems/Java-Ecosystem/Module-05-Spring-Advanced/README.md)
+
+
 
 ---
-[⬅️ 01-01-Level-1-The-Quick-Wins](01-01-Level-1-The-Quick-Wins.md) | [📂 Назад към Примерни Пътеки за Учене и Инженерни Сравнения Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md) | [📂 Текуща папка: Примерни Пътеки за Учене и Инженерни Сравнения](README.md) | [🌐 Следващ домейн: ️ 01. Инструменти, Контрол на Версиите и Алгоритми](../01-Core-Tools-And-Fundamentals/README.md) | [📦 Следващ модул: 01-Core-Tools-And-Fundamentals](../01-Core-Tools-And-Fundamentals/README.md) | [➡️ Инженерен Наръчник: Как да изберем правилния Език, Т...](FRAMEWORK-AND-TECH-SELECTION-GUIDE.md)
 
+[⬅️ 01-01. Ниво 1: Бързите победи](01-01-Level-1-The-Quick-Wins.md) | [📂 Назад към 🧭 Примерни Пътеки за Учене и Инженерни Сравнения Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md) | [➡️ 🧭 Инженерен Наръчник: Как да изберем правилния Език...](FRAMEWORK-AND-TECH-SELECTION-GUIDE.md)
 
 © 2026 Dev-Library / 02-01. Ниво 2: Естествени разширения (QA Automation, TypeScript, Python, Java & Spring Boot)

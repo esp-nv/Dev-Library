@@ -1,4 +1,4 @@
-[⬅️ 01-96. QA Automation Оптимизации: Кое е грешно, защо...](01-96-Performance-And-Optimizations.md) | [📂 Назад към QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: QA Automation & SDET Engineering](README.md) | [🌐 Следващ домейн: ️ 06. Облачна Инфраструктура, DevOps и Системна Архи...](../../06-Cloud-DevOps-And-Architecture/README.md) | [➡️ 01-98. QA Automation Common Errors, Edge Cases & Fixes](01-98-Common-Errors-And-Fixes.md)
+[⬅️ 01-96. QA Automation Оптимизации: Кое е грешно, защо...](01-96-Performance-And-Optimizations.md) | [📂 Назад към 🧪 QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 🧪 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🧪 QA Automation & SDET Engineering](README.md) | [➡️ 01-98. QA Automation Common Errors, Edge Cases & Fixes](01-98-Common-Errors-And-Fixes.md)
 
 ---
 
@@ -88,8 +88,13 @@
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 01-96. QA Automation Оптимизации: Кое е грешно, защо...](01-96-Performance-And-Optimizations.md) | [📂 Назад към QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: QA Automation & SDET Engineering](README.md) | [🌐 Следващ домейн: ️ 06. Облачна Инфраструктура, DevOps и Системна Архи...](../../06-Cloud-DevOps-And-Architecture/README.md) | [➡️ 01-98. QA Automation Common Errors, Edge Cases & Fixes](01-98-Common-Errors-And-Fixes.md)
+[⬅️ 01-96. QA Automation Оптимизации: Кое е грешно, защо...](01-96-Performance-And-Optimizations.md) | [📂 Назад към 🧪 QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 🧪 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🧪 QA Automation & SDET Engineering](README.md) | [➡️ 01-98. QA Automation Common Errors, Edge Cases & Fixes](01-98-Common-Errors-And-Fixes.md)
 
 © 2026 Dev-Library / 01-97. QA Automation Category Cheat Sheet: Пълно обобщение по категории & Инструменти

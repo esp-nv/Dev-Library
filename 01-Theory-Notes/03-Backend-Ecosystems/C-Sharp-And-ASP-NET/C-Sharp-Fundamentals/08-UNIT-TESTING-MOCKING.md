@@ -1,4 +1,4 @@
-[⬅️ Глава 7: Техники за Дебъгване и Диагностика на Кода](07-DEBUGGING-TECHNIQUES.md) | [📂 Назад към C# Basic, Fundamentals, Advanced & OOP – Архитектурн... Хъба](README.md) | [📦 Предишен модул: ASP-NET](../ASP-NET/README.md) | [📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: C# Basic, Fundamentals, Advanced & OOP – Архитектурн...](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [➡️ Справочник: NUnit срещу xUnit срещу MSTest в .NET](09-01-NUnit-xUnit-MSTest.md)
+[⬅️ 📘 Глава 7: Техники за Дебъгване и Диагностика на Кода](07-DEBUGGING-TECHNIQUES.md) | [📂 Назад към 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект... Хъба](README.md) | [📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект...](README.md) | [➡️ 📘 Справочник: NUnit срещу xUnit срещу MSTest в .NET](09-01-NUnit-xUnit-MSTest.md)
 
 ---
 
@@ -65,8 +65,13 @@
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ Глава 7: Техники за Дебъгване и Диагностика на Кода](07-DEBUGGING-TECHNIQUES.md) | [📂 Назад към C# Basic, Fundamentals, Advanced & OOP – Архитектурн... Хъба](README.md) | [📦 Предишен модул: ASP-NET](../ASP-NET/README.md) | [📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: C# Basic, Fundamentals, Advanced & OOP – Архитектурн...](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [➡️ Справочник: NUnit срещу xUnit срещу MSTest в .NET](09-01-NUnit-xUnit-MSTest.md)
+[⬅️ 📘 Глава 7: Техники за Дебъгване и Диагностика на Кода](07-DEBUGGING-TECHNIQUES.md) | [📂 Назад към 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект... Хъба](README.md) | [📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: 📚 C# Basic, Fundamentals, Advanced & OOP – Архитект...](README.md) | [➡️ 📘 Справочник: NUnit срещу xUnit срещу MSTest в .NET](09-01-NUnit-xUnit-MSTest.md)
 
-© 2026 Dev-Library / Глава 8: Автоматизирано Юнит Тестване и Изолация с Mocking
+© 2026 Dev-Library / 📘 Глава 8: Автоматизирано Юнит Тестване и Изолация с Mocking

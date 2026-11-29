@@ -1,4 +1,4 @@
-⬅️ [01-02. Стек и Купчина](01-02-Stack-Vs-Heap-Memory-Deep-Dive.md) | 📂 [Глава 01](README.md) | ➡️ [01-04. Компилатори и Рънтайм](01-04-Compilers-Interpreters-And-Runtime.md)
+[⬅️ 01-02. Дълбоко гмуркане в паметта: Stack срещу Heap](01-02-Stack-Vs-Heap-Memory-Deep-Dive.md) | [📂 Назад към Architecture & Cross-Stack — Фундаментален Архитекту... Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md) | [➡️ 01-04. Компилатори, Интерпретатори и Рънтайм среди](01-04-Compilers-Interpreters-And-Runtime.md)
 
 ---
 
@@ -43,7 +43,10 @@
 * **Какво се случва:** Извикваш асинхронен метод синхронно чрез `.Result` или `.Wait()` в C#. Нишката от Thread Pool-а засяда в чакане, базата се натоварва и при внезапен трафик наличните нишки свършват, което води до забиване на уеб сървъра.
 * **Как да избегнеш:** Винаги използвай `async / await` по целия път от уеб контролера до базата данни.
 
+
+
 ---
-⬅️ [01-02. Стек и Купчина](01-02-Stack-Vs-Heap-Memory-Deep-Dive.md) | 📂 [Глава 01-00. Архитектура на езиците и Управление на паметта (Кратък справочник)](01-00-ARCHITECTURE-AND-MEMORY-INTRO.md) | ➡️ [01-04. Компилатори и Рънтайм](01-04-Compilers-Interpreters-And-Runtime.md)
+
+[⬅️ 01-02. Дълбоко гмуркане в паметта: Stack срещу Heap](01-02-Stack-Vs-Heap-Memory-Deep-Dive.md) | [📂 Назад към Architecture & Cross-Stack — Фундаментален Архитекту... Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md) | [➡️ 01-04. Компилатори, Интерпретатори и Рънтайм среди](01-04-Compilers-Interpreters-And-Runtime.md)
 
 © 2026 Dev-Library / 01-03. Сравнение на бекенд платформи: .NET срещу JVM срещу Node.js

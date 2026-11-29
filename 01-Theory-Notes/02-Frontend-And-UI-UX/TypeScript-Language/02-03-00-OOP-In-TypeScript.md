@@ -1,4 +1,4 @@
-[⬅️ 02-02-01. Advanced Types & Utility Cheat Sheet](02-02-01-Syntax-Advanced-Types-And-Guards.md) | [📂 Назад към TypeScript Language Хъба](README.md) | [📦 Предишен модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: TypeScript Language](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [➡️ 02-03-01. OOP in TypeScript: Синтаксис от Нулата & C...](02-03-01-Syntax-OOP-In-TypeScript.md)
+[⬅️ 02-02-01. Advanced Types & Utility Cheat Sheet](02-02-01-Syntax-Advanced-Types-And-Guards.md) | [📂 Назад към 🔷 TypeScript Language Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🔷 TypeScript Language](README.md) | [➡️ 02-03-01. OOP in TypeScript: Синтаксис от Нулата & C...](02-03-01-Syntax-OOP-In-TypeScript.md)
 
 ---
 
@@ -211,8 +211,13 @@ service.processCandidate(candidate);
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 02-02-01. Advanced Types & Utility Cheat Sheet](02-02-01-Syntax-Advanced-Types-And-Guards.md) | [📂 Назад към TypeScript Language Хъба](README.md) | [📦 Предишен модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: TypeScript Language](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [➡️ 02-03-01. OOP in TypeScript: Синтаксис от Нулата & C...](02-03-01-Syntax-OOP-In-TypeScript.md)
+[⬅️ 02-02-01. Advanced Types & Utility Cheat Sheet](02-02-01-Syntax-Advanced-Types-And-Guards.md) | [📂 Назад към 🔷 TypeScript Language Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🔷 TypeScript Language](README.md) | [➡️ 02-03-01. OOP in TypeScript: Синтаксис от Нулата & C...](02-03-01-Syntax-OOP-In-TypeScript.md)
 
 © 2026 Dev-Library / 02-03-00. Обектно-Ориентирано Програмиране (OOP) в TypeScript (Дълбока Архитектура & SOLID)

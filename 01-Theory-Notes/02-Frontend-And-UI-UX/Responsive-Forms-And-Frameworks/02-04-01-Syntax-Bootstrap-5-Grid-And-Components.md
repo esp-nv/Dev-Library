@@ -1,4 +1,4 @@
-[⬅️ 02-04-00. Bootstrap 5](02-04-00-Bootstrap-5-Grid-And-Components.md) | [📂 Назад към 02. Responsive Design, Forms & CSS Frameworks Хъба](README.md) | [📦 Предишен модул: JavaScript-Language](../JavaScript-Language/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 02. Responsive Design, Forms & CSS Frameworks](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: TypeScript-Language](../TypeScript-Language/README.md) | [📦 Към следващ модул: TypeScript-Language](../TypeScript-Language/README.md)
+[⬅️ 02-04-00. Bootstrap 5](02-04-00-Bootstrap-5-Grid-And-Components.md) | [📂 Назад към 02. Responsive Design, Forms & CSS Frameworks Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 02. Responsive Design, Forms & CSS Frameworks](README.md)
 
 ---
 
@@ -161,8 +161,13 @@
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 02-04-00. Bootstrap 5](02-04-00-Bootstrap-5-Grid-And-Components.md) | [📂 Назад към 02. Responsive Design, Forms & CSS Frameworks Хъба](README.md) | [📦 Предишен модул: JavaScript-Language](../JavaScript-Language/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 02. Responsive Design, Forms & CSS Frameworks](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: TypeScript-Language](../TypeScript-Language/README.md) | [📦 Към следващ модул: TypeScript-Language](../TypeScript-Language/README.md)
+[⬅️ 02-04-00. Bootstrap 5](02-04-00-Bootstrap-5-Grid-And-Components.md) | [📂 Назад към 02. Responsive Design, Forms & CSS Frameworks Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 02. Responsive Design, Forms & CSS Frameworks](README.md)
 
 © 2026 Dev-Library / 02-04-01. Syntax-From-Scratch & Bootstrap 5 Grid Templates + Cheat Sheet

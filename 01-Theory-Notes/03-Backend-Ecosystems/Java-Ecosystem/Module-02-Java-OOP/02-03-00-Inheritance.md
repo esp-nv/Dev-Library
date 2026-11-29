@@ -1,4 +1,4 @@
-[⬅️ 02-02-01. Encapsulation: Синтаксис от нулата & Cheat...](02-02-01-Syntax-Encapsulation.md) | [📂 Назад към Module 02: Java OOP Хъба](README.md) | [📦 Предишен модул: Module-01-Java-Fundamentals](../Module-01-Java-Fundamentals/README.md) | [📂 Родителски модул: Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 02: Java OOP](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-03-Spring-Data](../Module-03-Spring-Data/README.md) | [➡️ 02-03-01. Inheritance (`extends`, `super` & `final`)...](02-03-01-Syntax-Inheritance.md)
+[⬅️ 02-02-01. Encapsulation: Синтаксис от нулата & Cheat...](02-02-01-Syntax-Encapsulation.md) | [📂 Назад към Module 02: Java OOP Хъба](README.md) | [📂 Родителски модул: ☕ Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 02: Java OOP](README.md) | [➡️ 02-03-01. Inheritance (`extends`, `super` & `final`)...](02-03-01-Syntax-Inheritance.md)
 
 ---
 
@@ -158,8 +158,13 @@ class Student extends Person {
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 02-02-01. Encapsulation: Синтаксис от нулата & Cheat...](02-02-01-Syntax-Encapsulation.md) | [📂 Назад към Module 02: Java OOP Хъба](README.md) | [📦 Предишен модул: Module-01-Java-Fundamentals](../Module-01-Java-Fundamentals/README.md) | [📂 Родителски модул: Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 02: Java OOP](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-03-Spring-Data](../Module-03-Spring-Data/README.md) | [➡️ 02-03-01. Inheritance (`extends`, `super` & `final`)...](02-03-01-Syntax-Inheritance.md)
+[⬅️ 02-02-01. Encapsulation: Синтаксис от нулата & Cheat...](02-02-01-Syntax-Encapsulation.md) | [📂 Назад към Module 02: Java OOP Хъба](README.md) | [📂 Родителски модул: ☕ Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 02: Java OOP](README.md) | [➡️ 02-03-01. Inheritance (`extends`, `super` & `final`)...](02-03-01-Syntax-Inheritance.md)
 
 © 2026 Dev-Library / 02-03-00. Inheritance (`extends`, `super` & `final` — Теория, Конструктори & Капани)

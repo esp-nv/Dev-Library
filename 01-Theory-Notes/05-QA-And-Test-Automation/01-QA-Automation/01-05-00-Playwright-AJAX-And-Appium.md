@@ -1,4 +1,4 @@
-[⬅️ 01-04-01. Selenium & Locators Cheat Sheet](01-04-01-Syntax-Selenium-WebDriver-And-POM.md) | [📂 Назад към QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: QA Automation & SDET Engineering](README.md) | [🌐 Следващ домейн: ️ 06. Облачна Инфраструктура, DevOps и Системна Архи...](../../06-Cloud-DevOps-And-Architecture/README.md) | [➡️ 01-05-01. Playwright & Appium Cheat Sheet](01-05-01-Syntax-Playwright-AJAX-And-Appium.md)
+[⬅️ 01-04-01. Selenium & Locators Cheat Sheet](01-04-01-Syntax-Selenium-WebDriver-And-POM.md) | [📂 Назад към 🧪 QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 🧪 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🧪 QA Automation & SDET Engineering](README.md) | [➡️ 01-05-01. Playwright & Appium Cheat Sheet](01-05-01-Syntax-Playwright-AJAX-And-Appium.md)
 
 ---
 
@@ -129,8 +129,13 @@ test('Add product to cart updates badge immediately', async ({ page }) => {
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 01-04-01. Selenium & Locators Cheat Sheet](01-04-01-Syntax-Selenium-WebDriver-And-POM.md) | [📂 Назад към QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: QA Automation & SDET Engineering](README.md) | [🌐 Следващ домейн: ️ 06. Облачна Инфраструктура, DevOps и Системна Архи...](../../06-Cloud-DevOps-And-Architecture/README.md) | [➡️ 01-05-01. Playwright & Appium Cheat Sheet](01-05-01-Syntax-Playwright-AJAX-And-Appium.md)
+[⬅️ 01-04-01. Selenium & Locators Cheat Sheet](01-04-01-Syntax-Selenium-WebDriver-And-POM.md) | [📂 Назад към 🧪 QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 🧪 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🧪 QA Automation & SDET Engineering](README.md) | [➡️ 01-05-01. Playwright & Appium Cheat Sheet](01-05-01-Syntax-Playwright-AJAX-And-Appium.md)
 
 © 2026 Dev-Library / 01-05-00. Playwright (Auto-Waiting), AJAX/jQuery & Mobile Appium

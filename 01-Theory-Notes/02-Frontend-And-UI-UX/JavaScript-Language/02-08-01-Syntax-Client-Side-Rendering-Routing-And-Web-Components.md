@@ -1,4 +1,4 @@
-[⬅️ 02-08-00. Client-Side Rendering, Browser Routing & W...](02-08-00-Client-Side-Rendering-Routing-And-Web-Components.md) | [📂 Назад към JavaScript Language & Architecture Хъба](README.md) | [📦 Предишен модул: HTML5-CSS3-And-SASS](../HTML5-CSS3-And-SASS/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: JavaScript Language & Architecture](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [➡️ 02-09-00. Software Testing Architecture: Unit, Integ...](02-09-00-Testing-And-E2E-Playwright.md)
+[⬅️ 🟨 02-08-00. Client-Side Rendering, Browser Routing ...](02-08-00-Client-Side-Rendering-Routing-And-Web-Components.md) | [📂 Назад към 🟨 JavaScript Language & Architecture Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🟨 JavaScript Language & Architecture](README.md) | [➡️ 🟨 02-09-00. Software Testing Architecture: Unit, In...](02-09-00-Testing-And-E2E-Playwright.md)
 
 ---
 
@@ -184,8 +184,13 @@ customElements.define("formula-badge", FormulaBadge);
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 02-08-00. Client-Side Rendering, Browser Routing & W...](02-08-00-Client-Side-Rendering-Routing-And-Web-Components.md) | [📂 Назад към JavaScript Language & Architecture Хъба](README.md) | [📦 Предишен модул: HTML5-CSS3-And-SASS](../HTML5-CSS3-And-SASS/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: JavaScript Language & Architecture](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [➡️ 02-09-00. Software Testing Architecture: Unit, Integ...](02-09-00-Testing-And-E2E-Playwright.md)
+[⬅️ 🟨 02-08-00. Client-Side Rendering, Browser Routing ...](02-08-00-Client-Side-Rendering-Routing-And-Web-Components.md) | [📂 Назад към 🟨 JavaScript Language & Architecture Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🟨 JavaScript Language & Architecture](README.md) | [➡️ 🟨 02-09-00. Software Testing Architecture: Unit, In...](02-09-00-Testing-And-E2E-Playwright.md)
 
-© 2026 Dev-Library / 02-08-01. `lit-html`, `page.js` & Web Components — Syntax & Cheat Sheet
+© 2026 Dev-Library / 🟨 02-08-01. `lit-html`, `page.js` & Web Components — Syntax & Cheat Sheet

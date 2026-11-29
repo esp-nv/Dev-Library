@@ -1,4 +1,4 @@
-[⬅️ 02-07-01. Reflection and Annotations: Синтаксис от н...](02-07-01-Syntax-Reflection-And-Annotations.md) | [📂 Назад към Module 02: Java OOP Хъба](README.md) | [📦 Предишен модул: Module-01-Java-Fundamentals](../Module-01-Java-Fundamentals/README.md) | [📂 Родителски модул: Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 02: Java OOP](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-03-Spring-Data](../Module-03-Spring-Data/README.md) | [➡️ 02-08-01. Exceptions and Error Handling: Синтаксис о...](02-08-01-Syntax-Exceptions-Handling.md)
+[⬅️ 02-07-01. Reflection and Annotations: Синтаксис от н...](02-07-01-Syntax-Reflection-And-Annotations.md) | [📂 Назад към Module 02: Java OOP Хъба](README.md) | [📂 Родителски модул: ☕ Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 02: Java OOP](README.md) | [➡️ 02-08-01. Exceptions and Error Handling: Синтаксис о...](02-08-01-Syntax-Exceptions-Handling.md)
 
 ---
 
@@ -140,8 +140,13 @@ public class SafeFileReader {
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 02-07-01. Reflection and Annotations: Синтаксис от н...](02-07-01-Syntax-Reflection-And-Annotations.md) | [📂 Назад към Module 02: Java OOP Хъба](README.md) | [📦 Предишен модул: Module-01-Java-Fundamentals](../Module-01-Java-Fundamentals/README.md) | [📂 Родителски модул: Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 02: Java OOP](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-03-Spring-Data](../Module-03-Spring-Data/README.md) | [➡️ 02-08-01. Exceptions and Error Handling: Синтаксис о...](02-08-01-Syntax-Exceptions-Handling.md)
+[⬅️ 02-07-01. Reflection and Annotations: Синтаксис от н...](02-07-01-Syntax-Reflection-And-Annotations.md) | [📂 Назад към Module 02: Java OOP Хъба](README.md) | [📂 Родителски модул: ☕ Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 02: Java OOP](README.md) | [➡️ 02-08-01. Exceptions and Error Handling: Синтаксис о...](02-08-01-Syntax-Exceptions-Handling.md)
 
 © 2026 Dev-Library / 02-08-00. Exceptions and Error Handling (Теория, Checked vs Unchecked & Капани)

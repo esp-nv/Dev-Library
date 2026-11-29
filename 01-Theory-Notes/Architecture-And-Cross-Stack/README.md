@@ -1,4 +1,4 @@
-🏠 [Всички бележки (01-Theory-Notes)](../README.md) | 🗄️ [Бази данни (SQL & NoSQL)](../Databases-SQL-And-NoSQL/) | 💾 [Entity Framework Core](../Databases-And-EF-Core/) | ▶️ [Започни от 01-00](01-00-ARCHITECTURE-AND-MEMORY-INTRO.md)
+[⬅️ Назад към Инженерната Библиотека (01-Theory-Notes)](../README.md) | [🏠 Начало](../../README.md) | [▶️ Започни от 01-00. Архитектура на езиците и Управление на паметта](01-00-ARCHITECTURE-AND-MEMORY-INTRO.md)
 
 ---
 
@@ -41,7 +41,10 @@
   * 🛠️ [Интервю и инженерен Cheat-Sheet](02-03-SQL-Vs-NoSQL-Interview-CheatSheet.md)
   * *Обхваща:* Матрица на C# пакетите, ACID срещу BASE накратко, симулация на заявка в реално време и топ грешки в практиката.
 
+
+
 ---
-🏠 [Всички бележки (01-Theory-Notes)](../README.md) | 🗄️ [Бази данни (SQL & NoSQL)](../Databases-SQL-And-NoSQL/) | 💾 [Entity Framework Core](../Databases-And-EF-Core/) | ▶️ [Започни от 01-00](01-00-ARCHITECTURE-AND-MEMORY-INTRO.md)
+
+[⬅️ Назад към Инженерната Библиотека (01-Theory-Notes)](../README.md) | [🏠 Начало](../../README.md) | [▶️ Започни от 01-00. Архитектура на езиците и Управление на паметта](01-00-ARCHITECTURE-AND-MEMORY-INTRO.md)
 
 © 2026 Dev-Library / Architecture & Cross-Stack — Фундаментален Архитектурен Атлас

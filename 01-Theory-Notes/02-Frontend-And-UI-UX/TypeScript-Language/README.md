@@ -1,4 +1,4 @@
-[📦 Предишен модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: TypeScript Language](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [▶️ Започни от 02-00. Intro to TypeScript, Compiler (tsc) & Archite...](02-00-Intro-To-TypeScript-And-Compiler.md)
+[🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🔷 TypeScript Language](README.md) | [▶️ Започни от 02-00. Intro to TypeScript, Compiler (tsc) & Archite...](02-00-Intro-To-TypeScript-And-Compiler.md)
 
 ---
 
@@ -38,8 +38,13 @@
 
 
 
+
+
+
+
+
 ---
 
-[📦 Предишен модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: TypeScript Language](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [▶️ Започни от 02-00. Intro to TypeScript, Compiler (tsc) & Archite...](02-00-Intro-To-TypeScript-And-Compiler.md)
+[🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🔷 TypeScript Language](README.md) | [▶️ Започни от 02-00. Intro to TypeScript, Compiler (tsc) & Archite...](02-00-Intro-To-TypeScript-And-Compiler.md)
 
-© 2026 Dev-Library / TypeScript Language (Строго-Типизиран Уеб Език & Архитектура)
+© 2026 Dev-Library / 🔷 TypeScript Language (Строго-Типизиран Уеб Език & Архитектура)

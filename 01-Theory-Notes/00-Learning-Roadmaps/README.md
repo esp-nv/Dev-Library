@@ -1,4 +1,4 @@
-[🏛️ Главен Портал (Dev-Library)](../../README.md) | [📚 Инженерна Библиотека (01-Theory-Notes)](../README.md) | [📊 Сравнение на Tech Stack](TECH-STACK-COMPARISONS.md) | [🧭 Избор на Framework](FRAMEWORK-AND-TECH-SELECTION-GUIDE.md)
+[⬅️ Назад към Инженерната Библиотека (01-Theory-Notes)](../README.md) | [🏠 Начало](../../README.md) | [▶️ Започни от 📦 01-Personal-Checklists](01-Personal-Checklists/README.md)
 
 ---
 
@@ -34,8 +34,10 @@
 | **🟠 Ниво 3: Промяна на мисленето** | Неблокиращ Event Loop, реактивен UI, модерни скриптови стекове и контейнери. | **JavaScript (ES6+) & Node.js / NestJS**, **React 19 / Next.js**, **Vue.js 3**, **Modern PHP 8.3+ / Laravel / WordPress**, **Docker & Linux**. | [`01-Core-Tools`](../01-Core-Tools-And-Fundamentals/README.md), [`02-Frontend`](../02-Frontend-And-UI-UX/README.md), [`03-Backend`](../03-Backend-Ecosystems/README.md), [`06-Cloud-DevOps`](../06-Cloud-DevOps-And-Architecture/README.md) |
 | **🔴 Ниво 4: Облачна архитектура** | Високомащабируеми разпределени системи, оркестрация и стрийминг. | **Angular 18+**, **Kubernetes (K8s) & Terraform**, **AWS & Microsoft Azure**, **Apache Kafka**, **Observability (Prometheus / Grafana)**, **Unity & Game Dev**. | [`02-Frontend`](../02-Frontend-And-UI-UX/README.md), [`04-Databases`](../04-Databases-And-Caching/README.md), [`06-Cloud-DevOps`](../06-Cloud-DevOps-And-Architecture/README.md), [`07-Game-Dev`](../07-Game-Development/README.md) |
 
+
+
 ---
 
-[🏛️ Главен Портал (Dev-Library)](../../README.md) | [📚 Инженерна Библиотека (01-Theory-Notes)](../README.md) | [▶️ Разгледай Full-Stack & QA Roadmap](00-Full-Stack-And-QA-Automation-Roadmap.md)
+[⬅️ Назад към Инженерната Библиотека (01-Theory-Notes)](../README.md) | [🏠 Начало](../../README.md) | [▶️ Започни от 📦 01-Personal-Checklists](01-Personal-Checklists/README.md)
 
-© 2026 Dev-Library / Примерни Пътеки за Учене и Инженерни Сравнения (`00-Learning-Roadmaps`)
+© 2026 Dev-Library / 🧭 Примерни Пътеки за Учене и Инженерни Сравнения (`00-Learning-Roadmaps`)

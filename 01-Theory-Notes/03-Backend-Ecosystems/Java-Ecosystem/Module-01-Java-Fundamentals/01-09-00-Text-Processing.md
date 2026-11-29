@@ -1,4 +1,4 @@
-[⬅️ 01-08-01. Stream API & Lambda Expressions: Синтаксис...](01-08-01-Syntax-Stream-API.md) | [📂 Назад към Module 01: Java Fundamentals Хъба](README.md) | [📂 Родителски модул: Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Java Fundamentals](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-02-Java-OOP](../Module-02-Java-OOP/README.md) | [➡️ 01-09-01. Text Processing (`String` & `StringBuilder...](01-09-01-Syntax-Text-Processing.md)
+[⬅️ 01-08-01. Stream API & Lambda Expressions: Синтаксис...](01-08-01-Syntax-Stream-API.md) | [📂 Назад към Module 01: Java Fundamentals Хъба](README.md) | [📂 Родителски модул: ☕ Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Java Fundamentals](README.md) | [➡️ 01-09-01. Text Processing (`String` & `StringBuilder...](01-09-01-Syntax-Text-Processing.md)
 
 ---
 
@@ -113,8 +113,13 @@ public class CleanStringBuilderDemo {
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 01-08-01. Stream API & Lambda Expressions: Синтаксис...](01-08-01-Syntax-Stream-API.md) | [📂 Назад към Module 01: Java Fundamentals Хъба](README.md) | [📂 Родителски модул: Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Java Fundamentals](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-02-Java-OOP](../Module-02-Java-OOP/README.md) | [➡️ 01-09-01. Text Processing (`String` & `StringBuilder...](01-09-01-Syntax-Text-Processing.md)
+[⬅️ 01-08-01. Stream API & Lambda Expressions: Синтаксис...](01-08-01-Syntax-Stream-API.md) | [📂 Назад към Module 01: Java Fundamentals Хъба](README.md) | [📂 Родителски модул: ☕ Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Java Fundamentals](README.md) | [➡️ 01-09-01. Text Processing (`String` & `StringBuilder...](01-09-01-Syntax-Text-Processing.md)
 
 © 2026 Dev-Library / 01-09-00. Text Processing (`String`, `StringBuilder` & String Pool — Теория & Капани)

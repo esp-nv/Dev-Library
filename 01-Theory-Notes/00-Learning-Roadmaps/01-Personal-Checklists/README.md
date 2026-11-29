@@ -1,4 +1,4 @@
-[🌐 Домейн: Примерни Пътеки за Учене и Инженерни Сравнения](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01-Personal-Checklists](README.md) | [🌐 Следващ домейн: ️ 01. Инструменти, Контрол на Версиите и Алгоритми](../../01-Core-Tools-And-Fundamentals/README.md) | [▶️ Започни от 11-09-for-tommorow](11-09-for-tommorow.md)
+[🌐 Домейн: 🧭 Примерни Пътеки за Учене и Инженерни Сравнения](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 📦 01-Personal-Checklists](README.md) | [▶️ Започни от 11-09-for-tommorow](11-09-for-tommorow.md)
 
 ---
 
@@ -18,8 +18,13 @@
 
 
 
+
+
+
+
+
 ---
 
-[🌐 Домейн: Примерни Пътеки за Учене и Инженерни Сравнения](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01-Personal-Checklists](README.md) | [🌐 Следващ домейн: ️ 01. Инструменти, Контрол на Версиите и Алгоритми](../../01-Core-Tools-And-Fundamentals/README.md) | [▶️ Започни от 11-09-for-tommorow](11-09-for-tommorow.md)
+[🌐 Домейн: 🧭 Примерни Пътеки за Учене и Инженерни Сравнения](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 📦 01-Personal-Checklists](README.md) | [▶️ Започни от 11-09-for-tommorow](11-09-for-tommorow.md)
 
-© 2026 Dev-Library / 01-Personal-Checklists
+© 2026 Dev-Library / 📦 01-Personal-Checklists

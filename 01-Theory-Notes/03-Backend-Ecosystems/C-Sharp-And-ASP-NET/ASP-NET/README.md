@@ -1,4 +1,4 @@
-[📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас](README.md) | [📦 Следващ модул: C-Sharp-Fundamentals](../C-Sharp-Fundamentals/README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [▶️ Започни от 00-00. Въведение в уеб технологиите и Git инженерна ...](00-00-WEB-TECHNOLOGIES-AND-GIT-HYGIENE-INTRO.md)
+[📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас](README.md) | [▶️ Започни от 00-00. Въведение в уеб технологиите и Git инженерна ...](00-00-WEB-TECHNOLOGIES-AND-GIT-HYGIENE-INTRO.md)
 
 ---
 
@@ -85,8 +85,20 @@
 
 
 
+
+
+
+
+## 📄 Допълнителни файлове
+
+* **[00-04. Пълен диагностичен наръчник за Chrome DevTools](00-Chrome-DevTools-Full-Diagnostic-Guide.md)**
+* **[00-03. Пълен диагностичен наръчник за Postman](00-Postman-API-Testing-Fundamentals.md)**
+* **[02-05. Архитектурният патерн Repository и Generic Складове](02-06-Repository-Pattern-Generic-Repositories.md)**
+
+
+
 ---
 
-[📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас](README.md) | [📦 Следващ модул: C-Sharp-Fundamentals](../C-Sharp-Fundamentals/README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [▶️ Започни от 00-00. Въведение в уеб технологиите и Git инженерна ...](00-00-WEB-TECHNOLOGIES-AND-GIT-HYGIENE-INTRO.md)
+[📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас](README.md) | [▶️ Започни от 00-00. Въведение в уеб технологиите и Git инженерна ...](00-00-WEB-TECHNOLOGIES-AND-GIT-HYGIENE-INTRO.md)
 
 © 2026 Dev-Library / ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас

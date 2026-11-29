@@ -372,3 +372,10 @@ AutoMapper
 ProjectTo
 
 как да решаваш кога да използваш Entity, DTO или ViewModel
+
+
+---
+
+[⬅️ 📘 Глава 6: Жизнен цикъл и Архитектура на ASP.NET Co...](2026-11-03_ASP-NET-Core-MVC-Complete-Map.md) | [📂 Назад към 📦 Web-Development Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md) | [➡️ asp-net](asp-net.md)
+
+© 2026 Dev-Library / asp-net-core-mvc

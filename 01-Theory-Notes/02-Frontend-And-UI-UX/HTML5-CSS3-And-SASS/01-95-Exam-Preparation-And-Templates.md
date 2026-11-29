@@ -1,4 +1,4 @@
-[⬅️ 01-05. Архитектурно и Хардуерно Сравнение на Стиловете](01-05-CSS-Methodologies-And-Frameworks-Comparison.md) | [📂 Назад към 01. HTML5 & CSS3 Foundations Хъба](README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01. HTML5 & CSS3 Foundations](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md) | [➡️ 01-96. Performance & Optimizations](01-96-Performance-And-Optimizations.md)
+[⬅️ 01-05. Архитектурно и Хардуерно Сравнение на Стиловете](01-05-CSS-Methodologies-And-Frameworks-Comparison.md) | [📂 Назад към 01. HTML5 & CSS3 Foundations Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01. HTML5 & CSS3 Foundations](README.md) | [➡️ 01-96. Performance & Optimizations](01-96-Performance-And-Optimizations.md)
 
 ---
 
@@ -221,8 +221,13 @@ a {
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 01-05. Архитектурно и Хардуерно Сравнение на Стиловете](01-05-CSS-Methodologies-And-Frameworks-Comparison.md) | [📂 Назад към 01. HTML5 & CSS3 Foundations Хъба](README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01. HTML5 & CSS3 Foundations](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md) | [➡️ 01-96. Performance & Optimizations](01-96-Performance-And-Optimizations.md)
+[⬅️ 01-05. Архитектурно и Хардуерно Сравнение на Стиловете](01-05-CSS-Methodologies-And-Frameworks-Comparison.md) | [📂 Назад към 01. HTML5 & CSS3 Foundations Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01. HTML5 & CSS3 Foundations](README.md) | [➡️ 01-96. Performance & Optimizations](01-96-Performance-And-Optimizations.md)
 
 © 2026 Dev-Library / 04-00. Пълен Изпитен Наръчник, Стратегия за Judge & Готови Шаблони

@@ -1,4 +1,4 @@
-[⬅️ 02-04-01. Generics & Conditional Types: Синтаксис от...](02-04-01-Syntax-Mastering-Generics.md) | [📂 Назад към TypeScript Language Хъба](README.md) | [📦 Предишен модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: TypeScript Language](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [➡️ 02-05-01. Decorators, Modules & Async TypeScript: Си...](02-05-01-Syntax-Decorators-Modules-And-Async.md)
+[⬅️ 02-04-01. Generics & Conditional Types: Синтаксис от...](02-04-01-Syntax-Mastering-Generics.md) | [📂 Назад към 🔷 TypeScript Language Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🔷 TypeScript Language](README.md) | [➡️ 02-05-01. Decorators, Modules & Async TypeScript: Си...](02-05-01-Syntax-Decorators-Modules-And-Async.md)
 
 ---
 
@@ -147,8 +147,13 @@ coreProcessor.executeTransfer("BG_AUTH_8912739", 350);
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 02-04-01. Generics & Conditional Types: Синтаксис от...](02-04-01-Syntax-Mastering-Generics.md) | [📂 Назад към TypeScript Language Хъба](README.md) | [📦 Предишен модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: TypeScript Language](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [➡️ 02-05-01. Decorators, Modules & Async TypeScript: Си...](02-05-01-Syntax-Decorators-Modules-And-Async.md)
+[⬅️ 02-04-01. Generics & Conditional Types: Синтаксис от...](02-04-01-Syntax-Mastering-Generics.md) | [📂 Назад към 🔷 TypeScript Language Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🔷 TypeScript Language](README.md) | [➡️ 02-05-01. Decorators, Modules & Async TypeScript: Си...](02-05-01-Syntax-Decorators-Modules-And-Async.md)
 
 © 2026 Dev-Library / 02-05-00. Decorators, ES Modules & Async TypeScript (AOP, Metadata & Капани)

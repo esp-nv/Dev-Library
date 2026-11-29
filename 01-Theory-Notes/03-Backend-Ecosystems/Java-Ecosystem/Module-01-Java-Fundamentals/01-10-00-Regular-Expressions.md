@@ -1,4 +1,4 @@
-[⬅️ 01-09-01. Text Processing (`String` & `StringBuilder...](01-09-01-Syntax-Text-Processing.md) | [📂 Назад към Module 01: Java Fundamentals Хъба](README.md) | [📂 Родителски модул: Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Java Fundamentals](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-02-Java-OOP](../Module-02-Java-OOP/README.md) | [➡️ 01-10-01. Regular Expressions (Regex): Синтаксис от ...](01-10-01-Syntax-Regular-Expressions.md)
+[⬅️ 01-09-01. Text Processing (`String` & `StringBuilder...](01-09-01-Syntax-Text-Processing.md) | [📂 Назад към Module 01: Java Fundamentals Хъба](README.md) | [📂 Родителски модул: ☕ Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Java Fundamentals](README.md) | [➡️ 01-10-01. Regular Expressions (Regex): Синтаксис от ...](01-10-01-Syntax-Regular-Expressions.md)
 
 ---
 
@@ -125,8 +125,13 @@ public class CleanRegexDemo {
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 01-09-01. Text Processing (`String` & `StringBuilder...](01-09-01-Syntax-Text-Processing.md) | [📂 Назад към Module 01: Java Fundamentals Хъба](README.md) | [📂 Родителски модул: Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Java Fundamentals](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Module-02-Java-OOP](../Module-02-Java-OOP/README.md) | [➡️ 01-10-01. Regular Expressions (Regex): Синтаксис от ...](01-10-01-Syntax-Regular-Expressions.md)
+[⬅️ 01-09-01. Text Processing (`String` & `StringBuilder...](01-09-01-Syntax-Text-Processing.md) | [📂 Назад към Module 01: Java Fundamentals Хъба](README.md) | [📂 Родителски модул: ☕ Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 01: Java Fundamentals](README.md) | [➡️ 01-10-01. Regular Expressions (Regex): Синтаксис от ...](01-10-01-Syntax-Regular-Expressions.md)
 
 © 2026 Dev-Library / 01-10-00. Regular Expressions (Regex — Теория, `Pattern` & `Matcher` & Капани)

@@ -1,4 +1,4 @@
-[⬅️ Назад към Инженерната Библиотека (01-Theory-Notes)](../README.md) | [📂 Предишен домейн: 03. Backend Ecosystems](../03-Backend-Ecosystems/README.md) | [🏠 Начало](../../README.md) | [🌐 Следващ домейн: 05. QA & Test Automation](../05-QA-And-Test-Automation/README.md) | [▶️ Започни от SQL & NoSQL](Databases-SQL-And-NoSQL/README.md)
+[⬅️ Назад към Инженерната Библиотека (01-Theory-Notes)](../README.md) | [🏠 Начало](../../README.md) | [▶️ Започни от Databases & Entity Framework Core — Пълен Архитектур...](Databases-And-EF-Core/README.md)
 
 ---
 
@@ -27,8 +27,10 @@
   1. **[01-00. Redis Caching Архитектура & Стратегии](Redis-Caching/03-02-00-Redis-Caching-Architecture.md):** RAM срещу Disk, Cache-Aside модел, Eviction политики и капани.
   2. **[01-01. Redis Синтаксис от Нулата & .NET / CLI Cheat Sheet](Redis-Caching/03-02-01-Syntax-Redis.md):** Команди в `redis-cli`, работа с `IDistributedCache` / `StackExchange.Redis` и справочна таблица.
 
+
+
 ---
 
-[⬅️ Назад към Инженерната Библиотека (01-Theory-Notes)](../README.md) | [📂 Предишен домейн: 03. Backend Ecosystems](../03-Backend-Ecosystems/README.md) | [🏠 Начало](../../README.md) | [🌐 Следващ домейн: 05. QA & Test Automation](../05-QA-And-Test-Automation/README.md) | [▶️ Започни от SQL & NoSQL](Databases-SQL-And-NoSQL/README.md)
+[⬅️ Назад към Инженерната Библиотека (01-Theory-Notes)](../README.md) | [🏠 Начало](../../README.md) | [▶️ Започни от Databases & Entity Framework Core — Пълен Архитектур...](Databases-And-EF-Core/README.md)
 
-© 2026 Dev-Library / ️ 04. Бази Данни, ORM Системи и Кеширане (Databases & Caching)
+© 2026 Dev-Library / 🗄️ 04. Бази Данни, ORM Системи и Кеширане (Databases & Caching)

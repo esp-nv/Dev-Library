@@ -1,4 +1,4 @@
-[🌐 Домейн: 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: QA Automation & SDET Engineering](README.md) | [🌐 Следващ домейн: ️ 06. Облачна Инфраструктура, DevOps и Системна Архи...](../../06-Cloud-DevOps-And-Architecture/README.md) | [▶️ Започни от 01-00. Intro to QA Engineering, Testing Pyramid & Ro...](01-00-Intro-To-QA-Engineering.md)
+[🌐 Домейн: 🧪 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🧪 QA Automation & SDET Engineering](README.md) | [▶️ Започни от 01-00. Intro to QA Engineering, Testing Pyramid & Ro...](01-00-Intro-To-QA-Engineering.md)
 
 ---
 
@@ -40,8 +40,13 @@
 
 
 
+
+
+
+
+
 ---
 
-[🌐 Домейн: 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: QA Automation & SDET Engineering](README.md) | [🌐 Следващ домейн: ️ 06. Облачна Инфраструктура, DevOps и Системна Архи...](../../06-Cloud-DevOps-And-Architecture/README.md) | [▶️ Започни от 01-00. Intro to QA Engineering, Testing Pyramid & Ro...](01-00-Intro-To-QA-Engineering.md)
+[🌐 Домейн: 🧪 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🧪 QA Automation & SDET Engineering](README.md) | [▶️ Започни от 01-00. Intro to QA Engineering, Testing Pyramid & Ro...](01-00-Intro-To-QA-Engineering.md)
 
-© 2026 Dev-Library / QA Automation & SDET Engineering (Пълен Архитектурен Справочник)
+© 2026 Dev-Library / 🧪 QA Automation & SDET Engineering (Пълен Архитектурен Справочник)

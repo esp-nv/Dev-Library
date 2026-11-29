@@ -1,4 +1,4 @@
-[⬅️ 05-00. Intro: Въведение в Spring Advanced & Enterpri...](05-00-Intro.md) | [📂 Назад към Module 05: Spring Advanced Хъба](README.md) | [📦 Предишен модул: Module-04-Spring-Fundamentals](../Module-04-Spring-Fundamentals/README.md) | [📂 Родителски модул: Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 05: Spring Advanced](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [➡️ 05-01-01. Web API, REST Controllers & Global Error H...](05-01-01-Syntax-REST-And-Error-Handling.md)
+[⬅️ 05-00. Intro: Въведение в Spring Advanced & Enterpri...](05-00-Intro.md) | [📂 Назад към Module 05: Spring Advanced Хъба](README.md) | [📂 Родителски модул: ☕ Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 05: Spring Advanced](README.md) | [➡️ 05-01-01. Web API, REST Controllers & Global Error H...](05-01-01-Syntax-REST-And-Error-Handling.md)
 
 ---
 
@@ -166,8 +166,13 @@ public class GlobalApiExceptionHandler {
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 05-00. Intro: Въведение в Spring Advanced & Enterpri...](05-00-Intro.md) | [📂 Назад към Module 05: Spring Advanced Хъба](README.md) | [📦 Предишен модул: Module-04-Spring-Fundamentals](../Module-04-Spring-Fundamentals/README.md) | [📂 Родителски модул: Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 05: Spring Advanced](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [➡️ 05-01-01. Web API, REST Controllers & Global Error H...](05-01-01-Syntax-REST-And-Error-Handling.md)
+[⬅️ 05-00. Intro: Въведение в Spring Advanced & Enterpri...](05-00-Intro.md) | [📂 Назад към Module 05: Spring Advanced Хъба](README.md) | [📂 Родителски модул: ☕ Java & Spring Boot Ecosystem](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 05: Spring Advanced](README.md) | [➡️ 05-01-01. Web API, REST Controllers & Global Error H...](05-01-01-Syntax-REST-And-Error-Handling.md)
 
 © 2026 Dev-Library / 05-01-00. Web API, REST Controllers & Global Error Handling (Теория & Капани)

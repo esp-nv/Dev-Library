@@ -1,4 +1,4 @@
-[⬅️ 02-05-00. Decorators, ES Modules & Async TypeScript](02-05-00-Decorators-Modules-And-Async.md) | [📂 Назад към TypeScript Language Хъба](README.md) | [📦 Предишен модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: TypeScript Language](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [➡️ 02-09. TypeScript Оптимизации: Кое е грешно, защо и ...](02-96-Performance-And-Optimizations.md)
+[⬅️ 02-05-00. Decorators, ES Modules & Async TypeScript](02-05-00-Decorators-Modules-And-Async.md) | [📂 Назад към 🔷 TypeScript Language Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🔷 TypeScript Language](README.md) | [➡️ 02-09. TypeScript Оптимизации: Кое е грешно, защо и ...](02-96-Performance-And-Optimizations.md)
 
 ---
 
@@ -158,8 +158,13 @@ async function fetchProductById(id: number): Promise<IProduct | null> {
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 02-05-00. Decorators, ES Modules & Async TypeScript](02-05-00-Decorators-Modules-And-Async.md) | [📂 Назад към TypeScript Language Хъба](README.md) | [📦 Предишен модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: TypeScript Language](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [➡️ 02-09. TypeScript Оптимизации: Кое е грешно, защо и ...](02-96-Performance-And-Optimizations.md)
+[⬅️ 02-05-00. Decorators, ES Modules & Async TypeScript](02-05-00-Decorators-Modules-And-Async.md) | [📂 Назад към 🔷 TypeScript Language Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🔷 TypeScript Language](README.md) | [➡️ 02-09. TypeScript Оптимизации: Кое е грешно, защо и ...](02-96-Performance-And-Optimizations.md)
 
 © 2026 Dev-Library / 02-05-01. Decorators, Modules & Async TypeScript: Синтаксис от Нулата & Cheat Sheet

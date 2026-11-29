@@ -1,4 +1,4 @@
-[⬅️ 02-10. TypeScript Category Cheat Sheet: Пълно обобще...](02-97-Category-Cheat-Sheet.md) | [📂 Назад към TypeScript Language Хъба](README.md) | [📦 Предишен модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: TypeScript Language](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [➡️ 02-12. TypeScript Interview Q&A, Скрити Капани & Deb...](02-99-Interview-QA-Traps-And-Debugging.md)
+[⬅️ 02-10. TypeScript Category Cheat Sheet: Пълно обобще...](02-97-Category-Cheat-Sheet.md) | [📂 Назад към 🔷 TypeScript Language Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🔷 TypeScript Language](README.md) | [➡️ 02-12. TypeScript Interview Q&A, Скрити Капани & Deb...](02-99-Interview-QA-Traps-And-Debugging.md)
 
 ---
 
@@ -185,8 +185,13 @@ async function fetchOrderSafe(id: number) {
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 02-10. TypeScript Category Cheat Sheet: Пълно обобще...](02-97-Category-Cheat-Sheet.md) | [📂 Назад към TypeScript Language Хъба](README.md) | [📦 Предишен модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: TypeScript Language](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [➡️ 02-12. TypeScript Interview Q&A, Скрити Капани & Deb...](02-99-Interview-QA-Traps-And-Debugging.md)
+[⬅️ 02-10. TypeScript Category Cheat Sheet: Пълно обобще...](02-97-Category-Cheat-Sheet.md) | [📂 Назад към 🔷 TypeScript Language Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🔷 TypeScript Language](README.md) | [➡️ 02-12. TypeScript Interview Q&A, Скрити Капани & Deb...](02-99-Interview-QA-Traps-And-Debugging.md)
 
 © 2026 Dev-Library / 02-11. TypeScript Common Errors, Edge Cases & Fixes (Каталог на грешките)

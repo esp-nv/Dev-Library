@@ -1,5 +1,4 @@
-📂 [Глава 01] |🏠 [Начало (Архитектура)](README.md) | ➡️ [Глава 02-00. Софтуерни архитектури и Бази данни (Кратък справочник)](02-00-SOFTWARE-ARCHITECTURE-OVERVIEW.md)
-
+[📂 Назад към Architecture & Cross-Stack — Фундаментален Архитекту... Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md) | [➡️ 01-01. Cross-Stack Карта: SQL ➔ C# ➔ JS / TypeScript...](01-01-Cross-Stack-Types-And-Ecosystem.md)
 
 ---
 
@@ -56,4 +55,10 @@
 
 
 © 2026 Dev-Library / 01-00. Архитектура на езиците и Управление на паметта (Кратък справочник)
+
+
 ---
+
+[📂 Назад към Architecture & Cross-Stack — Фундаментален Архитекту... Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md) | [➡️ 01-01. Cross-Stack Карта: SQL ➔ C# ➔ JS / TypeScript...](01-01-Cross-Stack-Types-And-Ecosystem.md)
+
+© 2026 Dev-Library / 01-00. Архитектура на езиците и Управление на паметта (Кратък справочник)

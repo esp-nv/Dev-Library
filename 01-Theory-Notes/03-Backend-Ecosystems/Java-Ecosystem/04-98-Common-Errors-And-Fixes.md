@@ -1,4 +1,4 @@
-[⬅️ 04-97. Java 21+ & Spring Boot 3 Category Cheat Sheet...](04-97-Category-Cheat-Sheet.md) | [📂 Назад към Java & Spring Boot Ecosystem Хъба](README.md) | [📦 Предишен модул: C-Sharp-And-ASP-NET](../C-Sharp-And-ASP-NET/README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Java & Spring Boot Ecosystem](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Python-Scripting](../Python-Scripting/README.md) | [➡️ 04-99. Java 21+ & Spring Boot 3 Interview Q&A, Скрит...](04-99-Interview-QA-Traps-And-Debugging.md)
+[⬅️ 04-97. Java 21+ & Spring Boot 3 Category Cheat Sheet...](04-97-Category-Cheat-Sheet.md) | [📂 Назад към ☕ Java & Spring Boot Ecosystem Хъба](README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: ☕ Java & Spring Boot Ecosystem](README.md) | [➡️ 04-99. Java 21+ & Spring Boot 3 Interview Q&A, Скрит...](04-99-Interview-QA-Traps-And-Debugging.md)
 
 ---
 
@@ -129,8 +129,13 @@ public void chargeCard(String orderId) {
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 04-97. Java 21+ & Spring Boot 3 Category Cheat Sheet...](04-97-Category-Cheat-Sheet.md) | [📂 Назад към Java & Spring Boot Ecosystem Хъба](README.md) | [📦 Предишен модул: C-Sharp-And-ASP-NET](../C-Sharp-And-ASP-NET/README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Java & Spring Boot Ecosystem](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Python-Scripting](../Python-Scripting/README.md) | [➡️ 04-99. Java 21+ & Spring Boot 3 Interview Q&A, Скрит...](04-99-Interview-QA-Traps-And-Debugging.md)
+[⬅️ 04-97. Java 21+ & Spring Boot 3 Category Cheat Sheet...](04-97-Category-Cheat-Sheet.md) | [📂 Назад към ☕ Java & Spring Boot Ecosystem Хъба](README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: ☕ Java & Spring Boot Ecosystem](README.md) | [➡️ 04-99. Java 21+ & Spring Boot 3 Interview Q&A, Скрит...](04-99-Interview-QA-Traps-And-Debugging.md)
 
 © 2026 Dev-Library / 04-98. Java 21+ & Spring Boot 3 Common Errors, Edge Cases & Fixes (Каталог на грешките)

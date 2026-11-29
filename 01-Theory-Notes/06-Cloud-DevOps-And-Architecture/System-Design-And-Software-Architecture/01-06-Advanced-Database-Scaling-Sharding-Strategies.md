@@ -1,4 +1,4 @@
-[⬅️ 01-05. Дълбоко гмуркане: Комуникация между Микроуслуги](01-05-Deep-Dive-Microservices-Communication.md) | [📂 Назад към Системен Дизайн и Софтуерна Архитектура Хъба](README.md) | [🌐 Домейн: ️ 06. Облачна Инфраструктура, DevOps и Системна Архи...](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Системен Дизайн и Софтуерна Архитектура](README.md) | [🌐 Следващ домейн: 07-Game-Development](../../07-Game-Development/README.md) | [📦 Следващ модул: Technical-SEO-And-Web-Vitals](../Technical-SEO-And-Web-Vitals/README.md) | [➡️ 01-07. Системен Дизайн и Архитектура](01-07-System-Design-Global-Cheat-Sheet.md)
+[⬅️ 01-05. Дълбоко гмуркане: Комуникация между Микроуслуги](01-05-Deep-Dive-Microservices-Communication.md) | [📂 Назад към Системен Дизайн и Софтуерна Архитектура Хъба](README.md) | [🌐 Домейн: ☁️ 06. Облачна Инфраструктура, DevOps и Системна Арх...](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Системен Дизайн и Софтуерна Архитектура](README.md) | [➡️ 01-07. Системен Дизайн и Архитектура](01-07-System-Design-Global-Cheat-Sheet.md)
 
 ---
 
@@ -104,8 +104,13 @@ public class ShardRouter
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 01-05. Дълбоко гмуркане: Комуникация между Микроуслуги](01-05-Deep-Dive-Microservices-Communication.md) | [📂 Назад към Системен Дизайн и Софтуерна Архитектура Хъба](README.md) | [🌐 Домейн: ️ 06. Облачна Инфраструктура, DevOps и Системна Архи...](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Системен Дизайн и Софтуерна Архитектура](README.md) | [🌐 Следващ домейн: 07-Game-Development](../../07-Game-Development/README.md) | [📦 Следващ модул: Technical-SEO-And-Web-Vitals](../Technical-SEO-And-Web-Vitals/README.md) | [➡️ 01-07. Системен Дизайн и Архитектура](01-07-System-Design-Global-Cheat-Sheet.md)
+[⬅️ 01-05. Дълбоко гмуркане: Комуникация между Микроуслуги](01-05-Deep-Dive-Microservices-Communication.md) | [📂 Назад към Системен Дизайн и Софтуерна Архитектура Хъба](README.md) | [🌐 Домейн: ☁️ 06. Облачна Инфраструктура, DevOps и Системна Арх...](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Системен Дизайн и Софтуерна Архитектура](README.md) | [➡️ 01-07. Системен Дизайн и Архитектура](01-07-System-Design-Global-Cheat-Sheet.md)
 
 © 2026 Dev-Library / 01-06. Мащабиране на данни: Стратегии за Шардинг и Репликация на Бази Данни

@@ -1,4 +1,4 @@
-[📦 Предишен модул: C-Sharp-And-ASP-NET](../C-Sharp-And-ASP-NET/README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Java & Spring Boot Ecosystem](README.md) | [📦 Следващ модул: Python-Scripting](../Python-Scripting/README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../04-Databases-And-Caching/README.md) | [▶️ Започни от 04-96. Java 21+ & Spring Boot 3 Оптимизации: Кое е г...](04-96-Performance-And-Optimizations.md)
+[🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: ☕ Java & Spring Boot Ecosystem](README.md) | [▶️ Започни от Module 01: Java Fundamentals](Module-01-Java-Fundamentals/README.md)
 
 ---
 
@@ -79,8 +79,13 @@
 
 
 
+
+
+
+
+
 ---
 
-[📦 Предишен модул: C-Sharp-And-ASP-NET](../C-Sharp-And-ASP-NET/README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Java & Spring Boot Ecosystem](README.md) | [📦 Следващ модул: Python-Scripting](../Python-Scripting/README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../04-Databases-And-Caching/README.md) | [▶️ Започни от 04-96. Java 21+ & Spring Boot 3 Оптимизации: Кое е г...](04-96-Performance-And-Optimizations.md)
+[🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: ☕ Java & Spring Boot Ecosystem](README.md) | [▶️ Започни от Module 01: Java Fundamentals](Module-01-Java-Fundamentals/README.md)
 
-© 2026 Dev-Library / Java & Spring Boot Ecosystem (Пълен Архитектурен Справочник)
+© 2026 Dev-Library / ☕ Java & Spring Boot Ecosystem (Пълен Архитектурен Справочник)

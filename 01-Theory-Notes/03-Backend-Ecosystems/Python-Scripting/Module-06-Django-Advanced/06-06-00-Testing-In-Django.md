@@ -1,4 +1,4 @@
-[⬅️ 06-05-01. Celery & Redis in Django: Синтаксис от нул...](06-05-01-Syntax-Celery-And-Redis.md) | [📂 Назад към Module 06: Django Advanced Хъба](README.md) | [📦 Предишен модул: Module-05-Django-Fundamentals](../Module-05-Django-Fundamentals/README.md) | [📂 Родителски модул: Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 06: Django Advanced](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [➡️ 06-06-01. Testing in Django: Синтаксис от нулата & C...](06-06-01-Syntax-Testing-In-Django.md)
+[⬅️ 06-05-01. Celery & Redis in Django: Синтаксис от нул...](06-05-01-Syntax-Celery-And-Redis.md) | [📂 Назад към Module 06: Django Advanced Хъба](README.md) | [📂 Родителски модул: 🐍 Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 06: Django Advanced](README.md) | [➡️ 06-06-01. Testing in Django: Синтаксис от нулата & C...](06-06-01-Syntax-Testing-In-Django.md)
 
 ---
 
@@ -154,8 +154,13 @@ class BookViewsTests(TestCase):
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 06-05-01. Celery & Redis in Django: Синтаксис от нул...](06-05-01-Syntax-Celery-And-Redis.md) | [📂 Назад към Module 06: Django Advanced Хъба](README.md) | [📦 Предишен модул: Module-05-Django-Fundamentals](../Module-05-Django-Fundamentals/README.md) | [📂 Родителски модул: Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 06: Django Advanced](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [➡️ 06-06-01. Testing in Django: Синтаксис от нулата & C...](06-06-01-Syntax-Testing-In-Django.md)
+[⬅️ 06-05-01. Celery & Redis in Django: Синтаксис от нул...](06-05-01-Syntax-Celery-And-Redis.md) | [📂 Назад към Module 06: Django Advanced Хъба](README.md) | [📂 Родителски модул: 🐍 Python Scripting & Software Engineering](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: Module 06: Django Advanced](README.md) | [➡️ 06-06-01. Testing in Django: Синтаксис от нулата & C...](06-06-01-Syntax-Testing-In-Django.md)
 
 © 2026 Dev-Library / 06-06-00. Testing in Django Projects (Теория, `TestCase`, `APIClient`, Mocking & Капани)

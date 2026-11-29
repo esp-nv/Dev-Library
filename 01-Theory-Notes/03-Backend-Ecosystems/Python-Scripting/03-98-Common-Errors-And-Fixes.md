@@ -1,4 +1,4 @@
-[⬅️ 03-97. Python Category Cheat Sheet: Пълно обобщение ...](03-97-Category-Cheat-Sheet.md) | [📂 Назад към Python Scripting & Software Engineering Хъба](README.md) | [📦 Предишен модул: Java-Ecosystem](../Java-Ecosystem/README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Python Scripting & Software Engineering](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../04-Databases-And-Caching/README.md) | [➡️ 03-99. Python Interview Q&A, Скрити Капани & Debuggi...](03-99-Interview-QA-Traps-And-Debugging.md)
+[⬅️ 03-97. Python Category Cheat Sheet: Пълно обобщение ...](03-97-Category-Cheat-Sheet.md) | [📂 Назад към 🐍 Python Scripting & Software Engineering Хъба](README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🐍 Python Scripting & Software Engineering](README.md) | [➡️ 03-99. Python Interview Q&A, Скрити Капани & Debuggi...](03-99-Interview-QA-Traps-And-Debugging.md)
 
 ---
 
@@ -130,8 +130,13 @@ def process_payment(order_id: int, raw_amount: str) -> float:
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 03-97. Python Category Cheat Sheet: Пълно обобщение ...](03-97-Category-Cheat-Sheet.md) | [📂 Назад към Python Scripting & Software Engineering Хъба](README.md) | [📦 Предишен модул: Java-Ecosystem](../Java-Ecosystem/README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Python Scripting & Software Engineering](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../04-Databases-And-Caching/README.md) | [➡️ 03-99. Python Interview Q&A, Скрити Капани & Debuggi...](03-99-Interview-QA-Traps-And-Debugging.md)
+[⬅️ 03-97. Python Category Cheat Sheet: Пълно обобщение ...](03-97-Category-Cheat-Sheet.md) | [📂 Назад към 🐍 Python Scripting & Software Engineering Хъба](README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🐍 Python Scripting & Software Engineering](README.md) | [➡️ 03-99. Python Interview Q&A, Скрити Капани & Debuggi...](03-99-Interview-QA-Traps-And-Debugging.md)
 
 © 2026 Dev-Library / 03-98. Python Common Errors, Edge Cases & Fixes (Каталог на грешките)

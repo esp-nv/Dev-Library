@@ -1,4 +1,4 @@
-[⬅️ 01-04-00. Selenium WebDriver, DOM Locators, Explicit...](01-04-00-Selenium-WebDriver-And-POM.md) | [📂 Назад към QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: QA Automation & SDET Engineering](README.md) | [🌐 Следващ домейн: ️ 06. Облачна Инфраструктура, DevOps и Системна Архи...](../../06-Cloud-DevOps-And-Architecture/README.md) | [➡️ 01-05-00. Playwright (Auto-Waiting), AJAX/jQuery & M...](01-05-00-Playwright-AJAX-And-Appium.md)
+[⬅️ 01-04-00. Selenium WebDriver, DOM Locators, Explicit...](01-04-00-Selenium-WebDriver-And-POM.md) | [📂 Назад към 🧪 QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 🧪 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🧪 QA Automation & SDET Engineering](README.md) | [➡️ 01-05-00. Playwright (Auto-Waiting), AJAX/jQuery & M...](01-05-00-Playwright-AJAX-And-Appium.md)
 
 ---
 
@@ -120,8 +120,13 @@ if (TestContext.CurrentContext.Result.Outcome.Status == NUnit.Framework.Interfac
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 01-04-00. Selenium WebDriver, DOM Locators, Explicit...](01-04-00-Selenium-WebDriver-And-POM.md) | [📂 Назад към QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: QA Automation & SDET Engineering](README.md) | [🌐 Следващ домейн: ️ 06. Облачна Инфраструктура, DevOps и Системна Архи...](../../06-Cloud-DevOps-And-Architecture/README.md) | [➡️ 01-05-00. Playwright (Auto-Waiting), AJAX/jQuery & M...](01-05-00-Playwright-AJAX-And-Appium.md)
+[⬅️ 01-04-00. Selenium WebDriver, DOM Locators, Explicit...](01-04-00-Selenium-WebDriver-And-POM.md) | [📂 Назад към 🧪 QA Automation & SDET Engineering Хъба](README.md) | [🌐 Домейн: 🧪 05. QA и Автоматизирано Тестване](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🧪 QA Automation & SDET Engineering](README.md) | [➡️ 01-05-00. Playwright (Auto-Waiting), AJAX/jQuery & M...](01-05-00-Playwright-AJAX-And-Appium.md)
 
 © 2026 Dev-Library / 01-04-01. Selenium & Locators Cheat Sheet (Синтаксис от Нулата)

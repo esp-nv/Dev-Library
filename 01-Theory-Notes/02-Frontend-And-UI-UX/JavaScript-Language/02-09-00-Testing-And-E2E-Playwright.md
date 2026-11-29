@@ -1,4 +1,4 @@
-[⬅️ 02-08-01. `lit-html`, `page.js` & Web Components — S...](02-08-01-Syntax-Client-Side-Rendering-Routing-And-Web-Components.md) | [📂 Назад към JavaScript Language & Architecture Хъба](README.md) | [📦 Предишен модул: HTML5-CSS3-And-SASS](../HTML5-CSS3-And-SASS/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: JavaScript Language & Architecture](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [➡️ 02-09-01. Unit Testing & Playwright E2E — Syntax & C...](02-09-01-Syntax-Testing-And-E2E-Playwright.md)
+[⬅️ 🟨 02-08-01. `lit-html`, `page.js` & Web Components ...](02-08-01-Syntax-Client-Side-Rendering-Routing-And-Web-Components.md) | [📂 Назад към 🟨 JavaScript Language & Architecture Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🟨 JavaScript Language & Architecture](README.md) | [➡️ 🟨 02-09-01. Unit Testing & Playwright E2E — Syntax ...](02-09-01-Syntax-Testing-And-E2E-Playwright.md)
 
 ---
 
@@ -82,8 +82,13 @@
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 02-08-01. `lit-html`, `page.js` & Web Components — S...](02-08-01-Syntax-Client-Side-Rendering-Routing-And-Web-Components.md) | [📂 Назад към JavaScript Language & Architecture Хъба](README.md) | [📦 Предишен модул: HTML5-CSS3-And-SASS](../HTML5-CSS3-And-SASS/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: JavaScript Language & Architecture](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [➡️ 02-09-01. Unit Testing & Playwright E2E — Syntax & C...](02-09-01-Syntax-Testing-And-E2E-Playwright.md)
+[⬅️ 🟨 02-08-01. `lit-html`, `page.js` & Web Components ...](02-08-01-Syntax-Client-Side-Rendering-Routing-And-Web-Components.md) | [📂 Назад към 🟨 JavaScript Language & Architecture Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🟨 JavaScript Language & Architecture](README.md) | [➡️ 🟨 02-09-01. Unit Testing & Playwright E2E — Syntax ...](02-09-01-Syntax-Testing-And-E2E-Playwright.md)
 
-© 2026 Dev-Library / 02-09-00. Software Testing Architecture: Unit, Integration & E2E (Playwright)
+© 2026 Dev-Library / 🟨 02-09-00. Software Testing Architecture: Unit, Integration & E2E (Playwright)

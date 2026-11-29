@@ -8,6 +8,7 @@ namespace LinkUnifier;
 
 public sealed class LinkUnifierConfig
 {
+    public string FileEncoding { get; set; } = "utf-8";
     public string JsonMapFileName { get; set; } = "library-map.json";
     public string ReportsFolderName { get; set; } = "reports";
     public List<string> IgnoredFolders { get; set; } = new() { "assets", "bin", "obj", ".git", ".vs", ".vscode" };
@@ -23,6 +24,8 @@ public sealed class LinkUnifierConfig
     public string NavSyncReportFile { get; set; } = "07-navbar-footer-sync.txt";
     public string InProgressReportFile { get; set; } = "08-in-progress-to-create.txt";
     public string MissingFilesReportFile { get; set; } = "09-missing-target-files.txt";
+    public string AdditionalFilesSectionHeader { get; set; } = "## 📄 Допълнителни файлове";
+
 
     public static LinkUnifierConfig LoadOrCreate(string projectDir)
     {

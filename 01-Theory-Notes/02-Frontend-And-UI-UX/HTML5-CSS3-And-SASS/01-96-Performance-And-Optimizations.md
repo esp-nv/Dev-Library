@@ -1,4 +1,4 @@
-[⬅️ 04-00. Пълен Изпитен Наръчник, Стратегия за Judge & ...](01-95-Exam-Preparation-And-Templates.md) | [📂 Назад към 01. HTML5 & CSS3 Foundations Хъба](README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01. HTML5 & CSS3 Foundations](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md) | [➡️ 01-97. Category Cheat Sheet](01-97-Category-Cheat-Sheet.md)
+[⬅️ 04-00. Пълен Изпитен Наръчник, Стратегия за Judge & ...](01-95-Exam-Preparation-And-Templates.md) | [📂 Назад към 01. HTML5 & CSS3 Foundations Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01. HTML5 & CSS3 Foundations](README.md) | [➡️ 01-97. Category Cheat Sheet](01-97-Category-Cheat-Sheet.md)
 
 ---
 
@@ -131,8 +131,13 @@
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 04-00. Пълен Изпитен Наръчник, Стратегия за Judge & ...](01-95-Exam-Preparation-And-Templates.md) | [📂 Назад към 01. HTML5 & CSS3 Foundations Хъба](README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01. HTML5 & CSS3 Foundations](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: JavaScript-Language](../JavaScript-Language/README.md) | [➡️ 01-97. Category Cheat Sheet](01-97-Category-Cheat-Sheet.md)
+[⬅️ 04-00. Пълен Изпитен Наръчник, Стратегия за Judge & ...](01-95-Exam-Preparation-And-Templates.md) | [📂 Назад към 01. HTML5 & CSS3 Foundations Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 01. HTML5 & CSS3 Foundations](README.md) | [➡️ 01-97. Category Cheat Sheet](01-97-Category-Cheat-Sheet.md)
 
 © 2026 Dev-Library / 01-96. Performance & Optimizations (HTML5, CSS3, Core Web Vitals & Redis)

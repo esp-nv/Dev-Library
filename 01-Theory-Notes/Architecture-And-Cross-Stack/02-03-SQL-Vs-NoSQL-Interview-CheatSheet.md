@@ -1,4 +1,6 @@
-⬅️ [02-02. SQL срещу NoSQL Сравнение](02-02-SQL-Vs-NoSQL-Cross-Stack-Comparison.md) | 📂 [Глава 02-00. Софтуерни архитектури и Бази данни (Кратък справочник)](02-00-SOFTWARE-ARCHITECTURE-OVERVIEW.md)
+[⬅️ 02-02. SQL срещу NoSQL: Cross-Stack Сравнение на Кон...](02-02-SQL-Vs-NoSQL-Cross-Stack-Comparison.md) | [📂 Назад към Architecture & Cross-Stack — Фундаментален Архитекту... Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md)
+
+---
 
 # 02-03. Сравнение на Бази Данни: SQL срещу NoSQL (Бърз справочник)
 
@@ -73,8 +75,10 @@
 3. **Големи букви в PostgreSQL:** Postgres обръща имената без кавички в малки букви (`Users` ➔ `users`). Ползвай `snake_case` (`user_orders`).
 
 
+
+
 ---
 
-⬅️ [02-02. SQL срещу NoSQL Сравнение](02-02-SQL-Vs-NoSQL-Cross-Stack-Comparison.md) | 📂 [Глава 02-00. Софтуерни архитектури и Бази данни (Кратък справочник)](02-00-SOFTWARE-ARCHITECTURE-OVERVIEW.md)
+[⬅️ 02-02. SQL срещу NoSQL: Cross-Stack Сравнение на Кон...](02-02-SQL-Vs-NoSQL-Cross-Stack-Comparison.md) | [📂 Назад към Architecture & Cross-Stack — Фундаментален Архитекту... Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md)
 
 © 2026 Dev-Library / 02-03. Сравнение на Бази Данни: SQL срещу NoSQL (Бърз справочник)

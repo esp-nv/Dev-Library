@@ -1,4 +1,4 @@
-[⬅️ 01-08. Специализирани Бази данни: Vector (AI), Searc...](01-08-Specialized-Databases-Vector-Search-Graph.md) | [📂 Назад към ️ Databases (SQL & NoSQL) – Архитектурна Библиотека Хъба](README.md) | [📦 Предишен модул: Databases-And-EF-Core](../Databases-And-EF-Core/README.md) | [🌐 Домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: ️ Databases (SQL & NoSQL) – Архитектурна Библиотека](README.md) | [🌐 Следващ домейн: 05. QA и Автоматизирано Тестване](../../05-QA-And-Test-Automation/README.md) | [📦 Следващ модул: Redis-Caching](../Redis-Caching/README.md) | [➡️ 02-01. Връзки между таблици, Ключове и Ограничения](02-01-SQL-Table-Relations-And-Constraints.md)
+[⬅️ 🧠 01-08. Специализирани Бази данни: Vector (AI), Se...](01-08-Specialized-Databases-Vector-Search-Graph.md) | [📂 Назад към 🗄️ Databases (SQL & NoSQL) – Архитектурна Библиотека Хъба](README.md) | [🌐 Домейн: 🗄️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🗄️ Databases (SQL & NoSQL) – Архитектурна Библиотека](README.md) | [➡️ 02-01. Връзки между таблици, Ключове и Ограничения](02-01-SQL-Table-Relations-And-Constraints.md)
 
 ---
 
@@ -54,8 +54,13 @@
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 01-08. Специализирани Бази данни: Vector (AI), Searc...](01-08-Specialized-Databases-Vector-Search-Graph.md) | [📂 Назад към ️ Databases (SQL & NoSQL) – Архитектурна Библиотека Хъба](README.md) | [📦 Предишен модул: Databases-And-EF-Core](../Databases-And-EF-Core/README.md) | [🌐 Домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: ️ Databases (SQL & NoSQL) – Архитектурна Библиотека](README.md) | [🌐 Следващ домейн: 05. QA и Автоматизирано Тестване](../../05-QA-And-Test-Automation/README.md) | [📦 Следващ модул: Redis-Caching](../Redis-Caching/README.md) | [➡️ 02-01. Връзки между таблици, Ключове и Ограничения](02-01-SQL-Table-Relations-And-Constraints.md)
+[⬅️ 🧠 01-08. Специализирани Бази данни: Vector (AI), Se...](01-08-Specialized-Databases-Vector-Search-Graph.md) | [📂 Назад към 🗄️ Databases (SQL & NoSQL) – Архитектурна Библиотека Хъба](README.md) | [🌐 Домейн: 🗄️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🗄️ Databases (SQL & NoSQL) – Архитектурна Библиотека](README.md) | [➡️ 02-01. Връзки между таблици, Ключове и Ограничения](02-01-SQL-Table-Relations-And-Constraints.md)
 
 © 2026 Dev-Library / 02-00. Проектиране и Моделиране на Бази Данни (SQL и NoSQL)

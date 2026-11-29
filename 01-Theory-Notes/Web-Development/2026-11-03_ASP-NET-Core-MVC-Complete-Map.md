@@ -1,3 +1,7 @@
+[⬅️ 📘 Глава 6: Архитектура на ASP.NET Core MVC](2026-11-03_ASP-NET-Core-MVC-Architecture.md) | [📂 Назад към 📦 Web-Development Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md) | [➡️ asp-net-core-mvc](asp-net-core-mvc.md)
+
+---
+
 # 📘 Глава 6: Жизнен цикъл и Архитектура на ASP.NET Core MVC
 **Статус:** Обединен технически наръчник (asp-net.md + asp-net-core-mvc.md) | **Цел:** Пълен мисловен модел от HTTP заявката до базата данни и Razor екрана
 
@@ -24,3 +28,10 @@
 *   **Капан №2:** Пропуснат атрибут `[HttpPost]` над метода за запис [Dev-Library/01-Theory-Notes/Web-Development/asp-net-core-mvc.md].
 *   **Капан №3:** Липса на проверка `ModelState.IsValid` [Dev-Library/01-Theory-Notes/Web-Development/asp-net-core-mvc.md].
 *   **Капан №4:** Неправилен ред на Middleware компонентите в `Program.cs` [Dev-Library/01-Theory-Notes/Web-Development/asp-net-core-mvc.md].
+
+
+---
+
+[⬅️ 📘 Глава 6: Архитектура на ASP.NET Core MVC](2026-11-03_ASP-NET-Core-MVC-Architecture.md) | [📂 Назад към 📦 Web-Development Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md) | [➡️ asp-net-core-mvc](asp-net-core-mvc.md)
+
+© 2026 Dev-Library / 📘 Глава 6: Жизнен цикъл и Архитектура на ASP.NET Core MVC

@@ -1,4 +1,4 @@
-[⬅️ 04-96. Java 21+ & Spring Boot 3 Оптимизации: Кое е г...](04-96-Performance-And-Optimizations.md) | [📂 Назад към Java & Spring Boot Ecosystem Хъба](README.md) | [📦 Предишен модул: C-Sharp-And-ASP-NET](../C-Sharp-And-ASP-NET/README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Java & Spring Boot Ecosystem](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Python-Scripting](../Python-Scripting/README.md) | [➡️ 04-98. Java 21+ & Spring Boot 3 Common Errors, Edge ...](04-98-Common-Errors-And-Fixes.md)
+[⬅️ 04-96. Java 21+ & Spring Boot 3 Оптимизации: Кое е г...](04-96-Performance-And-Optimizations.md) | [📂 Назад към ☕ Java & Spring Boot Ecosystem Хъба](README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: ☕ Java & Spring Boot Ecosystem](README.md) | [➡️ 04-98. Java 21+ & Spring Boot 3 Common Errors, Edge ...](04-98-Common-Errors-And-Fixes.md)
 
 ---
 
@@ -116,8 +116,13 @@ public class ModernJavaFeatures {
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 04-96. Java 21+ & Spring Boot 3 Оптимизации: Кое е г...](04-96-Performance-And-Optimizations.md) | [📂 Назад към Java & Spring Boot Ecosystem Хъба](README.md) | [📦 Предишен модул: C-Sharp-And-ASP-NET](../C-Sharp-And-ASP-NET/README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Java & Spring Boot Ecosystem](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: Python-Scripting](../Python-Scripting/README.md) | [➡️ 04-98. Java 21+ & Spring Boot 3 Common Errors, Edge ...](04-98-Common-Errors-And-Fixes.md)
+[⬅️ 04-96. Java 21+ & Spring Boot 3 Оптимизации: Кое е г...](04-96-Performance-And-Optimizations.md) | [📂 Назад към ☕ Java & Spring Boot Ecosystem Хъба](README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: ☕ Java & Spring Boot Ecosystem](README.md) | [➡️ 04-98. Java 21+ & Spring Boot 3 Common Errors, Edge ...](04-98-Common-Errors-And-Fixes.md)
 
 © 2026 Dev-Library / 04-97. Java 21+ & Spring Boot 3 Category Cheat Sheet: Пълно обобщение & Библиотеки

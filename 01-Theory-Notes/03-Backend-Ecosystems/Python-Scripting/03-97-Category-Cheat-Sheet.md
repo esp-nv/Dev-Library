@@ -1,4 +1,4 @@
-[⬅️ 03-96. Python Оптимизации: Кое е грешно, защо и как ...](03-96-Performance-And-Optimizations.md) | [📂 Назад към Python Scripting & Software Engineering Хъба](README.md) | [📦 Предишен модул: Java-Ecosystem](../Java-Ecosystem/README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Python Scripting & Software Engineering](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../04-Databases-And-Caching/README.md) | [➡️ 03-98. Python Common Errors, Edge Cases & Fixes](03-98-Common-Errors-And-Fixes.md)
+[⬅️ 03-96. Python Оптимизации: Кое е грешно, защо и как ...](03-96-Performance-And-Optimizations.md) | [📂 Назад към 🐍 Python Scripting & Software Engineering Хъба](README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🐍 Python Scripting & Software Engineering](README.md) | [➡️ 03-98. Python Common Errors, Edge Cases & Fixes](03-98-Common-Errors-And-Fixes.md)
 
 ---
 
@@ -160,8 +160,13 @@ async def create_book(dto: CreateBookDto):
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 03-96. Python Оптимизации: Кое е грешно, защо и как ...](03-96-Performance-And-Optimizations.md) | [📂 Назад към Python Scripting & Software Engineering Хъба](README.md) | [📦 Предишен модул: Java-Ecosystem](../Java-Ecosystem/README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Python Scripting & Software Engineering](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../04-Databases-And-Caching/README.md) | [➡️ 03-98. Python Common Errors, Edge Cases & Fixes](03-98-Common-Errors-And-Fixes.md)
+[⬅️ 03-96. Python Оптимизации: Кое е грешно, защо и как ...](03-96-Performance-And-Optimizations.md) | [📂 Назад към 🐍 Python Scripting & Software Engineering Хъба](README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🐍 Python Scripting & Software Engineering](README.md) | [➡️ 03-98. Python Common Errors, Edge Cases & Fixes](03-98-Common-Errors-And-Fixes.md)
 
 © 2026 Dev-Library / 03-97. Python Category Cheat Sheet: Пълно обобщение по категории & Библиотеки

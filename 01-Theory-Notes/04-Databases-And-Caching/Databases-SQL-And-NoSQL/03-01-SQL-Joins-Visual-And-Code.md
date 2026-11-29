@@ -1,4 +1,4 @@
-[⬅️ 03-00. Дълбок SQL: Свързване, Подзаявки, Агрегации и...](03-00-SQL-QUERIES-OVERVIEW.md) | [📂 Назад към ️ Databases (SQL & NoSQL) – Архитектурна Библиотека Хъба](README.md) | [📦 Предишен модул: Databases-And-EF-Core](../Databases-And-EF-Core/README.md) | [🌐 Домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: ️ Databases (SQL & NoSQL) – Архитектурна Библиотека](README.md) | [🌐 Следващ домейн: 05. QA и Автоматизирано Тестване](../../05-QA-And-Test-Automation/README.md) | [📦 Следващ модул: Redis-Caching](../Redis-Caching/README.md) | [➡️ 03-02. Подзаявки (Subqueries) и CTE](03-02-SQL-Subqueries-And-CTEs.md)
+[⬅️ 03-00. Дълбок SQL: Свързване, Подзаявки, Агрегации и...](03-00-SQL-QUERIES-OVERVIEW.md) | [📂 Назад към 🗄️ Databases (SQL & NoSQL) – Архитектурна Библиотека Хъба](README.md) | [🌐 Домейн: 🗄️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🗄️ Databases (SQL & NoSQL) – Архитектурна Библиотека](README.md) | [➡️ 03-02. Подзаявки (Subqueries) и CTE](03-02-SQL-Subqueries-And-CTEs.md)
 
 ---
 
@@ -146,8 +146,13 @@ ORDER BY s.FullName ASC;
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 03-00. Дълбок SQL: Свързване, Подзаявки, Агрегации и...](03-00-SQL-QUERIES-OVERVIEW.md) | [📂 Назад към ️ Databases (SQL & NoSQL) – Архитектурна Библиотека Хъба](README.md) | [📦 Предишен модул: Databases-And-EF-Core](../Databases-And-EF-Core/README.md) | [🌐 Домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: ️ Databases (SQL & NoSQL) – Архитектурна Библиотека](README.md) | [🌐 Следващ домейн: 05. QA и Автоматизирано Тестване](../../05-QA-And-Test-Automation/README.md) | [📦 Следващ модул: Redis-Caching](../Redis-Caching/README.md) | [➡️ 03-02. Подзаявки (Subqueries) и CTE](03-02-SQL-Subqueries-And-CTEs.md)
+[⬅️ 03-00. Дълбок SQL: Свързване, Подзаявки, Агрегации и...](03-00-SQL-QUERIES-OVERVIEW.md) | [📂 Назад към 🗄️ Databases (SQL & NoSQL) – Архитектурна Библиотека Хъба](README.md) | [🌐 Домейн: 🗄️ 04. Бази Данни, ORM Системи и Кеширане](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🗄️ Databases (SQL & NoSQL) – Архитектурна Библиотека](README.md) | [➡️ 03-02. Подзаявки (Subqueries) и CTE](03-02-SQL-Subqueries-And-CTEs.md)
 
 © 2026 Dev-Library / 03-01. SQL Joins — Визуално и с Код (INNER, LEFT, RIGHT, FULL, CROSS, SELF)

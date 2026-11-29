@@ -1,4 +1,4 @@
-⬅️ [01-01. Cross-Stack Карта](01-01-Cross-Stack-Types-And-Ecosystem.md) |  📂 [Глава 01-00. Архитектура на езиците и Управление на паметта (Кратък справочник)](01-00-ARCHITECTURE-AND-MEMORY-INTRO.md)  | ➡️ [01-03. Сравнение на платформи](01-03-Ecosystems-Comparison-DotNet-JVM-Node.md)
+[⬅️ 01-01. Cross-Stack Карта: SQL ➔ C# ➔ JS / TypeScript...](01-01-Cross-Stack-Types-And-Ecosystem.md) | [📂 Назад към Architecture & Cross-Stack — Фундаментален Архитекту... Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md) | [➡️ 01-03. Сравнение на бекенд платформи: .NET срещу JVM...](01-03-Ecosystems-Comparison-DotNet-JVM-Node.md)
 
 ---
 
@@ -67,6 +67,10 @@ public void ProcessData()
 * **Какво се случва:** Извикваш метод рекурсивно, без да подсигуриш правилно крайно условие. На всяко извикване се добавя нов Stack Frame. Паметта от 1 MB свършва за части от секундата и приложението се срива фатално.
 * **Как да избегнеш:** Винаги тествай дъното на рекурсивните алгоритми. При дълбоки структури предпочитай итеративни цикли (`while`, `for`).
 
+
+
 ---
-⬅️ [01-01. Cross-Stack Карта](01-01-Cross-Stack-Types-And-Ecosystem.md) |  📂 [Глава 01-00. Архитектура на езиците и Управление на паметта (Кратък справочник)](01-00-ARCHITECTURE-AND-MEMORY-INTRO.md)  | ➡️ [01-03. Сравнение на платформи](01-03-Ecosystems-Comparison-DotNet-JVM-Node.md)
+
+[⬅️ 01-01. Cross-Stack Карта: SQL ➔ C# ➔ JS / TypeScript...](01-01-Cross-Stack-Types-And-Ecosystem.md) | [📂 Назад към Architecture & Cross-Stack — Фундаментален Архитекту... Хъба](README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md) | [➡️ 01-03. Сравнение на бекенд платформи: .NET срещу JVM...](01-03-Ecosystems-Comparison-DotNet-JVM-Node.md)
+
 © 2026 Dev-Library / 01-02. Дълбоко гмуркане в паметта: Stack срещу Heap

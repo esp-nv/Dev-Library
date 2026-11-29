@@ -1,4 +1,4 @@
-[⬅️ 02-07-00. Remote Data, Authentication & Modular SPA ...](02-07-00-Remote-Data-Auth-And-SPA-Architecture.md) | [📂 Назад към JavaScript Language & Architecture Хъба](README.md) | [📦 Предишен модул: HTML5-CSS3-And-SASS](../HTML5-CSS3-And-SASS/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: JavaScript Language & Architecture](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [➡️ 02-08-00. Client-Side Rendering, Browser Routing & W...](02-08-00-Client-Side-Rendering-Routing-And-Web-Components.md)
+[⬅️ 🟨 02-07-00. Remote Data, Authentication & Modular S...](02-07-00-Remote-Data-Auth-And-SPA-Architecture.md) | [📂 Назад към 🟨 JavaScript Language & Architecture Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🟨 JavaScript Language & Architecture](README.md) | [➡️ 🟨 02-08-00. Client-Side Rendering, Browser Routing ...](02-08-00-Client-Side-Rendering-Routing-And-Web-Components.md)
 
 ---
 
@@ -144,8 +144,13 @@ import * as utils from "./utils.js"; // Namespace import
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 02-07-00. Remote Data, Authentication & Modular SPA ...](02-07-00-Remote-Data-Auth-And-SPA-Architecture.md) | [📂 Назад към JavaScript Language & Architecture Хъба](README.md) | [📦 Предишен модул: HTML5-CSS3-And-SASS](../HTML5-CSS3-And-SASS/README.md) | [🌐 Домейн: 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: JavaScript Language & Architecture](README.md) | [🌐 Следващ домейн: 03-Backend-Ecosystems](../../03-Backend-Ecosystems/README.md) | [📦 Следващ модул: Responsive-Forms-And-Frameworks](../Responsive-Forms-And-Frameworks/README.md) | [➡️ 02-08-00. Client-Side Rendering, Browser Routing & W...](02-08-00-Client-Side-Rendering-Routing-And-Web-Components.md)
+[⬅️ 🟨 02-07-00. Remote Data, Authentication & Modular S...](02-07-00-Remote-Data-Auth-And-SPA-Architecture.md) | [📂 Назад към 🟨 JavaScript Language & Architecture Хъба](README.md) | [🌐 Домейн: 🎨 02. Фронтенд и UI/UX Дизайн](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: 🟨 JavaScript Language & Architecture](README.md) | [➡️ 🟨 02-08-00. Client-Side Rendering, Browser Routing ...](02-08-00-Client-Side-Rendering-Routing-And-Web-Components.md)
 
-© 2026 Dev-Library / 02-07-01. API Requester, Auth & ES Modules — Syntax & Cheat Sheet
+© 2026 Dev-Library / 🟨 02-07-01. API Requester, Auth & ES Modules — Syntax & Cheat Sheet

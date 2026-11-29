@@ -1,4 +1,4 @@
-[⬅️ 01-07. Етапи за изграждане на ASP.NET Core приложени...](01-07-ASP-NET-Core-Application-Architecture-Steps.md) | [📂 Назад към ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас Хъба](README.md) | [📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: C-Sharp-Fundamentals](../C-Sharp-Fundamentals/README.md) | [➡️ 01-09. Наръчник по конфигурация: AutoMapper и Identi...](01-09-AutoMapper-Identity-Configuration-Guide.md)
+[⬅️ 01-07. Етапи за изграждане на ASP.NET Core приложени...](01-07-ASP-NET-Core-Application-Architecture-Steps.md) | [📂 Назад към ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас Хъба](README.md) | [📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас](README.md) | [➡️ 01-09. Наръчник по конфигурация: AutoMapper и Identi...](01-09-AutoMapper-Identity-Configuration-Guide.md)
 
 ---
 
@@ -152,8 +152,13 @@ public class StudentService
 
 
 
+
+
+
+
+
 ---
 
-[⬅️ 01-07. Етапи за изграждане на ASP.NET Core приложени...](01-07-ASP-NET-Core-Application-Architecture-Steps.md) | [📂 Назад към ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас Хъба](README.md) | [📂 Родителски модул: C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 03-Backend-Ecosystems](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас](README.md) | [🌐 Следващ домейн: ️ 04. Бази Данни, ORM Системи и Кеширане](../../../04-Databases-And-Caching/README.md) | [📦 Следващ модул: C-Sharp-Fundamentals](../C-Sharp-Fundamentals/README.md) | [➡️ 01-09. Наръчник по конфигурация: AutoMapper и Identi...](01-09-AutoMapper-Identity-Configuration-Guide.md)
+[⬅️ 01-07. Етапи за изграждане на ASP.NET Core приложени...](01-07-ASP-NET-Core-Application-Architecture-Steps.md) | [📂 Назад към ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас Хъба](README.md) | [📂 Родителски модул: 📦 C-Sharp-And-ASP-NET](../README.md) | [🌐 Домейн: 📚 Инженерна Библиотека и Технологичен Архив](../../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../../README.md) | [🏛️ Начало Dev-Library](../../../../README.md) | [📂 Текуща папка: ASP.NET Core & Web Платформи — Пълен Архитектурен Атлас](README.md) | [➡️ 01-09. Наръчник по конфигурация: AutoMapper и Identi...](01-09-AutoMapper-Identity-Configuration-Guide.md)
 
 © 2026 Dev-Library / 01-08. ASP.NET Core Fundamentals (Глобален Инженерен Пищов)
