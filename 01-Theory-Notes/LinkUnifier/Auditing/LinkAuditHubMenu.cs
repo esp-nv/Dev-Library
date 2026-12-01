@@ -42,16 +42,19 @@ public static class LinkAuditHubMenu
                 case "1":
                 case "11":
                     LinkScanner.ScanAll(paths.RootNotesDir, stats, cfg);
+                    MenuDispatcher.SaveAll(paths, stats, cfg);
                     ConsoleReportPreviewer.PrintLinksTable(paths, stats, cfg, enc);
                     break;
 
                 case "12":
                     LinkScanner.ScanAll(paths.RootNotesDir, stats, cfg);
+                    MenuDispatcher.SaveAll(paths, stats, cfg);
                     ConsoleReportPreviewer.PrintLinksDomainTable(paths, stats, cfg, enc);
                     break;
 
                 case "10":
                     LinkScanner.ScanAll(paths.RootNotesDir, stats, cfg);
+                    MenuDispatcher.SaveAll(paths, stats, cfg);
                     ConsoleReportPreviewer.PrintLinksTable(paths, stats, cfg, enc);
                     ConsoleReportPreviewer.PrintLinksDomainTable(paths, stats, cfg, enc);
                     break;
@@ -59,18 +62,21 @@ public static class LinkAuditHubMenu
                 case "2":
                     InteractiveAuditRunner.Run(paths.RootNotesDir, stats, cfg, anchorsOnly: false);
                     LinkScanner.ScanAll(paths.RootNotesDir, stats, cfg);
+                    MenuDispatcher.SaveAll(paths, stats, cfg);
                     ConsoleReportPreviewer.PrintLinksTable(paths, stats, cfg, enc);
                     break;
 
                 case "3":
                     InteractiveAuditRunner.Run(paths.RootNotesDir, stats, cfg, anchorsOnly: true);
                     LinkScanner.ScanAll(paths.RootNotesDir, stats, cfg);
+                    MenuDispatcher.SaveAll(paths, stats, cfg);
                     ConsoleReportPreviewer.PrintLinksTable(paths, stats, cfg, enc);
                     break;
 
                 case "4":
                     InteractiveAuditRunner.Run(paths.RootNotesDir, stats, cfg, anchorsOnly: false, missingFilesOnly: true);
                     LinkScanner.ScanAll(paths.RootNotesDir, stats, cfg);
+                    MenuDispatcher.SaveAll(paths, stats, cfg);
                     ConsoleReportPreviewer.PrintLinksTable(paths, stats, cfg, enc);
                     break;
 

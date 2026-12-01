@@ -11,6 +11,8 @@ public sealed class LinkUnifierConfig
     public string FileEncoding { get; set; } = "utf-8";
     public string JsonMapFileName { get; set; } = "library-map.json";
     public string ReportsFolderName { get; set; } = "reports";
+    public bool ExperimentMode { get; set; } = false;
+    public string SandboxFolderName { get; set; } = "Sandbox";
     public List<string> IgnoredFolders { get; set; } = new() { "assets", "bin", "obj", ".git", ".vs", ".vscode" };
 
     // Параметри за структура и синхронизация (пазят се в linkunifier.config.json)

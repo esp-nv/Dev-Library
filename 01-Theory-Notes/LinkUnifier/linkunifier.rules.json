@@ -1,0 +1,42 @@
+{
+  "commands": {
+    "global": {
+      "clearScreen": [ "99", "c" ],
+      "restartApp": [ "00" ],
+      "back": [ "0" ]
+    },
+    "treeNavigation": {
+      "folderUp": [ "b", ".." ],
+      "resetSession": [ "r" ],
+      "selectAll": [ "all" ],
+      "addPrefix": "+",
+      "removePrefix": "-"
+    },
+    "confirmations": {
+      "yes": [ "1", "y", "yes", "д", "да" ],
+      "no": [ "0", "n", "no", "н", "не" ],
+      "backToSession": [ "2", "e" ]
+    }
+  },
+  "auditRules": {
+    "valid": {
+      "tocHeaders": [ "## 📑 Съдържание", "## 🧭 Съдържание на темата", "## Съдържание" ],
+      "mapHeaders": [ "## 🗺️ Карта на модулите", "## 🗺️ Карта на Подмодулите", "## 🗺️ Карта" ],
+      "wipMarkers": [ "*(в разработка)*", "*(WIP)*" ]
+    },
+    "invalid": {
+      "deprecatedHeaders": [ "## Table of Contents", "## Map" ],
+      "invalidFilePatterns": [ "*-Draft.md", "*.tmp" ],
+      "invalidLinkPrefixes": [ "http://localhost", "C:\\", "D:\\" ]
+    },
+    "excluded": {
+      "folders": [ ".git", ".vs", "bin", "obj", "LinkUnifier", "Sandbox" ],
+      "files": [ "LICENSE.md", "CHANGELOG.md" ],
+      "skipStructurePaths": [ "00-Learning-Roadmaps/01-Personal-Checklists/*" ]
+    },
+    "forbidden": {
+      "secretPatterns": [ "API_KEY=", "password =", "TODO: SECRET" ],
+      "protectedRoots": [ "01-Theory-Notes" ]
+    }
+  }
+}

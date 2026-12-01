@@ -41,9 +41,10 @@ public static class StructureDomainTableBuilder
 
             if (text.Contains("## 📑 Съдържание", StringComparison.OrdinalIgnoreCase))
             {
-                if (text.Contains("- [", StringComparison.Ordinal)) hasTocSet.Add(rel);
+                if (text.Contains("](#", StringComparison.Ordinal)) hasTocSet.Add(rel);
                 else missingTocSet.Add(rel);
             }
+
 
             bool isSubfolderReadme = Path.GetFileName(rel).Equals("README.md", StringComparison.OrdinalIgnoreCase) &&
                                      rel.Count(c => c == '/') >= 2;
@@ -182,7 +183,7 @@ public static class StructureDomainTableBuilder
                     int fOk = navO + footO + copyO + tocO + mapO;
                     double fHealth = (fOk * 100.0) / fTotal;
 
-                                       string label = Truncate($"{fileIndent}{idx}. {fileName}", Col1Width);
+                    string label = Truncate($"{fileIndent}{idx}. {fileName}", Col1Width);
                     sb.AppendLine(string.Format("{0,-" + Col1Width + "} | {1,5} | {2,5}/{3,-5} | {4,5}/{5,-5} | {6,5}/{7,-5} | {8,11} | {9,11} | {10,6:F1}%",
                         label,
                         1,

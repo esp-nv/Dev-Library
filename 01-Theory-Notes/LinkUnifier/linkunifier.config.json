@@ -1,6 +1,9 @@
 {
+  "FileEncoding": "utf-8",
   "JsonMapFileName": "library-map.json",
   "ReportsFolderName": "reports",
+  "ExperimentMode": true,
+  "SandboxFolderName": "Sandbox",
   "IgnoredFolders": [
     "assets",
     "bin",
@@ -9,8 +12,10 @@
     ".vs",
     ".vscode"
   ],
-  "SkippedTocFiles": [],
-  "SkippedMapFiles": [],
+  "CopyrightText": "\u00A9 2026 Dev-Library",
+  "InProgressMarker": "\u0412 \u041F\u0420\u041E\u0426\u0415\u0421",
+  "HealthyDomainThreshold": 95,
+  "AdditionalFilesSectionHeader": "## \uD83D\uDCC4 \u0414\u043E\u043F\u044A\u043B\u043D\u0438\u0442\u0435\u043B\u043D\u0438 \u0444\u0430\u0439\u043B\u043E\u0432\u0435",
   "TreeMapReportFile": "00-library-tree-map.md",
   "SummaryReportFile": "01-summary-report.txt",
   "ApprovedReportFile": "02-approved-links.txt",
@@ -20,5 +25,7 @@
   "CrudReportFile": "06-crud-changes.txt",
   "NavSyncReportFile": "07-navbar-footer-sync.txt",
   "InProgressReportFile": "08-in-progress-to-create.txt",
-  "MissingFilesReportFile": "09-missing-target-files.txt"
+  "MissingFilesReportFile": "09-missing-target-files.txt",
+  "SkippedTocFiles": [],
+  "SkippedMapFiles": []
 }

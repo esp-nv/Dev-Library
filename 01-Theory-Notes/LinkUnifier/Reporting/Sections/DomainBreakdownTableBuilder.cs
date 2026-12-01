@@ -1,4 +1,6 @@
 using System;
+using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using System.Text;
 
@@ -6,82 +8,182 @@ namespace LinkUnifier;
 
 public static class DomainBreakdownTableBuilder
 {
+    private const int Col1Width = 48;
+    private const int TableWidth = 141;
+
     public static void Append(StringBuilder sb, FolderNode rootTree, AuditStats stats, LibraryHealthSnapshot health)
     {
-        sb.AppendLine("-------------------------------------------------------------------------------------------------------------------------------------------------------");
-        sb.AppendLine("🌐 РАЗБИВКА ПО ДОМЕЙНИ (МОДУЛИ | ФАЙЛОВЕ | УРОЦИ | ПРЕПОР. | ВАЛИДНИ | В РАЗР. | СЧУПЕНИ | СЪДЪРЖ. | КАРТА | ОБЩО | ЗДРАВЕ %)");
-        sb.AppendLine("-------------------------------------------------------------------------------------------------------------------------------------------------------");
-        sb.AppendLine(string.Format("{0,-34} | {1,4} | {2,7} | {3,5} | {4,7} | {5,7} | {6,8} | {7,11} | {8,11} | {9,11} | {10,6} | {11,7}",
-            "Домейн (Папка)", "Мод.", "Файлове", "Уроци", "Препор.", "Валидни", "В разр.", "Счуп.(Л/#)", "Съдърж.", "Карта", "Общо", "Здраве"));
-        sb.AppendLine(new string('-', 151));
+        string domainDivider = new string('=', TableWidth);
+        string subFolderDivider = "  " + new string('-', TableWidth - 2);
 
-        var allRecPaths = health.UnindexedFiles.Union(health.MissingNavOrFooterFiles, StringComparer.OrdinalIgnoreCase).ToList();
-        int totalModules = 0, totalFilesAll = 0, totalLessons = 0;
+        sb.AppendLine(domainDivider);
+        sb.AppendLine("🌐 РАЗБИВКА НА ЛИНКОВЕ ПО ДОМЕЙНИ — PIVOT ИЗГЛЕД (ВАЛИДНИ | В РАЗР. | СЧУП. ЛИНК | СЧУП. # | ВЪНШНИ URL | ЗДРАВЕ %)");
+        sb.AppendLine(domainDivider);
+        sb.AppendLine(string.Format("{0,-" + Col1Width + "} | {1,5} | {2,7} | {3,7} | {4,10} | {5,8} | {6,10} | {7,6} | {8,7}",
+            "Домейн / Подпапка / Файл", "Файла", "Валидни", "В разр.", "Счуп.Линк", "Счуп. #", "Външни URL", "Общо", "Здраве"));
+        sb.AppendLine(domainDivider);
 
-        foreach (var d in rootTree.SubFolders.Where(f => !f.FolderName.Equals("LinkUnifier", StringComparison.OrdinalIgnoreCase)))
+        // Събираме всички .md файлове с активност по линкове (без LinkUnifier/)
+        var allFiles = stats.ValidRefs.Select(r => r.RelativeFile)
+            .Concat(stats.InProgressRefs.Select(r => r.RelativeFile))
+            .Concat(stats.LastAuditIssues.Select(i => i.RelativeFile))
+            .Concat(stats.ExternalLinks.Select(e => e.RelativeFile))
+            .Where(rel => !rel.StartsWith("LinkUnifier/", StringComparison.OrdinalIgnoreCase) &&
+                          !rel.StartsWith(".", StringComparison.OrdinalIgnoreCase))
+            .Distinct(StringComparer.OrdinalIgnoreCase)
+            .ToList();
 
+        var domainNames = rootTree.SubFolders
+            .Select(d => d.FolderName)
+            .Where(n => !n.Equals("LinkUnifier", StringComparison.OrdinalIgnoreCase))
+            .OrderBy(n => n, StringComparer.OrdinalIgnoreCase)
+            .ToList();
+
+        var bucketKeys = new List<string>(domainNames);
+        if (allFiles.Any(f => !f.Contains('/')) || rootTree.Lessons.Count > 0 || rootTree.HasReadme)
+            bucketKeys.Add("(Корен на библиотеката)");
+
+        int sumFiles = 0, sumValid = 0, sumWip = 0, sumBrokenLinks = 0, sumBrokenAnchors = 0, sumExtTotal = 0, sumExtInvalid = 0;
+        bool lastWasClosedByDivider = true;
+
+        for (int bIdx = 0; bIdx < bucketKeys.Count; bIdx++)
         {
-            var (mods, less) = TreeScanner.CountDomainItems(d);
-            int dFiles = LibraryPathHelper.CountAllMdFiles(d);
-            totalModules += mods;
-            totalFilesAll += dFiles;
-            totalLessons += less;
+            string bucket = bucketKeys[bIdx];
+            bool isRoot = bucket == "(Корен на библиотеката)";
+            var files = isRoot
+                ? allFiles.Where(f => !f.Contains('/')).OrderBy(f => f, StringComparer.OrdinalIgnoreCase).ToList()
+                : allFiles.Where(f => f.StartsWith(bucket + "/", StringComparison.OrdinalIgnoreCase)).OrderBy(f => f, StringComparer.OrdinalIgnoreCase).ToList();
 
-            string prefix = d.FolderName + "/";
-            int dRecs = allRecPaths.Count(p => p.StartsWith(prefix, StringComparison.OrdinalIgnoreCase));
-            int dValid = stats.ValidRefs.Count(v => v.RelativeFile.StartsWith(prefix, StringComparison.OrdinalIgnoreCase));
-            int dWip = stats.InProgressRefs.Count(w => w.RelativeFile.StartsWith(prefix, StringComparison.OrdinalIgnoreCase));
-            int dLinks = stats.LastAuditIssues.Count(i => !i.IsAnchorOnly && i.RelativeFile.StartsWith(prefix, StringComparison.OrdinalIgnoreCase));
-            int dAnchors = stats.LastAuditIssues.Count(i => i.IsAnchorOnly && i.RelativeFile.StartsWith(prefix, StringComparison.OrdinalIgnoreCase));
-            int dBroken = dLinks + dAnchors;
-            int dTotal = dValid + dWip + dBroken;
+            var dMetrics = ComputeMetrics(files, stats);
 
-            double dHealth = (dValid + dBroken) == 0 ? 100.0 : (dValid * 100.0) / (dValid + dBroken);
-            var dt = stats.DomainTocStats.TryGetValue(d.FolderName, out var dtVal) ? dtVal : default;
-            var dm = stats.DomainMapStats.TryGetValue(d.FolderName, out var dmVal) ? dmVal : default;
+            sumFiles += files.Count;
+            sumValid += dMetrics.Valid;
+            sumWip += dMetrics.Wip;
+            sumBrokenLinks += dMetrics.BrokenLinks;
+            sumBrokenAnchors += dMetrics.BrokenAnchors;
+            sumExtTotal += dMetrics.ExtTotal;
+            sumExtInvalid += dMetrics.ExtInvalid;
 
-            sb.AppendLine(string.Format("{0,-34} | {1,4} | {2,7} | {3,5} | {4,7} | {5,7} | {6,8} | {7,11} | {8,11} | {9,11} | {10,6} | {11,6:F1}%",
-                d.FolderName, mods, dFiles, less, dRecs, dValid, dWip,
-                $"{dBroken} ({dLinks}/{dAnchors})",
-                $"{dt.Full}/{dt.Missing}/{dt.Skipped}/{dt.Approved}",
-                $"{dm.Full}/{dm.Missing}/{dm.Skipped}/{dm.Approved}",
-                dTotal, dHealth));
+            var subGroups = files
+                .GroupBy(f =>
+                {
+                    if (isRoot) return "";
+                    string relToDomain = f[(bucket.Length + 1)..];
+                    int slash = relToDomain.LastIndexOf('/');
+                    return slash < 0 ? "" : relToDomain[..slash];
+                }, StringComparer.OrdinalIgnoreCase)
+                .OrderBy(g => g.Key, StringComparer.OrdinalIgnoreCase)
+                .ToList();
+
+            bool hasChildren = subGroups.Any(g => g.Any(f => HasAnyIssue(f, stats)));
+
+            if (hasChildren && !lastWasClosedByDivider)
+                sb.AppendLine(domainDivider);
+
+            // НИВО 1: Домейн
+            sb.AppendLine(FormatRow(
+                Truncate(bucket, Col1Width),
+                files.Count,
+                dMetrics));
+
+            if (hasChildren)
+                sb.AppendLine(domainDivider);
+
+            int subGroupPrinted = 0;
+            foreach (var grp in subGroups)
+            {
+                var grpFiles = grp.ToList();
+                var brokenFiles = grpFiles.Where(f => HasAnyIssue(f, stats)).ToList();
+                if (brokenFiles.Count == 0) continue;
+
+                if (subGroupPrinted > 0)
+                    sb.AppendLine("  " + new string(' ', Col1Width - 2) + " |       |         |         |            |          |            |        |");
+
+                // НИВО 2: Подпапка
+                if (!string.IsNullOrEmpty(grp.Key))
+                {
+                    var sMetrics = ComputeMetrics(grpFiles, stats);
+                    sb.AppendLine(FormatRow(
+                        "  ├─ " + Truncate(grp.Key + "/", Col1Width - 5),
+                        grpFiles.Count,
+                        sMetrics));
+                    sb.AppendLine(subFolderDivider);
+                }
+
+                // НИВО 3: Файлове със счупени линкове / котви
+                string fileIndent = string.IsNullOrEmpty(grp.Key) ? "  ···└─ " : "  ······└─ ";
+                int idx = 1;
+                foreach (var bf in brokenFiles)
+                {
+                    var fMetrics = ComputeMetrics(new List<string> { bf }, stats);
+                    string fileName = Path.GetFileName(bf);
+                    string label = Truncate($"{fileIndent}{idx}. {fileName}", Col1Width);
+
+                    sb.AppendLine(FormatRow(label, 1, fMetrics));
+                    idx++;
+                }
+
+                subGroupPrinted++;
+            }
+
+            if (hasChildren)
+            {
+                sb.AppendLine(domainDivider);
+                lastWasClosedByDivider = true;
+            }
+            else
+            {
+                lastWasClosedByDivider = false;
+            }
         }
 
-        // Ред за кореновата директория
-        var domainPrefixes = rootTree.SubFolders.Select(d => d.FolderName + "/").ToList();
-        int rRecs = allRecPaths.Count(p => !domainPrefixes.Any(pr => p.StartsWith(pr, StringComparison.OrdinalIgnoreCase)));
-        int rValid = stats.ValidRefs.Count(v => !domainPrefixes.Any(p => v.RelativeFile.StartsWith(p, StringComparison.OrdinalIgnoreCase)));
-        int rWip = stats.InProgressRefs.Count(w => !domainPrefixes.Any(p => w.RelativeFile.StartsWith(p, StringComparison.OrdinalIgnoreCase)));
-        int rLinks = stats.LastAuditIssues.Count(i => !i.IsAnchorOnly && !domainPrefixes.Any(p => i.RelativeFile.StartsWith(p, StringComparison.OrdinalIgnoreCase)));
-        int rAnchors = stats.LastAuditIssues.Count(i => i.IsAnchorOnly && !domainPrefixes.Any(p => i.RelativeFile.StartsWith(p, StringComparison.OrdinalIgnoreCase)));
-        int rBroken = rLinks + rAnchors;
-        int rTotal = rValid + rWip + rBroken;
-        int rFiles = rootTree.Lessons.Count + (rootTree.HasReadme ? 1 : 0);
-        totalFilesAll += rFiles;
-        totalLessons += rootTree.Lessons.Count;
+        if (!lastWasClosedByDivider)
+            sb.AppendLine(domainDivider);
 
-        double rHealth = (rValid + rBroken) == 0 ? 100.0 : (rValid * 100.0) / (rValid + rBroken);
-        sb.AppendLine(string.Format("{0,-34} | {1,4} | {2,7} | {3,5} | {4,7} | {5,7} | {6,8} | {7,11} | {8,11} | {9,11} | {10,6} | {11,6:F1}%",
-            $"(Корен на {rootTree.FolderName})", 0, rFiles, rootTree.Lessons.Count, rRecs, rValid, rWip,
-            $"{rBroken} ({rLinks}/{rAnchors})", "-", "-", rTotal, rHealth));
+        int grandTotal = sumValid + sumWip + sumBrokenLinks + sumBrokenAnchors + sumExtTotal;
+        int grandValidAll = sumValid + (sumExtTotal - sumExtInvalid);
+        int grandBrokenAll = sumBrokenLinks + sumBrokenAnchors + sumExtInvalid;
+        double grandHealth = (grandValidAll + grandBrokenAll) == 0 ? 100.0 : (grandValidAll * 100.0) / (grandValidAll + grandBrokenAll);
 
-        // Общ ред за цялата библиотека
-        int totalValid = stats.ValidRefs.Count;
-        int totalWip = stats.InProgressRefs.Count;
-        int totalLinks = stats.LastAuditIssues.Count(i => !i.IsAnchorOnly);
-        int totalAnchors = stats.LastAuditIssues.Count(i => i.IsAnchorOnly);
-        int totalBroken = totalLinks + totalAnchors;
-        int grandTotal = totalValid + totalWip + totalBroken;
-        double totalHealth = (totalValid + totalBroken) == 0 ? 100.0 : (totalValid * 100.0) / (totalValid + totalBroken);
-
-        sb.AppendLine(new string('-', 151));
-        sb.AppendLine(string.Format("{0,-34} | {1,4} | {2,7} | {3,5} | {4,7} | {5,7} | {6,8} | {7,11} | {8,11} | {9,11} | {10,6} | {11,6:F1}%",
-            "ОБЩО ЗА БИБЛИОТЕКАТА", totalModules, totalFilesAll, totalLessons, allRecPaths.Count, totalValid, totalWip,
-            $"{totalBroken} ({totalLinks}/{totalAnchors})",
-            $"{stats.TocTotals.Full}/{stats.TocTotals.Missing}/{stats.TocTotals.Skipped}/{stats.TocTotals.Approved}",
-            $"{stats.MapTotals.Full}/{stats.MapTotals.Missing}/{stats.MapTotals.Skipped}/{stats.MapTotals.Approved}",
-            grandTotal, totalHealth));
+        var grandMetrics = new LinkMetrics(sumValid, sumWip, sumBrokenLinks, sumBrokenAnchors, sumExtTotal, sumExtInvalid, grandTotal, grandHealth);
+        sb.AppendLine(FormatRow("ОБЩО ЗА БИБЛИОТЕКАТА", sumFiles, grandMetrics));
+        sb.AppendLine(domainDivider);
+        sb.AppendLine("  *Pivot нива: === Домейн === -> ├─ Подпапка/ (---) -> ···└─ Номериран файл със счупени линкове или #anchor котви");
         sb.AppendLine();
     }
+
+    private readonly record struct LinkMetrics(
+        int Valid, int Wip, int BrokenLinks, int BrokenAnchors, int ExtTotal, int ExtInvalid, int Total, double Health);
+
+    private static bool HasAnyIssue(string rel, AuditStats stats) =>
+        stats.LastAuditIssues.Any(i => i.RelativeFile.Equals(rel, StringComparison.OrdinalIgnoreCase)) ||
+        stats.ExternalLinks.Any(e => !e.IsValidSyntax && e.RelativeFile.Equals(rel, StringComparison.OrdinalIgnoreCase));
+
+    private static LinkMetrics ComputeMetrics(List<string> files, AuditStats stats)
+    {
+        var fileSet = new HashSet<string>(files, StringComparer.OrdinalIgnoreCase);
+
+        int valid = stats.ValidRefs.Count(v => fileSet.Contains(v.RelativeFile));
+        int wip = stats.InProgressRefs.Count(w => fileSet.Contains(w.RelativeFile));
+        int brokenLinks = stats.LastAuditIssues.Count(i => !i.IsAnchorOnly && fileSet.Contains(i.RelativeFile));
+        int brokenAnchors = stats.LastAuditIssues.Count(i => i.IsAnchorOnly && fileSet.Contains(i.RelativeFile));
+        int extTotal = stats.ExternalLinks.Count(e => fileSet.Contains(e.RelativeFile));
+        int extInvalid = stats.ExternalLinks.Count(e => !e.IsValidSyntax && fileSet.Contains(e.RelativeFile));
+
+        int total = valid + wip + brokenLinks + brokenAnchors + extTotal;
+        int validAll = valid + (extTotal - extInvalid);
+        int brokenAll = brokenLinks + brokenAnchors + extInvalid;
+        double health = (validAll + brokenAll) == 0 ? 100.0 : (validAll * 100.0) / (validAll + brokenAll);
+
+        return new LinkMetrics(valid, wip, brokenLinks, brokenAnchors, extTotal, extInvalid, total, health);
+    }
+
+    private static string FormatRow(string label, int filesCount, LinkMetrics m)
+    {
+        string extText = m.ExtInvalid > 0 ? $"{m.ExtTotal} (!{m.ExtInvalid})" : $"{m.ExtTotal}";
+        return string.Format("{0,-" + Col1Width + "} | {1,5} | {2,7} | {3,7} | {4,10} | {5,8} | {6,10} | {7,6} | {8,6:F1}%",
+            label, filesCount, m.Valid, m.Wip, m.BrokenLinks, m.BrokenAnchors, extText, m.Total, m.Health);
+    }
+
+    private static string Truncate(string s, int max) => s.Length <= max ? s : s[..(max - 1)] + "…";
 }

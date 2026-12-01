@@ -16,12 +16,13 @@ public sealed class AppContextPaths
 
 public static class MenuDispatcher
 {
-    public static void RunLoop(AppContextPaths paths, AuditStats stats, LinkUnifierConfig cfg, FolderNode? rootTree)
+    public static void RunLoop(AppContextPaths paths, AuditStats stats, LinkUnifierConfig cfg, FolderNode? rootTree, string originalRootNotesDir)
     {
         while (true)
         {
-            PrintMenu(cfg);
-            string choice = ConsolePromptHelper.ReadChoice("\n👉 Избери опция [0-11]: ", paths, stats, cfg);
+            PrintMenu(paths, cfg);
+            string prompt = "\n👉 Избери опция [0-12]: ";
+            string choice = ConsolePromptHelper.ReadChoice(prompt, paths, stats, cfg);
 
             if (choice == "__CLEAR__")
                 continue;
@@ -33,12 +34,26 @@ public static class MenuDispatcher
                 return;
             }
 
-            ExecuteOption(choice, paths, stats, cfg, ref rootTree);
+            ExecuteOption(choice, ref paths, stats, ref cfg, ref rootTree, originalRootNotesDir);
         }
     }
 
-    private static void PrintMenu(LinkUnifierConfig cfg)
+    private static void PrintMenu(AppContextPaths paths, LinkUnifierConfig cfg)
     {
+        Console.WriteLine();
+        if (cfg.ExperimentMode)
+        {
+            Console.ForegroundColor = ConsoleColor.Yellow;
+            Console.WriteLine($"  🧪 АКТИВЕН РЕЖИМ: EXPERIMENTAL (SANDBOX) -> {paths.RootNotesDir}");
+            Console.ResetColor();
+        }
+        else
+        {
+            Console.ForegroundColor = ConsoleColor.Green;
+            Console.WriteLine($"  🟢 АКТИВЕН РЕЖИМ: ORIGINAL -> {paths.RootNotesDir}");
+            Console.ResetColor();
+        }
+
         Console.WriteLine();
         Console.WriteLine($"  1. 🌲 Пълен одит на структурата ({cfg.JsonMapFileName} + визуална таблица/йерархия .md)");
         Console.WriteLine("  2. 🛠️  CRUD управление на файлове и папки (подменю: одит, създаване, редакция, преименуване, изтриване)");
@@ -50,7 +65,11 @@ public static class MenuDispatcher
         Console.WriteLine("  8. 📑 Допълнителни README.md / # 01-00. Intro подмодули с авто-номер и котва");
         Console.WriteLine("  9. 🧹 Изчистване на историята и отчетите (Reset за нова библиотека / чист старт)");
         Console.WriteLine(" 10. 🧪 Демо режим (сканиране на samples/demo-library -> samples/demo-reports)");
+        Console.WriteLine();
         Console.WriteLine(" 11. 📜 История на одитите и поправките по дати (преглед, търсене и прогрес във времето)");
+        Console.WriteLine($" 12. 🧪 Sandbox & Experimental център (текущ: {(cfg.ExperimentMode ? "EXPERIMENTAL" : "ORIGINAL")})");
+        if (cfg.ExperimentMode)
+            Console.WriteLine(" 13. 🔄 Нулирай тестовите файлове (ActiveNotes <- TemplateBrokenNotes)");
         Console.WriteLine();
         ConsolePromptHelper.PrintGlobalCommands();
         Console.WriteLine("  0. ❌ Изход");
@@ -59,10 +78,11 @@ public static class MenuDispatcher
 
     private static void ExecuteOption(
         string choice,
-        AppContextPaths paths,
+        ref AppContextPaths paths,
         AuditStats stats,
-        LinkUnifierConfig cfg,
-        ref FolderNode? rootTree)
+        ref LinkUnifierConfig cfg,
+        ref FolderNode? rootTree,
+        string originalRootNotesDir)
     {
         switch (choice)
         {
@@ -119,6 +139,11 @@ public static class MenuDispatcher
                 AuditHistoryManager.RunInteractiveHistoryMenu(paths.ProjectDir, paths.RootNotesDir, stats);
                 break;
 
+            case "12":
+                SandboxHubMenu.Show(ref paths, stats, ref cfg, ref rootTree, originalRootNotesDir);
+                break;
+         
+
             default:
                 Console.WriteLine("⚠️ Невалиден избор. Моля, въведи опция от менюто.");
                 break;
@@ -174,7 +199,7 @@ public static class MenuDispatcher
         Console.WriteLine("✅ Историята е изчистена! Генерирана е чиста начална структура за текущата директория.");
     }
 
-    private static void RunDemoAudit(AppContextPaths paths, LinkUnifierConfig cfg)
+        private static void RunDemoAudit(AppContextPaths paths, LinkUnifierConfig cfg)
     {
         string demoRoot = Path.Combine(paths.ProjectDir, "samples", "demo-library");
         string demoReports = Path.Combine(paths.ProjectDir, "samples", "demo-reports");
@@ -207,10 +232,8 @@ public static class MenuDispatcher
         if (stats.ValidRefs.Count == 0 && stats.ExternalLinks.Count == 0)
             LinkScanner.ScanAll(paths.RootNotesDir, stats, cfg);
 
-
         SectionMapAuditService.RunAuditAndGenerateReport(paths.RootNotesDir, cfg, stats);
         var tree = TreeScanner.BuildAndSaveTree(paths.RootNotesDir, paths.JsonMapPath, paths.MdMapPath, cfg);
         DetailReportsWriter.WriteAll(tree, stats, paths.ReportsDir, cfg);
     }
-
 }

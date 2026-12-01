@@ -17,18 +17,7 @@ internal static class Program
         string toolFolderName = Path.GetFileName(projectDir);
 
         var cfg = LinkUnifierConfig.LoadOrCreate(projectDir);
-        string reportsDir = Path.Combine(projectDir, cfg.ReportsFolderName);
-        Directory.CreateDirectory(reportsDir);
-
-        var paths = new AppContextPaths
-        {
-            ProjectDir = projectDir,
-            RootNotesDir = rootNotesDir,
-            ToolFolderName = toolFolderName,
-            ReportsDir = reportsDir,
-            JsonMapPath = Path.Combine(reportsDir, cfg.JsonMapFileName),
-            MdMapPath = Path.Combine(reportsDir, cfg.TreeMapReportFile)
-        };
+        var paths = SandboxModeManager.BuildPathsForCurrentMode(projectDir, rootNotesDir, toolFolderName, ref cfg);
 
         var stats = new AuditStats();
         FolderNode? rootTree = null;
@@ -41,12 +30,12 @@ internal static class Program
 
         Console.WriteLine("=====================================================================================");
         Console.WriteLine($"🚀 {toolFolderName.ToUpperInvariant()} — Инструмент за одит, навигация и структура на знания");
-        Console.WriteLine($"📂 Библиотека: {rootNotesDir}");
+        Console.WriteLine($"📂 Библиотека: {paths.RootNotesDir}");
         Console.WriteLine("=====================================================================================");
 
         try
         {
-            MenuDispatcher.RunLoop(paths, stats, cfg, rootTree);
+            MenuDispatcher.RunLoop(paths, stats, cfg, rootTree, rootNotesDir);
         }
         catch (Exception ex)
         {

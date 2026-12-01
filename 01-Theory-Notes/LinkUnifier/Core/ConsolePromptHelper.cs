@@ -1,4 +1,4 @@
-using System;
+using System.Diagnostics;
 
 namespace LinkUnifier;
 
@@ -6,46 +6,55 @@ public static class ConsolePromptHelper
 {
     public static void PrintGlobalCommands()
     {
-        Console.WriteLine(" 99. 🧹 Изчисти екрана (или C)");
-        Console.WriteLine(" 00. 🔄 Прекомпилирай и рестартирай LinkUnifier");
+        var g = RulesEngine.Current.Commands.Global;
+        Console.WriteLine($"  {string.Join(" / ", g.ClearScreen).ToUpperInvariant()}. 🧹 Изчисти екрана");
+        Console.WriteLine($"  {string.Join(" / ", g.RestartApp).ToUpperInvariant()}. 🔄 Прекомпилирай и рестартирай LinkUnifier");
     }
 
     public static string ReadChoice(
         string prompt,
-        AppContextPaths? paths = null,
-        AuditStats? stats = null,
-        LinkUnifierConfig? cfg = null)
+        AppContextPaths paths,
+        AuditStats stats,
+        LinkUnifierConfig cfg,
+        params string[] allowedOptions)
     {
-        while (true)
+        Console.Write(prompt);
+        string raw = (Console.ReadLine() ?? "").Trim();
+        var global = RulesEngine.Current.Commands.Global;
+
+        if (global.ClearScreen.Contains(raw, StringComparer.OrdinalIgnoreCase))
         {
-            Console.Write(prompt);
-            string input = (Console.ReadLine() ?? "").Trim();
-
-            if (input == "99" ||
-                input.Equals("C", StringComparison.OrdinalIgnoreCase) ||
-                input.Equals("CLS", StringComparison.OrdinalIgnoreCase) ||
-                input.Equals("CLEAR", StringComparison.OrdinalIgnoreCase))
-            {
-                Console.Clear();
-                Console.Write("\x1b[3J");
-                return "__CLEAR__";
-            }
-
-            if (input == "00")
-            {
-                if (paths != null && stats != null && cfg != null)
-                {
-                    MenuDispatcher.SaveAll(paths, stats, cfg);
-                    Program.RestartProject(paths.ProjectDir);
-                }
-                else
-                {
-                    Program.RestartProject(Program.ResolveProjectDirectory());
-                }
-                return "__RESTART__";
-            }
-
-            return input;
+            Console.Clear();
+            return "__CLEAR__";
         }
+
+        if (global.RestartApp.Contains(raw, StringComparer.OrdinalIgnoreCase))
+        {
+            Console.WriteLine("🔄 Рестартиране на LinkUnifier...");
+            string? exePath = Environment.ProcessPath;
+            if (!string.IsNullOrEmpty(exePath))
+            {
+                Process.Start(new ProcessStartInfo
+                {
+                    FileName = exePath,
+                    WorkingDirectory = paths.ProjectDir,
+                    UseShellExecute = true
+                });
+            }
+            Environment.Exit(0);
+            return "__RESTART__";
+        }
+
+        if (global.Back.Contains(raw, StringComparer.OrdinalIgnoreCase))
+            return "0";
+
+        if (allowedOptions is { Length: > 0 } &&
+            !allowedOptions.Contains(raw, StringComparer.OrdinalIgnoreCase))
+        {
+            Console.WriteLine($"⚠️ Невалиден избор '{raw}'. Валидни опции за това меню: [{string.Join(", ", allowedOptions)}]");
+            return "__INVALID__";
+        }
+
+        return raw;
     }
 }

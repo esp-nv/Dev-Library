@@ -43,16 +43,19 @@ public static class StructureHubMenu
                 case "1":
                 case "11":
                     SectionMapAuditService.RunAuditAndGenerateReport(paths.RootNotesDir, cfg, stats);
+                    MenuDispatcher.SaveAll(paths, stats, cfg);
                     ConsoleReportPreviewer.PrintStructureTable(paths, stats, cfg, enc);
                     break;
 
                 case "12":
                     SectionMapAuditService.RunAuditAndGenerateReport(paths.RootNotesDir, cfg, stats);
+                    MenuDispatcher.SaveAll(paths, stats, cfg);
                     ConsoleReportPreviewer.PrintStructureDomainTable(paths, stats, cfg, enc);
                     break;
 
                 case "10":
                     SectionMapAuditService.RunAuditAndGenerateReport(paths.RootNotesDir, cfg, stats);
+                    MenuDispatcher.SaveAll(paths, stats, cfg);
                     ConsoleReportPreviewer.PrintStructureTable(paths, stats, cfg, enc);
                     ConsoleReportPreviewer.PrintStructureDomainTable(paths, stats, cfg, enc);
                     break;
