@@ -1,0 +1,736 @@
+{
+  "FullPath": "",
+  "RelativePath": "",
+  "FolderName": "ActiveNotes",
+  "Title": "ActiveNotes",
+  "DisplayTitle": "ActiveNotes",
+  "Depth": 0,
+  "HasReadme": false,
+  "Parent": null,
+  "PrevSiblingFolder": null,
+  "NextSiblingFolder": null,
+  "SubFolders": [
+    {
+      "FullPath": "",
+      "RelativePath": "00-Learning-Roadmaps",
+      "FolderName": "00-Learning-Roadmaps",
+      "Title": "\uD83E\uDDED Примерни Пътеки за Учене и Инженерни Сравнения (`00-Learning-Roadmaps`)",
+      "DisplayTitle": "\uD83E\uDDED Примерни Пътеки за Учене и Инженерни Сравнения (`00-Learning-Roadmaps`)",
+      "Depth": 1,
+      "HasReadme": true,
+      "Parent": null,
+      "PrevSiblingFolder": null,
+      "NextSiblingFolder": null,
+      "SubFolders": [
+        {
+          "FullPath": "",
+          "RelativePath": "00-Learning-Roadmaps/01-Personal-Checklists",
+          "FolderName": "01-Personal-Checklists",
+          "Title": "\uD83D\uDCE6 01-Personal-Checklists",
+          "DisplayTitle": "\uD83D\uDCE6 01-Personal-Checklists",
+          "Depth": 2,
+          "HasReadme": true,
+          "Parent": null,
+          "PrevSiblingFolder": null,
+          "NextSiblingFolder": null,
+          "SubFolders": [],
+          "Lessons": [
+            {
+              "FullPath": "",
+              "RelativePath": "00-Learning-Roadmaps/01-Personal-Checklists/11-09-for-tommorow.md",
+              "FileName": "11-09-for-tommorow.md",
+              "Title": "11-09-for-tommorow",
+              "PrevLessonFile": null,
+              "NextLessonFile": "14-09-all.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "00-Learning-Roadmaps/01-Personal-Checklists/14-09-all.md",
+              "FileName": "14-09-all.md",
+              "Title": "14-09-all",
+              "PrevLessonFile": "11-09-for-tommorow.md",
+              "NextLessonFile": "14-09-checklist.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "00-Learning-Roadmaps/01-Personal-Checklists/14-09-checklist.md",
+              "FileName": "14-09-checklist.md",
+              "Title": "14-09-checklist",
+              "PrevLessonFile": "14-09-all.md",
+              "NextLessonFile": "25-11-2026.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "00-Learning-Roadmaps/01-Personal-Checklists/25-11-2026.md",
+              "FileName": "25-11-2026.md",
+              "Title": "Технически одит и оценка: TECH-STACK-COMPARISONS.md",
+              "PrevLessonFile": "14-09-checklist.md",
+              "NextLessonFile": "map-goal-for-learn.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "00-Learning-Roadmaps/01-Personal-Checklists/map-goal-for-learn.md",
+              "FileName": "map-goal-for-learn.md",
+              "Title": "C# → SQL → EF Core → ASP.NET — План за учене",
+              "PrevLessonFile": "25-11-2026.md",
+              "NextLessonFile": null
+            }
+          ],
+          "IsEmpty": false
+        }
+      ],
+      "Lessons": [
+        {
+          "FullPath": "",
+          "RelativePath": "00-Learning-Roadmaps/00-Full-Stack-And-QA-Automation-Roadmap.md",
+          "FileName": "00-Full-Stack-And-QA-Automation-Roadmap.md",
+          "Title": "01-00. Глобален уеб атлас и Път за учене (Roadmap) за C# разработчици",
+          "PrevLessonFile": null,
+          "NextLessonFile": "01-01-Level-1-The-Quick-Wins.md"
+        },
+        {
+          "FullPath": "",
+          "RelativePath": "00-Learning-Roadmaps/01-01-Level-1-The-Quick-Wins.md",
+          "FileName": "01-01-Level-1-The-Quick-Wins.md",
+          "Title": "01-01. Ниво 1: Бързите победи",
+          "PrevLessonFile": "00-Full-Stack-And-QA-Automation-Roadmap.md",
+          "NextLessonFile": "02-01-Level-2-Natural-Extensions.md"
+        },
+        {
+          "FullPath": "",
+          "RelativePath": "00-Learning-Roadmaps/02-01-Level-2-Natural-Extensions.md",
+          "FileName": "02-01-Level-2-Natural-Extensions.md",
+          "Title": "02-01. Ниво 2: Естествени разширения (QA Automation, TypeScript, Python, Java & Spring Boot)",
+          "PrevLessonFile": "01-01-Level-1-The-Quick-Wins.md",
+          "NextLessonFile": "FRAMEWORK-AND-TECH-SELECTION-GUIDE.md"
+        },
+        {
+          "FullPath": "",
+          "RelativePath": "00-Learning-Roadmaps/FRAMEWORK-AND-TECH-SELECTION-GUIDE.md",
+          "FileName": "FRAMEWORK-AND-TECH-SELECTION-GUIDE.md",
+          "Title": "\uD83E\uDDED Инженерен Наръчник: Как да изберем правилния Език, Технология или Framework",
+          "PrevLessonFile": "02-01-Level-2-Natural-Extensions.md",
+          "NextLessonFile": "TECH-STACK-COMPARISONS.md"
+        },
+        {
+          "FullPath": "",
+          "RelativePath": "00-Learning-Roadmaps/TECH-STACK-COMPARISONS.md",
+          "FileName": "TECH-STACK-COMPARISONS.md",
+          "Title": "\uD83E\uDDED Бързо Сравнение на Модерния Tech Stack (Разлики за Лесно Разбиране)",
+          "PrevLessonFile": "FRAMEWORK-AND-TECH-SELECTION-GUIDE.md",
+          "NextLessonFile": null
+        }
+      ],
+      "IsEmpty": false
+    },
+    {
+      "FullPath": "",
+      "RelativePath": "01-Core-Tools-And-Fundamentals",
+      "FolderName": "01-Core-Tools-And-Fundamentals",
+      "Title": "\uD83D\uDEE0️ 01. Инструменти, Контрол на Версиите и Алгоритми (Core Tools & Fundamentals)",
+      "DisplayTitle": "\uD83D\uDEE0️ 01. Инструменти, Контрол на Версиите и Алгоритми (Core Tools & Fundamentals)",
+      "Depth": 1,
+      "HasReadme": true,
+      "Parent": null,
+      "PrevSiblingFolder": null,
+      "NextSiblingFolder": null,
+      "SubFolders": [
+        {
+          "FullPath": "",
+          "RelativePath": "01-Core-Tools-And-Fundamentals/Course-Intro-And-Setup",
+          "FolderName": "Course-Intro-And-Setup",
+          "Title": "Module 00: Course Intro & Development Environment Setup",
+          "DisplayTitle": "Module 00: Course Intro & Development Environment Setup",
+          "Depth": 2,
+          "HasReadme": true,
+          "Parent": null,
+          "PrevSiblingFolder": null,
+          "NextSiblingFolder": null,
+          "SubFolders": [],
+          "Lessons": [
+            {
+              "FullPath": "",
+              "RelativePath": "01-Core-Tools-And-Fundamentals/Course-Intro-And-Setup/00-00-Intro.md",
+              "FileName": "00-00-Intro.md",
+              "Title": "00-00. Intro to Web Ecosystem & Development Environments",
+              "PrevLessonFile": null,
+              "NextLessonFile": "00-01-00-Web-Ecosystem-And-IDEs.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "01-Core-Tools-And-Fundamentals/Course-Intro-And-Setup/00-01-00-Web-Ecosystem-And-IDEs.md",
+              "FileName": "00-01-00-Web-Ecosystem-And-IDEs.md",
+              "Title": "00-01-00. Увод в уеб екосистемата и Сравнение на 10-те IDE среди",
+              "PrevLessonFile": "00-00-Intro.md",
+              "NextLessonFile": "00-01-01-Syntax-And-Config.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "01-Core-Tools-And-Fundamentals/Course-Intro-And-Setup/00-01-01-Syntax-And-Config.md",
+              "FileName": "00-01-01-Syntax-And-Config.md",
+              "Title": "00-01-01. Syntax & Config From Scratch (VS Code Сеньор конфигурация, Бързи клавиши и Custom Снипети)",
+              "PrevLessonFile": "00-01-00-Web-Ecosystem-And-IDEs.md",
+              "NextLessonFile": "00-02-00-Browser-Diagnostics-And-Network.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "01-Core-Tools-And-Fundamentals/Course-Intro-And-Setup/00-02-00-Browser-Diagnostics-And-Network.md",
+              "FileName": "00-02-00-Browser-Diagnostics-And-Network.md",
+              "Title": "00-02-00. Браузърна диагностика и Мрежова интеграция на средите",
+              "PrevLessonFile": "00-01-01-Syntax-And-Config.md",
+              "NextLessonFile": "00-02-01-DevTools-Audit.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "01-Core-Tools-And-Fundamentals/Course-Intro-And-Setup/00-02-01-DevTools-Audit.md",
+              "FileName": "00-02-01-DevTools-Audit.md",
+              "Title": "00-02-01. DevTools Audit From Scratch (Console, Elements & Cache Reset)",
+              "PrevLessonFile": "00-02-00-Browser-Diagnostics-And-Network.md",
+              "NextLessonFile": null
+            }
+          ],
+          "IsEmpty": false
+        }
+      ],
+      "Lessons": [],
+      "IsEmpty": false
+    },
+    {
+      "FullPath": "",
+      "RelativePath": "03-Backend-Ecosystems",
+      "FolderName": "03-Backend-Ecosystems",
+      "Title": "\uD83D\uDCDA Инженерна Библиотека и Технологичен Архив (`01-Theory-Notes`)",
+      "DisplayTitle": "\uD83D\uDCDA Инженерна Библиотека и Технологичен Архив (`01-Theory-Notes`)",
+      "Depth": 1,
+      "HasReadme": true,
+      "Parent": null,
+      "PrevSiblingFolder": null,
+      "NextSiblingFolder": null,
+      "SubFolders": [
+        {
+          "FullPath": "",
+          "RelativePath": "03-Backend-Ecosystems/Python-Scripting",
+          "FolderName": "Python-Scripting",
+          "Title": "\uD83D\uDC0D Python Scripting & Software Engineering (Пълен Архитектурен Справочник)",
+          "DisplayTitle": "\uD83D\uDC0D Python Scripting & Software Engineering (Пълен Архитектурен Справочник)",
+          "Depth": 2,
+          "HasReadme": true,
+          "Parent": null,
+          "PrevSiblingFolder": null,
+          "NextSiblingFolder": null,
+          "SubFolders": [
+            {
+              "FullPath": "",
+              "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-03-OOP",
+              "FolderName": "Module-03-OOP",
+              "Title": "Module 03: Python OOP (Object-Oriented Programming)",
+              "DisplayTitle": "Module 03: Python OOP (Object-Oriented Programming)",
+              "Depth": 3,
+              "HasReadme": true,
+              "Parent": null,
+              "PrevSiblingFolder": null,
+              "NextSiblingFolder": null,
+              "SubFolders": [],
+              "Lessons": [
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-00-Intro.md",
+                  "FileName": "03-00-Intro.md",
+                  "Title": "03-00. Intro: Въведение в Python OOP & Архитектурен Roadmap",
+                  "PrevLessonFile": null,
+                  "NextLessonFile": "03-01-00-Classes-And-Objects.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-01-00-Classes-And-Objects.md",
+                  "FileName": "03-01-00-Classes-And-Objects.md",
+                  "Title": "03-01-00. Classes and Objects (Теория, `self`, Dunder методи & Капани)",
+                  "PrevLessonFile": "03-00-Intro.md",
+                  "NextLessonFile": "03-01-01-Syntax-Classes-And-Objects.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-01-01-Syntax-Classes-And-Objects.md",
+                  "FileName": "03-01-01-Syntax-Classes-And-Objects.md",
+                  "Title": "03-01-01. Classes and Objects: Синтаксис от нулата & Cheat Sheet",
+                  "PrevLessonFile": "03-01-00-Classes-And-Objects.md",
+                  "NextLessonFile": "03-02-00-Inheritance.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-02-00-Inheritance.md",
+                  "FileName": "03-02-00-Inheritance.md",
+                  "Title": "03-02-00. Inheritance (Теория, MRO алгоритъм & Интервю Капани)",
+                  "PrevLessonFile": "03-01-01-Syntax-Classes-And-Objects.md",
+                  "NextLessonFile": "03-02-01-Syntax-Inheritance.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-02-01-Syntax-Inheritance.md",
+                  "FileName": "03-02-01-Syntax-Inheritance.md",
+                  "Title": "03-02-01. Inheritance: Синтаксис от нулата & Cheat Sheet",
+                  "PrevLessonFile": "03-02-00-Inheritance.md",
+                  "NextLessonFile": "03-03-00-Encapsulation.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-03-00-Encapsulation.md",
+                  "FileName": "03-03-00-Encapsulation.md",
+                  "Title": "03-03-00. Encapsulation (Теория, Name Mangling & `@property` Капани)",
+                  "PrevLessonFile": "03-02-01-Syntax-Inheritance.md",
+                  "NextLessonFile": "03-03-01-Syntax-Encapsulation.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-03-01-Syntax-Encapsulation.md",
+                  "FileName": "03-03-01-Syntax-Encapsulation.md",
+                  "Title": "03-03-01. Encapsulation: Синтаксис от нулата & Cheat Sheet",
+                  "PrevLessonFile": "03-03-00-Encapsulation.md",
+                  "NextLessonFile": "03-04-00-Static-And-Class-Methods.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-04-00-Static-And-Class-Methods.md",
+                  "FileName": "03-04-00-Static-And-Class-Methods.md",
+                  "Title": "03-04-00. Static and Class Methods (Теория, `@classmethod` vs `@staticmethod` & Капани)",
+                  "PrevLessonFile": "03-03-01-Syntax-Encapsulation.md",
+                  "NextLessonFile": "03-04-01-Syntax-Static-And-Class-Methods.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-04-01-Syntax-Static-And-Class-Methods.md",
+                  "FileName": "03-04-01-Syntax-Static-And-Class-Methods.md",
+                  "Title": "03-04-01. Static and Class Methods: Синтаксис от нулата & Cheat Sheet",
+                  "PrevLessonFile": "03-04-00-Static-And-Class-Methods.md",
+                  "NextLessonFile": "03-05-00-Polymorphism-And-Abstraction.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-05-00-Polymorphism-And-Abstraction.md",
+                  "FileName": "03-05-00-Polymorphism-And-Abstraction.md",
+                  "Title": "03-05-00. Polymorphism and Abstraction (Теория, Duck Typing, ABC & Капани)",
+                  "PrevLessonFile": "03-04-01-Syntax-Static-And-Class-Methods.md",
+                  "NextLessonFile": "03-05-01-Syntax-Polymorphism-And-Abstraction.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-05-01-Syntax-Polymorphism-And-Abstraction.md",
+                  "FileName": "03-05-01-Syntax-Polymorphism-And-Abstraction.md",
+                  "Title": "03-05-01. Polymorphism and Abstraction: Синтаксис от нулата & Cheat Sheet",
+                  "PrevLessonFile": "03-05-00-Polymorphism-And-Abstraction.md",
+                  "NextLessonFile": "03-06-00-SOLID.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-06-00-SOLID.md",
+                  "FileName": "03-06-00-SOLID.md",
+                  "Title": "03-06-00. SOLID Principles (Теория, 5-те архитектурни закона & Капани)",
+                  "PrevLessonFile": "03-05-01-Syntax-Polymorphism-And-Abstraction.md",
+                  "NextLessonFile": "03-06-01-Syntax-SOLID.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-06-01-Syntax-SOLID.md",
+                  "FileName": "03-06-01-Syntax-SOLID.md",
+                  "Title": "03-06-01. SOLID Principles: Синтаксис от нулата & Cheat Sheet",
+                  "PrevLessonFile": "03-06-00-SOLID.md",
+                  "NextLessonFile": "03-07-00-Iterators-And-Generators.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-07-00-Iterators-And-Generators.md",
+                  "FileName": "03-07-00-Iterators-And-Generators.md",
+                  "Title": "03-07-00. Iterators and Generators (Теория, `yield`, Lazy Evaluation & Капани)",
+                  "PrevLessonFile": "03-06-01-Syntax-SOLID.md",
+                  "NextLessonFile": "03-07-01-Syntax-Iterators-And-Generators.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-07-01-Syntax-Iterators-And-Generators.md",
+                  "FileName": "03-07-01-Syntax-Iterators-And-Generators.md",
+                  "Title": "03-07-01. Iterators and Generators: Синтаксис от нулата & Cheat Sheet",
+                  "PrevLessonFile": "03-07-00-Iterators-And-Generators.md",
+                  "NextLessonFile": "03-08-00-Decorators.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-08-00-Decorators.md",
+                  "FileName": "03-08-00-Decorators.md",
+                  "Title": "03-08-00. Decorators (Теория, `@wraps`, Аспекти & Капани)",
+                  "PrevLessonFile": "03-07-01-Syntax-Iterators-And-Generators.md",
+                  "NextLessonFile": "03-08-01-Syntax-Decorators.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-08-01-Syntax-Decorators.md",
+                  "FileName": "03-08-01-Syntax-Decorators.md",
+                  "Title": "03-08-01. Decorators: Синтаксис от нулата & Cheat Sheet",
+                  "PrevLessonFile": "03-08-00-Decorators.md",
+                  "NextLessonFile": "03-09-00-Testing.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-09-00-Testing.md",
+                  "FileName": "03-09-00-Testing.md",
+                  "Title": "03-09-00. Testing (Теория, `unittest` / `pytest`, Mocking & Капани)",
+                  "PrevLessonFile": "03-08-01-Syntax-Decorators.md",
+                  "NextLessonFile": "03-09-01-Syntax-Testing.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-09-01-Syntax-Testing.md",
+                  "FileName": "03-09-01-Syntax-Testing.md",
+                  "Title": "03-09-01. Testing: Синтаксис от нулата & Cheat Sheet",
+                  "PrevLessonFile": "03-09-00-Testing.md",
+                  "NextLessonFile": "03-10-00-Design-Patterns.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-10-00-Design-Patterns.md",
+                  "FileName": "03-10-00-Design-Patterns.md",
+                  "Title": "03-10-00. Design Patterns (Теория, Creational / Structural / Behavioral & Капани)",
+                  "PrevLessonFile": "03-09-01-Syntax-Testing.md",
+                  "NextLessonFile": "03-10-01-Syntax-Design-Patterns.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-10-01-Syntax-Design-Patterns.md",
+                  "FileName": "03-10-01-Syntax-Design-Patterns.md",
+                  "Title": "03-10-01. Design Patterns: Синтаксис от нулата & Cheat Sheet",
+                  "PrevLessonFile": "03-10-00-Design-Patterns.md",
+                  "NextLessonFile": null
+                }
+              ],
+              "IsEmpty": false
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-06-Django-Advanced",
+              "FolderName": "Module-06-Django-Advanced",
+              "Title": "Module 06: Django Advanced",
+              "DisplayTitle": "Module 06: Django Advanced",
+              "Depth": 3,
+              "HasReadme": true,
+              "Parent": null,
+              "PrevSiblingFolder": null,
+              "NextSiblingFolder": null,
+              "SubFolders": [],
+              "Lessons": [
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-06-Django-Advanced/06-00-Intro.md",
+                  "FileName": "06-00-Intro.md",
+                  "Title": "06-00. Intro: Въведение в Django Advanced & Enterprise Архитектура",
+                  "PrevLessonFile": null,
+                  "NextLessonFile": "06-01-00-Auth-And-Authorization.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-06-Django-Advanced/06-01-00-Auth-And-Authorization.md",
+                  "FileName": "06-01-00-Auth-And-Authorization.md",
+                  "Title": "06-01-00. Django Authentication and Authorization (Теория, Сесии, Пароли & Капани)",
+                  "PrevLessonFile": "06-00-Intro.md",
+                  "NextLessonFile": "06-01-01-Syntax-Auth-And-Authorization.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-06-Django-Advanced/06-01-01-Syntax-Auth-And-Authorization.md",
+                  "FileName": "06-01-01-Syntax-Auth-And-Authorization.md",
+                  "Title": "06-01-01. Django Auth & Authorization: Синтаксис от нулата & Cheat Sheet",
+                  "PrevLessonFile": "06-01-00-Auth-And-Authorization.md",
+                  "NextLessonFile": "06-02-00-User-Model-And-Signals.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-06-Django-Advanced/06-02-00-User-Model-And-Signals.md",
+                  "FileName": "06-02-00-User-Model-And-Signals.md",
+                  "Title": "06-02-00. Extending User Model and Django Signals (Теория, `AbstractUser`, Сигнали & Капани)",
+                  "PrevLessonFile": "06-01-01-Syntax-Auth-And-Authorization.md",
+                  "NextLessonFile": "06-02-01-Syntax-User-Model-And-Signals.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-06-Django-Advanced/06-02-01-Syntax-User-Model-And-Signals.md",
+                  "FileName": "06-02-01-Syntax-User-Model-And-Signals.md",
+                  "Title": "06-02-01. Extending User Model & Signals: Синтаксис от нулата & Cheat Sheet",
+                  "PrevLessonFile": "06-02-00-User-Model-And-Signals.md",
+                  "NextLessonFile": "06-03-00-Middlewares-And-Sessions.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-06-Django-Advanced/06-03-00-Middlewares-And-Sessions.md",
+                  "FileName": "06-03-00-Middlewares-And-Sessions.md",
+                  "Title": "06-03-00. Django Middlewares and Sessions (Теория, Onion Архитектура & Капани)",
+                  "PrevLessonFile": "06-02-01-Syntax-User-Model-And-Signals.md",
+                  "NextLessonFile": "06-03-01-Syntax-Middlewares-And-Sessions.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-06-Django-Advanced/06-03-01-Syntax-Middlewares-And-Sessions.md",
+                  "FileName": "06-03-01-Syntax-Middlewares-And-Sessions.md",
+                  "Title": "06-03-01. Middlewares & Sessions: Синтаксис от нулата & Cheat Sheet",
+                  "PrevLessonFile": "06-03-00-Middlewares-And-Sessions.md",
+                  "NextLessonFile": "06-04-00-Django-REST-Framework.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-06-Django-Advanced/06-04-00-Django-REST-Framework.md",
+                  "FileName": "06-04-00-Django-REST-Framework.md",
+                  "Title": "06-04-00. Django REST Framework (Теория, Serializers, ViewSets, JWT & Капани)",
+                  "PrevLessonFile": "06-03-01-Syntax-Middlewares-And-Sessions.md",
+                  "NextLessonFile": "06-04-01-Syntax-Django-REST-Framework.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-06-Django-Advanced/06-04-01-Syntax-Django-REST-Framework.md",
+                  "FileName": "06-04-01-Syntax-Django-REST-Framework.md",
+                  "Title": "06-04-01. Django REST Framework: Синтаксис от нулата & Cheat Sheet",
+                  "PrevLessonFile": "06-04-00-Django-REST-Framework.md",
+                  "NextLessonFile": "06-05-00-Celery-And-Redis.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-06-Django-Advanced/06-05-00-Celery-And-Redis.md",
+                  "FileName": "06-05-00-Celery-And-Redis.md",
+                  "Title": "06-05-00. Asynchronous Processing with Celery and Redis (Теория, Brokers, Beat & Капани)",
+                  "PrevLessonFile": "06-04-01-Syntax-Django-REST-Framework.md",
+                  "NextLessonFile": "06-05-01-Syntax-Celery-And-Redis.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-06-Django-Advanced/06-05-01-Syntax-Celery-And-Redis.md",
+                  "FileName": "06-05-01-Syntax-Celery-And-Redis.md",
+                  "Title": "06-05-01. Celery & Redis in Django: Синтаксис от нулата & Cheat Sheet",
+                  "PrevLessonFile": "06-05-00-Celery-And-Redis.md",
+                  "NextLessonFile": "06-06-00-Testing-In-Django.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-06-Django-Advanced/06-06-00-Testing-In-Django.md",
+                  "FileName": "06-06-00-Testing-In-Django.md",
+                  "Title": "06-06-00. Testing in Django Projects (Теория, `TestCase`, `APIClient`, Mocking & Капани)",
+                  "PrevLessonFile": "06-05-01-Syntax-Celery-And-Redis.md",
+                  "NextLessonFile": "06-06-01-Syntax-Testing-In-Django.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-06-Django-Advanced/06-06-01-Syntax-Testing-In-Django.md",
+                  "FileName": "06-06-01-Syntax-Testing-In-Django.md",
+                  "Title": "06-06-01. Testing in Django: Синтаксис от нулата & Cheat Sheet",
+                  "PrevLessonFile": "06-06-00-Testing-In-Django.md",
+                  "NextLessonFile": "06-07-00-Deployment-Setup.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-06-Django-Advanced/06-07-00-Deployment-Setup.md",
+                  "FileName": "06-07-00-Deployment-Setup.md",
+                  "Title": "06-07-00. Deployment Setup (Теория, Gunicorn, Nginx, WhiteNoise & Капани)",
+                  "PrevLessonFile": "06-06-01-Syntax-Testing-In-Django.md",
+                  "NextLessonFile": "06-07-01-Syntax-Deployment-Setup.md"
+                },
+                {
+                  "FullPath": "",
+                  "RelativePath": "03-Backend-Ecosystems/Python-Scripting/Module-06-Django-Advanced/06-07-01-Syntax-Deployment-Setup.md",
+                  "FileName": "06-07-01-Syntax-Deployment-Setup.md",
+                  "Title": "06-07-01. Deployment Setup: Синтаксис от нулата & Cheat Sheet",
+                  "PrevLessonFile": "06-07-00-Deployment-Setup.md",
+                  "NextLessonFile": null
+                }
+              ],
+              "IsEmpty": false
+            }
+          ],
+          "Lessons": [],
+          "IsEmpty": false
+        }
+      ],
+      "Lessons": [],
+      "IsEmpty": false
+    },
+    {
+      "FullPath": "",
+      "RelativePath": "05-QA-And-Test-Automation",
+      "FolderName": "05-QA-And-Test-Automation",
+      "Title": "\uD83E\uDDEA 05. QA и Автоматизирано Тестване (QA Automation & SDET)",
+      "DisplayTitle": "\uD83E\uDDEA 05. QA и Автоматизирано Тестване (QA Automation & SDET)",
+      "Depth": 1,
+      "HasReadme": true,
+      "Parent": null,
+      "PrevSiblingFolder": null,
+      "NextSiblingFolder": null,
+      "SubFolders": [
+        {
+          "FullPath": "",
+          "RelativePath": "05-QA-And-Test-Automation/01-QA-Automation",
+          "FolderName": "01-QA-Automation",
+          "Title": "\uD83E\uDDEA QA Automation & SDET Engineering (Пълен Архитектурен Справочник)",
+          "DisplayTitle": "\uD83E\uDDEA QA Automation & SDET Engineering (Пълен Архитектурен Справочник)",
+          "Depth": 2,
+          "HasReadme": true,
+          "Parent": null,
+          "PrevSiblingFolder": null,
+          "NextSiblingFolder": null,
+          "SubFolders": [],
+          "Lessons": [
+            {
+              "FullPath": "",
+              "RelativePath": "05-QA-And-Test-Automation/01-QA-Automation/01-00-Intro-To-QA-Engineering.md",
+              "FileName": "01-00-Intro-To-QA-Engineering.md",
+              "Title": "01-00. Intro to QA Engineering, Testing Pyramid & Roadmap",
+              "PrevLessonFile": null,
+              "NextLessonFile": "01-01-00-SDLC-STLC-And-Testing-Types.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "05-QA-And-Test-Automation/01-QA-Automation/01-01-00-SDLC-STLC-And-Testing-Types.md",
+              "FileName": "01-01-00-SDLC-STLC-And-Testing-Types.md",
+              "Title": "01-01-00. SDLC, STLC, Нива и Видове Тестване (Теория, Сравнения & Капани)",
+              "PrevLessonFile": "01-00-Intro-To-QA-Engineering.md",
+              "NextLessonFile": "01-01-01-Syntax-SDLC-STLC-And-Testing-Types.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "05-QA-And-Test-Automation/01-QA-Automation/01-01-01-Syntax-SDLC-STLC-And-Testing-Types.md",
+              "FileName": "01-01-01-Syntax-SDLC-STLC-And-Testing-Types.md",
+              "Title": "01-01-01. Шаблони & Cheat Sheet (Test Plan, Test Case, RTM & Bug Lifecycle)",
+              "PrevLessonFile": "01-01-00-SDLC-STLC-And-Testing-Types.md",
+              "NextLessonFile": "01-02-00-Test-Design-Jira-And-MS-Project.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "05-QA-And-Test-Automation/01-QA-Automation/01-02-00-Test-Design-Jira-And-MS-Project.md",
+              "FileName": "01-02-00-Test-Design-Jira-And-MS-Project.md",
+              "Title": "01-02-00. Test Design Техники, Jira, CI/CD и Microsoft Project (Теория & Капани)",
+              "PrevLessonFile": "01-01-01-Syntax-SDLC-STLC-And-Testing-Types.md",
+              "NextLessonFile": "01-02-01-Syntax-Test-Design-Jira-And-MS-Project.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "05-QA-And-Test-Automation/01-QA-Automation/01-02-01-Syntax-Test-Design-Jira-And-MS-Project.md",
+              "FileName": "01-02-01-Syntax-Test-Design-Jira-And-MS-Project.md",
+              "Title": "01-02-01. JQL, Jira Automation, CI/CD & Cheat Sheet (Практика от Нулата)",
+              "PrevLessonFile": "01-02-00-Test-Design-Jira-And-MS-Project.md",
+              "NextLessonFile": "01-03-00-Multi-Language-Unit-Testing.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "05-QA-And-Test-Automation/01-QA-Automation/01-03-00-Multi-Language-Unit-Testing.md",
+              "FileName": "01-03-00-Multi-Language-Unit-Testing.md",
+              "Title": "01-03-00. Unit Testing & Mocking (Теория, AAA, Тестови Двойници & Капани)",
+              "PrevLessonFile": "01-02-01-Syntax-Test-Design-Jira-And-MS-Project.md",
+              "NextLessonFile": "01-03-01-Syntax-Multi-Language-Unit-Testing.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "05-QA-And-Test-Automation/01-QA-Automation/01-03-01-Syntax-Multi-Language-Unit-Testing.md",
+              "FileName": "01-03-01-Syntax-Multi-Language-Unit-Testing.md",
+              "Title": "01-03-01. NUnit, JUnit 5, Vitest & pytest: Синтаксис от Нулата & Cheat Sheet",
+              "PrevLessonFile": "01-03-00-Multi-Language-Unit-Testing.md",
+              "NextLessonFile": "01-04-00-Selenium-WebDriver-And-POM.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "05-QA-And-Test-Automation/01-QA-Automation/01-04-00-Selenium-WebDriver-And-POM.md",
+              "FileName": "01-04-00-Selenium-WebDriver-And-POM.md",
+              "Title": "01-04-00. Selenium WebDriver, DOM Locators, Explicit Waits & POM",
+              "PrevLessonFile": "01-03-01-Syntax-Multi-Language-Unit-Testing.md",
+              "NextLessonFile": "01-04-01-Syntax-Selenium-WebDriver-And-POM.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "05-QA-And-Test-Automation/01-QA-Automation/01-04-01-Syntax-Selenium-WebDriver-And-POM.md",
+              "FileName": "01-04-01-Syntax-Selenium-WebDriver-And-POM.md",
+              "Title": "01-04-01. Selenium & Locators Cheat Sheet (Синтаксис от Нулата)",
+              "PrevLessonFile": "01-04-00-Selenium-WebDriver-And-POM.md",
+              "NextLessonFile": "01-05-00-Playwright-AJAX-And-Appium.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "05-QA-And-Test-Automation/01-QA-Automation/01-05-00-Playwright-AJAX-And-Appium.md",
+              "FileName": "01-05-00-Playwright-AJAX-And-Appium.md",
+              "Title": "01-05-00. Playwright (Auto-Waiting), AJAX/jQuery & Mobile Appium",
+              "PrevLessonFile": "01-04-01-Syntax-Selenium-WebDriver-And-POM.md",
+              "NextLessonFile": "01-05-01-Syntax-Playwright-AJAX-And-Appium.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "05-QA-And-Test-Automation/01-QA-Automation/01-05-01-Syntax-Playwright-AJAX-And-Appium.md",
+              "FileName": "01-05-01-Syntax-Playwright-AJAX-And-Appium.md",
+              "Title": "01-05-01. Playwright & Appium Cheat Sheet (Синтаксис от Нулата)",
+              "PrevLessonFile": "01-05-00-Playwright-AJAX-And-Appium.md",
+              "NextLessonFile": "01-06-00-API-And-Performance-Testing.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "05-QA-And-Test-Automation/01-QA-Automation/01-06-00-API-And-Performance-Testing.md",
+              "FileName": "01-06-00-API-And-Performance-Testing.md",
+              "Title": "01-06-00. REST API, GraphQL, Contract & Load Testing (K6 & JMeter)",
+              "PrevLessonFile": "01-05-01-Syntax-Playwright-AJAX-And-Appium.md",
+              "NextLessonFile": "01-06-01-Syntax-API-And-Performance-Testing.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "05-QA-And-Test-Automation/01-QA-Automation/01-06-01-Syntax-API-And-Performance-Testing.md",
+              "FileName": "01-06-01-Syntax-API-And-Performance-Testing.md",
+              "Title": "01-06-01. Postman, RestSharp, REST Assured & K6: Синтаксис от Нулата & Cheat Sheet",
+              "PrevLessonFile": "01-06-00-API-And-Performance-Testing.md",
+              "NextLessonFile": "01-96-Performance-And-Optimizations.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "05-QA-And-Test-Automation/01-QA-Automation/01-96-Performance-And-Optimizations.md",
+              "FileName": "01-96-Performance-And-Optimizations.md",
+              "Title": "01-96. QA Automation Оптимизации: Кое е грешно, защо и как е по-добре (с Блок-схеми)",
+              "PrevLessonFile": "01-06-01-Syntax-API-And-Performance-Testing.md",
+              "NextLessonFile": "01-97-Category-Cheat-Sheet.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "05-QA-And-Test-Automation/01-QA-Automation/01-97-Category-Cheat-Sheet.md",
+              "FileName": "01-97-Category-Cheat-Sheet.md",
+              "Title": "01-97. QA Automation Category Cheat Sheet: Пълно обобщение по категории & Инструменти",
+              "PrevLessonFile": "01-96-Performance-And-Optimizations.md",
+              "NextLessonFile": "01-98-Common-Errors-And-Fixes.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "05-QA-And-Test-Automation/01-QA-Automation/01-98-Common-Errors-And-Fixes.md",
+              "FileName": "01-98-Common-Errors-And-Fixes.md",
+              "Title": "01-98. QA Automation Common Errors, Edge Cases & Fixes (Каталог на грешките)",
+              "PrevLessonFile": "01-97-Category-Cheat-Sheet.md",
+              "NextLessonFile": "01-99-Interview-QA-Traps-And-Debugging.md"
+            },
+            {
+              "FullPath": "",
+              "RelativePath": "05-QA-And-Test-Automation/01-QA-Automation/01-99-Interview-QA-Traps-And-Debugging.md",
+              "FileName": "01-99-Interview-QA-Traps-And-Debugging.md",
+              "Title": "01-99. QA & SDET Interview Q&A, Скрити Капани & Debugging Techniques",
+              "PrevLessonFile": "01-98-Common-Errors-And-Fixes.md",
+              "NextLessonFile": null
+            }
+          ],
+          "IsEmpty": false
+        }
+      ],
+      "Lessons": [],
+      "IsEmpty": false
+    },
+    {
+      "FullPath": "",
+      "RelativePath": "07-Game-Development",
+      "FolderName": "07-Game-Development",
+      "Title": "\uD83D\uDCDA Инженерна Библиотека и Технологичен Архив (`01-Theory-Notes`)",
+      "DisplayTitle": "\uD83D\uDCDA Инженерна Библиотека и Технологичен Архив (`01-Theory-Notes`)",
+      "Depth": 1,
+      "HasReadme": true,
+      "Parent": null,
+      "PrevSiblingFolder": null,
+      "NextSiblingFolder": null,
+      "SubFolders": [],
+      "Lessons": [],
+      "IsEmpty": true
+    }
+  ],
+  "Lessons": [],
+  "IsEmpty": false
+}

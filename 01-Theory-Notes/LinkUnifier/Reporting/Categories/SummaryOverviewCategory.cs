@@ -2,9 +2,16 @@
 
 public static class SummaryOverviewCategory
 {
-    public static CategoryReportDocument Build(FolderNode rootTree, AuditStats stats, LibraryHealthSnapshot health, string timestamp)
+    public static CategoryReportDocument Build(UnifiedAuditSnapshot snapshot, AuditStats stats)
     {
-        var m = LibraryHealthMetrics.Compute(rootTree, stats, health);
+        var missingFilesCat = snapshot.GetCategory<MissingTargetFilesCategory>();
+        var wrongPathsCat = snapshot.GetCategory<WrongRelativePathsCategory>();
+        var brokenAnchorsCat = snapshot.GetCategory<BrokenAnchorsCategory>();
+        var emptyFoldersCat = snapshot.GetCategory<EmptyFoldersCategory>();
+        var missingReadmeCat = snapshot.GetCategory<MissingReadmeCategory>();
+        var unindexedCat = snapshot.GetCategory<UnindexedLessonsCategory>();
+        var navbarCat = snapshot.GetCategory<NavbarHealthCategory>();
+
         int structFull = stats.NavbarTotals.Full + stats.FooterTotals.Full + stats.CopyrightTotals.Full + stats.TocTotals.Full + stats.MapTotals.Full;
         int structMiss = stats.NavbarTotals.Missing + stats.FooterTotals.Missing + stats.CopyrightTotals.Missing + stats.TocTotals.Missing + stats.MapTotals.Missing;
         int structSkip = stats.NavbarTotals.Skipped + stats.FooterTotals.Skipped + stats.CopyrightTotals.Skipped + stats.TocTotals.Skipped + stats.MapTotals.Skipped;
@@ -12,22 +19,29 @@ public static class SummaryOverviewCategory
         int structTotal = structFull + structMiss + structSkip;
         double structHealth = structTotal <= 0 ? 100.0 : ((structFull + structApp) * 100.0) / structTotal;
 
+        int inProgressNewCount = stats.RejectedLog.Count(r => r.Contains(LibraryConstants.InProgressMarkerUpper));
+
+        double domainsHealth = snapshot.TotalDomains == 0 ? 100.0 : 100.0;
+        double modulesHealth = snapshot.TotalModules == 0
+            ? 100.0
+            : ((snapshot.TotalModules - emptyFoldersCat.ProblemCount) * 100.0) / snapshot.TotalModules;
+
         var rows = new List<List<string>>
         {
-            new() { "Домейни (основни папки)", $"{m.TotalDomains} бр.", $"{m.DomainsHealth:F1}%", "00-library-tree-map" },
-            new() { "Модули (подпапки)", $"{m.TotalModules} бр.", $"{m.ModulesHealth:F1}%", "00-library-tree-map" },
-            new() { "Уроци (.md файлове)", $"{m.TotalLessons} бр.", $"{m.LessonsHealth:F1}%", "00-library-tree-map" },
-            new() { "Папки без README.md", $"{health.MissingReadmeFolders.Count} бр.", "—", "05-empty-folders-report" },
-            new() { "Синхронизирани Navbar / Footer", $"{stats.UpdatedNavFiles} бр.", $"{m.NavbarHealth:F1}%", "07-nav-sync-report" },
+            new() { "Домейни (основни папки)", $"{snapshot.TotalDomains} бр.", $"{domainsHealth:F1}%", "00-library-tree-map" },
+            new() { "Модули (подпапки)", $"{snapshot.TotalModules} бр.", $"{modulesHealth:F1}%", "00-library-tree-map" },
+            new() { "Уроци (.md файлове)", $"{snapshot.TotalLessons} бр.", $"{unindexedCat.HealthPercent:F1}%", "00-library-tree-map" },
+            new() { "Папки без README.md", $"{missingReadmeCat.ProblemCount} бр.", $"{missingReadmeCat.HealthPercent:F1}%", missingReadmeCat.Slug },
+            new() { "Синхронизирани Navbar / Footer", $"{stats.UpdatedNavFiles} бр.", $"{navbarCat.HealthPercent:F1}%", "07-nav-sync-report" },
             new() { "Оправени при текущата сесия", $"{stats.ApprovedLog.Count} бр.", "100.0%", "01-approved-links" },
-            new() { "Маркирани 'в разработка' (нови)", $"{m.InProgressNewCount} бр.", "—", "08-in-progress-report" },
-            new() { "Линкове към несъществуващи файлове", $"{m.MissingFilesCount} бр.", $"{m.MissingFilesHealth:F1}%", "09-missing-target-files" },
-            new() { "Линкове с грешен относителен път", $"{m.WrongPathsCount} бр.", $"{m.WrongPathsHealth:F1}%", "04-grouped-audit-report" },
-            new() { "Невалидни #anchor котви", $"{m.BrokenAnchorsCount} бр.", $"{m.AnchorsHealth:F1}%", "04-grouped-audit-report" },
+            new() { "Маркирани 'в разработка' (нови)", $"{inProgressNewCount} бр.", "—", "08-in-progress-report" },
+            new() { "Линкове към несъществуващи файлове", $"{missingFilesCat.ProblemCount} бр.", $"{missingFilesCat.HealthPercent:F1}%", missingFilesCat.Slug },
+            new() { "Линкове с грешен относителен път", $"{wrongPathsCat.ProblemCount} бр.", $"{wrongPathsCat.HealthPercent:F1}%", wrongPathsCat.Slug },
+            new() { "Невалидни #anchor котви", $"{brokenAnchorsCat.ProblemCount} бр.", $"{brokenAnchorsCat.HealthPercent:F1}%", brokenAnchorsCat.Slug },
             new() { "Изтрити остарели редове", $"{stats.DeletedLinesLog.Count} бр.", "—", "02-deleted-lines" },
-            new() { "Празни папки от DFS обхождането", $"{m.EmptyFoldersCount} бр.", $"{m.ModulesHealth:F1}%", "05-empty-folders-report" },
+            new() { "Празни папки от DFS обхождането", $"{emptyFoldersCat.ProblemCount} бр.", $"{emptyFoldersCat.HealthPercent:F1}%", emptyFoldersCat.Slug },
             new() { "CRUD операции по файлове/папки", $"{stats.CrudLog.Count} бр.", "—", "06-crud-operations-report" },
-            new() { "Неиндексирани уроци в README.md", $"{health.UnindexedFiles.Count} бр.", $"{m.IndexedHealth:F1}%", "00-summary-report" },
+            new() { "Неиндексирани уроци в README.md", $"{unindexedCat.ProblemCount} бр.", $"{unindexedCat.HealthPercent:F1}%", unindexedCat.Slug },
             new() { "Структура (Nav/Foot/©/TOC/Map)", $"{structFull}/{structMiss}/{structSkip}/{structApp}", $"{structHealth:F1}%", "00-summary-report" }
         };
 
@@ -35,7 +49,7 @@ public static class SummaryOverviewCategory
         {
             FileSlug = "00-summary-report",
             CategoryName = "00/ Общо одитно резюме",
-            Title = $"ОБЩО ОДИТНО РЕЗЮМЕ — {timestamp}",
+            Title = $"ОБЩО ОДИТНО РЕЗЮМЕ — {snapshot.Timestamp}",
             Subtitle = "Обобщена таблица по всички категории на библиотеката",
             Headers = new List<string> { "Категория", "Брой", "Здраве", "Детайлен отчет" },
             Rows = rows

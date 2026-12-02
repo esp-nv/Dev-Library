@@ -1,7 +1,3 @@
-using System;
-using System.Collections.Generic;
-using System.IO;
-using System.Linq;
 using System.Text;
 
 namespace LinkUnifier;
@@ -21,6 +17,10 @@ public sealed class LibraryHealthSnapshot
 
 public static class LibraryHealthAnalyzer
 {
+    private static bool IsToolOrSandboxFolder(string folderName) =>
+        folderName.Equals("LinkUnifier", StringComparison.OrdinalIgnoreCase) ||
+        folderName.Equals("Sandbox", StringComparison.OrdinalIgnoreCase);
+
     public static LibraryHealthSnapshot Analyze(
         FolderNode rootTree,
         AuditStats stats,
@@ -69,7 +69,7 @@ public static class LibraryHealthAnalyzer
         ref int footFull, ref int footMiss, ref int footSkip, ref int footApp,
         ref int copyFull, ref int copyMiss, ref int copySkip, ref int copyApp)
     {
-        if (node.FolderName.Equals("LinkUnifier", StringComparison.OrdinalIgnoreCase))
+        if (IsToolOrSandboxFolder(node.FolderName))
             return;
 
         if (node.Depth >= 1 && !node.IsEmpty)
@@ -168,7 +168,7 @@ public static class LibraryHealthAnalyzer
     {
         foreach (var d in rootTree.SubFolders)
         {
-            if (d.FolderName.Equals("LinkUnifier", StringComparison.OrdinalIgnoreCase))
+            if (IsToolOrSandboxFolder(d.FolderName))
                 continue;
 
             string prefix = d.FolderName + "/";

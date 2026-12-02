@@ -1,7 +1,3 @@
-using System;
-using System.Collections.Generic;
-using System.IO;
-using System.Linq;
 using System.Text;
 
 namespace LinkUnifier;
@@ -11,7 +7,14 @@ public static class StructureDomainTableBuilder
     private const int Col1Width = 48;
     private const int TableWidth = 139;
 
-    public static void Append(StringBuilder sb, FolderNode rootTree, AuditStats stats, LibraryHealthSnapshot health, string rootNotesDir, Encoding enc)
+    public static void Append(
+        StringBuilder sb,
+        FolderNode rootTree,
+        AuditStats stats,
+        LibraryHealthSnapshot health,
+        string rootNotesDir,
+        Encoding enc,
+        bool foldersOnly = false)
     {
         var missingNavSet = new HashSet<string>(health.MissingNavbarFiles, StringComparer.OrdinalIgnoreCase);
         var missingFootSet = new HashSet<string>(health.MissingFooterFiles, StringComparer.OrdinalIgnoreCase);
@@ -39,15 +42,22 @@ public static class StructureDomainTableBuilder
             if (!File.Exists(fullPath)) continue;
             string text = File.ReadAllText(fullPath, enc);
 
-            if (text.Contains("## 📑 Съдържание", StringComparison.OrdinalIgnoreCase))
+            bool isReadme = Path.GetFileName(rel).Equals("README.md", StringComparison.OrdinalIgnoreCase);
+
+            if (!isReadme)
             {
-                if (text.Contains("](#", StringComparison.Ordinal)) hasTocSet.Add(rel);
-                else missingTocSet.Add(rel);
+                if (text.Contains("## 📑 Съдържание", StringComparison.OrdinalIgnoreCase) &&
+                    text.Contains("](#", StringComparison.Ordinal))
+                {
+                    hasTocSet.Add(rel);
+                }
+                else
+                {
+                    missingTocSet.Add(rel);
+                }
             }
 
-
-            bool isSubfolderReadme = Path.GetFileName(rel).Equals("README.md", StringComparison.OrdinalIgnoreCase) &&
-                                     rel.Count(c => c == '/') >= 2;
+            bool isSubfolderReadme = isReadme && rel.Count(c => c == '/') >= 2;
 
             if (text.Contains("## 🗺️ Карта", StringComparison.OrdinalIgnoreCase))
                 hasMapSet.Add(rel);
@@ -57,12 +67,14 @@ public static class StructureDomainTableBuilder
 
         string domainDivider = new string('=', TableWidth);
         string subFolderDivider = "  " + new string('-', TableWidth - 2);
+        string modeTag = foldersOnly ? "СЪКРАТЕН (ДОМЕЙНИ И ПОДПАПКИ)" : "ПЪЛЕН ДЕТАЙЛЕН ИЗГЛЕД";
 
         sb.AppendLine(domainDivider);
-        sb.AppendLine("🌐 СТРУКТУРНА РАЗБИВКА ПО ДОМЕЙНИ — PIVOT ИЗГЛЕД (NAVBAR | FOOTER | COPYRIGHT © | СЪДЪРЖАНИЕ | КАРТА | ЗДРАВЕ %)");
+        sb.AppendLine($"🌐 СТРУКТУРНА РАЗБИВКА ПО ДОМЕЙНИ — {modeTag} (NAVBAR | FOOTER | COPYRIGHT © | СЪДЪРЖАНИЕ | КАРТА | ЗДРАВЕ %)");
         sb.AppendLine(domainDivider);
         sb.AppendLine(string.Format("{0,-" + Col1Width + "} | {1,5} | {2,11} | {3,11} | {4,11} | {5,11} | {6,11} | {7,7}",
-            "Домейн / Подпапка / Файл", "Уроци", "Navbar", "Footer", "Copyright ©", "Съдържание", "Карта", "Здраве"));
+            foldersOnly ? "Домейн / Подпапка (Модул)" : "Домейн / Подпапка / Файл",
+            "Уроци", "Navbar", "Footer", "Copyright ©", "Съдържание", "Карта", "Здраве"));
         sb.AppendLine(domainDivider);
 
         var domainNames = rootTree.SubFolders
@@ -111,9 +123,10 @@ public static class StructureDomainTableBuilder
                 .OrderBy(g => g.Key, StringComparer.OrdinalIgnoreCase)
                 .ToList();
 
-            bool hasChildren = subGroups.Any(g => g.Any(f => HasAnyMissing(f, missingNavSet, missingFootSet, missingCopySet, missingTocSet, missingMapSet)));
+            bool hasChildren = foldersOnly
+                ? subGroups.Any(g => !string.IsNullOrEmpty(g.Key))
+                : subGroups.Any(g => g.Any(f => HasAnyMissing(f, missingNavSet, missingFootSet, missingCopySet, missingTocSet, missingMapSet)));
 
-            // Отгоре === пред домейн, ако има разгънати подточки и предният ред не е приключил с ===
             if (hasChildren && !lastWasClosedByDivider)
                 sb.AppendLine(domainDivider);
 
@@ -128,7 +141,6 @@ public static class StructureDomainTableBuilder
                 mapOk, mapMiss,
                 healthPct));
 
-            // Отдолу === след заглавния ред на разгънатия домейн
             if (hasChildren)
                 sb.AppendLine(domainDivider);
 
@@ -139,6 +151,23 @@ public static class StructureDomainTableBuilder
                 var brokenFiles = grpFiles
                     .Where(f => HasAnyMissing(f, missingNavSet, missingFootSet, missingCopySet, missingTocSet, missingMapSet))
                     .ToList();
+
+                if (foldersOnly)
+                {
+                    if (string.IsNullOrEmpty(grp.Key)) continue;
+                    var sMetrics = ComputeMetrics(grpFiles, missingNavSet, missingFootSet, missingCopySet, hasTocSet, missingTocSet, hasMapSet, missingMapSet);
+                    sb.AppendLine(FormatRow(
+                        "  ├─ " + Truncate(grp.Key + "/", Col1Width - 5),
+                        grpFiles.Count,
+                        sMetrics.NavOk, sMetrics.NavMiss,
+                        sMetrics.FootOk, sMetrics.FootMiss,
+                        sMetrics.CopyOk, sMetrics.CopyMiss,
+                        sMetrics.TocOk, sMetrics.TocMiss,
+                        sMetrics.MapOk, sMetrics.MapMiss,
+                        sMetrics.HealthPct));
+                    subGroupPrinted++;
+                    continue;
+                }
 
                 if (brokenFiles.Count == 0) continue;
 
@@ -199,7 +228,6 @@ public static class StructureDomainTableBuilder
                 subGroupPrinted++;
             }
 
-            // Затварящ === в края на разгънатия домейн
             if (hasChildren)
             {
                 sb.AppendLine(domainDivider);
@@ -224,7 +252,9 @@ public static class StructureDomainTableBuilder
             sumMapOk, sumMapMiss,
             grandHealth(sumFiles, sumNavOk, sumFootOk, sumCopyOk, sumTocOk, sumTocMiss, sumMapOk, sumMapMiss)));
         sb.AppendLine(domainDivider);
-        sb.AppendLine("  *Pivot нива: === Домейн === -> ├─ Подпапка/ (---) -> ···└─ Номериран файл | Формат: Налични / Липсващи");
+        sb.AppendLine(foldersOnly
+            ? "  *Съкратен Pivot: === Домейн === -> ├─ Подпапка/ (Модул) | За списък по файлове виж детайлния отчет"
+            : "  *Пълен Pivot: === Домейн === -> ├─ Подпапка/ (---) -> ···└─ Номериран файл | Формат: Налични / Липсващи");
         sb.AppendLine();
     }
 
@@ -280,4 +310,5 @@ public static class StructureDomainTableBuilder
 
     private static string Truncate(string s, int max) => s.Length <= max ? s : s[..(max - 1)] + "…";
 }
+
 

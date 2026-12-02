@@ -1,0 +1,54 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 4 0 R ] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 2034 >>
+stream
+BT /F1 8 Tf 28 565 Td 11 TL
+(OBShtO ODITNO REZYuME  sryada, 2026-12-02 20:41:16) Tj T*
+(===================================================================================================================) Tj T*
+(Obobshtena tablitsa po vsichki kategorii na bibliotekata) Tj T*
+(-------------------------------------------------------------------------------------------------------------------) Tj T*
+(Kategoriya                             | Broy    | Zdrave | Detaylen otchet          ) Tj T*
+(-------------------------------------------------------------------------------------) Tj T*
+(Domeyni \(osnovni papki\)                | 5 br.   | 100.0% | 00-library-tree-map      ) Tj T*
+(Moduli \(podpapki\)                      | 6 br.   | 83.3%  | 00-library-tree-map      ) Tj T*
+(Urotsi \(.md faylove\)                   | 68 br.  | 0.0%   | 00-library-tree-map      ) Tj T*
+(Papki bez README.md                    | 10 br.  | 9.1%   | 05b-missing-readme       ) Tj T*
+(Sinhronizirani Navbar / Footer         | 0 br.   | 100.0% | 07-nav-sync-report       ) Tj T*
+(Opraveni pri tekushtata sesiya         | 0 br.   | 100.0% | 01-approved-links        ) Tj T*
+(Markirani 'v razrabotka' \(novi\)        | 0 br.   |        | 08-in-progress-report    ) Tj T*
+(Linkove kam nesashtestvuvashti faylove | 87 br.  | 93.9%  | 09-missing-target-files  ) Tj T*
+(Linkove s greshen otnositelen pat      | 464 br. | 67.5%  | 04-wrong-relative-paths  ) Tj T*
+(Nevalidni #anchor kotvi                | 18 br.  | 94.6%  | 04b-broken-anchors       ) Tj T*
+(Iztriti ostareli redove                | 0 br.   |        | 02-deleted-lines         ) Tj T*
+(Prazni papki ot DFS obhozhdaneto       | 1 br.   | 90.9%  | 05-empty-folders-report  ) Tj T*
+(CRUD operatsii po faylove/papki        | 0 br.   |        | 06-crud-operations-report) Tj T*
+(Neindeksirani urotsi v README.md       | 68 br.  | 0.0%   | 05c-unindexed-lessons    ) Tj T*
+(Struktura \(Nav/Foot//TOC/Map\)          | 3/3/0/0 | 50.0%  | 00-summary-report        ) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000117 00000 n 
+0000000185 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2396
+%%EOF

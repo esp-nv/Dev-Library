@@ -1,7 +1,3 @@
-using System;
-using System.Collections.Generic;
-using System.IO;
-using System.Linq;
 using System.Text;
 
 namespace LinkUnifier;
@@ -11,19 +7,25 @@ public static class DomainBreakdownTableBuilder
     private const int Col1Width = 48;
     private const int TableWidth = 141;
 
-    public static void Append(StringBuilder sb, FolderNode rootTree, AuditStats stats, LibraryHealthSnapshot health)
+    public static void Append(
+        StringBuilder sb,
+        FolderNode rootTree,
+        AuditStats stats,
+        LibraryHealthSnapshot health,
+        bool foldersOnly = false)
     {
         string domainDivider = new string('=', TableWidth);
         string subFolderDivider = "  " + new string('-', TableWidth - 2);
+        string modeTag = foldersOnly ? "СЪКРАТЕН (ДОМЕЙНИ И ПОДПАПКИ)" : "ПЪЛЕН ДЕТАЙЛЕН ИЗГЛЕД";
 
         sb.AppendLine(domainDivider);
-        sb.AppendLine("🌐 РАЗБИВКА НА ЛИНКОВЕ ПО ДОМЕЙНИ — PIVOT ИЗГЛЕД (ВАЛИДНИ | В РАЗР. | СЧУП. ЛИНК | СЧУП. # | ВЪНШНИ URL | ЗДРАВЕ %)");
+        sb.AppendLine($"🌐 РАЗБИВКА НА ЛИНКОВЕ ПО ДОМЕЙНИ — {modeTag} (ВАЛИДНИ | В РАЗР. | СЧУП. ЛИНК | СЧУП. # | ВЪНШНИ URL | ЗДРАВЕ %)");
         sb.AppendLine(domainDivider);
         sb.AppendLine(string.Format("{0,-" + Col1Width + "} | {1,5} | {2,7} | {3,7} | {4,10} | {5,8} | {6,10} | {7,6} | {8,7}",
-            "Домейн / Подпапка / Файл", "Файла", "Валидни", "В разр.", "Счуп.Линк", "Счуп. #", "Външни URL", "Общо", "Здраве"));
+            foldersOnly ? "Домейн / Подпапка (Модул)" : "Домейн / Подпапка / Файл",
+            "Файла", "Валидни", "В разр.", "Счуп.Линк", "Счуп. #", "Външни URL", "Общо", "Здраве"));
         sb.AppendLine(domainDivider);
 
-        // Събираме всички .md файлове с активност по линкове (без LinkUnifier/)
         var allFiles = stats.ValidRefs.Select(r => r.RelativeFile)
             .Concat(stats.InProgressRefs.Select(r => r.RelativeFile))
             .Concat(stats.LastAuditIssues.Select(i => i.RelativeFile))
@@ -75,7 +77,9 @@ public static class DomainBreakdownTableBuilder
                 .OrderBy(g => g.Key, StringComparer.OrdinalIgnoreCase)
                 .ToList();
 
-            bool hasChildren = subGroups.Any(g => g.Any(f => HasAnyIssue(f, stats)));
+            bool hasChildren = foldersOnly
+                ? subGroups.Any(g => !string.IsNullOrEmpty(g.Key))
+                : subGroups.Any(g => g.Any(f => HasAnyIssue(f, stats)));
 
             if (hasChildren && !lastWasClosedByDivider)
                 sb.AppendLine(domainDivider);
@@ -94,6 +98,19 @@ public static class DomainBreakdownTableBuilder
             {
                 var grpFiles = grp.ToList();
                 var brokenFiles = grpFiles.Where(f => HasAnyIssue(f, stats)).ToList();
+
+                if (foldersOnly)
+                {
+                    if (string.IsNullOrEmpty(grp.Key)) continue;
+                    var sMetrics = ComputeMetrics(grpFiles, stats);
+                    sb.AppendLine(FormatRow(
+                        "  ├─ " + Truncate(grp.Key + "/", Col1Width - 5),
+                        grpFiles.Count,
+                        sMetrics));
+                    subGroupPrinted++;
+                    continue;
+                }
+
                 if (brokenFiles.Count == 0) continue;
 
                 if (subGroupPrinted > 0)
@@ -148,7 +165,9 @@ public static class DomainBreakdownTableBuilder
         var grandMetrics = new LinkMetrics(sumValid, sumWip, sumBrokenLinks, sumBrokenAnchors, sumExtTotal, sumExtInvalid, grandTotal, grandHealth);
         sb.AppendLine(FormatRow("ОБЩО ЗА БИБЛИОТЕКАТА", sumFiles, grandMetrics));
         sb.AppendLine(domainDivider);
-        sb.AppendLine("  *Pivot нива: === Домейн === -> ├─ Подпапка/ (---) -> ···└─ Номериран файл със счупени линкове или #anchor котви");
+        sb.AppendLine(foldersOnly
+            ? "  *Съкратен Pivot: === Домейн === -> ├─ Подпапка/ (Модул) | За списък по файлове виж детайлния отчет"
+            : "  *Пълен Pivot: === Домейн === -> ├─ Подпапка/ (---) -> ···└─ Номериран файл със счупени линкове или #anchor котви");
         sb.AppendLine();
     }
 

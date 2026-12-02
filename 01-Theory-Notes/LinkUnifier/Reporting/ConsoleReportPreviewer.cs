@@ -1,4 +1,3 @@
-using System;
 using System.Globalization;
 using System.Text;
 
@@ -15,46 +14,51 @@ public static class ConsoleReportPreviewer
     public static void PrintGeneralSummary(AppContextPaths paths, AuditStats stats, LinkUnifierConfig cfg, Encoding enc)
     {
         var tree = TreeScanner.BuildAndSaveTree(paths.RootNotesDir, paths.JsonMapPath, paths.MdMapPath, cfg);
-        var health = LibraryHealthAnalyzer.Analyze(tree, stats, paths.RootNotesDir, paths.ReportsDir, enc);
+        string ts = GetTimestamp();
+        var snapshot = UnifiedAuditEngine.Run(tree, stats, paths.RootNotesDir, paths.ReportsDir, cfg, ts);
         ExternalLinkCollector.CollectAll(paths.RootNotesDir, stats, cfg, enc);
 
         var sb = new StringBuilder();
-        SummaryHeaderSection.Append(sb, paths.ToolFolderName.ToUpperInvariant(), GetTimestamp(), tree, stats, health, cfg);
+        SummaryHeaderSection.Append(sb, paths.ToolFolderName.ToUpperInvariant(), ts, tree, stats, snapshot.Health, cfg);
         Console.WriteLine();
         Console.Write(sb.ToString());
+        PrintQaWarningsIfAny(snapshot);
         Console.WriteLine();
         Console.WriteLine($"💾 Отчетите са обновени и запазени в: {paths.ToolFolderName}/{cfg.ReportsFolderName}/{cfg.SummaryReportFile}");
         Console.WriteLine();
-
     }
 
     public static void PrintStructureTable(AppContextPaths paths, AuditStats stats, LinkUnifierConfig cfg, Encoding enc)
     {
         var tree = TreeScanner.BuildAndSaveTree(paths.RootNotesDir, paths.JsonMapPath, paths.MdMapPath, cfg);
-        var health = LibraryHealthAnalyzer.Analyze(tree, stats, paths.RootNotesDir, paths.ReportsDir, enc);
+        string ts = GetTimestamp();
+        var snapshot = UnifiedAuditEngine.Run(tree, stats, paths.RootNotesDir, paths.ReportsDir, cfg, ts);
 
         var sb = new StringBuilder();
         sb.AppendLine();
-        sb.AppendLine($"🕒 Генериран: {GetTimestamp()}");
-        StructureCategoryTableBuilder.Append(sb, stats, health);
+        sb.AppendLine($"🕒 Генериран: {ts}");
+        StructureCategoryTableBuilder.Append(sb, stats, snapshot.Health);
         Console.Write(sb.ToString());
+        PrintQaWarningsIfAny(snapshot);
         Console.WriteLine();
         Console.WriteLine($"💾 Отчетите са обновени и запазени в: {paths.ToolFolderName}/{cfg.ReportsFolderName}/{cfg.SummaryReportFile}");
         Console.WriteLine();
     }
+
     public static void PrintStructureDomainTable(AppContextPaths paths, AuditStats stats, LinkUnifierConfig cfg, Encoding enc)
     {
         var tree = TreeScanner.BuildAndSaveTree(paths.RootNotesDir, paths.JsonMapPath, paths.MdMapPath, cfg);
-        var health = LibraryHealthAnalyzer.Analyze(tree, stats, paths.RootNotesDir, paths.ReportsDir, enc);
+        string ts = GetTimestamp();
+        var snapshot = UnifiedAuditEngine.Run(tree, stats, paths.RootNotesDir, paths.ReportsDir, cfg, ts);
 
         var sb = new StringBuilder();
         sb.AppendLine();
-        sb.AppendLine($"🕒 Генериран: {GetTimestamp()}");
-        StructureDomainTableBuilder.Append(sb, tree, stats, health, paths.RootNotesDir, enc);
+        sb.AppendLine($"🕒 Генериран: {ts}");
+        StructureDomainTableBuilder.Append(sb, tree, stats, snapshot.Health, paths.RootNotesDir, enc);
         Console.Write(sb.ToString());
+        PrintQaWarningsIfAny(snapshot);
         Console.WriteLine($"💾 Отчетите са обновени и запазени в: {paths.ToolFolderName}/{cfg.ReportsFolderName}/{cfg.SummaryReportFile}");
         Console.WriteLine();
-
     }
 
     public static void PrintModuleSingleStat(string moduleLabel, (int Full, int Missing, int Skipped, int Approved) stat)
@@ -68,13 +72,17 @@ public static class ConsoleReportPreviewer
 
     public static void PrintLinksTable(AppContextPaths paths, AuditStats stats, LinkUnifierConfig cfg, Encoding enc)
     {
+        var tree = TreeScanner.BuildAndSaveTree(paths.RootNotesDir, paths.JsonMapPath, paths.MdMapPath, cfg);
+        string ts = GetTimestamp();
+        var snapshot = UnifiedAuditEngine.Run(tree, stats, paths.RootNotesDir, paths.ReportsDir, cfg, ts);
         ExternalLinkCollector.CollectAll(paths.RootNotesDir, stats, cfg, enc);
 
         var sb = new StringBuilder();
         sb.AppendLine();
-        sb.AppendLine($"🕒 Генериран: {GetTimestamp()}");
+        sb.AppendLine($"🕒 Генериран: {ts}");
         LinksCategoryTableBuilder.Append(sb, stats);
         Console.Write(sb.ToString());
+        PrintQaWarningsIfAny(snapshot);
         Console.WriteLine();
         Console.WriteLine($"💾 Отчетите са обновени и запазени в: {paths.ToolFolderName}/{cfg.ReportsFolderName}/{cfg.SummaryReportFile}");
         Console.WriteLine();
@@ -83,16 +91,25 @@ public static class ConsoleReportPreviewer
     public static void PrintLinksDomainTable(AppContextPaths paths, AuditStats stats, LinkUnifierConfig cfg, Encoding enc)
     {
         var tree = TreeScanner.BuildAndSaveTree(paths.RootNotesDir, paths.JsonMapPath, paths.MdMapPath, cfg);
-        var health = LibraryHealthAnalyzer.Analyze(tree, stats, paths.RootNotesDir, paths.ReportsDir, enc);
+        string ts = GetTimestamp();
+        var snapshot = UnifiedAuditEngine.Run(tree, stats, paths.RootNotesDir, paths.ReportsDir, cfg, ts);
 
         var sb = new StringBuilder();
         sb.AppendLine();
-        sb.AppendLine($"🕒 Генериран: {GetTimestamp()}");
-        DomainBreakdownTableBuilder.Append(sb, tree, stats, health);
+        sb.AppendLine($"🕒 Генериран: {ts}");
+        DomainBreakdownTableBuilder.Append(sb, tree, stats, snapshot.Health);
         Console.Write(sb.ToString());
+        PrintQaWarningsIfAny(snapshot);
         Console.WriteLine();
         Console.WriteLine($"💾 Отчетите са обновени и запазени в: {paths.ToolFolderName}/{cfg.ReportsFolderName}/{cfg.SummaryReportFile}");
         Console.WriteLine();
     }
 
+    private static void PrintQaWarningsIfAny(UnifiedAuditSnapshot snapshot)
+    {
+        if (snapshot.QaConsistencyWarnings.Count == 0) return;
+        Console.WriteLine();
+        foreach (var w in snapshot.QaConsistencyWarnings)
+            Console.WriteLine($"⚠️ {w}");
+    }
 }

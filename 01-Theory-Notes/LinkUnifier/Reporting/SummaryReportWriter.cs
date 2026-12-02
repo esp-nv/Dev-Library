@@ -1,4 +1,3 @@
-using System.IO;
 using System.Text;
 
 namespace LinkUnifier;
@@ -16,15 +15,23 @@ public sealed class SummaryReportWriter : BaseReportWriter
         string toolName = Path.GetFileName(toolDir).ToUpperInvariant();
         string rootNotesDir = Directory.GetParent(toolDir)?.FullName ?? Directory.GetCurrentDirectory();
 
-        var health = LibraryHealthAnalyzer.Analyze(rootTree, stats, rootNotesDir, reportsDir, enc);
+        var snapshot = UnifiedAuditEngine.Run(rootTree, stats, rootNotesDir, reportsDir, cfg, ts);
         ExternalLinkCollector.CollectAll(rootNotesDir, stats, cfg, enc);
 
         var sb = new StringBuilder();
-        SummaryHeaderSection.Append(sb, toolName, ts, rootTree, stats, health, cfg);
+        SummaryHeaderSection.Append(sb, toolName, ts, rootTree, stats, snapshot.Health, cfg);
         LinksCategoryTableBuilder.Append(sb, stats);
-        StructureCategoryTableBuilder.Append(sb, stats, health);
-        DomainBreakdownTableBuilder.Append(sb, rootTree, stats, health);
-        RecommendationsSectionBuilder.Append(sb, stats, health);
+        StructureCategoryTableBuilder.Append(sb, stats, snapshot.Health);
+        DomainBreakdownTableBuilder.Append(sb, rootTree, stats, snapshot.Health);
+        RecommendationsSectionBuilder.Append(sb, stats, snapshot.Health);
+
+        if (snapshot.QaConsistencyWarnings.Count > 0)
+        {
+            sb.AppendLine();
+            sb.AppendLine("?? QA опедсопефдемхъ гю йнмяхяремрмняр:");
+            foreach (var warning in snapshot.QaConsistencyWarnings)
+                sb.AppendLine($"   - {warning}");
+        }
 
         SaveReportFile(Path.Combine(reportsDir, cfg.SummaryReportFile), sb.ToString(), enc);
     }

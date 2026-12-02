@@ -1,0 +1,51 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 4 0 R ] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1643 >>
+stream
+BT /F1 8 Tf 28 565 Td 11 TL
+(KARTA NA STRUKTURATA NA BIBLIOTEKATA  sryada, 2026-12-02 20:41:16) Tj T*
+(===================================================================================================================) Tj T*
+(Yerarhiya na domeyni, podpapki i .md urotsi) Tj T*
+(-------------------------------------------------------------------------------------------------------------------) Tj T*
+(Nivo | Pat                                           | README.md | Broy urotsi) Tj T*
+(------------------------------------------------------------------------------) Tj T*
+(0    | ActiveNotes                                   | Ne        | 0          ) Tj T*
+(1    | ActiveNotes/00-Learning-Roadmaps              | Da        | 5          ) Tj T*
+(2    | ActiveNotes/00-Learning-Roadmaps/01-Personal. | Da        | 5          ) Tj T*
+(1    | ActiveNotes/01-Core-Tools-And-Fundamentals    | Da        | 0          ) Tj T*
+(2    | ActiveNotes/01-Core-Tools-And-Fundamentals/C. | Da        | 5          ) Tj T*
+(1    | ActiveNotes/03-Backend-Ecosystems             | Da        | 0          ) Tj T*
+(2    | ActiveNotes/03-Backend-Ecosystems/Python-Scr. | Da        | 0          ) Tj T*
+(3    | ActiveNotes/03-Backend-Ecosystems/Python-Scr. | Da        | 21         ) Tj T*
+(3    | ActiveNotes/03-Backend-Ecosystems/Python-Scr. | Da        | 15         ) Tj T*
+(1    | ActiveNotes/05-QA-And-Test-Automation         | Da        | 0          ) Tj T*
+(2    | ActiveNotes/05-QA-And-Test-Automation/01-QA-. | Da        | 17         ) Tj T*
+(1    | ActiveNotes/07-Game-Development               | Da        | 0          ) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000117 00000 n 
+0000000185 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2005
+%%EOF

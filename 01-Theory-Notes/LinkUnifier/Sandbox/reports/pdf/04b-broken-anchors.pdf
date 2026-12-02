@@ -1,0 +1,57 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 4 0 R ] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 3576 >>
+stream
+BT /F1 8 Tf 28 565 Td 11 TL
+(SChUPENI #ANCHOR KOTVI  sryada, 2026-12-02 20:41:16) Tj T*
+(===================================================================================================================) Tj T*
+(Kategoriya: Schupeni #anchor kotvi | Problemni: 18 / Obshto: 335 | Zdrave: 94.6%) Tj T*
+(-------------------------------------------------------------------------------------------------------------------) Tj T*
+(Fayl iztochnik                                | Red | Kotva \(#anchor\)                               | Prichina                                     ) Tj T*
+(---------------------------------------------------------------------------------------------------------------------------------------------------) Tj T*
+(03-Backend-Ecosystems/Python-Scripting/Modul. | 10  | #1-sazdavane-na-klas-i-instantsiya-__init__-. | Nevalidna vatreshna kotva '#1-sazdavane-na-k.) Tj T*
+(03-Backend-Ecosystems/Python-Scripting/Modul. | 12  | #3-magicheski-metodi-__str__-__repr__-__eq__. | Nevalidna vatreshna kotva '#3-magicheski-met.) Tj T*
+(03-Backend-Ecosystems/Python-Scripting/Modul. | 10  | #1-niva-na-vidimost-public-_protected-__priv. | Nevalidna vatreshna kotva '#1-niva-na-vidimo.) Tj T*
+(03-Backend-Ecosystems/Python-Scripting/Modul. | 13  | #4-chastni-metodi-def-__helper_methodself     | Nevalidna vatreshna kotva '#4-chastni-metodi.) Tj T*
+(03-Backend-Ecosystems/Python-Scripting/Modul. | 13  | #4-plyusove-i-minusi-na-polimorfizma-i-abstr. | Nevalidna vatreshna kotva '#4-plyusove-i-min.) Tj T*
+(03-Backend-Ecosystems/Python-Scripting/Modul. | 13  | #4-polimorfizam-chrez-operatori-__add__-__gt. | Nevalidna vatreshna kotva '#4-polimorfizam-c.) Tj T*
+(03-Backend-Ecosystems/Python-Scripting/Modul. | 12  | #3-sazdavane-na-sobstven-klasov-iterator-__i. | Nevalidna vatreshna kotva '#3-sazdavane-na-s.) Tj T*
+(03-Backend-Ecosystems/Python-Scripting/Modul. | 12  | #3-vgradeni-moshtni-dekoratori-v-standartnat. | Nevalidna vatreshna kotva '#3-vgradeni-mosht.) Tj T*
+(03-Backend-Ecosystems/Python-Scripting/Modul. | 13  | #4-klasov-dekorator-izpolzvane-na-__call__    | Nevalidna vatreshna kotva '#4-klasov-dekorat.) Tj T*
+(03-Backend-Ecosystems/Python-Scripting/Modul. | 12  | #3-proverka-za-hvarlena-greshka-assertraises  | Nevalidna vatreshna kotva '#3-proverka-za-hv.) Tj T*
+(03-Backend-Ecosystems/Python-Scripting/Modul. | 13  | #4-pisane-i-aktivirane-na-django-signals-pos. | Nevalidna vatreshna kotva '#4-pisane-i-aktiv.) Tj T*
+(03-Backend-Ecosystems/Python-Scripting/Modul. | 12  | #3-rabota-s-biskvitki-requestcookies-i-respo. | Nevalidna vatreshna kotva '#3-rabota-s-biskv.) Tj T*
+(03-Backend-Ecosystems/Python-Scripting/Modul. | 11  | #2-nastroyki-v-configsettingspy-i-config__in. | Nevalidna vatreshna kotva '#2-nastroyki-v-co.) Tj T*
+(03-Backend-Ecosystems/Python-Scripting/Modul. | 12  | #3-pisane-i-vikane-na-fonovi-zadachi-shared_. | Nevalidna vatreshna kotva '#3-pisane-i-vikan.) Tj T*
+(05-QA-And-Test-Automation/01-QA-Automation/0. | 14  | #5-kodov-odit-greshen-silno-obvarzan-sreshtu. | Nevalidna vatreshna kotva '#5-kodov-odit-gre.) Tj T*
+(05-QA-And-Test-Automation/01-QA-Automation/0. | 12  | #3-sravnitelni-matritsi-playwright-sreshtu-s. | Nevalidna vatreshna kotva '#3-sravnitelni-ma.) Tj T*
+(05-QA-And-Test-Automation/01-QA-Automation/0. | 14  | #5-kodov-odit-greshen-rachni-izchakvaniya-i-. | Nevalidna vatreshna kotva '#5-kodov-odit-gre.) Tj T*
+(05-QA-And-Test-Automation/01-QA-Automation/0. | 11  | #2-api--graphql-testovi-greshki-401--415--co. | Nevalidna vatreshna kotva '#2-api--graphql-t.) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000117 00000 n 
+0000000185 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+3938
+%%EOF
