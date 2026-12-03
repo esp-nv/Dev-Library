@@ -3,7 +3,7 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [ 4 0 R ] /Count 1 >>
+<< /Type /Pages /Kids [ 4 0 R 6 0 R 8 0 R ] /Count 3 >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Courier >>
@@ -12,46 +12,187 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
 endobj
 5 0 obj
-<< /Length 3576 >>
+<< /Length 5368 >>
 stream
-BT /F1 8 Tf 28 565 Td 11 TL
-(SChUPENI #ANCHOR KOTVI  sryada, 2026-12-02 20:41:16) Tj T*
-(===================================================================================================================) Tj T*
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(SChUPENI #ANCHOR KOTVI  sryada, 2026-12-02 23:42:41) Tj T*
+(===========================================================================================================================================================) Tj T*
 (Kategoriya: Schupeni #anchor kotvi | Problemni: 18 / Obshto: 335 | Zdrave: 94.6%) Tj T*
-(-------------------------------------------------------------------------------------------------------------------) Tj T*
-(Fayl iztochnik                                | Red | Kotva \(#anchor\)                               | Prichina                                     ) Tj T*
-(---------------------------------------------------------------------------------------------------------------------------------------------------) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul. | 10  | #1-sazdavane-na-klas-i-instantsiya-__init__-. | Nevalidna vatreshna kotva '#1-sazdavane-na-k.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul. | 12  | #3-magicheski-metodi-__str__-__repr__-__eq__. | Nevalidna vatreshna kotva '#3-magicheski-met.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul. | 10  | #1-niva-na-vidimost-public-_protected-__priv. | Nevalidna vatreshna kotva '#1-niva-na-vidimo.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul. | 13  | #4-chastni-metodi-def-__helper_methodself     | Nevalidna vatreshna kotva '#4-chastni-metodi.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul. | 13  | #4-plyusove-i-minusi-na-polimorfizma-i-abstr. | Nevalidna vatreshna kotva '#4-plyusove-i-min.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul. | 13  | #4-polimorfizam-chrez-operatori-__add__-__gt. | Nevalidna vatreshna kotva '#4-polimorfizam-c.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul. | 12  | #3-sazdavane-na-sobstven-klasov-iterator-__i. | Nevalidna vatreshna kotva '#3-sazdavane-na-s.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul. | 12  | #3-vgradeni-moshtni-dekoratori-v-standartnat. | Nevalidna vatreshna kotva '#3-vgradeni-mosht.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul. | 13  | #4-klasov-dekorator-izpolzvane-na-__call__    | Nevalidna vatreshna kotva '#4-klasov-dekorat.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul. | 12  | #3-proverka-za-hvarlena-greshka-assertraises  | Nevalidna vatreshna kotva '#3-proverka-za-hv.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul. | 13  | #4-pisane-i-aktivirane-na-django-signals-pos. | Nevalidna vatreshna kotva '#4-pisane-i-aktiv.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul. | 12  | #3-rabota-s-biskvitki-requestcookies-i-respo. | Nevalidna vatreshna kotva '#3-rabota-s-biskv.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul. | 11  | #2-nastroyki-v-configsettingspy-i-config__in. | Nevalidna vatreshna kotva '#2-nastroyki-v-co.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul. | 12  | #3-pisane-i-vikane-na-fonovi-zadachi-shared_. | Nevalidna vatreshna kotva '#3-pisane-i-vikan.) Tj T*
-(05-QA-And-Test-Automation/01-QA-Automation/0. | 14  | #5-kodov-odit-greshen-silno-obvarzan-sreshtu. | Nevalidna vatreshna kotva '#5-kodov-odit-gre.) Tj T*
-(05-QA-And-Test-Automation/01-QA-Automation/0. | 12  | #3-sravnitelni-matritsi-playwright-sreshtu-s. | Nevalidna vatreshna kotva '#3-sravnitelni-ma.) Tj T*
-(05-QA-And-Test-Automation/01-QA-Automation/0. | 14  | #5-kodov-odit-greshen-rachni-izchakvaniya-i-. | Nevalidna vatreshna kotva '#5-kodov-odit-gre.) Tj T*
-(05-QA-And-Test-Automation/01-QA-Automation/0. | 11  | #2-api--graphql-testovi-greshki-401--415--co. | Nevalidna vatreshna kotva '#2-api--graphql-t.) Tj T*
+(-----------------------------------------------------------------------------------------------------------------------------------------------------------) Tj T*
+(Modul \(Domeyn\) / Podpapka                  | Zasegnati elementi | Problemi | Obshto provereni | Zdrave) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(03-Backend-Ecosystems                      | 10 br.             | 14       |                  |       ) Tj T*
+(   Python-Scripting/Module-03-OOP          | 7 br.              | 10       |                  |       ) Tj T*
+(   Python-Scripting/Module-06-Django-Adva. | 3 br.              | 4        |                  |       ) Tj T*
+(05-QA-And-Test-Automation                  | 3 br.              | 4        |                  |       ) Tj T*
+(   01-QA-Automation                        | 3 br.              | 4        |                  |       ) Tj T*
+(OBShtO ZA KATEGORIYaTA                     | 13 br.             | 18       | 335              | 94.6% ) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
+(MODUL \(DOMEYN\): 03-Backend-Ecosystems \(14 br.\)) Tj T*
+(=========================================================================================================) Tj T*
+() Tj T*
+(Papka: Python-Scripting -> Podpapka: Module-03-OOP \(2 br.\)  Fayl: 03-01-01-Syntax-Classes-And-Objects.md) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(Red | Kotva \(#anchor\)                                  | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(10  | #1-sazdavane-na-klas-i-instantsiya-__init__-i-self | Nevalidna vatreshna kotva '#1-sazdavane-na-kla) Tj T*
+(    |                                                  | s-i-instantsiya-__init__-i-self'               ) Tj T*
+(12  | #3-magicheski-metodi-__str__-__repr__-__eq__-__le | Nevalidna vatreshna kotva '#3-magicheski-metodi) Tj T*
+(    | n__                                              | -__str__-__repr__-__eq__-__len__'            ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(Papka: Python-Scripting -> Podpapka: Module-03-OOP \(2 br.\)  Fayl: 03-03-01-Syntax-Encapsulation.md) Tj T*
+(-----------------------------------------------------------------------------------------------------) Tj T*
+(Red | Kotva \(#anchor\)                                 | Prichina                                      ) Tj T*
+(-----------------------------------------------------------------------------------------------------) Tj T*
+(10  | #1-niva-na-vidimost-public-_protected-__private | Nevalidna vatreshna kotva '#1-niva-na-vidimost) Tj T*
+(    |                                                 | -public-_protected-__private'                ) Tj T*
+(13  | #4-chastni-metodi-def-__helper_methodself        | Nevalidna vatreshna kotva '#4-chastni-metodi-de) Tj T*
+(    |                                                 | f-__helper_methodself'                       ) Tj T*
+(-----------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(Papka: Python-Scripting -> Podpapka: Module-03-OOP \(1 br.\)  Fayl: 03-05-00-Polymorphism-And-Abstraction.md) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(Red | Kotva \(#anchor\)                                  | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(13  | #4-plyusove-i-minusi-na-polimorfizma-i-abstraktsiya | Nevalidna vatreshna kotva '#4-plyusove-i-minusi) Tj T*
+(    | ta-v-python                                      | -na-polimorfizma-i-abstraktsiyata-v-python'    ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(Papka: Python-Scripting -> Podpapka: Module-03-OOP \(1 br.\)  Fayl: 03-05-01-Syntax-Polymorphism-And-Abstraction.md) Tj T*
+(---------------------------------------------------------------------------------------------------) Tj T*
+(Red | Kotva \(#anchor\)                               | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------------------------------) Tj T*
+(13  | #4-polimorfizam-chrez-operatori-__add__-__gt__ | Nevalidna vatreshna kotva '#4-polimorfizam-chre) Tj T*
+(    |                                               | z-operatori-__add__-__gt__'                  ) Tj T*
+(---------------------------------------------------------------------------------------------------) Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 5301 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+() Tj T*
+(Papka: Python-Scripting -> Podpapka: Module-03-OOP \(1 br.\)  Fayl: 03-07-01-Syntax-Iterators-And-Generators.md) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(Red | Kotva \(#anchor\)                                  | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(12  | #3-sazdavane-na-sobstven-klasov-iterator-__iter_ | Nevalidna vatreshna kotva '#3-sazdavane-na-sob) Tj T*
+(    | _-i-__next__                                     | stven-klasov-iterator-__iter__-i-__next__'   ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(Papka: Python-Scripting -> Podpapka: Module-03-OOP \(2 br.\)  Fayl: 03-08-01-Syntax-Decorators.md) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(Red | Kotva \(#anchor\)                                  | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(12  | #3-vgradeni-moshtni-dekoratori-v-standartnata-bibl | Nevalidna vatreshna kotva '#3-vgradeni-moshtni-d) Tj T*
+(    | ioteka-lru_cache                                 | ekoratori-v-standartnata-biblioteka-lru_cache) Tj T*
+(    |                                                  | '                                            ) Tj T*
+(13  | #4-klasov-dekorator-izpolzvane-na-__call__       | Nevalidna vatreshna kotva '#4-klasov-dekorator) Tj T*
+(    |                                                  | -izpolzvane-na-__call__'                     ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(Papka: Python-Scripting -> Podpapka: Module-03-OOP \(1 br.\)  Fayl: 03-09-01-Syntax-Testing.md) Tj T*
+(-------------------------------------------------------------------------------------------------) Tj T*
+(Red | Kotva \(#anchor\)                             | Prichina                                      ) Tj T*
+(-------------------------------------------------------------------------------------------------) Tj T*
+(12  | #3-proverka-za-hvarlena-greshka-assertraises | Nevalidna vatreshna kotva '#3-proverka-za-hvar) Tj T*
+(    |                                             | lena-greshka-assertraises'                    ) Tj T*
+(-------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(Papka: Python-Scripting -> Podpapka: Module-06-Django-Advanced \(1 br.\)  Fayl: 06-02-01-Syntax-User-Model-And-Signals.md) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(Red | Kotva \(#anchor\)                                  | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(13  | #4-pisane-i-aktivirane-na-django-signals-post_sa | Nevalidna vatreshna kotva '#4-pisane-i-aktivir) Tj T*
+(    | ve-pre_delete                                    | ane-na-django-signals-post_save-pre_delete'  ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(Papka: Python-Scripting -> Podpapka: Module-06-Django-Advanced \(1 br.\)  Fayl: 06-03-01-Syntax-Middlewares-And-Sessions.md) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(Red | Kotva \(#anchor\)                                  | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(12  | #3-rabota-s-biskvitki-requestcookies-i-responses | Nevalidna vatreshna kotva '#3-rabota-s-biskvit) Tj T*
+(    | et_cookie                                        | ki-requestcookies-i-responseset_cookie'      ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(Papka: Python-Scripting -> Podpapka: Module-06-Django-Advanced \(2 br.\)  Fayl: 06-05-01-Syntax-Celery-And-Redis.md) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(Red | Kotva \(#anchor\)                                  | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(11  | #2-nastroyki-v-configsettingspy-i-config__init__ | Nevalidna vatreshna kotva '#2-nastroyki-v-conf) Tj T*
+(    | py                                               | igsettingspy-i-config__init__py'             ) Tj T*
+(12  | #3-pisane-i-vikane-na-fonovi-zadachi-shared_task  | Nevalidna vatreshna kotva '#3-pisane-i-vikane-) Tj T*
+(    |                                                  | na-fonovi-zadachi-shared_task'                ) Tj T*
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 3559 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
+(MODUL \(DOMEYN\): 05-QA-And-Test-Automation \(4 br.\)) Tj T*
+(=========================================================================================================) Tj T*
+() Tj T*
+(Papka: 01-QA-Automation -> Podpapka: osnovna \(1 br.\)  Fayl: 01-03-00-Multi-Language-Unit-Testing.md) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(Red | Kotva \(#anchor\)                                  | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(14  | #5-kodov-odit-greshen-silno-obvarzan-sreshtu-pravil | Nevalidna vatreshna kotva '#5-kodov-odit-greshe) Tj T*
+(    | en-izoliran-s-dependency-injection-test          | n-silno-obvarzan-sreshtu-pravilen-izoliran-s-de) Tj T*
+(    |                                                  | pendency-injection-test'                     ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(Papka: 01-QA-Automation -> Podpapka: osnovna \(2 br.\)  Fayl: 01-05-00-Playwright-AJAX-And-Appium.md) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(Red | Kotva \(#anchor\)                                  | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(12  | #3-sravnitelni-matritsi-playwright-sreshtu-selenium | Nevalidna vatreshna kotva '#3-sravnitelni-matr) Tj T*
+(    | --mobilni-strategii-native--hybrid--web          | itsi-playwright-sreshtu-selenium--mobilni-strate) Tj T*
+(    |                                                  | gii-native--hybrid--web'                     ) Tj T*
+(14  | #5-kodov-odit-greshen-rachni-izchakvaniya-i-schupen-s | Nevalidna vatreshna kotva '#5-kodov-odit-greshe) Tj T*
+(    | hadow-dom-sreshtu-pravilen-playwright-test         | n-rachni-izchakvaniya-i-schupen-shadow-dom-sreshtu-) Tj T*
+(    |                                                  | pravilen-playwright-test'                    ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(Papka: 01-QA-Automation -> Podpapka: osnovna \(1 br.\)  Fayl: 01-98-Common-Errors-And-Fixes.md) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(Red | Kotva \(#anchor\)                                  | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(11  | #2-api--graphql-testovi-greshki-401--415--cors--f | Nevalidna vatreshna kotva '#2-api--graphql-tes) Tj T*
+(    | alshivo-polozhitelni-200-ok-pri-graphql            | tovi-greshki-401--415--cors--falshivo-polozhitel) Tj T*
+(    |                                                  | ni-200-ok-pri-graphql'                       ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+() Tj T*
 ET
 endstream
 endobj
 xref
-0 6
+0 10
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000117 00000 n 
-0000000185 00000 n 
-0000000311 00000 n 
+0000000129 00000 n 
+0000000197 00000 n 
+0000000323 00000 n 
+0000005742 00000 n 
+0000005868 00000 n 
+0000011220 00000 n 
+0000011346 00000 n 
 trailer
-<< /Size 6 /Root 1 0 R >>
+<< /Size 10 /Root 1 0 R >>
 startxref
-3938
+14956
 %%EOF

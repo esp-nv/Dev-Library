@@ -3,7 +3,7 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [ 4 0 R ] /Count 1 >>
+<< /Type /Pages /Kids [ 4 0 R 6 0 R 8 0 R ] /Count 3 >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Courier >>
@@ -12,13 +12,13 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
 endobj
 5 0 obj
-<< /Length 2034 >>
+<< /Length 5651 >>
 stream
-BT /F1 8 Tf 28 565 Td 11 TL
-(OBShtO ODITNO REZYuME  sryada, 2026-12-02 20:41:16) Tj T*
-(===================================================================================================================) Tj T*
-(Obobshtena tablitsa po vsichki kategorii na bibliotekata) Tj T*
-(-------------------------------------------------------------------------------------------------------------------) Tj T*
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(OBShtO ODITNO REZYuME  sryada, 2026-12-02 23:42:41) Tj T*
+(===========================================================================================================================================================) Tj T*
+(Obobshtena tablitsa po kategorii + sakrateni razbivki po domeyni i podpapki) Tj T*
+(-----------------------------------------------------------------------------------------------------------------------------------------------------------) Tj T*
 (Kategoriya                             | Broy    | Zdrave | Detaylen otchet          ) Tj T*
 (-------------------------------------------------------------------------------------) Tj T*
 (Domeyni \(osnovni papki\)                | 5 br.   | 100.0% | 00-library-tree-map      ) Tj T*
@@ -36,19 +36,136 @@ BT /F1 8 Tf 28 565 Td 11 TL
 (CRUD operatsii po faylove/papki        | 0 br.   |        | 06-crud-operations-report) Tj T*
 (Neindeksirani urotsi v README.md       | 68 br.  | 0.0%   | 05c-unindexed-lessons    ) Tj T*
 (Struktura \(Nav/Foot//TOC/Map\)          | 3/3/0/0 | 50.0%  | 00-summary-report        ) Tj T*
+() Tj T*
+(-----------------------------------------------------------------------------------------------------------) Tj T*
+( PALNA STATISTIKA ZA LINKOVE, #ANCHOR KOTVI I VANShNI URL PO KATEGORII) Tj T*
+(-----------------------------------------------------------------------------------------------------------) Tj T*
+(Kategoriya             |  Validni |  V razr. | Lipsv. fayl |  Greshen pat | Schup.\(Obshto\) |     Obshto |  Zdrave) Tj T*
+(------------------------------------------------------------------------------------------------------------) Tj T*
+(1/ Linkove            |      878 |        0 |          87 |         464 |         551 |     1429 |   61.4%) Tj T*
+(2/ #anchor kotvi      |      317 |        0 |           - |          18 |          18 |      335 |   94.6%) Tj T*
+(3/ Vanshni URL \(http\)  |       22 |        0 |           - |           0 |           0 |       22 |  100.0%) Tj T*
+(------------------------------------------------------------------------------------------------------------) Tj T*
+(OBShtO \(1/ + 2/ + 3/\)   |     1217 |        0 |          87 |         482 |         569 |     1786 |   68.1%) Tj T*
+() Tj T*
+(-----------------------------------------------------------------------------------------------------------------------) Tj T*
+(PALNA STATISTIKA ZA NAVBAR, FOOTER, COPYRIGHT , SADARZhANIE I KARTA PO KATEGORII) Tj T*
+(-----------------------------------------------------------------------------------------------------------------------) Tj T*
+(Kategoriya              |    Palni |  Lipsvashti |   Prieti | Odobreni |     Obshto |  Zdrave | Preporaki) Tj T*
+(-----------------------------------------------------------------------------------------------------------------------) Tj T*
+(1/ Navbar \(goren\)      |        0 |         0 |        0 |        0 |        0 |  100.0% | Vsichko e nared) Tj T*
+(2/ Footer \(dolen\)      |        0 |         0 |        0 |        0 |        0 |  100.0% | Vsichko e nared) Tj T*
+(3/ Copyright          |        0 |         0 |        0 |        0 |        0 |  100.0% | Vsichko e nared) Tj T*
+(4/ Sadarzhanie \(TOC\)    |        3 |         0 |        0 |        0 |        3 |  100.0% | Vsichko e nared) Tj T*
+(5/ Karta Podmoduli     |        0 |         3 |        0 |        0 |        3 |    0.0% | Optsiya 3 -> 5 \(3 lipsv.\)) Tj T*
+(-----------------------------------------------------------------------------------------------------------------------) Tj T*
+(OBShtO STRUKTURA         |        3 |         3 |        0 |        0 |        6 |   50.0% | 3 elementa iziskvat deystvie) Tj T*
+() Tj T*
+(=============================================================================================================================================) Tj T*
+(RAZBIVKA NA LINKOVE PO DOMEYNI  SAKRATEN \(DOMEYNI I PODPAPKI\) \(VALIDNI | V RAZR. | SChUP. LINK | SChUP. # | VANShNI URL | ZDRAVE %\)) Tj T*
+(=============================================================================================================================================) Tj T*
+(Domeyn / Podpapka \(Modul\)                        | Fayla | Validni | V razr. |  Schup.Link |  Schup. # | Vanshni URL |   Obshto |  Zdrave) Tj T*
+(=============================================================================================================================================) Tj T*
+(00-Learning-Roadmaps                             |     9 |     107 |       0 |         91 |        0 |          0 |    198 |   54.0%) Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 6843 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(=============================================================================================================================================) Tj T*
+(   01-Personal-Checklists/                     |     3 |      29 |       0 |         12 |        0 |          0 |     41 |   70.7%) Tj T*
+(=============================================================================================================================================) Tj T*
+(01-Core-Tools-And-Fundamentals                   |     7 |     105 |       0 |         65 |        0 |          0 |    170 |   61.8%) Tj T*
+(=============================================================================================================================================) Tj T*
+(   Course-Intro-And-Setup/                     |     6 |     101 |       0 |         46 |        0 |          0 |    147 |   68.7%) Tj T*
+(=============================================================================================================================================) Tj T*
+(03-Backend-Ecosystems                            |    40 |     703 |       0 |        274 |       14 |          0 |    991 |   70.9%) Tj T*
+(=============================================================================================================================================) Tj T*
+(   Python-Scripting/                           |     1 |      42 |       0 |         78 |        0 |          0 |    120 |   35.0%) Tj T*
+(   Python-Scripting/Module-03-OOP/             |    22 |     383 |       0 |         88 |       10 |          0 |    481 |   79.6%) Tj T*
+(   Python-Scripting/Module-06-Django-Advanced/ |    16 |     278 |       0 |         64 |        4 |          0 |    346 |   80.3%) Tj T*
+(=============================================================================================================================================) Tj T*
+(05-QA-And-Test-Automation                        |    19 |     280 |       0 |         77 |        4 |          0 |    361 |   77.6%) Tj T*
+(=============================================================================================================================================) Tj T*
+(   01-QA-Automation/                           |    18 |     270 |       0 |         72 |        4 |          0 |    346 |   78.0%) Tj T*
+(=============================================================================================================================================) Tj T*
+(07-Game-Development                              |     1 |       0 |       0 |         44 |        0 |          0 |     44 |    0.0%) Tj T*
+(\(Koren na bibliotekata\)                          |     1 |       0 |       0 |          0 |        0 |          1 |      1 |  100.0%) Tj T*
+(=============================================================================================================================================) Tj T*
+(OBShtO ZA BIBLIOTEKATA                             |    77 |    1195 |       0 |        551 |       18 |          1 |   1765 |   67.8%) Tj T*
+(=============================================================================================================================================) Tj T*
+(  *Sakraten Pivot: === Domeyn === ->  Podpapka/ \(Modul\) | Za spisak po faylove vizh detaylniya otchet) Tj T*
+() Tj T*
+(===========================================================================================================================================) Tj T*
+( STRUKTURNA RAZBIVKA PO DOMEYNI  SAKRATEN \(DOMEYNI I PODPAPKI\) \(NAVBAR | FOOTER | COPYRIGHT  | SADARZhANIE | KARTA | ZDRAVE %\)) Tj T*
+(===========================================================================================================================================) Tj T*
+(Domeyn / Podpapka \(Modul\)                        | Urotsi |      Navbar |      Footer | Copyright  |  Sadarzhanie |       Karta |  Zdrave) Tj T*
+(===========================================================================================================================================) Tj T*
+(00-Learning-Roadmaps                             |     0 |     0/0     |     0/0     |     0/0     |     0/0     |     0/0     |  100.0%) Tj T*
+(01-Core-Tools-And-Fundamentals                   |     0 |     0/0     |     0/0     |     0/0     |     1/0     |     0/1     |   50.0%) Tj T*
+(03-Backend-Ecosystems                            |     0 |     0/0     |     0/0     |     0/0     |     2/0     |     0/2     |   50.0%) Tj T*
+(05-QA-And-Test-Automation                        |     0 |     0/0     |     0/0     |     0/0     |     0/0     |     0/0     |  100.0%) Tj T*
+(07-Game-Development                              |     0 |     0/0     |     0/0     |     0/0     |     0/0     |     0/0     |  100.0%) Tj T*
+(===========================================================================================================================================) Tj T*
+(OBShtO ZA BIBLIOTEKATA                             |     0 |     0/0     |     0/0     |     0/0     |     3/0     |     0/3     |   50.0%) Tj T*
+(===========================================================================================================================================) Tj T*
+(  *Sakraten Pivot: === Domeyn === ->  Podpapka/ \(Modul\) | Za spisak po faylove vizh detaylniya otchet) Tj T*
+() Tj T*
+(-------------------------------------------------------------------------------------------------------------------) Tj T*
+( OBOBShtENI PREPORAKI PO PAPKI / MODULI \(PIVOT\):) Tj T*
+(-------------------------------------------------------------------------------------------------------------------) Tj T*
+(Papka / Modul                                        | 24ch Pr. |  Nav/Ft |   Bez  |   Schup. |     Obshto) Tj T*
+(-------------------------------------------------------------------------------------------------------) Tj T*
+(00-Learning-Roadmaps                                 |       0 |       0 |       0 |      79 |       79) Tj T*
+(00-Learning-Roadmaps/01-Personal-Checklists          |       0 |       0 |       0 |      12 |       12) Tj T*
+(01-Core-Tools-And-Fundamentals                       |       0 |       0 |       0 |      19 |       19) Tj T*
+(...ore-Tools-And-Fundamentals/Course-Intro-And-Setup |       0 |       0 |       0 |      46 |       46) Tj T*
+(03-Backend-Ecosystems                                |       0 |       0 |       0 |      44 |       44) Tj T*
+(03-Backend-Ecosystems/Python-Scripting               |       0 |       0 |       0 |      78 |       78) Tj T*
+(03-Backend-Ecosystems/Python-Scripting/Module-03-OOP |       0 |       0 |       0 |      98 |       98) Tj T*
+(...ystems/Python-Scripting/Module-06-Django-Advanced |       0 |       0 |       0 |      68 |       68) Tj T*
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 992 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(05-QA-And-Test-Automation                            |       0 |       0 |       0 |       5 |        5) Tj T*
+(05-QA-And-Test-Automation/01-QA-Automation           |       0 |       0 |       0 |      76 |       76) Tj T*
+(07-Game-Development                                  |       0 |       0 |       0 |      44 |       44) Tj T*
+(-------------------------------------------------------------------------------------------------------) Tj T*
+(OBShtO PO VSIChKI MODULI                                |       0 |       0 |       0 |     569 |      569) Tj T*
+(-------------------------------------------------------------------------------------------------------) Tj T*
+( Barzi deystviya: Schupeni linkove/kotvi: 569 \(Optsiya 4\) | Lipsv. README: 10 \(Optsiya 3/8\) | Neval. URL: 0) Tj T*
+(  Palniyat spisak po faylove e zapazen v samostoyatelen otchet: reports/.../10-recommendations-report \(.txt/.md/.csv/.pdf\)) Tj T*
+() Tj T*
+() Tj T*
 ET
 endstream
 endobj
 xref
-0 6
+0 10
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000117 00000 n 
-0000000185 00000 n 
-0000000311 00000 n 
+0000000129 00000 n 
+0000000197 00000 n 
+0000000323 00000 n 
+0000006025 00000 n 
+0000006151 00000 n 
+0000013045 00000 n 
+0000013171 00000 n 
 trailer
-<< /Size 6 /Root 1 0 R >>
+<< /Size 10 /Root 1 0 R >>
 startxref
-2396
+14213
 %%EOF

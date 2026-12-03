@@ -1,24 +1,164 @@
-# СЧУПЕНИ #ANCHOR КОТВИ — сряда, 2026-12-02 20:41:16
+# СЧУПЕНИ #ANCHOR КОТВИ — сряда, 2026-12-02 23:42:41
 
 > Категория: Счупени #anchor котви | Проблемни: 18 / Общо: 335 | Здраве: 94.6%
 
-| Файл източник | Ред | Котва (#anchor) | Причина |
-| --- | --- | --- | --- |
-| 03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-01-01-Syntax-Classes-And-Objects.md | 10 | #1-създаване-на-клас-и-инстанция-__init__-и-self | Невалидна вътрешна котва '#1-създаване-на-клас-и-инстанция-__init__-и-self' |
-| 03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-01-01-Syntax-Classes-And-Objects.md | 12 | #3-магически-методи-__str__-__repr__-__eq__-__len__ | Невалидна вътрешна котва '#3-магически-методи-__str__-__repr__-__eq__-__len__' |
-| 03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-03-01-Syntax-Encapsulation.md | 10 | #1-нива-на-видимост-public-_protected-__private | Невалидна вътрешна котва '#1-нива-на-видимост-public-_protected-__private' |
-| 03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-03-01-Syntax-Encapsulation.md | 13 | #4-частни-методи-def-__helper_methodself | Невалидна вътрешна котва '#4-частни-методи-def-__helper_methodself' |
-| 03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-05-00-Polymorphism-And-Abstraction.md | 13 | #4-плюсове-и-минуси-на-полиморфизма-и-абстракцията-в-python | Невалидна вътрешна котва '#4-плюсове-и-минуси-на-полиморфизма-и-абстракцията-в-python' |
-| 03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-05-01-Syntax-Polymorphism-And-Abstraction.md | 13 | #4-полиморфизъм-чрез-оператори-__add__-__gt__ | Невалидна вътрешна котва '#4-полиморфизъм-чрез-оператори-__add__-__gt__' |
-| 03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-07-01-Syntax-Iterators-And-Generators.md | 12 | #3-създаване-на-собствен-класов-итератор-__iter__-и-__next__ | Невалидна вътрешна котва '#3-създаване-на-собствен-класов-итератор-__iter__-и-__next__' |
-| 03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-08-01-Syntax-Decorators.md | 12 | #3-вградени-мощни-декоратори-в-стандартната-библиотека-lru_cache | Невалидна вътрешна котва '#3-вградени-мощни-декоратори-в-стандартната-библиотека-lru_cache' |
-| 03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-08-01-Syntax-Decorators.md | 13 | #4-класов-декоратор-използване-на-__call__ | Невалидна вътрешна котва '#4-класов-декоратор-използване-на-__call__' |
-| 03-Backend-Ecosystems/Python-Scripting/Module-03-OOP/03-09-01-Syntax-Testing.md | 12 | #3-проверка-за-хвърлена-грешка-assertraises | Невалидна вътрешна котва '#3-проверка-за-хвърлена-грешка-assertraises' |
-| 03-Backend-Ecosystems/Python-Scripting/Module-06-Django-Advanced/06-02-01-Syntax-User-Model-And-Signals.md | 13 | #4-писане-и-активиране-на-django-signals-post_save-pre_delete | Невалидна вътрешна котва '#4-писане-и-активиране-на-django-signals-post_save-pre_delete' |
-| 03-Backend-Ecosystems/Python-Scripting/Module-06-Django-Advanced/06-03-01-Syntax-Middlewares-And-Sessions.md | 12 | #3-работа-с-бисквитки-requestcookies-и-responseset_cookie | Невалидна вътрешна котва '#3-работа-с-бисквитки-requestcookies-и-responseset_cookie' |
-| 03-Backend-Ecosystems/Python-Scripting/Module-06-Django-Advanced/06-05-01-Syntax-Celery-And-Redis.md | 11 | #2-настройки-в-configsettingspy-и-config__init__py | Невалидна вътрешна котва '#2-настройки-в-configsettingspy-и-config__init__py' |
-| 03-Backend-Ecosystems/Python-Scripting/Module-06-Django-Advanced/06-05-01-Syntax-Celery-And-Redis.md | 12 | #3-писане-и-викане-на-фонови-задачи-shared_task | Невалидна вътрешна котва '#3-писане-и-викане-на-фонови-задачи-shared_task' |
-| 05-QA-And-Test-Automation/01-QA-Automation/01-03-00-Multi-Language-Unit-Testing.md | 14 | #5-кодов-одит-грешен-силно-обвързан-срещу-правилен-изолиран-с-dependency-injection-тест | Невалидна вътрешна котва '#5-кодов-одит-грешен-силно-обвързан-срещу-правилен-изолиран-с-dependency-injection-тест' |
-| 05-QA-And-Test-Automation/01-QA-Automation/01-05-00-Playwright-AJAX-And-Appium.md | 12 | #3-сравнителни-матрици-playwright-срещу-selenium--мобилни-стратегии-native--hybrid--web | Невалидна вътрешна котва '#3-сравнителни-матрици-playwright-срещу-selenium--мобилни-стратегии-native--hybrid--web' |
-| 05-QA-And-Test-Automation/01-QA-Automation/01-05-00-Playwright-AJAX-And-Appium.md | 14 | #5-кодов-одит-грешен-ръчни-изчаквания-и-счупен-shadow-dom-срещу-правилен-playwright-тест | Невалидна вътрешна котва '#5-кодов-одит-грешен-ръчни-изчаквания-и-счупен-shadow-dom-срещу-правилен-playwright-тест' |
-| 05-QA-And-Test-Automation/01-QA-Automation/01-98-Common-Errors-And-Fixes.md | 11 | #2-api--graphql-тестови-грешки-401--415--cors--фалшиво-положителни-200-ok-при-graphql | Невалидна вътрешна котва '#2-api--graphql-тестови-грешки-401--415--cors--фалшиво-положителни-200-ok-при-graphql' |
+| Модул (Домейн) / Подпапка | Засегнати елементи | Проблеми | Общо проверени | Здраве |
+| --- | --- | --- | --- | --- |
+| 03-Backend-Ecosystems | 10 бр. | 14 | — | — |
+|   ├─ Python-Scripting/Module-03-OOP | 7 бр. | 10 | — | — |
+|   ├─ Python-Scripting/Module-06-Django-Advanced | 3 бр. | 4 | — | — |
+| 05-QA-And-Test-Automation | 3 бр. | 4 | — | — |
+|   ├─ 01-QA-Automation | 3 бр. | 4 | — | — |
+| ОБЩО ЗА КАТЕГОРИЯТА | 13 бр. | 18 | 335 | 94.6% |
+
+
+### МОДУЛ (ДОМЕЙН): 03-Backend-Ecosystems (14 бр.)
+
+
+### Папка: Python-Scripting -> Подпапка: Module-03-OOP (2 бр.) — Файл: 03-01-01-Syntax-Classes-And-Objects.md
+
+| Ред | Котва (#anchor) | Причина |
+| --- | --- | --- |
+
+| 10 | #1-създаване-на-клас-и-инстанция-__init__-и-self | Невалидна вътрешна котва '#1-създаване-на-кла |
+| --- | --- | --- |
+|  |  | с-и-инстанция-__init__-и-self' |
+| 12 | #3-магически-методи-__str__-__repr__-__eq__-__le | Невалидна вътрешна котва '#3-магически-методи |
+|  | n__ | -__str__-__repr__-__eq__-__len__' |
+
+
+### Папка: Python-Scripting -> Подпапка: Module-03-OOP (2 бр.) — Файл: 03-03-01-Syntax-Encapsulation.md
+
+| Ред | Котва (#anchor) | Причина |
+| --- | --- | --- |
+
+| 10 | #1-нива-на-видимост-public-_protected-__private | Невалидна вътрешна котва '#1-нива-на-видимост |
+| --- | --- | --- |
+|  |  | -public-_protected-__private' |
+| 13 | #4-частни-методи-def-__helper_methodself | Невалидна вътрешна котва '#4-частни-методи-de |
+|  |  | f-__helper_methodself' |
+
+
+### Папка: Python-Scripting -> Подпапка: Module-03-OOP (1 бр.) — Файл: 03-05-00-Polymorphism-And-Abstraction.md
+
+| Ред | Котва (#anchor) | Причина |
+| --- | --- | --- |
+
+| 13 | #4-плюсове-и-минуси-на-полиморфизма-и-абстракция | Невалидна вътрешна котва '#4-плюсове-и-минуси |
+| --- | --- | --- |
+|  | та-в-python | -на-полиморфизма-и-абстракцията-в-python' |
+
+
+### Папка: Python-Scripting -> Подпапка: Module-03-OOP (1 бр.) — Файл: 03-05-01-Syntax-Polymorphism-And-Abstraction.md
+
+| Ред | Котва (#anchor) | Причина |
+| --- | --- | --- |
+
+| 13 | #4-полиморфизъм-чрез-оператори-__add__-__gt__ | Невалидна вътрешна котва '#4-полиморфизъм-чре |
+| --- | --- | --- |
+|  |  | з-оператори-__add__-__gt__' |
+
+
+### Папка: Python-Scripting -> Подпапка: Module-03-OOP (1 бр.) — Файл: 03-07-01-Syntax-Iterators-And-Generators.md
+
+| Ред | Котва (#anchor) | Причина |
+| --- | --- | --- |
+
+| 12 | #3-създаване-на-собствен-класов-итератор-__iter_ | Невалидна вътрешна котва '#3-създаване-на-соб |
+| --- | --- | --- |
+|  | _-и-__next__ | ствен-класов-итератор-__iter__-и-__next__' |
+
+
+### Папка: Python-Scripting -> Подпапка: Module-03-OOP (2 бр.) — Файл: 03-08-01-Syntax-Decorators.md
+
+| Ред | Котва (#anchor) | Причина |
+| --- | --- | --- |
+
+| 12 | #3-вградени-мощни-декоратори-в-стандартната-библ | Невалидна вътрешна котва '#3-вградени-мощни-д |
+| --- | --- | --- |
+|  | иотека-lru_cache | екоратори-в-стандартната-библиотека-lru_cache |
+|  |  | ' |
+| 13 | #4-класов-декоратор-използване-на-__call__ | Невалидна вътрешна котва '#4-класов-декоратор |
+|  |  | -използване-на-__call__' |
+
+
+### Папка: Python-Scripting -> Подпапка: Module-03-OOP (1 бр.) — Файл: 03-09-01-Syntax-Testing.md
+
+| Ред | Котва (#anchor) | Причина |
+| --- | --- | --- |
+
+| 12 | #3-проверка-за-хвърлена-грешка-assertraises | Невалидна вътрешна котва '#3-проверка-за-хвър |
+| --- | --- | --- |
+|  |  | лена-грешка-assertraises' |
+
+
+### Папка: Python-Scripting -> Подпапка: Module-06-Django-Advanced (1 бр.) — Файл: 06-02-01-Syntax-User-Model-And-Signals.md
+
+| Ред | Котва (#anchor) | Причина |
+| --- | --- | --- |
+
+| 13 | #4-писане-и-активиране-на-django-signals-post_sa | Невалидна вътрешна котва '#4-писане-и-активир |
+| --- | --- | --- |
+|  | ve-pre_delete | ане-на-django-signals-post_save-pre_delete' |
+
+
+### Папка: Python-Scripting -> Подпапка: Module-06-Django-Advanced (1 бр.) — Файл: 06-03-01-Syntax-Middlewares-And-Sessions.md
+
+| Ред | Котва (#anchor) | Причина |
+| --- | --- | --- |
+
+| 12 | #3-работа-с-бисквитки-requestcookies-и-responses | Невалидна вътрешна котва '#3-работа-с-бисквит |
+| --- | --- | --- |
+|  | et_cookie | ки-requestcookies-и-responseset_cookie' |
+
+
+### Папка: Python-Scripting -> Подпапка: Module-06-Django-Advanced (2 бр.) — Файл: 06-05-01-Syntax-Celery-And-Redis.md
+
+| Ред | Котва (#anchor) | Причина |
+| --- | --- | --- |
+
+| 11 | #2-настройки-в-configsettingspy-и-config__init__ | Невалидна вътрешна котва '#2-настройки-в-conf |
+| --- | --- | --- |
+|  | py | igsettingspy-и-config__init__py' |
+| 12 | #3-писане-и-викане-на-фонови-задачи-shared_task | Невалидна вътрешна котва '#3-писане-и-викане- |
+|  |  | на-фонови-задачи-shared_task' |
+
+
+### МОДУЛ (ДОМЕЙН): 05-QA-And-Test-Automation (4 бр.)
+
+
+### Папка: 01-QA-Automation -> Подпапка: основна (1 бр.) — Файл: 01-03-00-Multi-Language-Unit-Testing.md
+
+| Ред | Котва (#anchor) | Причина |
+| --- | --- | --- |
+
+| 14 | #5-кодов-одит-грешен-силно-обвързан-срещу-правил | Невалидна вътрешна котва '#5-кодов-одит-греше |
+| --- | --- | --- |
+|  | ен-изолиран-с-dependency-injection-тест | н-силно-обвързан-срещу-правилен-изолиран-с-de |
+|  |  | pendency-injection-тест' |
+
+
+### Папка: 01-QA-Automation -> Подпапка: основна (2 бр.) — Файл: 01-05-00-Playwright-AJAX-And-Appium.md
+
+| Ред | Котва (#anchor) | Причина |
+| --- | --- | --- |
+
+| 12 | #3-сравнителни-матрици-playwright-срещу-selenium | Невалидна вътрешна котва '#3-сравнителни-матр |
+| --- | --- | --- |
+|  | --мобилни-стратегии-native--hybrid--web | ици-playwright-срещу-selenium--мобилни-страте |
+|  |  | гии-native--hybrid--web' |
+| 14 | #5-кодов-одит-грешен-ръчни-изчаквания-и-счупен-s | Невалидна вътрешна котва '#5-кодов-одит-греше |
+|  | hadow-dom-срещу-правилен-playwright-тест | н-ръчни-изчаквания-и-счупен-shadow-dom-срещу- |
+|  |  | правилен-playwright-тест' |
+
+
+### Папка: 01-QA-Automation -> Подпапка: основна (1 бр.) — Файл: 01-98-Common-Errors-And-Fixes.md
+
+| Ред | Котва (#anchor) | Причина |
+| --- | --- | --- |
+
+| 11 | #2-api--graphql-тестови-грешки-401--415--cors--ф | Невалидна вътрешна котва '#2-api--graphql-тес |
+| --- | --- | --- |
+|  | алшиво-положителни-200-ok-при-graphql | тови-грешки-401--415--cors--фалшиво-положител |
+|  |  | ни-200-ok-при-graphql' |
+

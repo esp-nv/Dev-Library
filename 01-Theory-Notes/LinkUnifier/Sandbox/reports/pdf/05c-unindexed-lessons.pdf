@@ -3,7 +3,7 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [ 4 0 R 6 0 R ] /Count 2 >>
+<< /Type /Pages /Kids [ 4 0 R 6 0 R 8 0 R ] /Count 3 >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Courier >>
@@ -12,53 +12,61 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
 endobj
 5 0 obj
-<< /Length 2649 >>
+<< /Length 3985 >>
 stream
-BT /F1 8 Tf 28 565 Td 11 TL
-(NEINDEKSIRANI UROTsI V README.MD  sryada, 2026-12-02 20:41:16) Tj T*
-(===================================================================================================================) Tj T*
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(NEINDEKSIRANI UROTsI V README.MD  sryada, 2026-12-02 23:42:41) Tj T*
+(===========================================================================================================================================================) Tj T*
 (Kategoriya: Neindeksirani urotsi v README | Problemni: 68 / Obshto: 68 | Zdrave: 0.0%) Tj T*
-(-------------------------------------------------------------------------------------------------------------------) Tj T*
-(Fayl urok                                    ) Tj T*
-(---------------------------------------------) Tj T*
-(00-Learning-Roadmaps/00-Full-Stack-And-QA-Au.) Tj T*
-(00-Learning-Roadmaps/01-01-Level-1-The-Quick.) Tj T*
-(00-Learning-Roadmaps/02-01-Level-2-Natural-E.) Tj T*
-(00-Learning-Roadmaps/FRAMEWORK-AND-TECH-SELE.) Tj T*
-(00-Learning-Roadmaps/TECH-STACK-COMPARISONS..) Tj T*
-(00-Learning-Roadmaps/01-Personal-Checklists/.) Tj T*
-(00-Learning-Roadmaps/01-Personal-Checklists/.) Tj T*
-(00-Learning-Roadmaps/01-Personal-Checklists/.) Tj T*
-(00-Learning-Roadmaps/01-Personal-Checklists/.) Tj T*
-(00-Learning-Roadmaps/01-Personal-Checklists/.) Tj T*
-(01-Core-Tools-And-Fundamentals/Course-Intro-.) Tj T*
-(01-Core-Tools-And-Fundamentals/Course-Intro-.) Tj T*
-(01-Core-Tools-And-Fundamentals/Course-Intro-.) Tj T*
-(01-Core-Tools-And-Fundamentals/Course-Intro-.) Tj T*
-(01-Core-Tools-And-Fundamentals/Course-Intro-.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
+(-----------------------------------------------------------------------------------------------------------------------------------------------------------) Tj T*
+(Modul \(Domeyn\) / Podpapka                  | Zasegnati elementi | Problemi | Obshto provereni | Zdrave) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(00-Learning-Roadmaps                       | 10 br.             | 10       |                  |       ) Tj T*
+(   01-Personal-Checklists                  | 5 br.              | 5        |                  |       ) Tj T*
+(01-Core-Tools-And-Fundamentals             | 5 br.              | 5        |                  |       ) Tj T*
+(   Course-Intro-And-Setup                  | 5 br.              | 5        |                  |       ) Tj T*
+(03-Backend-Ecosystems                      | 36 br.             | 36       |                  |       ) Tj T*
+(   Python-Scripting/Module-03-OOP          | 21 br.             | 21       |                  |       ) Tj T*
+(   Python-Scripting/Module-06-Django-Adva. | 15 br.             | 15       |                  |       ) Tj T*
+(05-QA-And-Test-Automation                  | 17 br.             | 17       |                  |       ) Tj T*
+(   01-QA-Automation                        | 17 br.             | 17       |                  |       ) Tj T*
+(OBShtO ZA KATEGORIYaTA                     | 68 br.             | 68       | 68               | 0.0%  ) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
+(MODUL \(DOMEYN\): 00-Learning-Roadmaps \(10 br.\)) Tj T*
+(=========================================================================================================) Tj T*
+() Tj T*
+(Papka: \(Osnovna papka\) -> Podpapka: nyama \(5 br.\)) Tj T*
+(-----------------------------------------------------------------------------------------------) Tj T*
+(    1. 00-Full-Stack-And-QA-Automation-Roadmap.md) Tj T*
+(    2. 01-01-Level-1-The-Quick-Wins.md) Tj T*
+(    3. 02-01-Level-2-Natural-Extensions.md) Tj T*
+(    4. FRAMEWORK-AND-TECH-SELECTION-GUIDE.md) Tj T*
+(    5. TECH-STACK-COMPARISONS.md) Tj T*
+() Tj T*
+(Papka: 01-Personal-Checklists -> Podpapka: nyama \(5 br.\)) Tj T*
+(-----------------------------------------------------------------------------------------------) Tj T*
+(    1. 11-09-for-tommorow.md) Tj T*
+(    2. 14-09-all.md) Tj T*
+(    3. 14-09-checklist.md) Tj T*
+(    4. 25-11-2026.md) Tj T*
+(    5. map-goal-for-learn.md) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
+(MODUL \(DOMEYN\): 01-Core-Tools-And-Fundamentals \(5 br.\)) Tj T*
+(=========================================================================================================) Tj T*
+() Tj T*
+(Papka: Course-Intro-And-Setup -> Podpapka: nyama \(5 br.\)) Tj T*
+(-----------------------------------------------------------------------------------------------) Tj T*
+(    1. 00-00-Intro.md) Tj T*
+(    2. 00-01-00-Web-Ecosystem-And-IDEs.md) Tj T*
+(    3. 00-01-01-Syntax-And-Config.md) Tj T*
+(    4. 00-02-00-Browser-Diagnostics-And-Network.md) Tj T*
+(    5. 00-02-01-DevTools-Audit.md) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
+(MODUL \(DOMEYN\): 03-Backend-Ecosystems \(36 br.\)) Tj T*
+(=========================================================================================================) Tj T*
 ET
 endstream
 endobj
@@ -66,54 +74,104 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
 endobj
 7 0 obj
-<< /Length 1683 >>
+<< /Length 2825 >>
 stream
-BT /F1 8 Tf 28 565 Td 11 TL
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(05-QA-And-Test-Automation/01-QA-Automation/0.) Tj T*
-(05-QA-And-Test-Automation/01-QA-Automation/0.) Tj T*
-(05-QA-And-Test-Automation/01-QA-Automation/0.) Tj T*
-(05-QA-And-Test-Automation/01-QA-Automation/0.) Tj T*
-(05-QA-And-Test-Automation/01-QA-Automation/0.) Tj T*
-(05-QA-And-Test-Automation/01-QA-Automation/0.) Tj T*
-(05-QA-And-Test-Automation/01-QA-Automation/0.) Tj T*
-(05-QA-And-Test-Automation/01-QA-Automation/0.) Tj T*
-(05-QA-And-Test-Automation/01-QA-Automation/0.) Tj T*
-(05-QA-And-Test-Automation/01-QA-Automation/0.) Tj T*
-(05-QA-And-Test-Automation/01-QA-Automation/0.) Tj T*
-(05-QA-And-Test-Automation/01-QA-Automation/0.) Tj T*
-(05-QA-And-Test-Automation/01-QA-Automation/0.) Tj T*
-(05-QA-And-Test-Automation/01-QA-Automation/0.) Tj T*
-(05-QA-And-Test-Automation/01-QA-Automation/0.) Tj T*
-(05-QA-And-Test-Automation/01-QA-Automation/0.) Tj T*
-(05-QA-And-Test-Automation/01-QA-Automation/0.) Tj T*
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+() Tj T*
+(Papka: Python-Scripting -> Podpapka: Module-03-OOP \(21 br.\)) Tj T*
+(-----------------------------------------------------------------------------------------------) Tj T*
+(    1. 03-00-Intro.md) Tj T*
+(    2. 03-01-00-Classes-And-Objects.md) Tj T*
+(    3. 03-01-01-Syntax-Classes-And-Objects.md) Tj T*
+(    4. 03-02-00-Inheritance.md) Tj T*
+(    5. 03-02-01-Syntax-Inheritance.md) Tj T*
+(    6. 03-03-00-Encapsulation.md) Tj T*
+(    7. 03-03-01-Syntax-Encapsulation.md) Tj T*
+(    8. 03-04-00-Static-And-Class-Methods.md) Tj T*
+(    9. 03-04-01-Syntax-Static-And-Class-Methods.md) Tj T*
+(   10. 03-05-00-Polymorphism-And-Abstraction.md) Tj T*
+(   11. 03-05-01-Syntax-Polymorphism-And-Abstraction.md) Tj T*
+(   12. 03-06-00-SOLID.md) Tj T*
+(   13. 03-06-01-Syntax-SOLID.md) Tj T*
+(   14. 03-07-00-Iterators-And-Generators.md) Tj T*
+(   15. 03-07-01-Syntax-Iterators-And-Generators.md) Tj T*
+(   16. 03-08-00-Decorators.md) Tj T*
+(   17. 03-08-01-Syntax-Decorators.md) Tj T*
+(   18. 03-09-00-Testing.md) Tj T*
+(   19. 03-09-01-Syntax-Testing.md) Tj T*
+(   20. 03-10-00-Design-Patterns.md) Tj T*
+(   21. 03-10-01-Syntax-Design-Patterns.md) Tj T*
+() Tj T*
+(Papka: Python-Scripting -> Podpapka: Module-06-Django-Advanced \(15 br.\)) Tj T*
+(-----------------------------------------------------------------------------------------------) Tj T*
+(    1. 06-00-Intro.md) Tj T*
+(    2. 06-01-00-Auth-And-Authorization.md) Tj T*
+(    3. 06-01-01-Syntax-Auth-And-Authorization.md) Tj T*
+(    4. 06-02-00-User-Model-And-Signals.md) Tj T*
+(    5. 06-02-01-Syntax-User-Model-And-Signals.md) Tj T*
+(    6. 06-03-00-Middlewares-And-Sessions.md) Tj T*
+(    7. 06-03-01-Syntax-Middlewares-And-Sessions.md) Tj T*
+(    8. 06-04-00-Django-REST-Framework.md) Tj T*
+(    9. 06-04-01-Syntax-Django-REST-Framework.md) Tj T*
+(   10. 06-05-00-Celery-And-Redis.md) Tj T*
+(   11. 06-05-01-Syntax-Celery-And-Redis.md) Tj T*
+(   12. 06-06-00-Testing-In-Django.md) Tj T*
+(   13. 06-06-01-Syntax-Testing-In-Django.md) Tj T*
+(   14. 06-07-00-Deployment-Setup.md) Tj T*
+(   15. 06-07-01-Syntax-Deployment-Setup.md) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
+(MODUL \(DOMEYN\): 05-QA-And-Test-Automation \(17 br.\)) Tj T*
+(=========================================================================================================) Tj T*
+() Tj T*
+(Papka: 01-QA-Automation -> Podpapka: nyama \(17 br.\)) Tj T*
+(-----------------------------------------------------------------------------------------------) Tj T*
+(    1. 01-00-Intro-To-QA-Engineering.md) Tj T*
+(    2. 01-01-00-SDLC-STLC-And-Testing-Types.md) Tj T*
+(    3. 01-01-01-Syntax-SDLC-STLC-And-Testing-Types.md) Tj T*
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 863 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(    4. 01-02-00-Test-Design-Jira-And-MS-Project.md) Tj T*
+(    5. 01-02-01-Syntax-Test-Design-Jira-And-MS-Project.md) Tj T*
+(    6. 01-03-00-Multi-Language-Unit-Testing.md) Tj T*
+(    7. 01-03-01-Syntax-Multi-Language-Unit-Testing.md) Tj T*
+(    8. 01-04-00-Selenium-WebDriver-And-POM.md) Tj T*
+(    9. 01-04-01-Syntax-Selenium-WebDriver-And-POM.md) Tj T*
+(   10. 01-05-00-Playwright-AJAX-And-Appium.md) Tj T*
+(   11. 01-05-01-Syntax-Playwright-AJAX-And-Appium.md) Tj T*
+(   12. 01-06-00-API-And-Performance-Testing.md) Tj T*
+(   13. 01-06-01-Syntax-API-And-Performance-Testing.md) Tj T*
+(   14. 01-96-Performance-And-Optimizations.md) Tj T*
+(   15. 01-97-Category-Cheat-Sheet.md) Tj T*
+(   16. 01-98-Common-Errors-And-Fixes.md) Tj T*
+(   17. 01-99-Interview-QA-Traps-And-Debugging.md) Tj T*
+() Tj T*
+() Tj T*
 ET
 endstream
 endobj
 xref
-0 8
+0 10
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000123 00000 n 
-0000000191 00000 n 
-0000000317 00000 n 
-0000003017 00000 n 
-0000003143 00000 n 
+0000000129 00000 n 
+0000000197 00000 n 
+0000000323 00000 n 
+0000004359 00000 n 
+0000004485 00000 n 
+0000007361 00000 n 
+0000007487 00000 n 
 trailer
-<< /Size 8 /Root 1 0 R >>
+<< /Size 10 /Root 1 0 R >>
 startxref
-4877
+8400
 %%EOF

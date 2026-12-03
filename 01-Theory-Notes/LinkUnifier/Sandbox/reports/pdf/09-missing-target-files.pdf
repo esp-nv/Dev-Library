@@ -3,7 +3,7 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [ 4 0 R 6 0 R 8 0 R ] /Count 3 >>
+<< /Type /Pages /Kids [ 4 0 R 6 0 R 8 0 R 10 0 R 12 0 R ] /Count 5 >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Courier >>
@@ -12,53 +12,61 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
 endobj
 5 0 obj
-<< /Length 6730 >>
+<< /Length 5415 >>
 stream
-BT /F1 8 Tf 28 565 Td 11 TL
-(LIPSVAShtI TsELEVI FAYLOVE \(09\)  sryada, 2026-12-02 20:41:16) Tj T*
-(===================================================================================================================) Tj T*
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(LIPSVAShtI TsELEVI FAYLOVE \(09\)  sryada, 2026-12-02 23:42:41) Tj T*
+(===========================================================================================================================================================) Tj T*
 (Kategoriya: Lipsvashti tselevi faylove | Problemni: 87 / Obshto: 1429 | Zdrave: 93.9%) Tj T*
-(-------------------------------------------------------------------------------------------------------------------) Tj T*
-(Fayl iztochnik                                | Red | Tarsen fayl                                   | Prichina                                     ) Tj T*
-(---------------------------------------------------------------------------------------------------------------------------------------------------) Tj T*
-(00-Learning-Roadmaps/02-01-Level-2-Natural-E. | 104 | ../03-Backend-Ecosystems/Java-Ecosystem/Modu. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(00-Learning-Roadmaps/02-01-Level-2-Natural-E. | 105 | ../02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(00-Learning-Roadmaps/02-01-Level-2-Natural-E. | 106 | ../03-Backend-Ecosystems/Java-Ecosystem/Modu. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(00-Learning-Roadmaps/02-01-Level-2-Natural-E. | 107 | ../03-Backend-Ecosystems/C-Sharp-And-ASP-NET. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(00-Learning-Roadmaps/02-01-Level-2-Natural-E. | 110 | ../02-Frontend-And-UI-UX/TypeScript-Language. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(00-Learning-Roadmaps/02-01-Level-2-Natural-E. | 111 | ../01-Core-Tools-And-Fundamentals/Algorithms. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(00-Learning-Roadmaps/02-01-Level-2-Natural-E. | 113 | ../02-Frontend-And-UI-UX/TypeScript-Language. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(00-Learning-Roadmaps/02-01-Level-2-Natural-E. | 114 | ../02-Frontend-And-UI-UX/TypeScript-Language. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(00-Learning-Roadmaps/02-01-Level-2-Natural-E. | 115 | ../01-Core-Tools-And-Fundamentals/Algorithms. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(00-Learning-Roadmaps/02-01-Level-2-Natural-E. | 116 | ../03-Backend-Ecosystems/Java-Ecosystem/Modu. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(00-Learning-Roadmaps/02-01-Level-2-Natural-E. | 117 | ../03-Backend-Ecosystems/Java-Ecosystem/Modu. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(00-Learning-Roadmaps/02-01-Level-2-Natural-E. | 118 | ../03-Backend-Ecosystems/Java-Ecosystem/Modu. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(01-Core-Tools-And-Fundamentals/Course-Intro-. | 107 | ../Module-01-HTML-And-CSS-Foundations/01-00-. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(01-Core-Tools-And-Fundamentals/README.md      | 19  | Git-And-GitHub/01-00-Git-And-GitHub-Architec. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(01-Core-Tools-And-Fundamentals/README.md      | 20  | Git-And-GitHub/01-01-Syntax.md                | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(01-Core-Tools-And-Fundamentals/README.md      | 24  | Algorithms-And-Data-Structures/02-00-Intro-A. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(01-Core-Tools-And-Fundamentals/README.md      | 25  | Algorithms-And-Data-Structures/02-01-00-Recu. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(01-Core-Tools-And-Fundamentals/README.md      | 26  | Algorithms-And-Data-Structures/02-02-00-Sear. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(01-Core-Tools-And-Fundamentals/README.md      | 27  | Algorithms-And-Data-Structures/02-03-00-Sort. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(01-Core-Tools-And-Fundamentals/README.md      | 28  | Algorithms-And-Data-Structures/02-04-00-Gree. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(01-Core-Tools-And-Fundamentals/README.md      | 29  | Algorithms-And-Data-Structures/02-05-00-Grap. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(01-Core-Tools-And-Fundamentals/README.md      | 30  | Algorithms-And-Data-Structures/02-06-00-Dyna. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(01-Core-Tools-And-Fundamentals/README.md      | 38  | 01-01-Essential-CLI-Commands.md               | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 13  | Module-01-Basic-and-Fundamentals/01-00-Intro. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 14  | Module-01-Basic-and-Fundamentals/01-01-00-Ba. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 14  | Module-01-Basic-and-Fundamentals/01-01-00-Ba. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 15  | Module-01-Basic-and-Fundamentals/01-02-00-Da. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 15  | Module-01-Basic-and-Fundamentals/01-02-00-Da. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 16  | Module-01-Basic-and-Fundamentals/01-03-00-Li. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 16  | Module-01-Basic-and-Fundamentals/01-03-00-Li. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 17  | Module-01-Basic-and-Fundamentals/01-04-00-Fu. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 17  | Module-01-Basic-and-Fundamentals/01-04-00-Fu. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 18  | Module-01-Basic-and-Fundamentals/01-05-00-Li. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 18  | Module-01-Basic-and-Fundamentals/01-05-00-Li. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 19  | Module-01-Basic-and-Fundamentals/01-06-00-Di. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 19  | Module-01-Basic-and-Fundamentals/01-06-00-Di. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 20  | Module-01-Basic-and-Fundamentals/01-07-00-Bi. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 20  | Module-01-Basic-and-Fundamentals/01-07-00-Bi. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
+(-----------------------------------------------------------------------------------------------------------------------------------------------------------) Tj T*
+(Modul \(Domeyn\) / Podpapka      | Zasegnati elementi | Problemi | Obshto provereni | Zdrave) Tj T*
+(------------------------------------------------------------------------------------------) Tj T*
+(00-Learning-Roadmaps           | 1 br.              | 12       |                  |       ) Tj T*
+(01-Core-Tools-And-Fundamentals | 2 br.              | 11       |                  |       ) Tj T*
+(   Course-Intro-And-Setup      | 1 br.              | 1        |                  |       ) Tj T*
+(03-Backend-Ecosystems          | 1 br.              | 64       |                  |       ) Tj T*
+(   Python-Scripting            | 1 br.              | 64       |                  |       ) Tj T*
+(OBShtO ZA KATEGORIYaTA         | 4 br.              | 87       | 1429             | 93.9% ) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
+(MODUL \(DOMEYN\): 00-Learning-Roadmaps \(12 br.\)) Tj T*
+(=========================================================================================================) Tj T*
+() Tj T*
+(Papka: \(Osnovna papka\) -> Podpapka: osnovna \(12 br.\)  Fayl: 02-01-Level-2-Natural-Extensions.md) Tj T*
+(---------------------------------------------------------------------------------------------------) Tj T*
+(Red | Tarsen fayl                                      | Prichina                                   ) Tj T*
+(---------------------------------------------------------------------------------------------------) Tj T*
+(104 | ../03-Backend-Ecosystems/Java-Ecosystem/Module-0 | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | 1-Java-Fundamentals/01-00-Intro-And-JVM.md       |                                           ) Tj T*
+(105 | ../02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/01- | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | 01-00-HTML5-And-CSS3-Basics.md                   |                                           ) Tj T*
+(106 | ../03-Backend-Ecosystems/Java-Ecosystem/Module-0 | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | 1-Java-Fundamentals/01-02-00-Data-Types-And-Vari |                                           ) Tj T*
+(    | ables.md                                         |                                           ) Tj T*
+(107 | ../03-Backend-Ecosystems/C-Sharp-And-ASP-NET/ASP | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | -NET/01-03-Model-Binding-And-Data-Validation.md  |                                           ) Tj T*
+(110 | ../02-Frontend-And-UI-UX/TypeScript-Language/02- | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | 00-TypeScript-vs-JavaScript.md                   |                                           ) Tj T*
+(111 | ../01-Core-Tools-And-Fundamentals/Algorithms-And | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | -Data-Structures/02-01-00-Recursion-And-Backtrac |                                           ) Tj T*
+(    | king.md                                          |                                           ) Tj T*
+(113 | ../02-Frontend-And-UI-UX/TypeScript-Language/02- | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | 03-00-OOP-In-TypeScript.md                       |                                           ) Tj T*
+(114 | ../02-Frontend-And-UI-UX/TypeScript-Language/02- | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | 04-00-Mastering-Generics.md                      |                                           ) Tj T*
+(115 | ../01-Core-Tools-And-Fundamentals/Algorithms-And | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | -Data-Structures/02-05-00-Graphs-And-Traversal.m |                                           ) Tj T*
+(    | d                                                |                                           ) Tj T*
+(116 | ../03-Backend-Ecosystems/Java-Ecosystem/Module-0 | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | 2-Java-OOP/02-06-00-SOLID-Principles.md          |                                           ) Tj T*
+(117 | ../03-Backend-Ecosystems/Java-Ecosystem/Module-0 | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | 2-Java-OOP/02-07-00-Reflection-And-Annotations.m |                                           ) Tj T*
+(    | d                                                |                                           ) Tj T*
+(118 | ../03-Backend-Ecosystems/Java-Ecosystem/Module-0 | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | 2-Java-OOP/02-08-00-Exceptions-Handling.md       |                                           ) Tj T*
+(---------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
 ET
 endstream
 endobj
@@ -66,53 +74,61 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
 endobj
 7 0 obj
-<< /Length 6941 >>
+<< /Length 5246 >>
 stream
-BT /F1 8 Tf 28 565 Td 11 TL
-(03-Backend-Ecosystems/Python-Scripting/READM. | 21  | Module-01-Basic-and-Fundamentals/01-08-00-Te. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 21  | Module-01-Basic-and-Fundamentals/01-08-00-Te. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 22  | Module-01-Basic-and-Fundamentals/01-09-00-Re. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 22  | Module-01-Basic-and-Fundamentals/01-09-00-Re. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 26  | Module-02-Advance/02-00-Intro.md              | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 27  | Module-02-Advance/02-01-00-Lists-As-Stacks-A. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 27  | Module-02-Advance/02-01-00-Lists-As-Stacks-A. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 28  | Module-02-Advance/02-02-00-Tuples-And-Sets.md | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 28  | Module-02-Advance/02-02-00-Tuples-And-Sets.md | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 29  | Module-02-Advance/02-03-00-Multidimensional-. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 29  | Module-02-Advance/02-03-00-Multidimensional-. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 30  | Module-02-Advance/02-04-00-Functions-Advance. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 30  | Module-02-Advance/02-04-00-Functions-Advance. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 31  | Module-02-Advance/02-05-00-Error-Handling.md  | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 31  | Module-02-Advance/02-05-00-Error-Handling.md  | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 32  | Module-02-Advance/02-06-00-File-Handling.md   | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 32  | Module-02-Advance/02-06-00-File-Handling.md   | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 50  | Module-04-Python-ORM/04-00-Intro.md           | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 51  | Module-04-Python-ORM/04-01-00-Models-And-Fie. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 51  | Module-04-Python-ORM/04-01-01-Syntax-Django-. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 51  | Module-04-Python-ORM/04-01-02-Syntax-SQLAlch. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 52  | Module-04-Python-ORM/04-02-00-Migrations.md   | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 52  | Module-04-Python-ORM/04-02-01-Syntax-Django-. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 52  | Module-04-Python-ORM/04-02-02-Syntax-SQLAlch. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 53  | Module-04-Python-ORM/04-03-00-CRUD-And-Queri. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 53  | Module-04-Python-ORM/04-03-01-Syntax-Django-. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 53  | Module-04-Python-ORM/04-03-02-Syntax-SQLAlch. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 54  | Module-04-Python-ORM/04-04-00-Relationships.. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 54  | Module-04-Python-ORM/04-04-01-Syntax-Django-. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 54  | Module-04-Python-ORM/04-04-02-Syntax-SQLAlch. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 55  | Module-04-Python-ORM/04-05-00-Optimization-A. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 55  | Module-04-Python-ORM/04-05-01-Syntax-Django-. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 55  | Module-04-Python-ORM/04-05-02-Syntax-SQLAlch. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 56  | Module-04-Python-ORM/04-06-00-Transactions-A. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 56  | Module-04-Python-ORM/04-06-01-Syntax-Django-. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 56  | Module-04-Python-ORM/04-06-02-Syntax-SQLAlch. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 60  | Module-05-Django-Fundamentals/05-00-Intro.md  | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 61  | Module-05-Django-Fundamentals/05-01-00-Archi. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 61  | Module-05-Django-Fundamentals/05-01-00-Archi. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 62  | Module-05-Django-Fundamentals/05-02-00-URLs-. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 62  | Module-05-Django-Fundamentals/05-02-00-URLs-. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 63  | Module-05-Django-Fundamentals/05-03-00-Templ. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 63  | Module-05-Django-Fundamentals/05-03-00-Templ. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 64  | Module-05-Django-Fundamentals/05-04-00-Forms. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(MODUL \(DOMEYN\): 01-Core-Tools-And-Fundamentals \(11 br.\)) Tj T*
+(=========================================================================================================) Tj T*
+() Tj T*
+(Papka: \(Osnovna papka\) -> Podpapka: osnovna \(10 br.\)  Fayl: README.md) Tj T*
+(---------------------------------------------------------------------------------------------------) Tj T*
+(Red | Tarsen fayl                                      | Prichina                                   ) Tj T*
+(---------------------------------------------------------------------------------------------------) Tj T*
+(19  | Git-And-GitHub/01-00-Git-And-GitHub-Architecture | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | .md                                              |                                           ) Tj T*
+(20  | Git-And-GitHub/01-01-Syntax.md                   | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(24  | Algorithms-And-Data-Structures/02-00-Intro-And-B | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | ig-O.md                                          |                                           ) Tj T*
+(25  | Algorithms-And-Data-Structures/02-01-00-Recursio | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | n-And-Backtracking.md                            |                                           ) Tj T*
+(26  | Algorithms-And-Data-Structures/02-02-00-Searchin | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | g-Algorithms.md                                  |                                           ) Tj T*
+(27  | Algorithms-And-Data-Structures/02-03-00-Sorting- | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | Algorithms.md                                    |                                           ) Tj T*
+(28  | Algorithms-And-Data-Structures/02-04-00-Greedy-A | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | lgorithms.md                                     |                                           ) Tj T*
+(29  | Algorithms-And-Data-Structures/02-05-00-Graphs-A | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | nd-Traversal.md                                  |                                           ) Tj T*
+(30  | Algorithms-And-Data-Structures/02-06-00-Dynamic- | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | Programming.md                                   |                                           ) Tj T*
+(38  | 01-01-Essential-CLI-Commands.md                  | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(---------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(Papka: Course-Intro-And-Setup -> Podpapka: osnovna \(1 br.\)  Fayl: 00-02-01-DevTools-Audit.md) Tj T*
+(---------------------------------------------------------------------------------------------------) Tj T*
+(Red | Tarsen fayl                                      | Prichina                                   ) Tj T*
+(---------------------------------------------------------------------------------------------------) Tj T*
+(107 | ../Module-01-HTML-And-CSS-Foundations/01-00-Intr | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | o.md                                             |                                           ) Tj T*
+(---------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
+(MODUL \(DOMEYN\): 03-Backend-Ecosystems \(64 br.\)) Tj T*
+(=========================================================================================================) Tj T*
+() Tj T*
+(Papka: Python-Scripting -> Podpapka: osnovna \(64 br.\)  Fayl: README.md) Tj T*
+(---------------------------------------------------------------------------------------------------) Tj T*
+(Red | Tarsen fayl                                      | Prichina                                   ) Tj T*
+(---------------------------------------------------------------------------------------------------) Tj T*
+(13  | Module-01-Basic-and-Fundamentals/01-00-Intro.md  | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(14  | Module-01-Basic-and-Fundamentals/01-01-00-Basic- | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | Syntax-Conditional-Statements-And-Loops.md       |                                           ) Tj T*
+(14  | Module-01-Basic-and-Fundamentals/01-01-00-Basic- | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | Syntax-Conditional-Statements-And-Loops.md       |                                           ) Tj T*
+(15  | Module-01-Basic-and-Fundamentals/01-02-00-Data-T | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | ypes-And-Variables.md                            |                                           ) Tj T*
+(15  | Module-01-Basic-and-Fundamentals/01-02-00-Data-T | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | ypes-And-Variables.md                            |                                           ) Tj T*
 ET
 endstream
 endobj
@@ -120,31 +136,158 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 818 >>
+<< /Length 5828 >>
 stream
-BT /F1 8 Tf 28 565 Td 11 TL
-(03-Backend-Ecosystems/Python-Scripting/READM. | 64  | Module-05-Django-Fundamentals/05-04-00-Forms. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 65  | Module-05-Django-Fundamentals/05-05-00-Class. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 65  | Module-05-Django-Fundamentals/05-05-00-Class. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 66  | Module-05-Django-Fundamentals/05-06-00-Djang. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/READM. | 66  | Module-05-Django-Fundamentals/05-06-00-Djang. | Tseleviyat fayl ne sashtestvuva v biblioteka.) Tj T*
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(16  | Module-01-Basic-and-Fundamentals/01-03-00-List-B | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | asics.md                                         |                                           ) Tj T*
+(16  | Module-01-Basic-and-Fundamentals/01-03-00-List-B | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | asics.md                                         |                                           ) Tj T*
+(17  | Module-01-Basic-and-Fundamentals/01-04-00-Functi | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | ons.md                                           |                                           ) Tj T*
+(17  | Module-01-Basic-and-Fundamentals/01-04-00-Functi | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | ons.md                                           |                                           ) Tj T*
+(18  | Module-01-Basic-and-Fundamentals/01-05-00-List-A | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | dvanced.md                                       |                                           ) Tj T*
+(18  | Module-01-Basic-and-Fundamentals/01-05-00-List-A | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | dvanced.md                                       |                                           ) Tj T*
+(19  | Module-01-Basic-and-Fundamentals/01-06-00-Dictio | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | naries.md                                        |                                           ) Tj T*
+(19  | Module-01-Basic-and-Fundamentals/01-06-00-Dictio | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | naries.md                                        |                                           ) Tj T*
+(20  | Module-01-Basic-and-Fundamentals/01-07-00-Bitwis | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | e-Operations.md                                  |                                           ) Tj T*
+(20  | Module-01-Basic-and-Fundamentals/01-07-00-Bitwis | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | e-Operations.md                                  |                                           ) Tj T*
+(21  | Module-01-Basic-and-Fundamentals/01-08-00-Text-P | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | rocessing.md                                     |                                           ) Tj T*
+(21  | Module-01-Basic-and-Fundamentals/01-08-00-Text-P | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | rocessing.md                                     |                                           ) Tj T*
+(22  | Module-01-Basic-and-Fundamentals/01-09-00-Regula | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | r-Expressions.md                                 |                                           ) Tj T*
+(22  | Module-01-Basic-and-Fundamentals/01-09-00-Regula | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | r-Expressions.md                                 |                                           ) Tj T*
+(26  | Module-02-Advance/02-00-Intro.md                 | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(27  | Module-02-Advance/02-01-00-Lists-As-Stacks-And-Q | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | ueues.md                                         |                                           ) Tj T*
+(27  | Module-02-Advance/02-01-00-Lists-As-Stacks-And-Q | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | ueues.md                                         |                                           ) Tj T*
+(28  | Module-02-Advance/02-02-00-Tuples-And-Sets.md    | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(28  | Module-02-Advance/02-02-00-Tuples-And-Sets.md    | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(29  | Module-02-Advance/02-03-00-Multidimensional-List | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | s.md                                             |                                           ) Tj T*
+(29  | Module-02-Advance/02-03-00-Multidimensional-List | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | s.md                                             |                                           ) Tj T*
+(30  | Module-02-Advance/02-04-00-Functions-Advanced.md | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(30  | Module-02-Advance/02-04-00-Functions-Advanced.md | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(31  | Module-02-Advance/02-05-00-Error-Handling.md     | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(31  | Module-02-Advance/02-05-00-Error-Handling.md     | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(32  | Module-02-Advance/02-06-00-File-Handling.md      | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(32  | Module-02-Advance/02-06-00-File-Handling.md      | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(50  | Module-04-Python-ORM/04-00-Intro.md              | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(51  | Module-04-Python-ORM/04-01-00-Models-And-Fields. | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | md                                               |                                           ) Tj T*
+(51  | Module-04-Python-ORM/04-01-01-Syntax-Django-ORM. | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | md                                               |                                           ) Tj T*
+(51  | Module-04-Python-ORM/04-01-02-Syntax-SQLAlchemy. | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | md                                               |                                           ) Tj T*
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 5816 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(52  | Module-04-Python-ORM/04-02-00-Migrations.md      | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(52  | Module-04-Python-ORM/04-02-01-Syntax-Django-ORM. | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | md                                               |                                           ) Tj T*
+(52  | Module-04-Python-ORM/04-02-02-Syntax-SQLAlchemy. | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | md                                               |                                           ) Tj T*
+(53  | Module-04-Python-ORM/04-03-00-CRUD-And-Queries.m | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | d                                                |                                           ) Tj T*
+(53  | Module-04-Python-ORM/04-03-01-Syntax-Django-ORM. | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | md                                               |                                           ) Tj T*
+(53  | Module-04-Python-ORM/04-03-02-Syntax-SQLAlchemy. | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | md                                               |                                           ) Tj T*
+(54  | Module-04-Python-ORM/04-04-00-Relationships.md   | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(54  | Module-04-Python-ORM/04-04-01-Syntax-Django-ORM. | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | md                                               |                                           ) Tj T*
+(54  | Module-04-Python-ORM/04-04-02-Syntax-SQLAlchemy. | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | md                                               |                                           ) Tj T*
+(55  | Module-04-Python-ORM/04-05-00-Optimization-And-N | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | -Plus-1.md                                       |                                           ) Tj T*
+(55  | Module-04-Python-ORM/04-05-01-Syntax-Django-ORM. | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | md                                               |                                           ) Tj T*
+(55  | Module-04-Python-ORM/04-05-02-Syntax-SQLAlchemy. | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | md                                               |                                           ) Tj T*
+(56  | Module-04-Python-ORM/04-06-00-Transactions-And-A | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | sync.md                                          |                                           ) Tj T*
+(56  | Module-04-Python-ORM/04-06-01-Syntax-Django-ORM. | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | md                                               |                                           ) Tj T*
+(56  | Module-04-Python-ORM/04-06-02-Syntax-SQLAlchemy. | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | md                                               |                                           ) Tj T*
+(60  | Module-05-Django-Fundamentals/05-00-Intro.md     | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(61  | Module-05-Django-Fundamentals/05-01-00-Architect | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | ure-And-HTTP.md                                  |                                           ) Tj T*
+(61  | Module-05-Django-Fundamentals/05-01-00-Architect | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | ure-And-HTTP.md                                  |                                           ) Tj T*
+(62  | Module-05-Django-Fundamentals/05-02-00-URLs-And- | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | FBV.md                                           |                                           ) Tj T*
+(62  | Module-05-Django-Fundamentals/05-02-00-URLs-And- | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | FBV.md                                           |                                           ) Tj T*
+(63  | Module-05-Django-Fundamentals/05-03-00-Templates | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | -Static-Media.md                                 |                                           ) Tj T*
+(63  | Module-05-Django-Fundamentals/05-03-00-Templates | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | -Static-Media.md                                 |                                           ) Tj T*
+(64  | Module-05-Django-Fundamentals/05-04-00-Forms-And | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | -ModelForms.md                                   |                                           ) Tj T*
+(64  | Module-05-Django-Fundamentals/05-04-00-Forms-And | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | -ModelForms.md                                   |                                           ) Tj T*
+(65  | Module-05-Django-Fundamentals/05-05-00-Class-Bas | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | ed-Views.md                                      |                                           ) Tj T*
+(65  | Module-05-Django-Fundamentals/05-05-00-Class-Bas | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | ed-Views.md                                      |                                           ) Tj T*
+(66  | Module-05-Django-Fundamentals/05-06-00-Django-Ad | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+(    | min.md                                           |                                           ) Tj T*
+(66  | Module-05-Django-Fundamentals/05-06-00-Django-Ad | Tseleviyat fayl ne sashtestvuva v bibliotekata) Tj T*
+ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 274 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(    | min.md                                           |                                           ) Tj T*
+(---------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+() Tj T*
 ET
 endstream
 endobj
 xref
-0 10
+0 14
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000129 00000 n 
-0000000197 00000 n 
-0000000323 00000 n 
-0000007104 00000 n 
-0000007230 00000 n 
-0000014222 00000 n 
-0000014348 00000 n 
+0000000143 00000 n 
+0000000211 00000 n 
+0000000337 00000 n 
+0000005803 00000 n 
+0000005929 00000 n 
+0000011226 00000 n 
+0000011352 00000 n 
+0000017231 00000 n 
+0000017359 00000 n 
+0000023227 00000 n 
+0000023355 00000 n 
 trailer
-<< /Size 10 /Root 1 0 R >>
+<< /Size 14 /Root 1 0 R >>
 startxref
-15216
+23680
 %%EOF

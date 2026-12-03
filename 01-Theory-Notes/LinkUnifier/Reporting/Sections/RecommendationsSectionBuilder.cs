@@ -86,7 +86,7 @@ public static class RecommendationsSectionBuilder
             "ОБЩО ПО ВСИЧКИ МОДУЛИ", sumRecent, sumNavFoot, sumCopy, sumBroken, grandTotal));
         sb.AppendLine(new string('-', 103));
         sb.AppendLine($"• Бързи действия: Счупени линкове/котви: {totalBroken} (Опция 4) | Липсв. README: {health.MissingReadmeFolders.Count} (Опция 3/8) | Невал. URL: {badExtCount}");
-        sb.AppendLine("• 📄 Пълният списък по файлове е запазен в самостоятелен отчет: reports/.../10-recommendations-report (.txt/.md/.csv/.docx/.pdf)");
+        sb.AppendLine("• 📄 Пълният списък по файлове е запазен в самостоятелен отчет: reports/.../10-recommendations-report (.txt/.md/.csv/.pdf)");
         sb.AppendLine();
     }
 }

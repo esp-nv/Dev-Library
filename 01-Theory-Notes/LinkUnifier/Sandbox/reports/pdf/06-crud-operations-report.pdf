@@ -12,11 +12,17 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
 endobj
 5 0 obj
-<< /Length 299 >>
+<< /Length 742 >>
 stream
-BT /F1 8 Tf 28 565 Td 11 TL
-(CRUD OPERATsII PO FAYLOVE I PAPKI  sryada, 2026-12-02 20:41:16 \(0 br.\)) Tj T*
-(===================================================================================================================) Tj T*
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(CRUD OPERATsII PO FAYLOVE I PAPKI  sryada, 2026-12-02 23:42:41 \(0 br.\)) Tj T*
+(===========================================================================================================================================================) Tj T*
+(Kategoriya: 06/ CRUD operatsii | Zapisi: 0 | Status: Bez promeni / 0 problema) Tj T*
+(-----------------------------------------------------------------------------------------------------------------------------------------------------------) Tj T*
+(Kategoriya         | Zapisi | Status) Tj T*
+(------------------------------------) Tj T*
+(06/ CRUD operatsii | 0      |       ) Tj T*
+() Tj T*
 (Nyama izvarsheni CRUD operatsii pri tova puskane.) Tj T*
 ET
 endstream
@@ -32,5 +38,5 @@ xref
 trailer
 << /Size 6 /Root 1 0 R >>
 startxref
-660
+1103
 %%EOF

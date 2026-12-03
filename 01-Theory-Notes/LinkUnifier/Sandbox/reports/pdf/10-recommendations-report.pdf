@@ -3,7 +3,7 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [ 4 0 R 6 0 R 8 0 R ] /Count 3 >>
+<< /Type /Pages /Kids [ 4 0 R 6 0 R ] /Count 2 >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Courier >>
@@ -12,53 +12,61 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
 endobj
 5 0 obj
-<< /Length 6388 >>
+<< /Length 7471 >>
 stream
-BT /F1 8 Tf 28 565 Td 11 TL
-(PALEN SPISAK S PREPORAKI I DEYSTVIYa  sryada, 2026-12-02 20:41:16) Tj T*
-(===================================================================================================================) Tj T*
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(PALEN SPISAK S PREPORAKI I DEYSTVIYa  sryada, 2026-12-02 23:42:41) Tj T*
+(===========================================================================================================================================================) Tj T*
 (Detaylen oditen plan po kategorii, papki i promeneni faylove) Tj T*
-(-------------------------------------------------------------------------------------------------------------------) Tj T*
-(Kategoriya               | Status / Broy    | Zasegnat element / Papka                      | Preporachano deystvie                        ) Tj T*
-(-------------------------------------------------------------------------------------------------------------------------------------------) Tj T*
-(Papki bez README.md      | 10 br.           | 00-Learning-Roadmaps/                         | Pusni Optsiya 3 ili Optsiya 8                ) Tj T*
-(Papki bez README.md      | 10 br.           | 00-Learning-Roadmaps/01-Personal-Checklists/  | Pusni Optsiya 3 ili Optsiya 8                ) Tj T*
-(Papki bez README.md      | 10 br.           | 01-Core-Tools-And-Fundamentals/               | Pusni Optsiya 3 ili Optsiya 8                ) Tj T*
-(Papki bez README.md      | 10 br.           | 01-Core-Tools-And-Fundamentals/Course-Intro-. | Pusni Optsiya 3 ili Optsiya 8                ) Tj T*
-(Papki bez README.md      | 10 br.           | 03-Backend-Ecosystems/                        | Pusni Optsiya 3 ili Optsiya 8                ) Tj T*
-(Papki bez README.md      | 10 br.           | 03-Backend-Ecosystems/Python-Scripting/       | Pusni Optsiya 3 ili Optsiya 8                ) Tj T*
-(Papki bez README.md      | 10 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 ili Optsiya 8                ) Tj T*
-(Papki bez README.md      | 10 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 ili Optsiya 8                ) Tj T*
-(Papki bez README.md      | 10 br.           | 05-QA-And-Test-Automation/                    | Pusni Optsiya 3 ili Optsiya 8                ) Tj T*
-(Papki bez README.md      | 10 br.           | 05-QA-And-Test-Automation/01-QA-Automation/   | Pusni Optsiya 3 ili Optsiya 8                ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 00-Learning-Roadmaps/00-Full-Stack-And-QA-Au. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 00-Learning-Roadmaps/01-01-Level-1-The-Quick. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 00-Learning-Roadmaps/02-01-Level-2-Natural-E. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 00-Learning-Roadmaps/FRAMEWORK-AND-TECH-SELE. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 00-Learning-Roadmaps/TECH-STACK-COMPARISONS.. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 00-Learning-Roadmaps/01-Personal-Checklists/. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 00-Learning-Roadmaps/01-Personal-Checklists/. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 00-Learning-Roadmaps/01-Personal-Checklists/. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 00-Learning-Roadmaps/01-Personal-Checklists/. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 00-Learning-Roadmaps/01-Personal-Checklists/. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 01-Core-Tools-And-Fundamentals/Course-Intro-. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 01-Core-Tools-And-Fundamentals/Course-Intro-. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 01-Core-Tools-And-Fundamentals/Course-Intro-. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 01-Core-Tools-And-Fundamentals/Course-Intro-. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 01-Core-Tools-And-Fundamentals/Course-Intro-. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
+(-----------------------------------------------------------------------------------------------------------------------------------------------------------) Tj T*
+(Kategoriya               | Status / Broy      | Zasegnat element / Papka                   | Preporachano deystvie                     ) Tj T*
+(---------------------------------------------------------------------------------------------------------------------------------------) Tj T*
+(Papki bez README.md      | 10 br.             | 00-Learning-Roadmaps/                      | Pusni Optsiya 3 ili Optsiya 8             ) Tj T*
+(Papki bez README.md      | 10 br.             | 00-Learning-Roadmaps/01-Personal-Checklis. | Pusni Optsiya 3 ili Optsiya 8             ) Tj T*
+(Papki bez README.md      | 10 br.             | 01-Core-Tools-And-Fundamentals/            | Pusni Optsiya 3 ili Optsiya 8             ) Tj T*
+(Papki bez README.md      | 10 br.             | 01-Core-Tools-And-Fundamentals/Course-Int. | Pusni Optsiya 3 ili Optsiya 8             ) Tj T*
+(Papki bez README.md      | 10 br.             | 03-Backend-Ecosystems/                     | Pusni Optsiya 3 ili Optsiya 8             ) Tj T*
+(Papki bez README.md      | 10 br.             | 03-Backend-Ecosystems/Python-Scripting/    | Pusni Optsiya 3 ili Optsiya 8             ) Tj T*
+(Papki bez README.md      | 10 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 ili Optsiya 8             ) Tj T*
+(Papki bez README.md      | 10 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 ili Optsiya 8             ) Tj T*
+(Papki bez README.md      | 10 br.             | 05-QA-And-Test-Automation/                 | Pusni Optsiya 3 ili Optsiya 8             ) Tj T*
+(Papki bez README.md      | 10 br.             | 05-QA-And-Test-Automation/01-QA-Automatio. | Pusni Optsiya 3 ili Optsiya 8             ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 00-Learning-Roadmaps/00-Full-Stack-And-QA. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 00-Learning-Roadmaps/01-01-Level-1-The-Qu. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 00-Learning-Roadmaps/02-01-Level-2-Natura. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 00-Learning-Roadmaps/FRAMEWORK-AND-TECH-S. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 00-Learning-Roadmaps/TECH-STACK-COMPARISO. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 00-Learning-Roadmaps/01-Personal-Checklis. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 00-Learning-Roadmaps/01-Personal-Checklis. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 00-Learning-Roadmaps/01-Personal-Checklis. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 00-Learning-Roadmaps/01-Personal-Checklis. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 00-Learning-Roadmaps/01-Personal-Checklis. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 01-Core-Tools-And-Fundamentals/Course-Int. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 01-Core-Tools-And-Fundamentals/Course-Int. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 01-Core-Tools-And-Fundamentals/Course-Int. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 01-Core-Tools-And-Fundamentals/Course-Int. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 01-Core-Tools-And-Fundamentals/Course-Int. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
 ET
 endstream
 endobj
@@ -66,88 +74,68 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
 endobj
 7 0 obj
-<< /Length 6603 >>
+<< /Length 6439 >>
 stream
-BT /F1 8 Tf 28 565 Td 11 TL
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 03-Backend-Ecosystems/Python-Scripting/Modul. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 05-QA-And-Test-Automation/01-QA-Automation/0. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 05-QA-And-Test-Automation/01-QA-Automation/0. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 05-QA-And-Test-Automation/01-QA-Automation/0. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 05-QA-And-Test-Automation/01-QA-Automation/0. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 05-QA-And-Test-Automation/01-QA-Automation/0. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 05-QA-And-Test-Automation/01-QA-Automation/0. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 05-QA-And-Test-Automation/01-QA-Automation/0. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 05-QA-And-Test-Automation/01-QA-Automation/0. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 05-QA-And-Test-Automation/01-QA-Automation/0. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 05-QA-And-Test-Automation/01-QA-Automation/0. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 05-QA-And-Test-Automation/01-QA-Automation/0. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 05-QA-And-Test-Automation/01-QA-Automation/0. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 05-QA-And-Test-Automation/01-QA-Automation/0. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 05-QA-And-Test-Automation/01-QA-Automation/0. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 05-QA-And-Test-Automation/01-QA-Automation/0. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 05-QA-And-Test-Automation/01-QA-Automation/0. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Indeksirane v README.md  | 68 br.           | 05-QA-And-Test-Automation/01-QA-Automation/0. | Pusni Optsiya 3 -> 2                         ) Tj T*
-(Navbar \(goren\)           | OK \(0/0\)         |                                               | Vsichki urotsi imat validen Navbar.          ) Tj T*
-(Footer \(dolen\)           | OK \(0/0\)         |                                               | Vsichki urotsi imat validen Footer.          ) Tj T*
-(Copyright  podpis        | OK \(0/0\)         |                                               | Vsichki urotsi imat validen Copyright .      ) Tj T*
-(Vanshni URL \(http/https\) | OK \(0 / 0 unik.\) |                                               | Vsichki vanshni URL sa sintaktichno validni. ) Tj T*
-ET
-endstream
-endobj
-8 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
-endobj
-9 0 obj
-<< /Length 1234 >>
-stream
-BT /F1 8 Tf 28 565 Td 11 TL
-(Schupeni linkove i kotvi | 569 br.          | Lipsv. faylove: 87 | Greshni patishta: 464 |. | Optsiya 4 -> 2 / 3 / 4                       ) Tj T*
-(Domeyni pod 95% zdrave   | 5 br.            | 00-Learning-Roadmaps \(54.0% zdrave  91 schup. | Iziskva profilaktika na linkovete            ) Tj T*
-(Domeyni pod 95% zdrave   | 5 br.            | 01-Core-Tools-And-Fundamentals \(61.8% zdrave. | Iziskva profilaktika na linkovete            ) Tj T*
-(Domeyni pod 95% zdrave   | 5 br.            | 03-Backend-Ecosystems \(70.9% zdrave  288 sch. | Iziskva profilaktika na linkovete            ) Tj T*
-(Domeyni pod 95% zdrave   | 5 br.            | 05-QA-And-Test-Automation \(77.6% zdrave  81 . | Iziskva profilaktika na linkovete            ) Tj T*
-(Domeyni pod 95% zdrave   | 5 br.            | 07-Game-Development \(0.0% zdrave  44 schupen. | Iziskva profilaktika na linkovete            ) Tj T*
-(Promeneni faylove \(24ch\) | 0 br.            |                                               | Nyama promeneni faylove prez poslednite 24ch.) Tj T*
-(CRUD operatsii \(sesiya\)  | 0 br.            |                                               | Nyama izvarsheni CRUD operatsii v tazi sesiy.) Tj T*
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 03-Backend-Ecosystems/Python-Scripting/Mo. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 05-QA-And-Test-Automation/01-QA-Automatio. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 05-QA-And-Test-Automation/01-QA-Automatio. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 05-QA-And-Test-Automation/01-QA-Automatio. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 05-QA-And-Test-Automation/01-QA-Automatio. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 05-QA-And-Test-Automation/01-QA-Automatio. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 05-QA-And-Test-Automation/01-QA-Automatio. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 05-QA-And-Test-Automation/01-QA-Automatio. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 05-QA-And-Test-Automation/01-QA-Automatio. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 05-QA-And-Test-Automation/01-QA-Automatio. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 05-QA-And-Test-Automation/01-QA-Automatio. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 05-QA-And-Test-Automation/01-QA-Automatio. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 05-QA-And-Test-Automation/01-QA-Automatio. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 05-QA-And-Test-Automation/01-QA-Automatio. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 05-QA-And-Test-Automation/01-QA-Automatio. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 05-QA-And-Test-Automation/01-QA-Automatio. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 05-QA-And-Test-Automation/01-QA-Automatio. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 68 br.             | 05-QA-And-Test-Automation/01-QA-Automatio. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Navbar \(goren\)           | OK \(0/0\)           |                                            | Vsichki urotsi imat validen Navbar.       ) Tj T*
+(Footer \(dolen\)           | OK \(0/0\)           |                                            | Vsichki urotsi imat validen Footer.       ) Tj T*
+(Copyright  podpis        | OK \(0/0\)           |                                            | Vsichki urotsi imat validen Copyright .   ) Tj T*
+(Vanshni URL \(http/https\) | OK \(22 / 11 unik.\) |                                            | Vsichki vanshni URL sa sintaktichno valid.) Tj T*
+(Schupeni linkove i kotvi | 569 br.            | Lipsv. faylove: 87 | Greshni patishta: 46. | Optsiya 4 -> 2 / 3 / 4                    ) Tj T*
+(Domeyni pod 95% zdrave   | 5 br.              | 00-Learning-Roadmaps \(54.0% zdrave  91 sc. | Iziskva profilaktika na linkovete         ) Tj T*
+(Domeyni pod 95% zdrave   | 5 br.              | 01-Core-Tools-And-Fundamentals \(61.8% zdr. | Iziskva profilaktika na linkovete         ) Tj T*
+(Domeyni pod 95% zdrave   | 5 br.              | 03-Backend-Ecosystems \(70.9% zdrave  288 . | Iziskva profilaktika na linkovete         ) Tj T*
+(Domeyni pod 95% zdrave   | 5 br.              | 05-QA-And-Test-Automation \(77.6% zdrave  . | Iziskva profilaktika na linkovete         ) Tj T*
+(Domeyni pod 95% zdrave   | 5 br.              | 07-Game-Development \(0.0% zdrave  44 schu. | Iziskva profilaktika na linkovete         ) Tj T*
+(Promeneni faylove \(24ch\) | 0 br.              |                                            | Nyama promeneni faylove prez poslednite 2.) Tj T*
+(CRUD operatsii \(sesiya\)  | 0 br.              |                                            | Nyama izvarsheni CRUD operatsii v tazi se.) Tj T*
 ET
 endstream
 endobj
 xref
-0 10
+0 8
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000129 00000 n 
-0000000197 00000 n 
-0000000323 00000 n 
-0000006762 00000 n 
-0000006888 00000 n 
-0000013542 00000 n 
-0000013668 00000 n 
+0000000123 00000 n 
+0000000191 00000 n 
+0000000317 00000 n 
+0000007839 00000 n 
+0000007965 00000 n 
 trailer
-<< /Size 10 /Root 1 0 R >>
+<< /Size 8 /Root 1 0 R >>
 startxref
-14953
+14455
 %%EOF

@@ -1,8 +1,11 @@
-﻿namespace LinkUnifier;
+﻿using System.Text;
+
+namespace LinkUnifier;
 
 /// <summary>
 /// Абстрактен базов клас за всички одитни категории с проблемни списъци.
-/// Съдържа единствената формула за HealthPercent и QA проверка на консистентността.
+/// Генерира единен отчет: отгоре съкратен преглед по модули/подпапки (вкл. при 0 проблема),
+/// а отдолу детайлни таблици групирани по Модул -> Папка -> Подпапка (брой) -> Файл.
 /// </summary>
 public abstract class AuditCategoryBase : IHealthScoredCategory
 {
@@ -17,7 +20,6 @@ public abstract class AuditCategoryBase : IHealthScoredCategory
     public int TotalCount { get; protected set; }
     public IReadOnlyList<string[]> DetailRows { get; protected set; } = Array.Empty<string[]>();
 
-    // Единствена формула за Здраве (%) в цялата програма — 0 магически числа!
     public double HealthPercent
     {
         get
@@ -28,18 +30,139 @@ public abstract class AuditCategoryBase : IHealthScoredCategory
         }
     }
 
-    // Вградена QA самопроверка: броят в обобщената таблица == броя редове в детайлния файл!
     public bool IsConsistent => DetailRows.Count == ProblemCount;
 
     public virtual CategoryReportDocument ToReportDocument(string timestamp)
     {
-        var rows = DetailRows.Count > 0
-            ? DetailRows.Select(r => r.ToList()).ToList()
-            : new List<List<string>> { new() { EmptyMessage } };
+        var summaryHeaders = new List<string> { "Модул (Домейн) / Подпапка", "Засегнати елементи", "Проблеми", "Общо проверени", "Здраве" };
+        var summaryRows = new List<List<string>>();
 
-        var headers = DetailRows.Count > 0
-            ? TableHeaders.ToList()
-            : new List<string> { "Статус" };
+        if (DetailRows.Count == 0)
+        {
+            summaryRows.Add(new List<string>
+            {
+                DisplayName,
+                "0 бр.",
+                "0",
+                TotalCount > 0 ? TotalCount.ToString() : "—",
+                $"{HealthPercent:F1}%"
+            });
+
+            return new CategoryReportDocument
+            {
+                FileSlug = Slug,
+                CategoryName = DisplayName,
+                Title = $"{ReportTitlePrefix} — {timestamp}",
+                Subtitle = $"Категория: {DisplayName} | Проблемни: 0 / Общо: {TotalCount} | Здраве: {HealthPercent:F1}%",
+                Headers = summaryHeaders,
+                Rows = summaryRows,
+                FooterNote = EmptyMessage,
+                RawPreformattedBlocks = new List<string> { EmptyMessage }
+            };
+        }
+
+        // Групиране по Модул (Домейн) -> Папка -> Подпапка -> Файл
+        var parsedItems = DetailRows.Select(r =>
+        {
+            string rawPath = (r.Length > 0 ? r[0] : "").Replace('\\', '/');
+            var parts = rawPath.Split('/', StringSplitOptions.RemoveEmptyEntries);
+            string domain = parts.Length > 0 ? parts[0] : "(Корен)";
+            string folder = parts.Length > 2 ? parts[1] : (parts.Length == 2 ? "(Основна папка)" : "(Корен)");
+            string subFolder = parts.Length > 3 ? string.Join("/", parts.Skip(2).Take(parts.Length - 3)) : "";
+            string fileName = parts.Length > 0 ? parts[^1] : rawPath;
+            return new { RawPath = rawPath, Domain = domain, Folder = folder, SubFolder = subFolder, FileName = fileName, Row = r };
+        }).ToList();
+
+        // 1. Съкратена таблица отгоре (по Модул / Подпапка)
+        foreach (var domGrp in parsedItems.GroupBy(x => x.Domain).OrderBy(g => g.Key, StringComparer.OrdinalIgnoreCase))
+        {
+            int distinctFiles = domGrp.Select(x => x.RawPath).Distinct(StringComparer.OrdinalIgnoreCase).Count();
+            summaryRows.Add(new List<string>
+            {
+                domGrp.Key,
+                $"{distinctFiles} бр.",
+                domGrp.Count().ToString(),
+                "—",
+                "—"
+            });
+
+            var subGroups = domGrp
+                .GroupBy(x => string.IsNullOrEmpty(x.SubFolder) ? x.Folder : $"{x.Folder}/{x.SubFolder}")
+                .OrderBy(g => g.Key, StringComparer.OrdinalIgnoreCase);
+
+            foreach (var sg in subGroups)
+            {
+                if (sg.Key == "(Основна папка)" || sg.Key == "(Корен)") continue;
+                int subFiles = sg.Select(x => x.RawPath).Distinct(StringComparer.OrdinalIgnoreCase).Count();
+                summaryRows.Add(new List<string>
+                {
+                    $"  ├─ {sg.Key}",
+                    $"{subFiles} бр.",
+                    sg.Count().ToString(),
+                    "—",
+                    "—"
+                });
+            }
+        }
+
+        summaryRows.Add(new List<string>
+        {
+            "ОБЩО ЗА КАТЕГОРИЯТА",
+            $"{parsedItems.Select(x => x.RawPath).Distinct(StringComparer.OrdinalIgnoreCase).Count()} бр.",
+            ProblemCount.ToString(),
+            TotalCount.ToString(),
+            $"{HealthPercent:F1}%"
+        });
+
+        // 2. Детайлни групирани таблици отдолу: Модул -> Папка -> Подпапка (брой) -> Файл -> Таблица без колоната за път
+        var sb = new StringBuilder();
+        bool hasSubColumns = TableHeaders.Length > 1;
+        string[] subHeaders = hasSubColumns ? TableHeaders.Skip(1).ToArray() : new[] { "#", "Елемент" };
+
+        foreach (var domGrp in parsedItems.GroupBy(x => x.Domain).OrderBy(g => g.Key, StringComparer.OrdinalIgnoreCase))
+        {
+            sb.AppendLine(new string('=', 105));
+            sb.AppendLine($"МОДУЛ (ДОМЕЙН): {domGrp.Key} ({domGrp.Count()} бр.)");
+            sb.AppendLine(new string('=', 105));
+
+            if (!hasSubColumns)
+            {
+                // Списъчни категории (напр. 05-empty-folders, 05b-missing-readme, 05c-unindexed, 07a/b/c)
+                foreach (var folderGrp in domGrp.GroupBy(x => new { x.Folder, x.SubFolder }).OrderBy(g => g.Key.Folder).ThenBy(g => g.Key.SubFolder))
+                {
+                    string subLabel = string.IsNullOrEmpty(folderGrp.Key.SubFolder) ? "няма" : folderGrp.Key.SubFolder;
+                    sb.AppendLine();
+                    sb.AppendLine($"Папка: {folderGrp.Key.Folder} -> Подпапка: {subLabel} ({folderGrp.Count()} бр.)");
+                    sb.AppendLine(new string('-', 95));
+                    int idx = 1;
+                    foreach (var item in folderGrp.OrderBy(x => x.FileName, StringComparer.OrdinalIgnoreCase))
+                    {
+                        sb.AppendLine($"  {idx,3}. {item.FileName}");
+                        idx++;
+                    }
+                }
+                sb.AppendLine();
+                continue;
+            }
+
+            // Таблични категории (04b-broken-anchors, 04-wrong-relative-paths, 09-missing-target-files)
+            var fileGroups = domGrp
+                .GroupBy(x => new { x.Folder, x.SubFolder, x.FileName, x.RawPath })
+                .OrderBy(g => g.Key.Folder, StringComparer.OrdinalIgnoreCase)
+                .ThenBy(g => g.Key.SubFolder, StringComparer.OrdinalIgnoreCase)
+                .ThenBy(g => g.Key.FileName, StringComparer.OrdinalIgnoreCase);
+
+            foreach (var fg in fileGroups)
+            {
+                string subLabel = string.IsNullOrEmpty(fg.Key.SubFolder) ? "основна" : fg.Key.SubFolder;
+                sb.AppendLine();
+                sb.AppendLine($"Папка: {fg.Key.Folder} -> Подпапка: {subLabel} ({fg.Count()} бр.) — Файл: {fg.Key.FileName}");
+
+                var fileRows = fg.Select(x => x.Row.Skip(1).ToArray()).ToList();
+                AppendCompactSubTable(sb, subHeaders, fileRows);
+            }
+            sb.AppendLine();
+        }
 
         return new CategoryReportDocument
         {
@@ -47,9 +170,60 @@ public abstract class AuditCategoryBase : IHealthScoredCategory
             CategoryName = DisplayName,
             Title = $"{ReportTitlePrefix} — {timestamp}",
             Subtitle = $"Категория: {DisplayName} | Проблемни: {ProblemCount} / Общо: {TotalCount} | Здраве: {HealthPercent:F1}%",
-            Headers = headers,
-            Rows = rows,
-            FooterNote = DetailRows.Count == 0 ? EmptyMessage : $"Общо записи: {DetailRows.Count}"
+            Headers = summaryHeaders,
+            Rows = summaryRows,
+            FooterNote = $"Общо записи: {DetailRows.Count}",
+            RawPreformattedBlocks = new List<string> { sb.ToString() }
         };
+    }
+
+    private static void AppendCompactSubTable(StringBuilder sb, string[] headers, List<string[]> rows)
+    {
+        int[] maxCap = headers.Length == 3 ? new[] { 6, 48, 45 } : new[] { 35, 35, 35 };
+        int[] widths = Enumerable.Range(0, headers.Length)
+            .Select(c =>
+            {
+                int cap = c < maxCap.Length ? maxCap[c] : 40;
+                int dataMax = rows.Count == 0 ? 0 : rows.Max(r => c < r.Length ? r[c].Length : 0);
+                return Math.Min(cap, Math.Max(headers[c].Length, dataMax));
+            })
+            .ToArray();
+
+        string headerLine = string.Join(" | ", Enumerable.Range(0, widths.Length)
+            .Select(i => headers[i].PadRight(widths[i])));
+        sb.AppendLine(new string('-', headerLine.Length));
+        sb.AppendLine(headerLine);
+        sb.AppendLine(new string('-', headerLine.Length));
+
+        foreach (var row in rows)
+        {
+            var wrappedCols = Enumerable.Range(0, widths.Length)
+                .Select(i => WrapCell(i < row.Length ? row[i] : "", widths[i]))
+                .ToList();
+
+            int maxLines = wrappedCols.Max(c => c.Count);
+            for (int lineIdx = 0; lineIdx < maxLines; lineIdx++)
+            {
+                sb.AppendLine(string.Join(" | ", Enumerable.Range(0, widths.Length)
+                    .Select(colIdx => lineIdx < wrappedCols[colIdx].Count
+                        ? wrappedCols[colIdx][lineIdx]
+                        : new string(' ', widths[colIdx]))));
+            }
+        }
+        sb.AppendLine(new string('-', headerLine.Length));
+    }
+
+    private static List<string> WrapCell(string text, int width)
+    {
+        text = (text ?? "").Replace("\r", "").Replace("\n", " ");
+        if (text.Length <= width) return new List<string> { text.PadRight(width) };
+
+        var lines = new List<string>();
+        for (int i = 0; i < text.Length; i += width)
+        {
+            string chunk = text.Substring(i, Math.Min(width, text.Length - i));
+            lines.Add(chunk.PadRight(width));
+        }
+        return lines;
     }
 }

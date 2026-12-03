@@ -70,7 +70,7 @@ public static class StructureDomainTableBuilder
         string modeTag = foldersOnly ? "СЪКРАТЕН (ДОМЕЙНИ И ПОДПАПКИ)" : "ПЪЛЕН ДЕТАЙЛЕН ИЗГЛЕД";
 
         sb.AppendLine(domainDivider);
-        sb.AppendLine($"🌐 СТРУКТУРНА РАЗБИВКА ПО ДОМЕЙНИ — {modeTag} (NAVBAR | FOOTER | COPYRIGHT © | СЪДЪРЖАНИЕ | КАРТА | ЗДРАВЕ %)");
+        sb.AppendLine($" СТРУКТУРНА РАЗБИВКА ПО ДОМЕЙНИ — {modeTag} (NAVBAR | FOOTER | COPYRIGHT © | СЪДЪРЖАНИЕ | КАРТА | ЗДРАВЕ %)");
         sb.AppendLine(domainDivider);
         sb.AppendLine(string.Format("{0,-" + Col1Width + "} | {1,5} | {2,11} | {3,11} | {4,11} | {5,11} | {6,11} | {7,7}",
             foldersOnly ? "Домейн / Подпапка (Модул)" : "Домейн / Подпапка / Файл",

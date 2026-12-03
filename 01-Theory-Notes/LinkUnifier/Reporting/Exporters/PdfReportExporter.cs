@@ -23,44 +23,68 @@ public sealed class PdfReportExporter : IReportExporter
         var lines = new List<string>
         {
             ToPdfSafeAscii(doc.Title),
-            new string('=', 115)
+            new string('=', 155)
         };
         if (!string.IsNullOrWhiteSpace(doc.Subtitle))
         {
             lines.Add(ToPdfSafeAscii(doc.Subtitle));
-            lines.Add(new string('-', 115));
+            lines.Add(new string('-', 155));
         }
 
-        if (doc.Rows.Count == 0)
+        if (doc.Rows.Count == 0 && doc.RawPreformattedBlocks.Count == 0)
         {
             lines.Add(ToPdfSafeAscii(string.IsNullOrWhiteSpace(doc.FooterNote) ? "No records." : doc.FooterNote));
             return lines;
         }
 
-        int[] widths = Enumerable.Range(0, doc.Headers.Count)
-            .Select(c => Math.Min(45, Math.Max(ToPdfSafeAscii(doc.Headers[c]).Length,
-                doc.Rows.Max(r => c < r.Count ? ToPdfSafeAscii(r[c]).Length : 0))))
-            .ToArray();
+        if (doc.Headers.Count > 0 && doc.Rows.Count > 0)
+        {
+            int maxW = doc.Headers.Count <= 3 ? 75 : 42;
+            int[] widths = Enumerable.Range(0, doc.Headers.Count)
+                .Select(c => Math.Min(maxW, Math.Max(ToPdfSafeAscii(doc.Headers[c]).Length,
+                    doc.Rows.Max(r => c < r.Count ? ToPdfSafeAscii(r[c]).Length : 0))))
+                .ToArray();
 
-        string FormatLine(IReadOnlyList<string> cells) =>
-            string.Join(" | ", Enumerable.Range(0, widths.Length).Select(i =>
+            string FormatLine(IReadOnlyList<string> cells) =>
+                string.Join(" | ", Enumerable.Range(0, widths.Length).Select(i =>
+                {
+                    string val = i < cells.Count ? ToPdfSafeAscii(cells[i]) : "";
+                    if (val.Length > widths[i]) val = val[..(widths[i] - 1)] + ".";
+                    return val.PadRight(widths[i]);
+                }));
+
+            string hdr = FormatLine(doc.Headers);
+            lines.Add(hdr);
+            lines.Add(new string('-', hdr.Length));
+            foreach (var r in doc.Rows)
+                lines.Add(FormatLine(r));
+        }
+
+        foreach (var block in doc.RawPreformattedBlocks)
+        {
+            if (string.IsNullOrWhiteSpace(block)) continue;
+            lines.Add("");
+            foreach (var rawLine in block.Split(new[] { "\r\n", "\n" }, StringSplitOptions.None))
             {
-                string val = i < cells.Count ? ToPdfSafeAscii(cells[i]) : "";
-                if (val.Length > widths[i]) val = val[..(widths[i] - 1)] + ".";
-                return val.PadRight(widths[i]);
-            }));
+                string safe = ToPdfSafeAscii(rawLine);
+                if (safe.Length <= 165)
+                {
+                    lines.Add(safe);
+                }
+                else
+                {
+                    for (int i = 0; i < safe.Length; i += 165)
+                        lines.Add(safe.Substring(i, Math.Min(165, safe.Length - i)));
+                }
+            }
+        }
 
-        string hdr = FormatLine(doc.Headers);
-        lines.Add(hdr);
-        lines.Add(new string('-', hdr.Length));
-        foreach (var r in doc.Rows)
-            lines.Add(FormatLine(r));
         return lines;
     }
 
     private static void WriteSimplePdf(string path, List<string> allLines)
     {
-        const int linesPerPage = 44;
+        const int linesPerPage = 52;
         var pages = allLines.Chunk(linesPerPage).ToList();
         if (pages.Count == 0) pages.Add(new[] { "Empty report" });
 
@@ -79,7 +103,7 @@ public sealed class PdfReportExporter : IReportExporter
             objects.Add($"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents {contentId} 0 R >>");
 
             var streamSb = new StringBuilder();
-            streamSb.AppendLine("BT /F1 8 Tf 28 565 Td 11 TL");
+            streamSb.AppendLine("BT /F1 6.8 Tf 20 572 Td 9.8 TL");
             foreach (var line in pages[p])
             {
                 string escaped = line.Replace("\\", "\\\\").Replace("(", "\\(").Replace(")", "\\)");

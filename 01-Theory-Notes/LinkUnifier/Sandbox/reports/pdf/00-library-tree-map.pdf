@@ -12,27 +12,27 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
 endobj
 5 0 obj
-<< /Length 1643 >>
+<< /Length 1684 >>
 stream
-BT /F1 8 Tf 28 565 Td 11 TL
-(KARTA NA STRUKTURATA NA BIBLIOTEKATA  sryada, 2026-12-02 20:41:16) Tj T*
-(===================================================================================================================) Tj T*
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(KARTA NA STRUKTURATA NA BIBLIOTEKATA  sryada, 2026-12-02 23:42:41) Tj T*
+(===========================================================================================================================================================) Tj T*
 (Yerarhiya na domeyni, podpapki i .md urotsi) Tj T*
-(-------------------------------------------------------------------------------------------------------------------) Tj T*
-(Nivo | Pat                                           | README.md | Broy urotsi) Tj T*
-(------------------------------------------------------------------------------) Tj T*
-(0    | ActiveNotes                                   | Ne        | 0          ) Tj T*
-(1    | ActiveNotes/00-Learning-Roadmaps              | Da        | 5          ) Tj T*
-(2    | ActiveNotes/00-Learning-Roadmaps/01-Personal. | Da        | 5          ) Tj T*
-(1    | ActiveNotes/01-Core-Tools-And-Fundamentals    | Da        | 0          ) Tj T*
-(2    | ActiveNotes/01-Core-Tools-And-Fundamentals/C. | Da        | 5          ) Tj T*
-(1    | ActiveNotes/03-Backend-Ecosystems             | Da        | 0          ) Tj T*
-(2    | ActiveNotes/03-Backend-Ecosystems/Python-Scr. | Da        | 0          ) Tj T*
-(3    | ActiveNotes/03-Backend-Ecosystems/Python-Scr. | Da        | 21         ) Tj T*
-(3    | ActiveNotes/03-Backend-Ecosystems/Python-Scr. | Da        | 15         ) Tj T*
-(1    | ActiveNotes/05-QA-And-Test-Automation         | Da        | 0          ) Tj T*
-(2    | ActiveNotes/05-QA-And-Test-Automation/01-QA-. | Da        | 17         ) Tj T*
-(1    | ActiveNotes/07-Game-Development               | Da        | 0          ) Tj T*
+(-----------------------------------------------------------------------------------------------------------------------------------------------------------) Tj T*
+(Nivo | Pat                                        | README.md | Broy urotsi) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(0    | ActiveNotes                                | Ne        | 0          ) Tj T*
+(1    | ActiveNotes/00-Learning-Roadmaps           | Da        | 5          ) Tj T*
+(2    | ActiveNotes/00-Learning-Roadmaps/01-Perso. | Da        | 5          ) Tj T*
+(1    | ActiveNotes/01-Core-Tools-And-Fundamentals | Da        | 0          ) Tj T*
+(2    | ActiveNotes/01-Core-Tools-And-Fundamental. | Da        | 5          ) Tj T*
+(1    | ActiveNotes/03-Backend-Ecosystems          | Da        | 0          ) Tj T*
+(2    | ActiveNotes/03-Backend-Ecosystems/Python-. | Da        | 0          ) Tj T*
+(3    | ActiveNotes/03-Backend-Ecosystems/Python-. | Da        | 21         ) Tj T*
+(3    | ActiveNotes/03-Backend-Ecosystems/Python-. | Da        | 15         ) Tj T*
+(1    | ActiveNotes/05-QA-And-Test-Automation      | Da        | 0          ) Tj T*
+(2    | ActiveNotes/05-QA-And-Test-Automation/01-. | Da        | 17         ) Tj T*
+(1    | ActiveNotes/07-Game-Development            | Da        | 0          ) Tj T*
 ET
 endstream
 endobj
@@ -47,5 +47,5 @@ xref
 trailer
 << /Size 6 /Root 1 0 R >>
 startxref
-2005
+2046
 %%EOF

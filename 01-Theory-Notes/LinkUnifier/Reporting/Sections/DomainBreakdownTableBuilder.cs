@@ -19,7 +19,7 @@ public static class DomainBreakdownTableBuilder
         string modeTag = foldersOnly ? "СЪКРАТЕН (ДОМЕЙНИ И ПОДПАПКИ)" : "ПЪЛЕН ДЕТАЙЛЕН ИЗГЛЕД";
 
         sb.AppendLine(domainDivider);
-        sb.AppendLine($"🌐 РАЗБИВКА НА ЛИНКОВЕ ПО ДОМЕЙНИ — {modeTag} (ВАЛИДНИ | В РАЗР. | СЧУП. ЛИНК | СЧУП. # | ВЪНШНИ URL | ЗДРАВЕ %)");
+        sb.AppendLine($"РАЗБИВКА НА ЛИНКОВЕ ПО ДОМЕЙНИ — {modeTag} (ВАЛИДНИ | В РАЗР. | СЧУП. ЛИНК | СЧУП. # | ВЪНШНИ URL | ЗДРАВЕ %)");
         sb.AppendLine(domainDivider);
         sb.AppendLine(string.Format("{0,-" + Col1Width + "} | {1,5} | {2,7} | {3,7} | {4,10} | {5,8} | {6,10} | {7,6} | {8,7}",
             foldersOnly ? "Домейн / Подпапка (Модул)" : "Домейн / Подпапка / Файл",

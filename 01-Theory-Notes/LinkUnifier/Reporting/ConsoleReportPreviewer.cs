@@ -54,7 +54,7 @@ public static class ConsoleReportPreviewer
         var sb = new StringBuilder();
         sb.AppendLine();
         sb.AppendLine($"🕒 Генериран: {ts}");
-        StructureDomainTableBuilder.Append(sb, tree, stats, snapshot.Health, paths.RootNotesDir, enc);
+        StructureDomainTableBuilder.Append(sb, tree, stats, snapshot.Health, paths.RootNotesDir, enc, foldersOnly: true);
         Console.Write(sb.ToString());
         PrintQaWarningsIfAny(snapshot);
         Console.WriteLine($"💾 Отчетите са обновени и запазени в: {paths.ToolFolderName}/{cfg.ReportsFolderName}/{cfg.SummaryReportFile}");
@@ -97,7 +97,7 @@ public static class ConsoleReportPreviewer
         var sb = new StringBuilder();
         sb.AppendLine();
         sb.AppendLine($"🕒 Генериран: {ts}");
-        DomainBreakdownTableBuilder.Append(sb, tree, stats, snapshot.Health);
+        DomainBreakdownTableBuilder.Append(sb, tree, stats, snapshot.Health, foldersOnly: true);
         Console.Write(sb.ToString());
         PrintQaWarningsIfAny(snapshot);
         Console.WriteLine();

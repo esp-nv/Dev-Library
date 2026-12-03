@@ -1,3 +1,5 @@
+using System.Text;
+
 namespace LinkUnifier;
 
 public sealed class DetailReportsWriter : BaseReportWriter
@@ -17,12 +19,18 @@ public sealed class DetailReportsWriter : BaseReportWriter
             File.Delete(oldFile);
         }
 
+        Encoding enc = TreeScanner.ResolveEncoding(cfg.FileEncoding);
         string toolDir = Directory.GetParent(reportsDir)?.FullName ?? "";
-        string rootNotesDir = Directory.GetParent(toolDir)?.FullName ?? Directory.GetCurrentDirectory();
+        string rootNotesDir = !string.IsNullOrWhiteSpace(rootTree.FullPath) && Directory.Exists(rootTree.FullPath)
+    ? rootTree.FullPath
+    : (Directory.GetParent(toolDir)?.FullName ?? Directory.GetCurrentDirectory());
+
+
         string ts = GetBulgarianTimestamp();
 
         // Единствен източник на истината (Single Source of Truth)
         var snapshot = UnifiedAuditEngine.Run(rootTree, stats, rootNotesDir, reportsDir, cfg, ts);
+        ExternalLinkCollector.CollectAll(rootNotesDir, stats, cfg, enc);
 
         foreach (var warning in snapshot.QaConsistencyWarnings)
             Console.WriteLine($"⚠️ {warning}");
@@ -33,7 +41,7 @@ public sealed class DetailReportsWriter : BaseReportWriter
 
         var documents = new List<CategoryReportDocument>
         {
-            SummaryOverviewCategory.Build(snapshot, stats),
+            SummaryOverviewCategory.Build(snapshot, rootTree, stats, rootNotesDir, enc),
             LibraryTreeMapCategory.Build(rootTree, ts),
             SimpleListCategoryFactory.FromItems("01-approved-links", "01/ Одобрени промени", $"ОДОБРЕНИ И ПРИЛОЖЕНИ ПРОМЕНИ — {ts}", "Промяна", stats.ApprovedLog, "Няма одобрени промени при това пускане."),
             SimpleListCategoryFactory.FromItems("02-deleted-lines", "02/ Изтрити редове", $"ИЗТРИТИ ОСТАРЕЛИ РЕДОВЕ — {ts}", "Изтрит ред", stats.DeletedLinesLog, "Няма изтрити редове при това пускане."),
@@ -41,7 +49,9 @@ public sealed class DetailReportsWriter : BaseReportWriter
             SimpleListCategoryFactory.FromItems("06-crud-operations-report", "06/ CRUD операции", $"CRUD ОПЕРАЦИИ ПО ФАЙЛОВЕ И ПАПКИ — {ts}", "Операция", stats.CrudLog, "Няма извършени CRUD операции при това пускане."),
             SimpleListCategoryFactory.FromItems("07-nav-sync-report", "07/ Navbar и Footer", $"СИНХРОНИЗИРАНИ NAVBAR И FOOTER — {ts}", "Синхронизиран файл", stats.NavSyncLog, "Няма променени Navbar/Footer файлове."),
             SimpleListCategoryFactory.FromItems("08-in-progress-report", "08/ В разработка", $"МАРКИРАНИ В ПРОЦЕС / ЗА ДОБАВЯНЕ — {ts}", "Елемент", inProgressList, "Няма маркирани елементи 'в процес'."),
-            RecommendationsCategory.Build(stats, snapshot.Health, ts)
+            RecommendationsCategory.Build(stats, snapshot.Health, ts),
+            DomainBreakdownsCategory.BuildLinksBreakdown(rootTree, stats, snapshot.Health, ts),
+            DomainBreakdownsCategory.BuildStructureBreakdown(rootTree, stats, snapshot.Health, rootNotesDir, enc, ts)
         };
 
         // Генерира автоматично всички 9 ООП категории (04, 04b, 05, 05b, 05c, 07a, 07b, 07c, 09)

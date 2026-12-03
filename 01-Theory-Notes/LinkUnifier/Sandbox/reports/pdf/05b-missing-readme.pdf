@@ -3,7 +3,7 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [ 4 0 R ] /Count 1 >>
+<< /Type /Pages /Kids [ 4 0 R 6 0 R ] /Count 2 >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Courier >>
@@ -12,38 +12,101 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
 endobj
 5 0 obj
-<< /Length 1086 >>
+<< /Length 3700 >>
 stream
-BT /F1 8 Tf 28 565 Td 11 TL
-(PAPKI BEZ README.MD  sryada, 2026-12-02 20:41:16) Tj T*
-(===================================================================================================================) Tj T*
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(PAPKI BEZ README.MD  sryada, 2026-12-02 23:42:41) Tj T*
+(===========================================================================================================================================================) Tj T*
 (Kategoriya: Papki bez README.md | Problemni: 10 / Obshto: 11 | Zdrave: 9.1%) Tj T*
-(-------------------------------------------------------------------------------------------------------------------) Tj T*
-(Direktoriya                                  ) Tj T*
-(---------------------------------------------) Tj T*
-(00-Learning-Roadmaps                         ) Tj T*
-(00-Learning-Roadmaps/01-Personal-Checklists  ) Tj T*
-(01-Core-Tools-And-Fundamentals               ) Tj T*
-(01-Core-Tools-And-Fundamentals/Course-Intro-.) Tj T*
-(03-Backend-Ecosystems                        ) Tj T*
-(03-Backend-Ecosystems/Python-Scripting       ) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(03-Backend-Ecosystems/Python-Scripting/Modul.) Tj T*
-(05-QA-And-Test-Automation                    ) Tj T*
-(05-QA-And-Test-Automation/01-QA-Automation   ) Tj T*
+(-----------------------------------------------------------------------------------------------------------------------------------------------------------) Tj T*
+(Modul \(Domeyn\) / Podpapka      | Zasegnati elementi | Problemi | Obshto provereni | Zdrave) Tj T*
+(------------------------------------------------------------------------------------------) Tj T*
+(00-Learning-Roadmaps           | 2 br.              | 2        |                  |       ) Tj T*
+(01-Core-Tools-And-Fundamentals | 2 br.              | 2        |                  |       ) Tj T*
+(03-Backend-Ecosystems          | 4 br.              | 4        |                  |       ) Tj T*
+(   Python-Scripting            | 2 br.              | 2        |                  |       ) Tj T*
+(05-QA-And-Test-Automation      | 2 br.              | 2        |                  |       ) Tj T*
+(OBShtO ZA KATEGORIYaTA         | 10 br.             | 10       | 11               | 9.1%  ) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
+(MODUL \(DOMEYN\): 00-Learning-Roadmaps \(2 br.\)) Tj T*
+(=========================================================================================================) Tj T*
+() Tj T*
+(Papka: \(Koren\) -> Podpapka: nyama \(1 br.\)) Tj T*
+(-----------------------------------------------------------------------------------------------) Tj T*
+(    1. 00-Learning-Roadmaps) Tj T*
+() Tj T*
+(Papka: \(Osnovna papka\) -> Podpapka: nyama \(1 br.\)) Tj T*
+(-----------------------------------------------------------------------------------------------) Tj T*
+(    1. 01-Personal-Checklists) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
+(MODUL \(DOMEYN\): 01-Core-Tools-And-Fundamentals \(2 br.\)) Tj T*
+(=========================================================================================================) Tj T*
+() Tj T*
+(Papka: \(Koren\) -> Podpapka: nyama \(1 br.\)) Tj T*
+(-----------------------------------------------------------------------------------------------) Tj T*
+(    1. 01-Core-Tools-And-Fundamentals) Tj T*
+() Tj T*
+(Papka: \(Osnovna papka\) -> Podpapka: nyama \(1 br.\)) Tj T*
+(-----------------------------------------------------------------------------------------------) Tj T*
+(    1. Course-Intro-And-Setup) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
+(MODUL \(DOMEYN\): 03-Backend-Ecosystems \(4 br.\)) Tj T*
+(=========================================================================================================) Tj T*
+() Tj T*
+(Papka: \(Koren\) -> Podpapka: nyama \(1 br.\)) Tj T*
+(-----------------------------------------------------------------------------------------------) Tj T*
+(    1. 03-Backend-Ecosystems) Tj T*
+() Tj T*
+(Papka: \(Osnovna papka\) -> Podpapka: nyama \(1 br.\)) Tj T*
+(-----------------------------------------------------------------------------------------------) Tj T*
+(    1. Python-Scripting) Tj T*
+() Tj T*
+(Papka: Python-Scripting -> Podpapka: nyama \(2 br.\)) Tj T*
+(-----------------------------------------------------------------------------------------------) Tj T*
+(    1. Module-03-OOP) Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 824 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(    2. Module-06-Django-Advanced) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
+(MODUL \(DOMEYN\): 05-QA-And-Test-Automation \(2 br.\)) Tj T*
+(=========================================================================================================) Tj T*
+() Tj T*
+(Papka: \(Koren\) -> Podpapka: nyama \(1 br.\)) Tj T*
+(-----------------------------------------------------------------------------------------------) Tj T*
+(    1. 05-QA-And-Test-Automation) Tj T*
+() Tj T*
+(Papka: \(Osnovna papka\) -> Podpapka: nyama \(1 br.\)) Tj T*
+(-----------------------------------------------------------------------------------------------) Tj T*
+(    1. 01-QA-Automation) Tj T*
+() Tj T*
+() Tj T*
 ET
 endstream
 endobj
 xref
-0 6
+0 8
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000117 00000 n 
-0000000185 00000 n 
-0000000311 00000 n 
+0000000123 00000 n 
+0000000191 00000 n 
+0000000317 00000 n 
+0000004068 00000 n 
+0000004194 00000 n 
 trailer
-<< /Size 6 /Root 1 0 R >>
+<< /Size 8 /Root 1 0 R >>
 startxref
-1448
+5068
 %%EOF

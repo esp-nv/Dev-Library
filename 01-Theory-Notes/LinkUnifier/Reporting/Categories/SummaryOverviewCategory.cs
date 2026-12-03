@@ -1,8 +1,15 @@
-﻿namespace LinkUnifier;
+﻿using System.Text;
+
+namespace LinkUnifier;
 
 public static class SummaryOverviewCategory
 {
-    public static CategoryReportDocument Build(UnifiedAuditSnapshot snapshot, AuditStats stats)
+    public static CategoryReportDocument Build(
+        UnifiedAuditSnapshot snapshot,
+        FolderNode rootTree,
+        AuditStats stats,
+        string rootNotesDir,
+        Encoding enc)
     {
         var missingFilesCat = snapshot.GetCategory<MissingTargetFilesCategory>();
         var wrongPathsCat = snapshot.GetCategory<WrongRelativePathsCategory>();
@@ -21,7 +28,7 @@ public static class SummaryOverviewCategory
 
         int inProgressNewCount = stats.RejectedLog.Count(r => r.Contains(LibraryConstants.InProgressMarkerUpper));
 
-        double domainsHealth = snapshot.TotalDomains == 0 ? 100.0 : 100.0;
+        double domainsHealth = 100.0;
         double modulesHealth = snapshot.TotalModules == 0
             ? 100.0
             : ((snapshot.TotalModules - emptyFoldersCat.ProblemCount) * 100.0) / snapshot.TotalModules;
@@ -45,14 +52,23 @@ public static class SummaryOverviewCategory
             new() { "Структура (Nav/Foot/©/TOC/Map)", $"{structFull}/{structMiss}/{structSkip}/{structApp}", $"{structHealth:F1}%", "00-summary-report" }
         };
 
+        // Съкратените таблици (единствено по категории, домейни и подпапки — без .md файлове)
+        var compactSb = new StringBuilder();
+        LinksCategoryTableBuilder.Append(compactSb, stats);
+        StructureCategoryTableBuilder.Append(compactSb, stats, snapshot.Health);
+        DomainBreakdownTableBuilder.Append(compactSb, rootTree, stats, snapshot.Health, foldersOnly: true);
+        StructureDomainTableBuilder.Append(compactSb, rootTree, stats, snapshot.Health, rootNotesDir, enc, foldersOnly: true);
+        RecommendationsSectionBuilder.Append(compactSb, stats, snapshot.Health);
+
         return new CategoryReportDocument
         {
             FileSlug = "00-summary-report",
             CategoryName = "00/ Общо одитно резюме",
             Title = $"ОБЩО ОДИТНО РЕЗЮМЕ — {snapshot.Timestamp}",
-            Subtitle = "Обобщена таблица по всички категории на библиотеката",
+            Subtitle = "Обобщена таблица по категории + съкратени разбивки по домейни и подпапки",
             Headers = new List<string> { "Категория", "Брой", "Здраве", "Детайлен отчет" },
-            Rows = rows
+            Rows = rows,
+            RawPreformattedBlocks = new List<string> { compactSb.ToString() }
         };
     }
 }
