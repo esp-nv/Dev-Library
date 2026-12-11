@@ -38,9 +38,24 @@
 * **[04. UI/UX Design, Figma & Accessibility (`UI-UX-Design-And-Figma/`)](UI-UX-Design-And-Figma/README.md)** *(Планирано разширение)*
   * *Обхваща:* Дизайн системи, визуална йерархия, психология на цветовете, Wireframing във Figma и стандарти за достъпност (WCAG 2.2).
 
-* **[05. JavaScript (ES6+) & Модерни SPA Рамки (`JavaScript-And-SPA-Frameworks/`)](JavaScript-And-SPA-Frameworks/README.md)** *(Планирано разширение)*
-  * *Обхваща:* Event Loop, Closures, Async/Await, DOM манипулации и реактивни компонентни рамки (**React / Next.js**, **Vue 3**, **Angular 18+**).
+* **[05. JavaScript (ES6+), Web APIs & Модерни SPA Рамки (`JavaScript-And-SPA-Frameworks/`)](JavaScript-And-SPA-Frameworks/README.md)** *(Планирано разширение)*
+  * *Обхваща:* Модерен ES6+ синтаксис и функционална работа с масиви (`.map()`, `.filter()`, `.reduce()`), **Event Loop**, Closures, Promises & `Async/Await`, DOM манипулации и събития, **Fetch API**, Web Storage и сравнителен преглед на реактивни SPA и SSR рамки (**Vue 3**, **Angular 18+**, **Next.js**).
+    
 
+* **[06. React & React Native Architecture (`React-And-React-Native/`)](React-And-React-Native/README.md)**
+  * *Обхваща:* Декларативна компонентна архитектура (**React Web & React Native Mobile**), JSX, Virtual DOM и Fiber Reconciliation, SPA маршрутизация с **React Router**, форми и валидация с **React Hook Form + Zod**, Custom Hooks, Context API и автентикация, тестване с **Jest / Vitest**, мобилен Flexbox лейаут, локално съхранение (`AsyncStorage` / `SecureStore`), Firebase и нативни хардуерни API-та (камера, GPS, Push известия), GPU анимации и публикация с **EAS Build & Submit**.
+  1. **[00-Intro. React & React Native Ecosystem](React-And-React-Native/00-Intro-React-And-React-Native.md):** Архитектурна съпоставка между React DOM и React Native (Hermes, JSI, Fabric).
+  2. **[01. React Core, JSX & Components](React-And-React-Native/01-00-React-Core-JSX-And-Components.md):** Virtual DOM, Reconciliation, Props, Immutable State, CSS Modules и Styled Components.
+  3. **[02. React Router & SPA Navigation](React-And-React-Native/02-00-React-Router-And-SPA-Navigation.md):** History API, Nested Routes (`<Outlet />`), Params/SearchParams и Route Guards.
+  4. **[03. Forms, Controlled Inputs & Validation](React-And-React-Native/03-00-Forms-And-Validation.md):** Controlled срещу Uncontrolled компоненти, React Hook Form и Zod схеми.
+  5. **[04. React Hooks, Context API & Authentication](React-And-React-Native/04-00-Hooks-Context-And-Authentication.md):** Правила на Hooks, `useEffect` + `AbortController`, Auth Context и защитени заявки.
+  6. **[05. Unit & Component Testing (Jest & Vitest)](React-And-React-Native/05-00-React-Testing-Architecture.md):** Testing Trophy, React Testing Library (`userEvent`) и мрежово мокване с MSW.
+  7. **[06. React Native Core, Flexbox & Navigation](React-And-React-Native/06-00-React-Native-Core-And-Navigation.md):** Нативни примитиви (`View`, `Text`, `Pressable`, `FlatList`), мобилен Flexbox и React Navigation.
+  8. **[07. Mobile State, Persistence, Firebase & Native APIs](React-And-React-Native/07-00-React-Native-Persistence-And-Native-APIs.md):** `AsyncStorage`, `SecureStore`, Firebase Firestore, Permissions, камера, локация и Push нотификации.
+  9. **[08. Animations, Mobile Auth & Production Build/Deploy](React-And-React-Native/08-00-Animations-And-Mobile-Deployment.md):** GPU анимации (`Animated` / `Reanimated`), Mobile Auth Stack и компилиране с EAS.
+
+
+ 
 
 
 ---
