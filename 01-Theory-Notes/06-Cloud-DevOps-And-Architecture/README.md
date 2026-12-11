@@ -8,7 +8,7 @@
 
 ## 🧭 Карта на Подмодулите
 
-* **[01. System Design & Software Architecture (`System-Design-And-Software-Architecture/`)](System-Design-And-Software-Architecture/README.md)**
+### **[01. System Design & Software Architecture (`System-Design-And-Software-Architecture/`)](System-Design-And-Software-Architecture/README.md)**
   * *Обхваща:* Архитектурни стилове (Монолит, Модулен Монолит, Микросървиси, Event-Driven), хоризонтално скалиране и Load Balancing, CAP теорема, Sharding/Replication на бази данни и архитектурни чертежи.
   1. **[01-01. Architectural Styles & Patterns](System-Design-And-Software-Architecture/01-01-Architectural-Styles-And-Patterns.md):** Layered, Clean Architecture, Hexagonal, CQRS и Microservices.
   2. **[01-02. Scalability & Load Balancing](System-Design-And-Software-Architecture/01-02-Scalability-And-Load-Balancing.md):** Scale Up vs. Scale Out, Reverse Proxies, CDN и Stateless дизайн.
@@ -18,17 +18,25 @@
   6. **[01-06. Advanced Database Scaling & Sharding](System-Design-And-Software-Architecture/01-06-Advanced-Database-Scaling-Sharding-Strategies.md):** Master-Slave репликация, Partitioning и Consistent Hashing.
   7. **[01-07. System Design Global Cheat Sheet](System-Design-And-Software-Architecture/01-07-System-Design-Global-Cheat-Sheet.md):** Бърз справочник с метрики, числа и архитектурни решения.
 
-* **[02. Technical SEO, GEO & Core Web Vitals (`Technical-SEO-And-Web-Vitals/`)](Technical-SEO-And-Web-Vitals/README.md)** *(Премести `03-01-00` и `03-01-01` тук)*
-  * *Обхваща:* Обхождане и индексиране от търсачки (`robots.txt`, `sitemap.xml`, `canonical`), структурирани данни (**JSON-LD Schema.org**), Generative Engine Optimization (GEO) за AI търсачки и метрики за скорост (**LCP, INP, CLS**).
-  1. **[03-01-00. Technical SEO, GEO & Meta Tags Архитектура](Technical-SEO-And-Web-Vitals/03-01-00-Technical-SEO-And-Meta-Tags.md):** Как търсачките и AI ботовете индексират уеб приложения.
-  2. **[03-01-01. SEO & Schema.org Синтаксис от Нулата](Technical-SEO-And-Web-Vitals/03-01-01-Syntax-SEO.md):** Готови шаблони за OpenGraph, JSON-LD, `robots.txt` и XML Sitemap.
+### 2. [Вътрешна Архитектура на Кода и Софтуерни Шаблони](Internal-Code-Architecture-And-Patterns/README.md) (`Internal-Code-Architecture-And-Patterns/`)
+*Обхваща:* Микро-архитектура на приложението, чист код и разделяне на отговорностите в C# / ASP.NET Core.
+1. **[00-Intro. Вътрешна Архитектура на Кода](Internal-Code-Architecture-And-Patterns/00-Intro-Internal-Code-Architecture.md):** От трислоен модел към Dependency Inversion.
+2. **[01-00 / 01-01. SOLID Принципи](Internal-Code-Architecture-And-Patterns/01-00-SOLID-Principles.md):** Практически правила и рефакторинг на класове.
+3. **[02-00 / 02-01. Clean Architecture, Onion & Hexagonal](Internal-Code-Architecture-And-Patterns/02-00-Clean-Onion-Hexagonal-Architecture.md):** Слоеве `Domain`, `Application`, `Infrastructure` и `WebApi`.
+4. **[03-00 / 03-01. Domain-Driven Design (DDD)](Internal-Code-Architecture-And-Patterns/03-00-Domain-Driven-Design-DDD.md):** Entities, Value Objects, Aggregates и Domain Events.
+5. **[04-00 / 04-01. CQRS & MediatR](Internal-Code-Architecture-And-Patterns/04-00-CQRS-And-MediatR.md):** Разделяне на команди и заявки.
+6. **[96 – 99. Инженерни Справочници](Internal-Code-Architecture-And-Patterns/97-Category-Cheat-Sheet.md):** Шаблони, анти-шаблони и въпроси за интервю.
 
-* **[03. Docker & Kubernetes (Контейнеризация)](Docker-And-Kubernetes/README.md)** *(Планирано разширение)*
-  * *Обхваща:* Dockerfile Multi-stage builds, Docker Compose, мрежи и томове, Kubernetes Pods, Deployments, Services и Ingress.
+### 3. [Technical SEO, GEO & Core Web Vitals](Technical-SEO-And-Web-Vitals/README.md) (`Technical-SEO-And-Web-Vitals/`)
+*Обхваща:* Индексиране от търсачки и AI ботове, структурирани данни и показатели за уеб производителност.
+1. **[03-01-00. Technical SEO, GEO & Meta Tags](Technical-SEO-And-Web-Vitals/03-01-00-Technical-SEO-GEO-And-Meta-Tags.md):** Архитектура на обхождането.
+2. **[03-01-01. SEO & Schema.org Синтаксис](Technical-SEO-And-Web-Vitals/03-01-01-Syntax-SEO-And-Schema-Org.md):** Готови шаблони за мета тагове и карти на сайта.
 
-* **[04. Cloud Платформи (AWS & Microsoft Azure)](Cloud-Platforms-AWS-And-Azure/README.md)** *(Планирано разширение)*
-  * *Обхваща:* Изчислителни услуги (EC2 / Azure App Service), S3 / Blob Storage, Serverless функции, управлявани бази данни и IAM сигурност.
+### 4. Docker & Kubernetes *(Планирано разширение)*
+*Обхваща:* Multi-stage builds, Docker Compose, мрежи и Kubernetes оркестрация.
 
+### 5. Cloud Платформи — AWS & Azure *(Планирано разширение)*
+*Обхваща:* Изчислителни услуги, обектни хранилища, управлявани бази данни и сигурност.
 
 
 ---
