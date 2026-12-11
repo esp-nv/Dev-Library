@@ -32,10 +32,14 @@
 1. **[03-01-00. Technical SEO, GEO & Meta Tags](Technical-SEO-And-Web-Vitals/03-01-00-Technical-SEO-GEO-And-Meta-Tags.md):** Архитектура на обхождането.
 2. **[03-01-01. SEO & Schema.org Синтаксис](Technical-SEO-And-Web-Vitals/03-01-01-Syntax-SEO-And-Schema-Org.md):** Готови шаблони за мета тагове и карти на сайта.
 
-### 4. Docker & Kubernetes *(Планирано разширение)*
-*Обхваща:* Multi-stage builds, Docker Compose, мрежи и Kubernetes оркестрация.
+### 4. [Docker & Контейнеризация](Docker-Containerization/README.md) (`Docker-Containerization/`)
+*Обхваща:* Контейнери срещу виртуални машини, Images и Layers, оптимизирани Multi-stage `Dockerfile` за ASP.NET Core и Node.js, мрежи, томове (Volumes) и мулти-контейнерни среди с `docker-compose.yml`.
 
-### 5. Cloud Платформи — AWS & Azure *(Планирано разширение)*
+### 5. [Kubernetes Оркестрация](Kubernetes-Orchestration/README.md) (`Kubernetes-Orchestration/`)
+*Обхваща:* Архитектура на Kubernetes клъстера (Control Plane и Worker Nodes), `Pod`, `Deployment`, `Service` (ClusterIP, NodePort, LoadBalancer), `Ingress`, `ConfigMap`, `Secret` и самовъзстановяване (Self-Healing).
+
+
+### 6. Cloud Платформи — AWS & Azure *(Планирано разширение)*
 *Обхваща:* Изчислителни услуги, обектни хранилища, управлявани бази данни и сигурност.
 
 
