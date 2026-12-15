@@ -1,116 +1,128 @@
-[🌐 Домейн: ☁️ 06. Облачна Инфраструктура, DevOps и Системна Арх...](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Системен Дизайн и Софтуерна Архитектура](README.md) | [▶️ Започни от 00-00. Въведение в Software Architecture & Design Patterns](00-00-Software-Architecture-And-Design-Patterns-Intro.md)
+[⬅️ Предишна](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md) | [📂 Текуща папка](README.md) | [➡️ Следваща](01-00-Creational-Design-Patterns.md)
 
 ---
 
-# 🏛️ Системен Дизайн и Софтуерна Архитектура (System Design & Software Architecture)
+# 🏛️ Software Architecture & Design Patterns (Multi-Language Atlas)
 
-Добре дошли в мултиезичния инженерен атлас по **Системен Дизайн и Софтуерна Архитектура**. Директорията обхваща целия спектър от фундаментални принципи за чист код (**SOLID, IoC/DI, Clean & Hexagonal Architecture**) до мащабируеми разпределени системи (**CQRS, Event Sourcing, Saga, Resilience, Distributed Caching, Rate Limiting, Consensus, Observability, Multi-Tenancy и Zero-Trust Security**).
-
-Всяка тема е структурирана като **5-файлов пакет**:
-* **`XX-00`** — Архитектурна теория, диаграми, trade-off матрици и анти-шаблони
-* **`XX-01`** — Продукционна имплементация на **Python 3.11+** + `pytest` тестове
-* **`XX-02`** — Продукционна имплементация на **C# / .NET 8+** + `xUnit` тестове
-* **`XX-03`** — Продукционна имплементация на **JavaScript / Node.js 20+ (ESM)** + `node:test` тестове
-* **`XX-04`** — Продукционна имплементация на **Java 21+** + `JUnit 5` тестове
+**Резюме:** Пълен инженерен справочник по **софтуерна архитектура и шаблони за проектиране** в **20 тематични модула (100 файла)**. Всяка тема съдържа **теоретична и архитектурна основа (`-00`)**, последвана от продукционни имплементации и изолирани unit тестове на **4 индустриални езика**: **Python 3.11+ (`-01`)**, **C# / .NET 8+ (`-02`)**, **JavaScript / Node.js 20+ (`-03`)** и **Java 21+ (`-04`)**.
 
 ---
 
-## 🧭 Пълен Индекс на Модулите (00 – 16)
+## 🧭 Структура на Поредицата
 
-### 📘 Въведение и Архитектурни Основи
-
-* **[00-00. Въведение в Software Architecture & Design Patterns](00-00-Software-Architecture-And-Design-Patterns-Intro.md)**
-  * *Обхваща:* Стратегически архитектурни стилове срещу тактически Design Patterns, атрибути на качеството („-ilities“), Architecture Decision Records (ADR) и инженерни конвенции.
-
-* **01. SOLID Principles & Clean Architecture**
-  * 📄 [Теория: 01-00-SOLID-And-Clean-Architecture.md](01-00-SOLID-And-Clean-Architecture.md)
-  * 🐍 [Python](01-01-SOLID-And-Clean-Architecture-Python.md) | 🔷 [C#](01-02-SOLID-And-Clean-Architecture-CSharp.md) | 🟨 [JavaScript](01-03-SOLID-And-Clean-Architecture-JavaScript.md) | ☕ [Java](01-04-SOLID-And-Clean-Architecture-Java.md)
-  * *Обхваща:* Петте принципа на SOLID, Value Objects & Entities, защита от Anemic Domain Model и изолация на бизнес логиката.
-
-* **02. Inversion of Control (IoC) & Dependency Injection (DI)**
-  * 📄 [Теория: 02-00-Inversion-Of-Control-And-Dependency-Injection.md](02-00-Inversion-Of-Control-And-Dependency-Injection.md)
-  * 🐍 [Python](02-01-IoC-And-Dependency-Injection-Python.md) | 🔷 [C#](02-02-IoC-And-Dependency-Injection-CSharp.md) | 🟨 [JavaScript](02-03-IoC-And-Dependency-Injection-JavaScript.md) | ☕ [Java](02-04-IoC-And-Dependency-Injection-Java.md)
-  * *Обхваща:* DI контейнери, Service Lifetimes (Singleton, Scoped, Transient), Composition Root и избягване на Service Locator анти-шаблона.
-
-* **03. Clean & Hexagonal Architecture (Ports & Adapters)**
-  * 📄 [Теория: 03-00-Clean-And-Hexagonal-Architecture.md](03-00-Clean-And-Hexagonal-Architecture.md)
-  * 🐍 [Python](03-01-Clean-And-Hexagonal-Architecture-Python.md) | 🔷 [C#](03-02-Clean-And-Hexagonal-Architecture-CSharp.md) | 🟨 [JavaScript](03-03-Clean-And-Hexagonal-Architecture-JavaScript.md) | ☕ [Java](03-04-Clean-And-Hexagonal-Architecture-Java.md)
-  * *Обхваща:* Driving vs. Driven Ports & Adapters, The Dependency Rule, Use Cases и тестване без инфраструктура.
+| Суфикс | Език / Фокус | Тестов фреймуърк |
+| :--- | :--- | :--- |
+| **`-00`** | 📖 **Теория, диаграми, компромиси и архитектурни решения** | — |
+| **`-01`** | 🐍 **Python 3.11+** (Type Hints, `asyncio`, `dataclasses`, `Protocol`) | `pytest` |
+| **`-02`** | 🔷 **C# / .NET 8+** (`records`, `Channels`, `System.Threading`, LINQ) | `xUnit` |
+| **`-03`** | 🟨 **JavaScript / Node.js 20+** (ESM, Web Streams, `EventEmitter`, `TypedArray`) | `node:test` |
+| **`-04`** | ☕ **Java 21+** (`records`, `Sealed Interfaces`, `Virtual Threads`, `CompletableFuture`) | `JUnit 5` |
 
 ---
 
-### ⚙️ Разпределени Системи, Данни и Комуникация
+## 📚 Пълен Каталог на Темите (01 – 20)
 
-* **04. CQRS & Event Sourcing**
-  * 📄 [Теория: 04-00-CQRS-And-Event-Sourcing.md](04-00-CQRS-And-Event-Sourcing.md)
-  * 🐍 [Python](04-01-CQRS-And-Event-Sourcing-Python.md) | 🔷 [C#](04-02-CQRS-And-Event-Sourcing-CSharp.md) | 🟨 [JavaScript](04-03-CQRS-And-Event-Sourcing-JavaScript.md) | ☕ [Java](04-04-CQRS-And-Event-Sourcing-Java.md)
-  * *Обхваща:* Разделяне на Command и Query моделите, Event Store, възстановяване на състояние (Replay), Snapshots и проекции.
+### Част I: Класически Шаблони за Проектиране (GoF) и SOLID
 
-* **05. Resilience & Distributed Patterns**
-  * 📄 [Теория: 05-00-Resilience-And-Distributed-Patterns.md](05-00-Resilience-And-Distributed-Patterns.md)
-  * 🐍 [Python](05-01-Resilience-And-Distributed-Patterns-Python.md) | 🔷 [C#](05-02-Resilience-And-Distributed-Patterns-CSharp.md) | 🟨 [JavaScript](05-03-Resilience-And-Distributed-Patterns-JavaScript.md) | ☕ [Java](05-04-Resilience-And-Distributed-Patterns-Java.md)
-  * *Обхваща:* Circuit Breaker (Closed/Open/Half-Open), Retry с Exponential Backoff & Jitter, Bulkhead изолация и Timeout политики.
+#### 01. Creational Design Patterns (Създаващи шаблони)
+* *Обхват:* Factory Method, Abstract Factory, Builder, Singleton (Thread-Safe), Prototype.
+* [📖 01-00 Теория](01-00-Creational-Design-Patterns.md) | [🐍 01-01 Python](01-01-Creational-Design-Patterns-Python.md) | [🔷 01-02 C#](01-02-Creational-Design-Patterns-CSharp.md) | [🟨 01-03 JavaScript](01-03-Creational-Design-Patterns-JavaScript.md) | [☕ 01-04 Java](01-04-Creational-Design-Patterns-Java.md)
 
-* **06. API Gateway & Service Mesh**
-  * 📄 [Теория: 06-00-API-Gateway-And-Service-Mesh.md](06-00-API-Gateway-And-Service-Mesh.md)
-  * 🐍 [Python](06-01-API-Gateway-And-Service-Mesh-Python.md) | 🔷 [C#](06-02-API-Gateway-And-Service-Mesh-CSharp.md) | 🟨 [JavaScript](06-03-API-Gateway-And-Service-Mesh-JavaScript.md) | ☕ [Java](06-04-API-Gateway-And-Service-Mesh-Java.md)
-  * *Обхваща:* North-South срещу East-West трафик, BFF (Backend for Frontend), Reverse Proxy рутиране и Sidecar архитектура.
+#### 02. Structural Design Patterns (Структурни шаблони)
+* *Обхват:* Adapter, Bridge, Composite, Decorator, Facade, Flyweight, Proxy.
+* [📖 02-00 Теория](02-00-Structural-Design-Patterns.md) | [🐍 02-01 Python](02-01-Structural-Design-Patterns-Python.md) | [🔷 02-02 C#](02-02-Structural-Design-Patterns-CSharp.md) | [🟨 02-03 JavaScript](02-03-Structural-Design-Patterns-JavaScript.md) | [☕ 02-04 Java](02-04-Structural-Design-Patterns-Java.md)
 
-* **07. Distributed Caching & Consistency**
-  * 📄 [Теория: 07-00-Distributed-Caching-And-Consistency.md](07-00-Distributed-Caching-And-Consistency.md)
-  * 🐍 [Python](07-01-Distributed-Caching-And-Consistency-Python.md) | 🔷 [C#](07-02-Distributed-Caching-And-Consistency-CSharp.md) | 🟨 [JavaScript](07-03-Distributed-Caching-And-Consistency-JavaScript.md) | ☕ [Java](07-04-Distributed-Caching-And-Consistency-Java.md)
-  * *Обхваща:* Cache-Aside, Write-Through, Write-Behind, защита от Cache Stampede / Thundering Herd, TTL Jitter и инвалидация.
-
-* **08. Rate Limiting & Load Shedding**
-  * 📄 [Теория: 08-00-Rate-Limiting-And-Load-Shedding.md](08-00-Rate-Limiting-And-Load-Shedding.md)
-  * 🐍 [Python](08-01-Rate-Limiting-And-Load-Shedding-Python.md) | 🔷 [C#](08-02-Rate-Limiting-And-Load-Shedding-CSharp.md) | 🟨 [JavaScript](08-03-Rate-Limiting-And-Load-Shedding-JavaScript.md) | ☕ [Java](08-04-Rate-Limiting-And-Load-Shedding-Java.md)
-  * *Обхваща:* Token Bucket, Leaky Bucket, Fixed/Sliding Window алгоритми, Backpressure и Priority Load Shedding при претоварване.
-
-* **09. Consensus & Distributed Coordination**
-  * 📄 [Теория: 09-00-Consensus-And-Distributed-Coordination.md](09-00-Consensus-And-Distributed-Coordination.md)
-  * 🐍 [Python](09-01-Consensus-And-Distributed-Coordination-Python.md) | 🔷 [C#](09-02-Consensus-And-Distributed-Coordination-CSharp.md) | 🟨 [JavaScript](09-03-Consensus-And-Distributed-Coordination-JavaScript.md) | ☕ [Java](09-04-Consensus-And-Distributed-Coordination-Java.md)
-  * *Обхваща:* Raft & Paxos консенсус, Leader Election, Distributed Locks с Fencing Tokens, Lease механизми и Split-Brain защита.
-
-* **10. Observability & Distributed Tracing**
-  * 📄 [Теория: 10-00-Observability-And-Distributed-Tracing.md](10-00-Observability-And-Distributed-Tracing.md)
-  * 🐍 [Python](10-01-Observability-And-Distributed-Tracing-Python.md) | 🔷 [C#](10-02-Observability-And-Distributed-Tracing-CSharp.md) | 🟨 [JavaScript](10-03-Observability-And-Distributed-Tracing-JavaScript.md) | ☕ [Java](10-04-Observability-And-Distributed-Tracing-Java.md)
-  * *Обхваща:* Трите стълба (Logs, Metrics, Traces), OpenTelemetry, Context Propagation и корелация между микросървиси.
-
-* **11. API Design & Communication Protocols**
-  * 📄 [Теория: 11-00-API-Design-And-Communication-Protocols.md](11-00-API-Design-And-Communication-Protocols.md)
-  * 🐍 [Python](11-01-API-Design-And-Communication-Protocols-Python.md) | 🔷 [C#](11-02-API-Design-And-Communication-Protocols-CSharp.md) | 🟨 [JavaScript](11-03-API-Design-And-Communication-Protocols-JavaScript.md) | ☕ [Java](11-04-API-Design-And-Communication-Protocols-Java.md)
-  * *Обхваща:* RESTful API, gRPC & Protocol Buffers, GraphQL, WebSockets, пагинация, Idempotency Keys и API версиониране.
-
-* **12. Event-Driven Architecture & Messaging**
-  * 📄 [Теория: 12-00-Event-Driven-Architecture-And-Messaging.md](12-00-Event-Driven-Architecture-And-Messaging.md)
-  * 🐍 [Python](12-01-Event-Driven-Architecture-And-Messaging-Python.md) | 🔷 [C#](12-02-Event-Driven-Architecture-And-Messaging-CSharp.md) | 🟨 [JavaScript](12-03-Event-Driven-Architecture-And-Messaging-JavaScript.md) | ☕ [Java](12-04-Event-Driven-Architecture-And-Messaging-Java.md)
-  * *Обхваща:* Pub/Sub, Event Streaming (Kafka) срещу Message Brokers (RabbitMQ), Dead Letter Queues (DLQ) и At-Least-Once доставка.
-
-* **13. Data Storage & Consistency Patterns**
-  * 📄 [Теория: 13-00-Data-Storage-And-Consistency-Patterns.md](13-00-Data-Storage-And-Consistency-Patterns.md)
-  * 🐍 [Python](13-01-Data-Storage-And-Consistency-Patterns-Python.md) | 🔷 [C#](13-02-Data-Storage-And-Consistency-Patterns-CSharp.md) | 🟨 [JavaScript](13-03-Data-Storage-And-Consistency-Patterns-JavaScript.md) | ☕ [Java](13-04-Data-Storage-And-Consistency-Patterns-Java.md)
-  * *Обхваща:* CAP/PACELC теореми, Sharding (Consistent Hashing), Replication, Saga трансакции и Transactional Outbox шаблон.
+#### 03. Behavioral Design Patterns (Поведенчески шаблони)
+* *Обхват:* Strategy, Observer, Command, State, Chain of Responsibility, Template Method, Mediator, Visitor, Memento, Iterator.
+* [📖 03-00 Теория](03-00-Behavioral-Design-Patterns.md) | [🐍 03-01 Python](03-01-Behavioral-Design-Patterns-Python.md) | [🔷 03-02 C#](03-02-Behavioral-Design-Patterns-CSharp.md) | [🟨 03-03 JavaScript](03-03-Behavioral-Design-Patterns-JavaScript.md) | [☕ 03-04 Java](03-04-Behavioral-Design-Patterns-Java.md)
 
 ---
 
-### 🛡️ Продукционна Зрялост, SaaS и Сигурност
+### Част II: Макро-Архитектура, DDD и Данни
 
-* **14. Observability, Distributed Tracing & Telemetry**
-  * 📄 [Теория: 14-00-Observability-Distributed-Tracing-And-Telemetry.md](14-00-Observability-Distributed-Tracing-And-Telemetry.md)
-  * 🐍 [Python](14-01-Observability-Distributed-Tracing-And-Telemetry-Python.md) | 🔷 [C#](14-02-Observability-Distributed-Tracing-And-Telemetry-CSharp.md) | 🟨 [JavaScript](14-03-Observability-Distributed-Tracing-And-Telemetry-JavaScript.md) | ☕ [Java](14-04-Observability-Distributed-Tracing-And-Telemetry-Java.md)
-  * *Обхваща:* W3C `traceparent` стандарт, RED/USE метрики, SLI/SLO & Error Budgets, Tail-Based Sampling и Structured Logging.
+#### 04. Clean, Hexagonal & Onion Architecture
+* *Обхват:* Dependency Inversion, Ports & Adapters, Domain/Application/Infrastructure изолация, Use Cases.
+* [📖 04-00 Теория](04-00-Clean-Hexagonal-And-Onion-Architecture.md) | [🐍 04-01 Python](04-01-Clean-Hexagonal-And-Onion-Architecture-Python.md) | [🔷 04-02 C#](04-02-Clean-Hexagonal-And-Onion-Architecture-CSharp.md) | [🟨 04-03 JavaScript](04-03-Clean-Hexagonal-And-Onion-Architecture-JavaScript.md) | [☕ 04-04 Java](04-04-Clean-Hexagonal-And-Onion-Architecture-Java.md)
 
-  * 🐍 [Python](15-01-Multi-Tenancy-And-SaaS-Architecture-Patterns-Python.md) | 🔷 [C#](15-02-Multi-Tenancy-And-SaaS-Architecture-Patterns-CSharp.md) | 🟨 [JavaScript](15-03-Multi-Tenancy-And-SaaS-Architecture-Patterns-JavaScript.md) | ☕ [Java](15-04-Multi-Tenancy-And-SaaS-Architecture-Patterns-Java.md)
-  * *Обхваща:* Silo, Pool & Bridge модели за изолация на данни, Tenant Context Propagation, Row-Level Security (RLS) и Noisy Neighbor защита.
+#### 05. Domain-Driven Design (DDD) Tactical & Strategic Patterns
+* *Обхват:* Bounded Contexts, Aggregates, Entities, Value Objects, Domain Events, Repositories, Domain Services, Specifications.
+* [📖 05-00 Теория](05-00-Domain-Driven-Design-Patterns.md) | [🐍 05-01 Python](05-01-Domain-Driven-Design-Patterns-Python.md) | [🔷 05-02 C#](05-02-Domain-Driven-Design-Patterns-CSharp.md) | [🟨 05-03 JavaScript](05-03-Domain-Driven-Design-Patterns-JavaScript.md) | [☕ 05-04 Java](05-04-Domain-Driven-Design-Patterns-Java.md)
 
-* **16. Zero-Trust Security, OAuth2/OIDC & API Security Patterns** *(В процес на добавяне на езиковите имплементации)*
-  * 📄 [Теория: 16-00-Zero-Trust-Security-And-API-Security-Patterns.md](16-00-Zero-Trust-Security-And-API-Security-Patterns.md)
-  * 🐍 Python *(предстои `16-01`)* | 🔷 C# *(предстои `16-02`)* | 🟨 JavaScript *(предстои `16-03`)* | ☕ Java *(предстои `16-04`)*
-  * *Обхваща:* Zero-Trust архитектура, OAuth 2.1 + PKCE, строга JWT/JWKS валидация, RBAC срещу ABAC/ReBAC, mTLS и HMAC-SHA256 Webhook защита.
+#### 06. CQRS & Event Sourcing Patterns
+* *Обхват:* Command/Query Separation, Event Store, Append-Only Log, Projections, Snapshots, Eventual Consistency.
+* [📖 06-00 Теория](06-00-CQRS-And-Event-Sourcing-Patterns.md) | [🐍 06-01 Python](06-01-CQRS-And-Event-Sourcing-Patterns-Python.md) | [🔷 06-02 C#](06-02-CQRS-And-Event-Sourcing-Patterns-CSharp.md) | [🟨 06-03 JavaScript](06-03-CQRS-And-Event-Sourcing-Patterns-JavaScript.md) | [☕ 06-04 Java](06-04-CQRS-And-Event-Sourcing-Patterns-Java.md)
+
+#### 07. Data Access & Persistence Patterns
+* *Обхват:* Repository, Unit of Work, Data Mapper, Active Record, Optimistic/Pessimistic Locking, Read/Write Splitting.
+* [📖 07-00 Теория](07-00-Data-Access-And-Persistence-Patterns.md) | [🐍 07-01 Python](07-01-Data-Access-And-Persistence-Patterns-Python.md) | [🔷 07-02 C#](07-02-Data-Access-And-Persistence-Patterns-CSharp.md) | [🟨 07-03 JavaScript](07-03-Data-Access-And-Persistence-Patterns-JavaScript.md) | [☕ 07-04 Java](07-04-Data-Access-And-Persistence-Patterns-Java.md)
 
 ---
 
-[🌐 Домейн: ☁️ 06. Облачна Инфраструктура, DevOps и Системна Арх...](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка: Системен Дизайн и Софтуерна Архитектура](README.md) | [▶️ Започни от 00-00. Въведение в Software Architecture & Design Patterns](00-00-Software-Architecture-And-Design-Patterns-Intro.md)
+### Част III: Разпределени Системи, Надеждност и Съобщения
 
-© 2026 Dev-Library / Системен Дизайн и Софтуерна Архитектура (System Design & Architecture)
+#### 08. Microservices & Distributed Systems Patterns
+* *Обхват:* Saga (Orchestration & Choreography), Transactional Outbox, API Gateway, Service Discovery, BFF (Backend for Frontend).
+* [📖 08-00 Теория](08-00-Microservices-And-Distributed-Systems-Patterns.md) | [🐍 08-01 Python](08-01-Microservices-And-Distributed-Systems-Patterns-Python.md) | [🔷 08-02 C#](08-02-Microservices-And-Distributed-Systems-Patterns-CSharp.md) | [🟨 08-03 JavaScript](08-03-Microservices-And-Distributed-Systems-Patterns-JavaScript.md) | [☕ 08-04 Java](08-04-Microservices-And-Distributed-Systems-Patterns-Java.md)
+
+#### 09. Resilience & Fault-Tolerance Patterns
+* *Обхват:* Circuit Breaker, Retry with Exponential Backoff & Jitter, Bulkhead, Timeout, Fallback, Rate Limiting (Token Bucket).
+* [📖 09-00 Теория](09-00-Resilience-And-Fault-Tolerance-Patterns.md) | [🐍 09-01 Python](09-01-Resilience-And-Fault-Tolerance-Patterns-Python.md) | [🔷 09-02 C#](09-02-Resilience-And-Fault-Tolerance-Patterns-CSharp.md) | [🟨 09-03 JavaScript](09-03-Resilience-And-Fault-Tolerance-Patterns-JavaScript.md) | [☕ 09-04 Java](09-04-Resilience-And-Fault-Tolerance-Patterns-Java.md)
+
+#### 10. Event-Driven Architecture & Messaging Patterns
+* *Обхват:* Pub/Sub, Competing Consumers, Dead Letter Queue (DLQ), Idempotent Consumer, Message Routing, Claim Check.
+* [📖 10-00 Теория](10-00-Event-Driven-Architecture-And-Messaging-Patterns.md) | [🐍 10-01 Python](10-01-Event-Driven-Architecture-And-Messaging-Patterns-Python.md) | [🔷 10-02 C#](10-02-Event-Driven-Architecture-And-Messaging-Patterns-CSharp.md) | [🟨 10-03 JavaScript](10-03-Event-Driven-Architecture-And-Messaging-Patterns-JavaScript.md) | [☕ 10-04 Java](10-04-Event-Driven-Architecture-And-Messaging-Patterns-Java.md)
+
+#### 11. Concurrency & Parallelism Patterns
+* *Обхват:* Producer-Consumer, Worker Pool, Actor Model, Reader-Writer Lock, Future/Promise, Structured Concurrency.
+* [📖 11-00 Теория](11-00-Concurrency-And-Parallelism-Patterns.md) | [🐍 11-01 Python](11-01-Concurrency-And-Parallelism-Patterns-Python.md) | [🔷 11-02 C#](11-02-Concurrency-And-Parallelism-Patterns-CSharp.md) | [🟨 11-03 JavaScript](11-03-Concurrency-And-Parallelism-Patterns-JavaScript.md) | [☕ 11-04 Java](11-04-Concurrency-And-Parallelism-Patterns-Java.md)
+
+#### 12. Caching & Performance Optimization Patterns
+* *Обхват:* Cache-Aside, Read-Through, Write-Through, Write-Behind, Cache Stampede Protection (Singleflight), Bloom Filters.
+* [📖 12-00 Теория](12-00-Caching-And-Performance-Optimization-Patterns.md) | [🐍 12-01 Python](12-01-Caching-And-Performance-Optimization-Patterns-Python.md) | [🔷 12-02 C#](12-02-Caching-And-Performance-Optimization-Patterns-CSharp.md) | [🟨 12-03 JavaScript](12-03-Caching-And-Performance-Optimization-Patterns-JavaScript.md) | [☕ 12-04 Java](12-04-Caching-And-Performance-Optimization-Patterns-Java.md)
+
+---
+
+### Част IV: Сигурност, Наблюдаемост и Облачни Системи
+
+#### 13. Security & Identity Architecture Patterns
+* *Обхват:* Zero Trust, RBAC / ABAC Policy Engine, OAuth2 / OIDC Token Validation, Envelope Encryption, Secret Rotation.
+* [📖 13-00 Теория](13-00-Security-And-Identity-Architecture-Patterns.md) | [🐍 13-01 Python](13-01-Security-And-Identity-Architecture-Patterns-Python.md) | [🔷 13-02 C#](13-02-Security-And-Identity-Architecture-Patterns-CSharp.md) | [🟨 13-03 JavaScript](13-03-Security-And-Identity-Architecture-Patterns-JavaScript.md) | [☕ 13-04 Java](13-04-Security-And-Identity-Architecture-Patterns-Java.md)
+
+#### 14. Observability, Telemetry & Diagnostics Patterns
+* *Обхват:* Structured Logging, Distributed Tracing (W3C Trace Context), RED/USE Metrics, Health Checks, Correlation IDs.
+* [📖 14-00 Теория](14-00-Observability-Telemetry-And-Diagnostics-Patterns.md) | [🐍 14-01 Python](14-01-Observability-Telemetry-And-Diagnostics-Patterns-Python.md) | [🔷 14-02 C#](14-02-Observability-Telemetry-And-Diagnostics-Patterns-CSharp.md) | [🟨 14-03 JavaScript](14-03-Observability-Telemetry-And-Diagnostics-Patterns-JavaScript.md) | [☕ 14-04 Java](14-04-Observability-Telemetry-And-Diagnostics-Patterns-Java.md)
+
+#### 15. Cloud-Native, Serverless & Multi-Tenancy Patterns
+* *Обхват:* Tenant Isolation (Silo, Pool, Bridge), Sidecar, Ambassador, Leader Election, Function Cold-Start Optimization.
+* [📖 15-00 Теория](15-00-Cloud-Native-Serverless-And-Multi-Tenancy-Patterns.md) | [🐍 15-01 Python](15-01-Cloud-Native-Serverless-And-Multi-Tenancy-Patterns-Python.md) | [🔷 15-02 C#](15-02-Cloud-Native-Serverless-And-Multi-Tenancy-Patterns-CSharp.md) | [🟨 15-03 JavaScript](15-03-Cloud-Native-Serverless-And-Multi-Tenancy-Patterns-JavaScript.md) | [☕ 15-04 Java](15-04-Cloud-Native-Serverless-And-Multi-Tenancy-Patterns-Java.md)
+
+---
+
+### Част V: Специализирани Модерни Архитектури
+
+#### 16. API Design, Integration & Versioning Patterns
+* *Обхват:* REST Richardson Maturity, Idempotency Keys, Cursor Pagination, Webhook Delivery & HMAC Signing, Schema Evolution.
+* [📖 16-00 Теория](16-00-API-Design-Integration-And-Versioning-Patterns.md) | [🐍 16-01 Python](16-01-API-Design-Integration-And-Versioning-Patterns-Python.md) | [🔷 16-02 C#](16-02-API-Design-Integration-And-Versioning-Patterns-CSharp.md) | [🟨 16-03 JavaScript](16-03-API-Design-Integration-And-Versioning-Patterns-JavaScript.md) | [☕ 16-04 Java](16-04-API-Design-Integration-And-Versioning-Patterns-Java.md)
+
+#### 17. Data Engineering, Stream Processing & Batch ETL Patterns
+* *Обхват:* Lambda & Kappa Architecture, Tumbling/Sliding Windows, Watermarks, Late-Arriving Data, Dead-Letter Quarantine.
+* [📖 17-00 Теория](17-00-Data-Engineering-Stream-Processing-And-Batch-ETL-Patterns.md) | [🐍 17-01 Python](17-01-Data-Engineering-Stream-Processing-And-Batch-ETL-Patterns-Python.md) | [🔷 17-02 C#](17-02-Data-Engineering-Stream-Processing-And-Batch-ETL-Patterns-CSharp.md) | [🟨 17-03 JavaScript](17-03-Data-Engineering-Stream-Processing-And-Batch-ETL-Patterns-JavaScript.md) | [☕ 17-04 Java](17-04-Data-Engineering-Stream-Processing-And-Batch-ETL-Patterns-Java.md)
+
+#### 18. AI Engineering, LLM Orchestration & Agentic Patterns
+* *Обхват:* RAG (Retrieval-Augmented Generation), Semantic Routing, Tool Calling & ReAct Loop, Guardrails, LLM Fallback & Caching.
+* [📖 18-00 Теория](18-00-AI-Engineering-LLM-Orchestration-And-Agentic-Patterns.md) | [🐍 18-01 Python](18-01-AI-Engineering-LLM-Orchestration-And-Agentic-Patterns-Python.md) | [🔷 18-02 C#](18-02-AI-Engineering-LLM-Orchestration-And-Agentic-Patterns-CSharp.md) | [🟨 18-03 JavaScript](18-03-AI-Engineering-LLM-Orchestration-And-Agentic-Patterns-JavaScript.md) | [☕ 18-04 Java](18-04-AI-Engineering-LLM-Orchestration-And-Agentic-Patterns-Java.md)
+
+#### 19. Real-Time Simulation, Spatial Computing & Game Engine Architecture Patterns
+* *Обхват:* Entity Component System (ECS), Fixed-Timestep Loop with Accumulator & Interpolation, 2D Quadtree, Client-Side Prediction & Server Reconciliation.
+* [📖 19-00 Теория](19-00-Real-Time-Simulation-Spatial-Computing-And-Game-Engine-Architecture-Patterns.md) | [🐍 19-01 Python](19-01-Real-Time-Simulation-Spatial-Computing-And-Game-Engine-Architecture-Patterns-Python.md) | [🔷 19-02 C#](19-02-Real-Time-Simulation-Spatial-Computing-And-Game-Engine-Architecture-Patterns-CSharp.md) | [🟨 19-03 JavaScript](19-03-Real-Time-Simulation-Spatial-Computing-And-Game-Engine-Architecture-Patterns-JavaScript.md) | [☕ 19-04 Java](19-04-Real-Time-Simulation-Spatial-Computing-And-Game-Engine-Architecture-Patterns-Java.md)
+
+#### 20. Evolutionary Architecture, Legacy Modernization & Strangler Fig Patterns
+* *Обхват:* Strangler Fig Router, Branch by Abstraction, Anti-Corruption Layer (ACL), Parallel Run / Shadow Traffic, Architectural Fitness Functions.
+* [📖 20-00 Теория](20-00-Evolutionary-Architecture-Legacy-Modernization-And-Strangler-Fig-Patterns.md) | [🐍 20-01 Python](20-01-Evolutionary-Architecture-Legacy-Modernization-And-Strangler-Fig-Patterns-Python.md) | [🔷 20-02 C#](20-02-Evolutionary-Architecture-Legacy-Modernization-And-Strangler-Fig-Patterns-CSharp.md) | [🟨 20-03 JavaScript](20-03-Evolutionary-Architecture-Legacy-Modernization-And-Strangler-Fig-Patterns-JavaScript.md) | [☕ 20-04 Java](20-04-Evolutionary-Architecture-Legacy-Modernization-And-Strangler-Fig-Patterns-Java.md)
+
+---
+
+[⬅️ Предишна](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../README.md) | [🏛️ Начало Dev-Library](../../README.md) | [📂 Текуща папка](README.md) | [➡️ Следваща](01-00-Creational-Design-Patterns.md)
+
+© 2026 Dev-Library / Software Architecture & Design Patterns
 
