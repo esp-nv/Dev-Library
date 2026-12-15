@@ -1,54 +1,40 @@
-[⬅️ Предишна](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка](README.md) | [➡️ Следваща](00-00-REST-And-GraphQL-Theory.md)
+[⬅️ Предишна](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка](README.md) | [➡️ Следваща](00-00-REST-And-GraphQL-Intro.md)
 
 ---
 
 # 🌐 REST API & GraphQL (Multi-Language Backend Atlas)
 
-**Резюме:** Пълен продукционен справочник за проектиране, валидация, защита и оптимизация на **RESTful API** и **GraphQL** сървиси в **5 бекенд екосистеми**. Включва **обща архитектурна теория (`00-00`)** и изолирани практически модули за **Python (FastAPI & Strawberry)**, **C# (ASP.NET Core & HotChocolate)**, **JavaScript (Node.js & Apollo)**, **Java (Spring Boot & Spring for GraphQL)** и **PHP (Laravel & Lighthouse)**.
+**Резюме:** Пълен инженерен справочник за проектиране, валидация, защита и оптимизация на **RESTful API** и **GraphQL** сървиси в **5 индустриални бекенд екосистеми**. Всяка тема съдържа **теоретична и архитектурна основа (`-00`)**, последвана от продукционни имплементации и изолирани unit тестове на **Python 3.11+ (`-01`)**, **C# / .NET 8+ (`-02`)**, **JavaScript / Node.js 20+ (`-03`)**, **Java 21+ (`-04`)** и **PHP 8.3+ / Laravel 11+ (`-05`)**.
 
 ---
 
-## 🧭 Структура на Модула
+## 🧭 Структура на Поредицата
 
-| Папка / Файл | Език / Фреймуърк | Основен фокус |
-| :--- | :--- | :--- |
-| **`00-00-REST-And-GraphQL-Theory.md`** | 📖 **Архитектура и Концепции** | REST (Richardson Maturity), GraphQL Schema, N+1 и DataLoader, HTTP статуси, Auth & Versioning |
-| **[`01-Python/`](01-Python/README.md)** | 🐍 **Python 3.11+** (FastAPI, Pydantic v2, Strawberry) | Async endpoints, Dependency Injection, OpenAPI, DataLoader |
-| **[`02-CSharp/`](02-CSharp/README.md)** | 🟣 **C# / .NET 8+** (ASP.NET Core, HotChocolate) | Minimal APIs, RFC 9457 ProblemDetails, FluentValidation, Projections |
-| **[`03-JavaScript/`](03-JavaScript/README.md)** | 🟡 **Node.js 20+** (Fastify / Express, Zod, Apollo Server 4) | Middleware pipelines, Schema validation, Context & DataLoader |
-| **[`04-Java/`](04-Java/README.md)** | ☕ **Java 21+** (Spring Boot 3+, Spring for GraphQL) | Bean Validation, `@ControllerAdvice`, `@BatchMapping` срещу N+1 |
-| **[`05-PHP-Laravel/`](05-PHP-Laravel/README.md)** | 🐘 **PHP 8.3+ / Laravel 11+** (API Resources, Lighthouse) | FormRequest, Sanctum, Eloquent Eager Loading (`with()`), Rate Limiting |
+- **`-00` — 📖 Теория и Архитектура:** Протоколи, диаграми, RFC 9457, N+1 и архитектурни компромиси.
+- **`-01` — 🐍 Python 3.11+ (`pytest`):** `dataclasses`, `typing`, Pydantic v2, FastAPI и Strawberry.
+- **`-02` — 🔷 C# / .NET 8+ (`xUnit`):** `record` типове, ProblemDetails, Minimal APIs и HotChocolate.
+- **`-03` — 🟨 JavaScript / Node.js 20+ (`node:test`):** Чист ESM, Zod, Fastify и Apollo Server 4.
+- **`-04` — ☕ Java 21+ (`JUnit 5`):** `record` класове, `sealed` интерфейси, Spring Boot 3+ и Spring for GraphQL.
+- **`-05` — 🐘 PHP 8.3+ / Laravel 11+ (`Pest / PHPUnit`):** `readonly` DTOs, FormRequest, API Resources и Lighthouse.
 
 ---
 
-## 📚 Съдържание по Направления
+## 📚 Каталог на Темите
 
-### 00. Теоретична и Архитектурна Основа
-* **[00-00. REST API & GraphQL — Архитектура, Протоколи и Компромиси](00-00-REST-And-GraphQL-Theory.md)**
-  * *Обхваща:* Кога да изберем REST срещу GraphQL, идемпотентност на HTTP методите, RFC 9457 стандартизирани грешки, пагинация (Cursor vs. Offset), решаване на N+1 проблема чрез DataLoader, сигурност (JWT, Rate Limiting, Query Depth Limiting).
+### 00. Въведение в REST API & GraphQL Architecture
+* *Обхват:* Сравнение REST срещу GraphQL, идемпотентност на HTTP методите, стандарти на атласа и пътна карта.
+* [📖 00-00 Въведение](00-00-REST-And-GraphQL-Intro.md)
 
-### 01. Python Екосистема (`01-Python/`)
-* **[01-01. REST API с FastAPI & Pydantic v2](01-Python/01-01-FastAPI-REST-Production.md)** — Типизирани схеми, Dependency Injection, глобален exception handling, async SQLAlchemy и `pytest` тестове.
-* **[01-02. GraphQL с Strawberry & DataLoader](01-Python/01-02-Python-GraphQL-Strawberry.md)** — Code-first типове, Queries, Mutations, batch зареждане срещу N+1 и защита от дълбоки заявки.
+### 01. RESTful API Design, Validation, RFC 9457 & Rate Limiting
+* *Обхват:* Ресурсно моделиране, входна валидация, RFC 9457 Problem Details, Cursor/Offset пагинация, Idempotency Keys и Token Bucket Rate Limiting.
+* [📖 01-00 Теория](01-00-RESTful-API-Design-And-Production.md) | [🐍 01-01 Python](01-01-RESTful-API-Design-And-Production-Python.md) | [🔷 01-02 C#](01-02-RESTful-API-Design-And-Production-CSharp.md) | [🟨 01-03 JavaScript](01-03-RESTful-API-Design-And-Production-JavaScript.md) | [☕ 01-04 Java](01-04-RESTful-API-Design-And-Production-Java.md) | [🐘 01-05 PHP-Laravel](01-05-RESTful-API-Design-And-Production-PHP-Laravel.md)
 
-### 02. C# / .NET Екосистема (`02-CSharp/`)
-* **[02-01. REST API с ASP.NET Core 8+ (Minimal APIs & Controllers)](02-CSharp/02-01-ASPNET-Core-REST-Production.md)** — TypedResults, `IExceptionHandler` с ProblemDetails, FluentValidation, Rate Limiting и `WebApplicationFactory` тестове.
-* **[02-02. GraphQL с HotChocolate](02-CSharp/02-02-CSharp-GraphQL-HotChocolate.md)** — Schema-first и Annotation-based типове, DataLoaders, автоматични EF Core проекции, филтриране и сортиране.
-
-### 03. JavaScript / Node.js Екосистема (`03-JavaScript/`)
-* **[03-01. REST API с Fastify / Express & Zod](03-JavaScript/03-01-NodeJS-REST-Production.md)** — Валидация на входни данни, централизиран error middleware, JWT/RBAC защита и `node:test` интеграционни тестове.
-* **[03-02. GraphQL с Apollo Server 4](03-JavaScript/03-02-NodeJS-GraphQL-Apollo.md)** — SDL схеми, Resolvers, Context, per-request `DataLoader` инстанции и форматиране на грешки.
-
-### 04. Java Екосистема (`04-Java/`)
-* **[04-01. REST API със Spring Boot 3+ Web](04-Java/04-01-Spring-Boot-REST-Production.md)** — Java Records DTOs, Jakarta Validation, `@RestControllerAdvice` с `ProblemDetail`, Spring Security и `MockMvc` тестове.
-* **[04-02. GraphQL със Spring for GraphQL](04-Java/04-02-Java-Spring-GraphQL.md)** — `@QueryMapping`, `@MutationMapping`, `@BatchMapping` за елиминиране на N+1 и `GraphQlTester` тестове.
-
-### 05. PHP / Laravel Екосистема (`05-PHP-Laravel/`)
-* **[05-01. REST API с Laravel 11+ & API Resources](05-PHP-Laravel/05-01-Laravel-REST-API-Production.md)** — `FormRequest` валидация, Eloquent `JsonResource` трансформации, Laravel Sanctum автентикация, предотвратяване на N+1 и Pest/PHPUnit тестове.
-* **[05-02. GraphQL с Laravel Lighthouse](05-PHP-Laravel/05-02-Laravel-GraphQL-Lighthouse.md)** — Schema-driven разработка с директиви (`@all`, `@find`, `@create`, `@with`, `@guard`), пагинация и защита на заявките.
+### 02. GraphQL Schema, Resolvers, Batching (DataLoader) & Query Protection
+* *Обхват:* Schema-first срещу Code-first, Queries & Mutations, решаване на N+1 проблема чрез Batching DataLoader, Query Depth & Complexity Limiting.
+* [📖 02-00 Теория](02-00-GraphQL-Schema-DataLoader-And-Protection.md) | [🐍 02-01 Python](02-01-GraphQL-Schema-DataLoader-And-Protection-Python.md) | [🔷 02-02 C#](02-02-GraphQL-Schema-DataLoader-And-Protection-CSharp.md) | [🟨 02-03 JavaScript](02-03-GraphQL-Schema-DataLoader-And-Protection-JavaScript.md) | [☕ 02-04 Java](02-04-GraphQL-Schema-DataLoader-And-Protection-Java.md) | [🐘 02-05 PHP-Laravel](02-05-GraphQL-Schema-DataLoader-And-Protection-PHP-Laravel.md)
 
 ---
 
-[⬅️ Предишна](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка](README.md) | [➡️ Следваща](00-00-REST-And-GraphQL-Theory.md)
+[⬅️ Предишна](../README.md) | [📚 Инженерна Библиотека 01-Theory-Notes](../../README.md) | [🏛️ Начало Dev-Library](../../../README.md) | [📂 Текуща папка](README.md) | [➡️ Следваща](00-00-REST-And-GraphQL-Intro.md)
 
 © 2026 Dev-Library / Backend Ecosystems — REST API & GraphQL
