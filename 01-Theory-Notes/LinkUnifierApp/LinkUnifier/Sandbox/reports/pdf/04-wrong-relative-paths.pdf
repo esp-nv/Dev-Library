@@ -1,0 +1,2228 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 4 0 R 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R 32 0 R 34 0 R 36 0 R 38 0 R 40 0 R 42 0 R 44 0 R 46 0 R 48 0 R 50 0 R 52 0 R 54 0 R 56 0 R 58 0 R 60 0 R 62 0 R 64 0 R 66 0 R 68 0 R 70 0 R 72 0 R ] /Count 35 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 4971 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(SChUPENI OTNOSITELNI PATIShtA \(04\)  sabota, 2026-12-26 21:55:22) Tj T*
+(===========================================================================================================================================================) Tj T*
+(Kategoriya: Greshni otnositelni patishta | Problemni: 446 / Obshto: 1417 | Zdrave: 68.5%) Tj T*
+(-----------------------------------------------------------------------------------------------------------------------------------------------------------) Tj T*
+(Modul \(Domeyn\) / Podpapka                  | Zasegnati elementi | Problemi | Dyal ot problemite | Status       ) Tj T*
+(---------------------------------------------------------------------------------------------------------------) Tj T*
+(00-Learning-Roadmaps                       | 9 br.              | 65       | 14.6%              | Zasegnat     ) Tj T*
+(   01-Personal-Checklists                  | 3 br.              | 12       | 2.7%               | Zasegnat     ) Tj T*
+(01-Core-Tools-And-Fundamentals             | 7 br.              | 50       | 11.2%              | Zasegnat     ) Tj T*
+(   Course-Intro-And-Setup                  | 6 br.              | 41       | 9.2%               | Zasegnat     ) Tj T*
+(03-Backend-Ecosystems                      | 40 br.             | 210      | 47.1%              | Zasegnat     ) Tj T*
+(   Python-Scripting                        | 1 br.              | 14       | 3.1%               | Zasegnat     ) Tj T*
+(   Python-Scripting/Module-03-OOP          | 22 br.             | 88       | 19.7%              | Zasegnat     ) Tj T*
+(   Python-Scripting/Module-06-Django-Adva. | 16 br.             | 64       | 14.3%              | Zasegnat     ) Tj T*
+(05-QA-And-Test-Automation                  | 19 br.             | 77       | 17.3%              | Zasegnat     ) Tj T*
+(   01-QA-Automation                        | 18 br.             | 72       | 16.1%              | Zasegnat     ) Tj T*
+(07-Game-Development                        | 1 br.              | 44       | 9.9%               | Zasegnat     ) Tj T*
+(OBShtO ZA KATEGORIYaTA                     | 76 br.             | 446      | 100.0%             | Zdrave: 68.5%) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
+(MODUL \(DOMEYN\): 00-Learning-Roadmaps \(65 br.\)) Tj T*
+(=========================================================================================================) Tj T*
+() Tj T*
+(  PAPKA: \(Osnovna papka\) \(53 br.\)) Tj T*
+(  -------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 00-Full-Stack-And-QA-Automation-Roadmap.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------) Tj T*
+(Red | Tekusht link      | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------) Tj T*
+(226 | ../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                 | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------+----------------------------------------------) Tj T*
+(226 | ../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                 | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------+----------------------------------------------) Tj T*
+(232 | ../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                 | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------+----------------------------------------------) Tj T*
+(232 | ../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                 | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 01-01-Level-1-The-Quick-Wins.md \(11 br.\)) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link                                       | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(1   | ../README.md                                     | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(42  | ../02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/REA | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | DME.md                                           | 11 savpadeniya\)                               ) Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 5776 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(94  | ../02-Frontend-And-UI-UX/Responsive-Forms-And-Fr | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | ameworks/README.md                               | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(144 | ../06-Cloud-DevOps-And-Architecture/Technical-SE | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | O-And-Web-Vitals/README.md                       | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(183 | ../04-Databases-And-Caching/Redis-Caching/README | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | .md                                              | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(198 | ../02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/REA | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | DME.md                                           | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(199 | ../02-Frontend-And-UI-UX/Responsive-Forms-And-Fr | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | ameworks/README.md                               | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(200 | ../06-Cloud-DevOps-And-Architecture/Technical-SE | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | O-And-Web-Vitals/README.md                       | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(201 | ../04-Databases-And-Caching/Redis-Caching/README | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | .md                                              | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(207 | ../README.md                                     | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(207 | ../../README.md                                  | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 02-01-Level-2-Natural-Extensions.md \(16 br.\)) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link                                       | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(1   | ../README.md                                     | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(1   | ../../README.md                                  | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(53  | ../02-Frontend-And-UI-UX/TypeScript-Language/REA | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | DME.md                                           | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(95  | ../03-Backend-Ecosystems/Java-Ecosystem/README.m | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | d                                                | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(109 | ../02-Frontend-And-UI-UX/TypeScript-Language/REA | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | DME.md                                           | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(112 | ../03-Backend-Ecosystems/Java-Ecosystem/Module-0 | Greshen otnositelen pat \(faylat e prenomeriran) Tj T*
+(    | 2-Java-OOP/02-02-00-Encapsulation.md             | /premesten\)                                  ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(121 | ../03-Backend-Ecosystems/Java-Ecosystem/Module-0 | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 5094 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(    | 1-Java-Fundamentals/README.md                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(122 | ../03-Backend-Ecosystems/Python-Scripting/Module | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | -02-Advance/README.md                            | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(125 | ../03-Backend-Ecosystems/Java-Ecosystem/README.m | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | d                                                | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(126 | ../03-Backend-Ecosystems/Java-Ecosystem/Module-0 | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | 1-Java-Fundamentals/README.md                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(127 | ../03-Backend-Ecosystems/Java-Ecosystem/Module-0 | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | 2-Java-OOP/README.md                             | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(128 | ../03-Backend-Ecosystems/Java-Ecosystem/Module-0 | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | 3-Spring-Data/README.md                          | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(129 | ../03-Backend-Ecosystems/Java-Ecosystem/Module-0 | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | 4-Spring-Fundamentals/README.md                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(130 | ../03-Backend-Ecosystems/Java-Ecosystem/Module-0 | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | 5-Spring-Advanced/README.md                      | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(136 | ../README.md                                     | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(136 | ../../README.md                                  | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: FRAMEWORK-AND-TECH-SELECTION-GUIDE.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------) Tj T*
+(Red | Tekusht link      | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------) Tj T*
+(1   | ../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                 | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------+----------------------------------------------) Tj T*
+(1   | ../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                 | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------+----------------------------------------------) Tj T*
+(125 | ../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                 | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------+----------------------------------------------) Tj T*
+(125 | ../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                 | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: README.md \(14 br.\)) Tj T*
+(---------------------------------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link                                    | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------------------------------) Tj T*
+(1   | ../README.md                                  | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 5346 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(    |                                               | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------------------------------+----------------------------------------------) Tj T*
+(1   | ../../README.md                               | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                               | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------------------------------+----------------------------------------------) Tj T*
+(10  | ../README.md                                  | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                               | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------------------------------+----------------------------------------------) Tj T*
+(32  | ../02-Frontend-And-UI-UX/README.md            | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                               | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------------------------------+----------------------------------------------) Tj T*
+(32  | ../04-Databases-And-Caching/README.md         | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                               | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------------------------------+----------------------------------------------) Tj T*
+(32  | ../06-Cloud-DevOps-And-Architecture/README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                               | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------------------------------+----------------------------------------------) Tj T*
+(33  | ../02-Frontend-And-UI-UX/README.md            | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                               | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------------------------------+----------------------------------------------) Tj T*
+(34  | ../02-Frontend-And-UI-UX/README.md            | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                               | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------------------------------+----------------------------------------------) Tj T*
+(34  | ../06-Cloud-DevOps-And-Architecture/README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                               | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------------------------------+----------------------------------------------) Tj T*
+(35  | ../02-Frontend-And-UI-UX/README.md            | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                               | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------------------------------+----------------------------------------------) Tj T*
+(35  | ../04-Databases-And-Caching/README.md         | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                               | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------------------------------+----------------------------------------------) Tj T*
+(35  | ../06-Cloud-DevOps-And-Architecture/README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                               | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------------------------------+----------------------------------------------) Tj T*
+(41  | ../README.md                                  | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                               | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------------------------------+----------------------------------------------) Tj T*
+(41  | ../../README.md                               | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                               | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: TECH-STACK-COMPARISONS.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------) Tj T*
+(Red | Tekusht link      | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------) Tj T*
+(1   | ../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                 | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------+----------------------------------------------) Tj T*
+(1   | ../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                 | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------+----------------------------------------------) Tj T*
+ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 3939 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(110 | ../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                 | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------+----------------------------------------------) Tj T*
+(110 | ../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                 | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------) Tj T*
+() Tj T*
+(  PAPKA: 01-Personal-Checklists \(12 br.\)) Tj T*
+(  -------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 25-11-2026.md \(4 br.\)) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link         | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(324 | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(324 | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: map-goal-for-learn.md \(4 br.\)) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link         | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(560 | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(560 | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: README.md \(4 br.\)) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link         | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 4621 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(28  | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(28  | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
+(MODUL \(DOMEYN\): 01-Core-Tools-And-Fundamentals \(50 br.\)) Tj T*
+(=========================================================================================================) Tj T*
+() Tj T*
+(  PAPKA: \(Osnovna papka\) \(9 br.\)) Tj T*
+(  -------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: README.md \(9 br.\)) Tj T*
+(----------------------------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link                               | Prichina                                      ) Tj T*
+(----------------------------------------------------------------------------------------------) Tj T*
+(1   | ../README.md                             | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                          | 11 savpadeniya\)                               ) Tj T*
+(----+------------------------------------------+----------------------------------------------) Tj T*
+(1   | ../../README.md                          | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                          | 11 savpadeniya\)                               ) Tj T*
+(----+------------------------------------------+----------------------------------------------) Tj T*
+(1   | Algorithms-And-Data-Structures/README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                          | 11 savpadeniya\)                               ) Tj T*
+(----+------------------------------------------+----------------------------------------------) Tj T*
+(17  | Git-And-GitHub/README.md                 | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                          | 11 savpadeniya\)                               ) Tj T*
+(----+------------------------------------------+----------------------------------------------) Tj T*
+(22  | Algorithms-And-Data-Structures/README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                          | 11 savpadeniya\)                               ) Tj T*
+(----+------------------------------------------+----------------------------------------------) Tj T*
+(32  | Linux-And-Bash-Scripting/README.md       | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                          | 11 savpadeniya\)                               ) Tj T*
+(----+------------------------------------------+----------------------------------------------) Tj T*
+(44  | ../README.md                             | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                          | 11 savpadeniya\)                               ) Tj T*
+(----+------------------------------------------+----------------------------------------------) Tj T*
+(44  | ../../README.md                          | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                          | 11 savpadeniya\)                               ) Tj T*
+(----+------------------------------------------+----------------------------------------------) Tj T*
+(44  | Algorithms-And-Data-Structures/README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                          | 11 savpadeniya\)                               ) Tj T*
+(----------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(  PAPKA: Course-Intro-And-Setup \(41 br.\)) Tj T*
+(  -------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 00-00-Intro.md \(4 br.\)) Tj T*
+ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 5088 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(-------------------------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link                            | Prichina                                      ) Tj T*
+(-------------------------------------------------------------------------------------------) Tj T*
+(78  | ../../README.md                       | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(78  | ../../../README.md                    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(78  | ../../02-Frontend-And-UI-UX/README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(78  | ../Git-And-GitHub/README.md           | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(-------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 00-01-00-Web-Ecosystem-And-IDEs.md \(8 br.\)) Tj T*
+(-------------------------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link                            | Prichina                                      ) Tj T*
+(-------------------------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md                       | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md                    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(118 | ../../README.md                       | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(118 | ../../../README.md                    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(118 | ../../02-Frontend-And-UI-UX/README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(118 | ../Git-And-GitHub/README.md           | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(133 | ../../README.md                       | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(133 | ../../../README.md                    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(-------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 00-01-01-Syntax-And-Config.md \(8 br.\)) Tj T*
+(-------------------------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link                            | Prichina                                      ) Tj T*
+(-------------------------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md                       | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 19 0 R >>
+endobj
+19 0 obj
+<< /Length 5096 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(1   | ../../../README.md                    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(115 | ../../README.md                       | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(115 | ../../../README.md                    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(115 | ../../02-Frontend-And-UI-UX/README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(115 | ../Git-And-GitHub/README.md           | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(130 | ../../README.md                       | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(130 | ../../../README.md                    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(-------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 00-02-00-Browser-Diagnostics-And-Network.md \(8 br.\)) Tj T*
+(-------------------------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link                            | Prichina                                      ) Tj T*
+(-------------------------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md                       | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md                    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(71  | ../../README.md                       | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(71  | ../../../README.md                    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(71  | ../../02-Frontend-And-UI-UX/README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(71  | ../Git-And-GitHub/README.md           | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(86  | ../../README.md                       | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(86  | ../../../README.md                    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(-------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 00-02-01-DevTools-Audit.md \(9 br.\)) Tj T*
+ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 21 0 R >>
+endobj
+21 0 obj
+<< /Length 4714 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(-------------------------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link                            | Prichina                                      ) Tj T*
+(-------------------------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md                       | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md                    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(110 | ../../README.md                       | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(110 | ../../../README.md                    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(110 | ../../02-Frontend-And-UI-UX/README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(110 | ../Git-And-GitHub/README.md           | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(110 | ../Git-And-GitHub/README.md           | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(125 | ../../README.md                       | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(----+---------------------------------------+----------------------------------------------) Tj T*
+(125 | ../../../README.md                    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                       | 11 savpadeniya\)                               ) Tj T*
+(-------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: README.md \(4 br.\)) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link         | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(34  | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(34  | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
+(MODUL \(DOMEYN\): 03-Backend-Ecosystems \(210 br.\)) Tj T*
+(=========================================================================================================) Tj T*
+() Tj T*
+ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 23 0 R >>
+endobj
+23 0 obj
+<< /Length 5687 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(  PAPKA: \(Osnovna papka\) \(44 br.\)) Tj T*
+(  -------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: README.md \(44 br.\)) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link                                       | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(1   | ../README.md                                     | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(1   | ../../README.md                                  | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(1   | C-Sharp-And-ASP-NET/README.md                    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(10  | 00-Learning-Roadmaps/README.md                   | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(16  | 00-Learning-Roadmaps/README.md                   | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(18  | 00-Learning-Roadmaps/Full-Stack-And-QA-Automatio | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | n-Roadmap/README.md                              | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(19  | 00-Learning-Roadmaps/Study-Checklists-And-Logs/R | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | EADME.md                                         | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(21  | 01-Core-Tools-And-Fundamentals/README.md         | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(23  | 01-Core-Tools-And-Fundamentals/Git-And-GitHub/RE | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | ADME.md                                          | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(24  | 01-Core-Tools-And-Fundamentals/Algorithms-Introd | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | uction/README.md                                 | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(25  | 01-Core-Tools-And-Fundamentals/Linux-And-Bash-Sc | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | ripting/README.md                                | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(27  | 02-Frontend-And-UI-UX/README.md                  | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(29  | 02-Frontend-And-UI-UX/UI-UX-Design-And-Figma/REA | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | DME.md                                           | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(30  | 02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/README | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | .md                                              | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(31  | 02-Frontend-And-UI-UX/JavaScript-And-TypeScript/ | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | README.md                                        | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+ET
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 25 0 R >>
+endobj
+25 0 obj
+<< /Length 5930 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(32  | 02-Frontend-And-UI-UX/Modern-SPA-Frameworks/READ | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | ME.md                                            | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(34  | 03-Backend-Ecosystems/README.md                  | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(36  | 03-Backend-Ecosystems/C-Sharp-And-ASP-NET/README | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | .md                                              | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(37  | 03-Backend-Ecosystems/Java-Ecosystem/README.md   | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(38  | 03-Backend-Ecosystems/Python-Scripting/README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(39  | 03-Backend-Ecosystems/Node-Express-And-NestJS/RE | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | ADME.md                                          | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(40  | 03-Backend-Ecosystems/PHP-Laravel-And-WordPress/ | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | README.md                                        | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(41  | 03-Backend-Ecosystems/REST-API-And-GraphQL/READM | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | E.md                                             | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(44  | 04-Databases-And-Caching/README.md               | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(46  | 04-Databases-And-Caching/SQL-And-Relational-DBs/ | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | README.md                                        | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(47  | 04-Databases-And-Caching/ORM-Systems/README.md   | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(48  | 04-Databases-And-Caching/NoSQL-And-Redis-Caching | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | /README.md                                       | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(49  | 04-Databases-And-Caching/Data-Engineering-And-St | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | reaming/README.md                                | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(51  | 05-QA-And-Test-Automation/README.md              | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(53  | 05-QA-And-Test-Automation/Manual-QA-And-Jira/REA | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | DME.md                                           | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(54  | 05-QA-And-Test-Automation/Multi-Language-Unit-Te | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | sting/README.md                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(55  | 05-QA-And-Test-Automation/UI-And-Mobile-Automati | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | on/README.md                                     | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(56  | 05-QA-And-Test-Automation/API-And-Performance-Te | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+ET
+endstream
+endobj
+26 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 27 0 R >>
+endobj
+27 0 obj
+<< /Length 5511 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(    | sting/README.md                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(58  | 06-Cloud-DevOps-And-Architecture/README.md       | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(60  | 06-Cloud-DevOps-And-Architecture/System-Design-A | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | nd-Architecture/README.md                        | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(61  | 06-Cloud-DevOps-And-Architecture/Docker-And-Kube | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | rnetes/README.md                                 | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(62  | 06-Cloud-DevOps-And-Architecture/Cloud-Platforms | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | -AWS-And-Azure/README.md                         | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(63  | 06-Cloud-DevOps-And-Architecture/CI-CD-And-SEO/R | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | EADME.md                                         | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(65  | 07-Game-Development/README.md                    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(67  | 07-Game-Development/Unity-And-C-Sharp-Scripting/ | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | README.md                                        | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(68  | 07-Game-Development/Game-Design-Patterns/README. | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | md                                               | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(74  | ../README.md                                     | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(74  | ../../README.md                                  | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(74  | C-Sharp-And-ASP-NET/README.md                    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(  PAPKA: Python-Scripting \(166 br.\)) Tj T*
+(  -------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: README.md \(14 br.\)) Tj T*
+(------------------------------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link                                 | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md                            | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                            | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md                         | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                            | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------+----------------------------------------------) Tj T*
+(1   | Module-01-Basic-and-Fundamentals/README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                            | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------+----------------------------------------------) Tj T*
+ET
+endstream
+endobj
+28 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 29 0 R >>
+endobj
+29 0 obj
+<< /Length 4980 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(12  | Module-01-Basic-and-Fundamentals/README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                            | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------+----------------------------------------------) Tj T*
+(25  | Module-02-Advance/README.md                | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                            | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------+----------------------------------------------) Tj T*
+(49  | Module-04-Python-ORM/README.md             | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                            | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------+----------------------------------------------) Tj T*
+(59  | Module-05-Django-Fundamentals/README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                            | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------+----------------------------------------------) Tj T*
+(80  | 03-96-Performance-And-Optimizations.md     | Greshen otnositelen pat \(faylat e prenomeriran) Tj T*
+(    |                                            | /premesten\)                                  ) Tj T*
+(----+--------------------------------------------+----------------------------------------------) Tj T*
+(81  | 03-97-Category-Cheat-Sheet.md              | Greshen otnositelen pat \(faylat e prenomeriran) Tj T*
+(    |                                            | /premesten\)                                  ) Tj T*
+(----+--------------------------------------------+----------------------------------------------) Tj T*
+(82  | 03-98-Common-Errors-And-Fixes.md           | Greshen otnositelen pat \(faylat e prenomeriran) Tj T*
+(    |                                            | /premesten\)                                  ) Tj T*
+(----+--------------------------------------------+----------------------------------------------) Tj T*
+(83  | 03-99-Interview-QA-Traps-And-Debugging.md  | Greshen otnositelen pat \(faylat e prenomeriran) Tj T*
+(    |                                            | /premesten\)                                  ) Tj T*
+(----+--------------------------------------------+----------------------------------------------) Tj T*
+(98  | ../../README.md                            | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                            | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------+----------------------------------------------) Tj T*
+(98  | ../../../README.md                         | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                            | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------+----------------------------------------------) Tj T*
+(98  | Module-01-Basic-and-Fundamentals/README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                            | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------------------------------) Tj T*
+(    Podpapka: Module-03-OOP \(88 br.\)) Tj T*
+() Tj T*
+(    Fayl: 03-00-Intro.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(135 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(135 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+ET
+endstream
+endobj
+30 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 31 0 R >>
+endobj
+31 0 obj
+<< /Length 4190 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(    Fayl: 03-01-00-Classes-And-Objects.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(144 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(144 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 03-01-01-Syntax-Classes-And-Objects.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(141 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(141 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 03-02-00-Inheritance.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(148 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(148 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 03-02-01-Syntax-Inheritance.md \(4 br.\)) Tj T*
+ET
+endstream
+endobj
+32 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 33 0 R >>
+endobj
+33 0 obj
+<< /Length 4216 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(136 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(136 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 03-03-00-Encapsulation.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(151 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(151 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 03-03-01-Syntax-Encapsulation.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(124 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(124 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 03-04-00-Static-And-Class-Methods.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+ET
+endstream
+endobj
+34 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 35 0 R >>
+endobj
+35 0 obj
+<< /Length 4256 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(151 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(151 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 03-04-01-Syntax-Static-And-Class-Methods.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(133 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(133 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 03-05-00-Polymorphism-And-Abstraction.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(159 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(159 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 03-05-01-Syntax-Polymorphism-And-Abstraction.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+ET
+endstream
+endobj
+36 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 37 0 R >>
+endobj
+37 0 obj
+<< /Length 4200 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(143 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(143 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 03-06-00-SOLID.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(150 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(150 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 03-06-01-Syntax-SOLID.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(140 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(140 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 03-07-00-Iterators-And-Generators.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+ET
+endstream
+endobj
+38 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 39 0 R >>
+endobj
+39 0 obj
+<< /Length 4219 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(146 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(146 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 03-07-01-Syntax-Iterators-And-Generators.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(120 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(120 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 03-08-00-Decorators.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(144 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(144 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 03-08-01-Syntax-Decorators.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+ET
+endstream
+endobj
+40 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 41 0 R >>
+endobj
+41 0 obj
+<< /Length 4197 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(145 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(145 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 03-09-00-Testing.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(163 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(163 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 03-09-01-Syntax-Testing.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(118 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(118 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 03-10-00-Design-Patterns.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+ET
+endstream
+endobj
+42 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 43 0 R >>
+endobj
+43 0 obj
+<< /Length 4155 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(167 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(167 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 03-10-01-Syntax-Design-Patterns.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(161 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(161 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: README.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(56  | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(56  | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(    Podpapka: Module-06-Django-Advanced \(64 br.\)) Tj T*
+() Tj T*
+(    Fayl: 06-00-Intro.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+ET
+endstream
+endobj
+44 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 45 0 R >>
+endobj
+45 0 obj
+<< /Length 4232 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(123 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(123 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 06-01-00-Auth-And-Authorization.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(164 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(164 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 06-01-01-Syntax-Auth-And-Authorization.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(166 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(166 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 06-02-00-User-Model-And-Signals.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+ET
+endstream
+endobj
+46 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 47 0 R >>
+endobj
+47 0 obj
+<< /Length 4245 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(152 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(152 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 06-02-01-Syntax-User-Model-And-Signals.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(155 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(155 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 06-03-00-Middlewares-And-Sessions.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(146 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(146 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 06-03-01-Syntax-Middlewares-And-Sessions.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+ET
+endstream
+endobj
+48 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 49 0 R >>
+endobj
+49 0 obj
+<< /Length 4226 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(155 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(155 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 06-04-00-Django-REST-Framework.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(166 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(166 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 06-04-01-Syntax-Django-REST-Framework.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(166 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(166 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 06-05-00-Celery-And-Redis.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+ET
+endstream
+endobj
+50 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 51 0 R >>
+endobj
+51 0 obj
+<< /Length 4223 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(----+-----------------------+----------------------------------------------) Tj T*
+(142 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(142 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 06-05-01-Syntax-Celery-And-Redis.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(146 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(146 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 06-06-00-Testing-In-Django.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(164 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(164 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 06-06-01-Syntax-Testing-In-Django.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+ET
+endstream
+endobj
+52 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 53 0 R >>
+endobj
+53 0 obj
+<< /Length 4197 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(151 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(151 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 06-07-00-Deployment-Setup.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(144 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(144 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 06-07-01-Syntax-Deployment-Setup.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(172 | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(172 | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: README.md \(4 br.\)) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link            | Prichina                                      ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+(1   | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(1   | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(47  | ../../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+ET
+endstream
+endobj
+54 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 55 0 R >>
+endobj
+55 0 obj
+<< /Length 4414 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(----+-----------------------+----------------------------------------------) Tj T*
+(47  | ../../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                       | 11 savpadeniya\)                               ) Tj T*
+(---------------------------------------------------------------------------) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
+(MODUL \(DOMEYN\): 05-QA-And-Test-Automation \(77 br.\)) Tj T*
+(=========================================================================================================) Tj T*
+() Tj T*
+(  PAPKA: \(Osnovna papka\) \(5 br.\)) Tj T*
+(  -------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: README.md \(5 br.\)) Tj T*
+(------------------------------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link                                 | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------------------------------) Tj T*
+(1   | ../README.md                               | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                            | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------+----------------------------------------------) Tj T*
+(1   | ../../README.md                            | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                            | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------+----------------------------------------------) Tj T*
+(21  | Security-And-Penetration-Testing/README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                            | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------+----------------------------------------------) Tj T*
+(28  | ../README.md                               | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                            | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------+----------------------------------------------) Tj T*
+(28  | ../../README.md                            | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                            | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(  PAPKA: 01-QA-Automation \(72 br.\)) Tj T*
+(  -------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 01-00-Intro-To-QA-Engineering.md \(4 br.\)) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link         | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(79  | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(79  | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+ET
+endstream
+endobj
+56 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 57 0 R >>
+endobj
+57 0 obj
+<< /Length 4041 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+() Tj T*
+(    Fayl: 01-01-00-SDLC-STLC-And-Testing-Types.md \(4 br.\)) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link         | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(147 | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(147 | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 01-01-01-Syntax-SDLC-STLC-And-Testing-Types.md \(4 br.\)) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link         | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(109 | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(109 | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 01-02-00-Test-Design-Jira-And-MS-Project.md \(4 br.\)) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link         | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(136 | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(136 | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+() Tj T*
+ET
+endstream
+endobj
+58 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 59 0 R >>
+endobj
+59 0 obj
+<< /Length 4106 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(    Fayl: 01-02-01-Syntax-Test-Design-Jira-And-MS-Project.md \(4 br.\)) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link         | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(158 | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(158 | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 01-03-00-Multi-Language-Unit-Testing.md \(4 br.\)) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link         | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(145 | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(145 | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 01-03-01-Syntax-Multi-Language-Unit-Testing.md \(4 br.\)) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link         | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(206 | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(206 | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 01-04-00-Selenium-WebDriver-And-POM.md \(4 br.\)) Tj T*
+ET
+endstream
+endobj
+60 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 61 0 R >>
+endobj
+61 0 obj
+<< /Length 4113 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link         | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(168 | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(168 | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 01-04-01-Syntax-Selenium-WebDriver-And-POM.md \(4 br.\)) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link         | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(130 | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(130 | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 01-05-00-Playwright-AJAX-And-Appium.md \(4 br.\)) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link         | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(139 | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(139 | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 01-05-01-Syntax-Playwright-AJAX-And-Appium.md \(4 br.\)) Tj T*
+(------------------------------------------------------------------------) Tj T*
+ET
+endstream
+endobj
+62 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 63 0 R >>
+endobj
+63 0 obj
+<< /Length 4111 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(Red | Tekusht link         | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(123 | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(123 | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 01-06-00-API-And-Performance-Testing.md \(4 br.\)) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link         | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(135 | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(135 | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 01-06-01-Syntax-API-And-Performance-Testing.md \(4 br.\)) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link         | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(181 | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(181 | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 01-96-Performance-And-Optimizations.md \(4 br.\)) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link         | Prichina                                      ) Tj T*
+ET
+endstream
+endobj
+64 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 65 0 R >>
+endobj
+65 0 obj
+<< /Length 4087 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(112 | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(112 | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 01-97-Category-Cheat-Sheet.md \(4 br.\)) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link         | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(98  | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(98  | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 01-98-Common-Errors-And-Fixes.md \(4 br.\)) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link         | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(90  | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(90  | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 01-99-Interview-QA-Traps-And-Debugging.md \(4 br.\)) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link         | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+ET
+endstream
+endobj
+66 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 67 0 R >>
+endobj
+67 0 obj
+<< /Length 4441 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(1   | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(94  | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(94  | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: README.md \(4 br.\)) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link         | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+(1   | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(1   | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(50  | ../../README.md    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------+----------------------------------------------) Tj T*
+(50  | ../../../README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                    | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
+(MODUL \(DOMEYN\): 07-Game-Development \(44 br.\)) Tj T*
+(=========================================================================================================) Tj T*
+() Tj T*
+(  PAPKA: \(Osnovna papka\) \(44 br.\)) Tj T*
+(  -------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: README.md \(44 br.\)) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(Red | Tekusht link                                       | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(1   | ../README.md                                     | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(1   | 00-Learning-Roadmaps/README.md                   | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(1   | 01-Core-Tools-And-Fundamentals/Git-And-GitHub/RE | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | ADME.md                                          | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(10  | 00-Learning-Roadmaps/README.md                   | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+ET
+endstream
+endobj
+68 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 69 0 R >>
+endobj
+69 0 obj
+<< /Length 5928 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(16  | 00-Learning-Roadmaps/README.md                   | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(18  | 00-Learning-Roadmaps/Full-Stack-And-QA-Automatio | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | n-Roadmap/README.md                              | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(19  | 00-Learning-Roadmaps/01-Personal-Checklists/READ | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | ME.md                                            | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(21  | 01-Core-Tools-And-Fundamentals/README.md         | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(23  | 01-Core-Tools-And-Fundamentals/Git-And-GitHub/RE | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | ADME.md                                          | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(24  | 01-Core-Tools-And-Fundamentals/Algorithms-Introd | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | uction/README.md                                 | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(25  | 01-Core-Tools-And-Fundamentals/Linux-And-Bash-Sc | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | ripting/README.md                                | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(27  | 02-Frontend-And-UI-UX/README.md                  | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(29  | 02-Frontend-And-UI-UX/UI-UX-Design-And-Figma/REA | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | DME.md                                           | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(30  | 02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/README | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | .md                                              | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(31  | 02-Frontend-And-UI-UX/JavaScript-And-TypeScript/ | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | README.md                                        | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(32  | 02-Frontend-And-UI-UX/Modern-SPA-Frameworks/READ | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | ME.md                                            | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(34  | 03-Backend-Ecosystems/README.md                  | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(36  | 03-Backend-Ecosystems/C-Sharp-And-ASP-NET/README | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | .md                                              | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(37  | 03-Backend-Ecosystems/Java-Scripting/README.md   | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(38  | 03-Backend-Ecosystems/Python-Scripting/README.md | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(39  | 03-Backend-Ecosystems/Node-Express-And-NestJS/RE | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | ADME.md                                          | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+ET
+endstream
+endobj
+70 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 71 0 R >>
+endobj
+71 0 obj
+<< /Length 5930 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(40  | 03-Backend-Ecosystems/PHP-Laravel-And-WordPress/ | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | README.md                                        | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(41  | 03-Backend-Ecosystems/REST-API-And-GraphQL/READM | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | E.md                                             | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(44  | 04-Databases-And-Caching/README.md               | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(46  | 04-Databases-And-Caching/SQL-And-Relational-DBs/ | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | README.md                                        | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(47  | 04-Databases-And-Caching/ORM-Systems/README.md   | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(48  | 04-Databases-And-Caching/NoSQL-And-Redis-Caching | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | /README.md                                       | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(49  | 04-Databases-And-Caching/Data-Engineering-And-St | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | reaming/README.md                                | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(51  | 05-QA-And-Test-Automation/README.md              | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(53  | 05-QA-And-Test-Automation/Manual-QA-And-Jira/REA | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | DME.md                                           | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(54  | 05-QA-And-Test-Automation/Multi-Language-Unit-Te | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | sting/README.md                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(55  | 05-QA-And-Test-Automation/UI-And-Mobile-Automati | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | on/README.md                                     | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(56  | 05-QA-And-Test-Automation/API-And-Performance-Te | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | sting/README.md                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(58  | 06-Cloud-DevOps-And-Architecture/README.md       | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(60  | 06-Cloud-DevOps-And-Architecture/System-Design-A | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | nd-Architecture/README.md                        | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(61  | 06-Cloud-DevOps-And-Architecture/Docker-And-Kube | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | rnetes/README.md                                 | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(62  | 06-Cloud-DevOps-And-Architecture/Cloud-Platforms | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | -AWS-And-Azure/README.md                         | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(63  | 06-Cloud-DevOps-And-Architecture/CI-CD-And-SEO/R | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | EADME.md                                         | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(65  | 07-Game-Development/README.md                    | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+ET
+endstream
+endobj
+72 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 73 0 R >>
+endobj
+73 0 obj
+<< /Length 1982 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(67  | 07-Game-Development/Unity-And-C-Sharp-Scripting/ | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | README.md                                        | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(68  | 07-Game-Development/Game-Design-Patterns/README. | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | md                                               | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(72  | ../README.md                                     | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(72  | 00-Learning-Roadmaps/README.md                   | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    |                                                  | 11 savpadeniya\)                               ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(72  | 01-Core-Tools-And-Fundamentals/Git-And-GitHub/RE | Greshen otnositelen pat \(izbran nay-blizak ot ) Tj T*
+(    | ADME.md                                          | 11 savpadeniya\)                               ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+() Tj T*
+ET
+endstream
+endobj
+xref
+0 74
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000354 00000 n 
+0000000422 00000 n 
+0000000548 00000 n 
+0000005570 00000 n 
+0000005696 00000 n 
+0000011523 00000 n 
+0000011649 00000 n 
+0000016794 00000 n 
+0000016922 00000 n 
+0000022320 00000 n 
+0000022448 00000 n 
+0000026439 00000 n 
+0000026567 00000 n 
+0000031240 00000 n 
+0000031368 00000 n 
+0000036508 00000 n 
+0000036636 00000 n 
+0000041784 00000 n 
+0000041912 00000 n 
+0000046678 00000 n 
+0000046806 00000 n 
+0000052545 00000 n 
+0000052673 00000 n 
+0000058655 00000 n 
+0000058783 00000 n 
+0000064346 00000 n 
+0000064474 00000 n 
+0000069506 00000 n 
+0000069634 00000 n 
+0000073876 00000 n 
+0000074004 00000 n 
+0000078272 00000 n 
+0000078400 00000 n 
+0000082708 00000 n 
+0000082836 00000 n 
+0000087088 00000 n 
+0000087216 00000 n 
+0000091487 00000 n 
+0000091615 00000 n 
+0000095864 00000 n 
+0000095992 00000 n 
+0000100199 00000 n 
+0000100327 00000 n 
+0000104611 00000 n 
+0000104739 00000 n 
+0000109036 00000 n 
+0000109164 00000 n 
+0000113442 00000 n 
+0000113570 00000 n 
+0000117845 00000 n 
+0000117973 00000 n 
+0000122222 00000 n 
+0000122350 00000 n 
+0000126816 00000 n 
+0000126944 00000 n 
+0000131037 00000 n 
+0000131165 00000 n 
+0000135323 00000 n 
+0000135451 00000 n 
+0000139616 00000 n 
+0000139744 00000 n 
+0000143907 00000 n 
+0000144035 00000 n 
+0000148174 00000 n 
+0000148302 00000 n 
+0000152795 00000 n 
+0000152923 00000 n 
+0000158903 00000 n 
+0000159031 00000 n 
+0000165013 00000 n 
+0000165141 00000 n 
+trailer
+<< /Size 74 /Root 1 0 R >>
+startxref
+167175
+%%EOF
