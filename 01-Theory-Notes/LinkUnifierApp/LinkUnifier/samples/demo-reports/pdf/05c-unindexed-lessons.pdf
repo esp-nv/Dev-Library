@@ -1,0 +1,78 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 4 0 R ] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 3087 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(NEINDEKSIRANI UROTsI V README.MD  sabota, 2026-12-26 23:30:02) Tj T*
+(===========================================================================================================================================================) Tj T*
+(Kategoriya: Neindeksirani urotsi v README | Problemni: 20 / Obshto: 20 | Zdrave: 0.0%) Tj T*
+(-----------------------------------------------------------------------------------------------------------------------------------------------------------) Tj T*
+(Modul \(Domeyn\) / Podpapka | Zasegnati elementi | Problemi | Dyal ot problemite | Status      ) Tj T*
+(---------------------------------------------------------------------------------------------) Tj T*
+(00-Learning-Roadmaps      | 5 br.              | 5        | 25.0%              | Zasegnat    ) Tj T*
+(HTML5-CSS3-And-SASS       | 15 br.             | 15       | 75.0%              | Zasegnat    ) Tj T*
+(OBShtO ZA KATEGORIYaTA    | 20 br.             | 20       | 100.0%             | Zdrave: 0.0%) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
+(MODUL \(DOMEYN\): 00-Learning-Roadmaps \(5 br.\)) Tj T*
+(=========================================================================================================) Tj T*
+() Tj T*
+(Papka: \(Osnovna papka\) -> Podpapka: nyama \(5 br.\)) Tj T*
+(-----------------------------------------------------------------------------------------------) Tj T*
+(    1. 00-Full-Stack-And-QA-Automation-Roadmap.md) Tj T*
+(    2. 01-01-Level-1-The-Quick-Wins.md) Tj T*
+(    3. 02-01-Level-2-Natural-Extensions.md) Tj T*
+(    4. FRAMEWORK-AND-TECH-SELECTION-GUIDE.md) Tj T*
+(    5. TECH-STACK-COMPARISONS.md) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
+(MODUL \(DOMEYN\): HTML5-CSS3-And-SASS \(15 br.\)) Tj T*
+(=========================================================================================================) Tj T*
+() Tj T*
+(Papka: \(Osnovna papka\) -> Podpapka: nyama \(15 br.\)) Tj T*
+(-----------------------------------------------------------------------------------------------) Tj T*
+(    1. 01-00-Intro.md) Tj T*
+(    2. 01-01-00-HTML5-And-CSS3-Basics.md) Tj T*
+(    3. 01-01-01-Syntax-HTML5-And-CSS3-Basics.md) Tj T*
+(    4. 01-02-00-CSS-Box-Model-And-Typography.md) Tj T*
+(    5. 01-02-01-Syntax-CSS-Box-Model-And-Typography.md) Tj T*
+(    6. 01-03-00-CSS-Layout-Flexbox.md) Tj T*
+(    7. 01-03-01-Syntax-CSS-Layout-Flexbox.md) Tj T*
+(    8. 01-04-00-Sass-And-SCSS-Architecture.md) Tj T*
+(    9. 01-04-01-Syntax-Sass-And-SCSS-Architecture.md) Tj T*
+(   10. 01-05-CSS-Methodologies-And-Frameworks-Comparison.md) Tj T*
+(   11. 01-95-Exam-Preparation-And-Templates.md) Tj T*
+(   12. 01-96-Performance-And-Optimizations.md) Tj T*
+(   13. 01-97-Category-Cheat-Sheet.md) Tj T*
+(   14. 01-98-Common-Errors-And-Fixes.md) Tj T*
+(   15. 01-99-Interview-QA-Traps-And-Debugging.md) Tj T*
+() Tj T*
+() Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000117 00000 n 
+0000000185 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+3449
+%%EOF

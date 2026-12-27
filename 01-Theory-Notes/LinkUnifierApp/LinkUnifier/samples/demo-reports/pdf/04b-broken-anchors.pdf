@@ -1,0 +1,128 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 4 0 R 6 0 R ] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 4607 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(SChUPENI #ANCHOR KOTVI  sabota, 2026-12-26 23:30:02) Tj T*
+(===========================================================================================================================================================) Tj T*
+(Kategoriya: Schupeni #anchor kotvi | Problemni: 9 / Obshto: 106 | Zdrave: 91.5%) Tj T*
+(-----------------------------------------------------------------------------------------------------------------------------------------------------------) Tj T*
+(Modul \(Domeyn\) / Podpapka | Zasegnati elementi | Problemi | Dyal ot problemite | Status       ) Tj T*
+(----------------------------------------------------------------------------------------------) Tj T*
+(HTML5-CSS3-And-SASS       | 7 br.              | 9        | 100.0%             | Zasegnat     ) Tj T*
+(OBShtO ZA KATEGORIYaTA    | 7 br.              | 9        | 100.0%             | Zdrave: 91.5%) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
+(MODUL \(DOMEYN\): HTML5-CSS3-And-SASS \(9 br.\)) Tj T*
+(=========================================================================================================) Tj T*
+() Tj T*
+(  PAPKA: \(Osnovna papka\) \(9 br.\)) Tj T*
+(  -------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 01-02-00-CSS-Box-Model-And-Typography.md \(1 br.\)) Tj T*
+(----------------------------------------------------------------------------------------) Tj T*
+(Red | Kotva \(#anchor\)                    | Prichina                                      ) Tj T*
+(----------------------------------------------------------------------------------------) Tj T*
+(14  | #5-detaylni-podmoduli-kam-glava-02 | Nevalidna vatreshna kotva '#5-detaylni-podmodu) Tj T*
+(    |                                    | li-kam-glava-02'                             ) Tj T*
+(----------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 01-02-01-Syntax-CSS-Box-Model-And-Typography.md \(1 br.\)) Tj T*
+(----------------------------------------------------------------------------------------) Tj T*
+(Red | Kotva \(#anchor\)                    | Prichina                                      ) Tj T*
+(----------------------------------------------------------------------------------------) Tj T*
+(15  | #6-detaylni-podmoduli-kam-glava-02 | Nevalidna vatreshna kotva '#6-detaylni-podmodu) Tj T*
+(    |                                    | li-kam-glava-02'                             ) Tj T*
+(----------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 01-03-01-Syntax-CSS-Layout-Flexbox.md \(1 br.\)) Tj T*
+(----------------------------------------------------------------------------------------) Tj T*
+(Red | Kotva \(#anchor\)                    | Prichina                                      ) Tj T*
+(----------------------------------------------------------------------------------------) Tj T*
+(15  | #6-detaylni-podmoduli-kam-glava-03 | Nevalidna vatreshna kotva '#6-detaylni-podmodu) Tj T*
+(    |                                    | li-kam-glava-03'                             ) Tj T*
+(----------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 01-04-00-Sass-And-SCSS-Architecture.md \(1 br.\)) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(Red | Kotva \(#anchor\)                                  | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(12  | #3-modulna-arhitektura-partials-_filescss-use-i- | Nevalidna vatreshna kotva '#3-modulna-arhitekt) Tj T*
+(    | forward                                          | ura-partials-_filescss-use-i-forward'        ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 01-05-CSS-Methodologies-And-Frameworks-Comparison.md \(1 br.\)) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(Red | Kotva \(#anchor\)                                  | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 3068 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(12  | #3-vizualna-shema-na-natovarvaneto-build-time-sr | Nevalidna vatreshna kotva '#3-vizualna-shema-n) Tj T*
+(    | eshtu-runtime-v-brauzara                           | a-natovarvaneto-build-time-sreshtu-runtime-v-br) Tj T*
+(    |                                                  | auzara'                                      ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 01-95-Exam-Preparation-And-Templates.md \(1 br.\)) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(Red | Kotva \(#anchor\)                                  | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(15  | #6-detaylni-podmoduli-i-sledvashti-stapki-inzhenern | Nevalidna vatreshna kotva '#6-detaylni-podmodu) Tj T*
+(    | i-oditi-9699                                     | li-i-sledvashti-stapki-inzhenerni-oditi-9699'   ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 01-96-Performance-And-Optimizations.md \(3 br.\)) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(Red | Kotva \(#anchor\)                                  | Prichina                                      ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+(11  | #2-stsenariy-1-critical-rendering-path--blokirashti | Nevalidna vatreshna kotva '#2-stsenariy-1-criti) Tj T*
+(    | -skriptove-i-css-sreshtu-defer--async              | cal-rendering-path--blokirashti-skriptove-i-css) Tj T*
+(    |                                                  | -sreshtu-defer--async'                         ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(12  | #3-stsenariy-2-css-animatsii--layout-reflow-toplef | Nevalidna vatreshna kotva '#3-stsenariy-2-css-a) Tj T*
+(    | t-sreshtu-gpu-composite-transformopacity           | nimatsii--layout-reflow-topleft-sreshtu-gpu-comp) Tj T*
+(    |                                                  | osite-transformopacity'                      ) Tj T*
+(----+--------------------------------------------------+----------------------------------------------) Tj T*
+(13  | #4-stsenariy-3-optimizatsiya-na-izobrazheniya--tezhki- | Nevalidna vatreshna kotva '#4-stsenariy-3-optim) Tj T*
+(    | pngjpg-sreshtu-webpavif--lazy-loading              | izatsiya-na-izobrazheniya--tezhki-pngjpg-sreshtu-web) Tj T*
+(    |                                                  | pavif--lazy-loading'                         ) Tj T*
+(------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+() Tj T*
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000123 00000 n 
+0000000191 00000 n 
+0000000317 00000 n 
+0000004975 00000 n 
+0000005101 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+8220
+%%EOF

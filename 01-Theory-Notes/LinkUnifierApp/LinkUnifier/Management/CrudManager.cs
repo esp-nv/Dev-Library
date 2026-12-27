@@ -1,8 +1,3 @@
-using System;
-using System.Collections.Generic;
-using System.Diagnostics;
-using System.IO;
-using System.Linq;
 using System.Text;
 using System.Text.RegularExpressions;
 
@@ -15,54 +10,57 @@ public static class CrudManager
 
     public static void RunCrudSubmenu(string rootDir, string mapJsonPath, string visualMapMdPath, AuditStats stats, ref FolderNode? currentTree)
     {
+        var reader = new ConsoleReader();
+        var writer = new ConsoleWriter();
+
         while (true)
         {
-            Console.WriteLine();
-            Console.WriteLine("================================================================================");
-            Console.WriteLine("🛠️ CRUD УПРАВЛЕНИЕ НА ФАЙЛОВЕ И ПАПКИ — ПОДМЕНЮ");
-            Console.WriteLine("================================================================================");
-            Console.WriteLine("  1. 🔎 Одит на папка (празни папки, липсващ README.md и неномерирани файлове)");
-            Console.WriteLine("  2. ➕ Създаване на нов файл или папка (с готов шаблон)");
-            Console.WriteLine("  3. ✏️ Редакция на файл (търсене по име от картата + отваряне във VS Code)");
-            Console.WriteLine("  4. 🔢 Преименуване, преномериране и масова смяна на модулен префикс (00- -> 02-)");
-            Console.WriteLine("  5. 🗑️ Изтриване на файл или папка (с двойно предупреждение)");
-            Console.WriteLine("  0. 🔙 Обратно към Главното меню");
-            Console.WriteLine("--------------------------------------------------------------------------------");
-            Console.Write("👉 Избери CRUD опция (0-5): ");
+            writer.WriteLine();
+            writer.WriteLine("================================================================================");
+            writer.WriteLine("🛠️ CRUD УПРАВЛЕНИЕ НА ФАЙЛОВЕ И ПАПКИ — ПОДМЕНЮ");
+            writer.WriteLine("================================================================================");
+            writer.WriteLine("  1. 🔎 Одит на папка (празни папки, липсващ README.md и неномерирани файлове)");
+            writer.WriteLine("  2. ➕ Създаване на нов файл или папка (с готов шаблон)");
+            writer.WriteLine("  3. ✏️ Редакция на файл (търсене по име от картата + отваряне във VS Code)");
+            writer.WriteLine("  4. 🔢 Преименуване, преномериране и масова смяна на модулен префикс (00- -> 02-)");
+            writer.WriteLine("  5. 🗑️ Изтриване на файл или папка (с двойно предупреждение)");
+            writer.WriteLine("  0. 🔙 Обратно към Главното меню");
+            writer.WriteLine("--------------------------------------------------------------------------------");
+            writer.Write("👉 Избери CRUD опция (0-5): ");
 
-            string choice = (Console.ReadLine() ?? "").Trim();
-            Console.WriteLine();
+            string choice = (reader.ReadLine() ?? "").Trim();
+            writer.WriteLine();
 
             switch (choice)
             {
                 case "1":
-                    AuditFolderStructure(rootDir, stats, currentTree);
+                    AuditFolderStructure(rootDir, stats, currentTree, writer);
                     break;
                 case "2":
-                    CreateFileOrFolder(rootDir, stats);
+                    CreateFileOrFolder(rootDir, stats, reader, writer);
                     currentTree = TreeScanner.BuildAndSaveTree(rootDir, mapJsonPath, visualMapMdPath);
                     break;
                 case "3":
-                    EditFileInVsCode(rootDir, stats, currentTree);
+                    EditFileInVsCode(rootDir, stats, currentTree, writer);
                     break;
                 case "4":
-                    RenameAndRenumber(rootDir, stats, currentTree);
+                    RenameAndRenumber(rootDir, stats, currentTree, reader, writer);
                     currentTree = TreeScanner.BuildAndSaveTree(rootDir, mapJsonPath, visualMapMdPath);
                     break;
                 case "5":
-                    DeleteFileOrFolder(rootDir, stats, currentTree);
+                    DeleteFileOrFolder(rootDir, stats, currentTree, reader, writer);
                     currentTree = TreeScanner.BuildAndSaveTree(rootDir, mapJsonPath, visualMapMdPath);
                     break;
                 case "0":
                     return;
                 default:
-                    Console.WriteLine("⚠️ Невалиден избор. Въведи число от 0 до 5.");
+                    writer.WriteLine("⚠️ Невалиден избор. Въведи число от 0 до 5.");
                     break;
             }
         }
     }
 
-    private static void AuditFolderStructure(string rootDir, AuditStats stats, FolderNode? tree)
+    private static void AuditFolderStructure(string rootDir, AuditStats stats, FolderNode? tree, ConsoleWriter writer)
     {
         string? rel = MapSearchHelper.ResolveTargetFromMap(
             rootDir, tree, MapSearchScope.FoldersOnly,
@@ -73,7 +71,7 @@ public static class CrudManager
         string targetDir = string.IsNullOrWhiteSpace(rel) ? rootDir : Path.GetFullPath(Path.Combine(rootDir, rel));
         if (!Directory.Exists(targetDir))
         {
-            Console.WriteLine($"❌ Папката не съществува: {targetDir}");
+            writer.WriteLine($"❌ Папката не съществува: {targetDir}");
             return;
         }
 
@@ -88,35 +86,35 @@ public static class CrudManager
             if (Directory.GetFileSystemEntries(d).Length == 0)
             {
                 emptyDirs++;
-                Console.WriteLine($"   📂 Празна папка: {Path.GetRelativePath(rootDir, d).Replace('\\', '/')}");
+                writer.WriteLine($"   📂 Празна папка: {Path.GetRelativePath(rootDir, d).Replace('\\', '/')}");
             }
             else if (!File.Exists(Path.Combine(d, "README.md")))
             {
                 missingReadmes++;
-                Console.WriteLine($"   📄 Липсва README.md: {Path.GetRelativePath(rootDir, d).Replace('\\', '/')}");
+                writer.WriteLine($"   📄 Липсва README.md: {Path.GetRelativePath(rootDir, d).Replace('\\', '/')}");
             }
         }
 
         string msg = $"🔎 [CRUD ОДИТ] Папка: {(string.IsNullOrWhiteSpace(rel) ? "Всички" : rel)} -> Празни папки: {emptyDirs}, Липсващи README.md: {missingReadmes}";
         stats.CrudLog.Add($"[{DateTime.Now:ddd HH:mm:ss}] {msg}");
-        Console.WriteLine($"✅ {msg}");
+        writer.WriteLine($"✅ {msg}");
     }
 
-    private static void CreateFileOrFolder(string rootDir, AuditStats stats)
+    private static void CreateFileOrFolder(string rootDir, AuditStats stats, ConsoleReader reader, ConsoleWriter writer)
     {
-        Console.WriteLine("💡 Пример: 01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-07-Trees.md");
-        Console.Write("👉 Въведи относителен път за създаване (файл .md или папка, 0 за отказ): ");
-        string rel = (Console.ReadLine() ?? "").Trim().Replace('\\', '/');
+        writer.WriteLine("💡 Пример: 01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-07-Trees.md");
+        writer.Write("👉 Въведи относителен път за създаване (файл .md или папка, 0 за отказ): ");
+        string rel = (reader.ReadLine() ?? "").Trim().Replace('\\', '/');
         if (string.IsNullOrWhiteSpace(rel) || rel == "0") return;
 
         string fullPath = Path.GetFullPath(Path.Combine(rootDir, rel));
         if (fullPath.EndsWith(".md", StringComparison.OrdinalIgnoreCase))
         {
-            if (File.Exists(fullPath)) { Console.WriteLine("⚠️ Този файл вече съществува!"); return; }
+            if (File.Exists(fullPath)) { writer.WriteLine("⚠️ Този файл вече съществува!"); return; }
             Directory.CreateDirectory(Path.GetDirectoryName(fullPath)!);
             string rawTitle = Path.GetFileNameWithoutExtension(fullPath).Replace('-', ' ');
             File.WriteAllText(fullPath, $"# 📘 {rawTitle}\n\n## 1. Въведение и архитектурна роля\n\n*(Работна чернова)*\n\n## 2. Основни концепции\n\n* ...\n", Utf8NoBom);
-            LogCrud(stats, $"➕ [СЪЗДАДЕН ФАЙЛ] {rel}");
+            LogCrud(stats, $"➕ [СЪЗДАДЕН ФАЙЛ] {rel}", writer);
             OpenInVsCode(fullPath, 1);
         }
         else
@@ -125,12 +123,12 @@ public static class CrudManager
             string readmePath = Path.Combine(fullPath, "README.md");
             if (!File.Exists(readmePath))
                 File.WriteAllText(readmePath, $"# 📦 {Path.GetFileName(fullPath).Replace('-', ' ')}\n\nИндексен хъб на модула.\n", Utf8NoBom);
-            LogCrud(stats, $"➕ [СЪЗДАДЕНА ПАПКА] {rel} (с README.md)");
+            LogCrud(stats, $"➕ [СЪЗДАДЕНА ПАПКА] {rel} (с README.md)", writer);
             OpenInVsCode(readmePath, 1);
         }
     }
 
-    private static void EditFileInVsCode(string rootDir, AuditStats stats, FolderNode? tree)
+    private static void EditFileInVsCode(string rootDir, AuditStats stats, FolderNode? tree, ConsoleWriter writer)
     {
         string? rel = MapSearchHelper.ResolveTargetFromMap(
             rootDir, tree, MapSearchScope.FilesOnly,
@@ -139,20 +137,20 @@ public static class CrudManager
 
         string fullPath = Path.GetFullPath(Path.Combine(rootDir, rel));
         OpenInVsCode(fullPath, 1);
-        LogCrud(stats, $"✏️ [ОТВОРЕН ЗА РЕДАКЦИЯ] {rel}");
+        LogCrud(stats, $"✏️ [ОТВОРЕН ЗА РЕДАКЦИЯ] {rel}", writer);
     }
 
-    private static void RenameAndRenumber(string rootDir, AuditStats stats, FolderNode? tree)
+    private static void RenameAndRenumber(string rootDir, AuditStats stats, FolderNode? tree, ConsoleReader reader, ConsoleWriter writer)
     {
-        Console.WriteLine("Избери режим на преименуване / преномериране:");
-        Console.WriteLine("  1. Обикновено преименуване на един файл или папка (+ обновяване на линковете)");
-        Console.WriteLine("  2. Преномериране на файловете в папка по реда им в README.md");
-        Console.WriteLine("  3. Преномериране на файловете в папка по азбучен ред (01, 02, 03...)");
-        Console.WriteLine("  4. Изместване на номерацията (+1) от конкретен номер нататък");
-        Console.WriteLine("  5. Масова смяна на модулен префикс в папка (напр. 00- -> 02- + H1 заглавия + линкове)");
-        Console.WriteLine("  0. Отказ");
-        Console.Write("👉 Избор (0-5): ");
-        string mode = (Console.ReadLine() ?? "").Trim();
+        writer.WriteLine("Избери режим на преименуване / преномериране:");
+        writer.WriteLine("  1. Обикновено преименуване на един файл или папка (+ обновяване на линковете)");
+        writer.WriteLine("  2. Преномериране на файловете в папка по реда им в README.md");
+        writer.WriteLine("  3. Преномериране на файловете в папка по азбучен ред (01, 02, 03...)");
+        writer.WriteLine("  4. Изместване на номерацията (+1) от конкретен номер нататък");
+        writer.WriteLine("  5. Масова смяна на модулен префикс в папка (напр. 00- -> 02- + H1 заглавия + линкове)");
+        writer.WriteLine("  0. Отказ");
+        writer.Write("👉 Избор (0-5): ");
+        string mode = (reader.ReadLine() ?? "").Trim();
         if (mode == "0") return;
 
         if (mode == "1")
@@ -162,8 +160,8 @@ public static class CrudManager
                 "👉 Търси файл или папка по име/фрагмент (0 за отказ): ");
             if (string.IsNullOrWhiteSpace(oldRel)) return;
 
-            Console.Write("👉 Ново име (само новото име, без пътя; Enter/0 за отказ): ");
-            string newName = (Console.ReadLine() ?? "").Trim();
+            writer.Write("👉 Ново име (само новото име, без пътя; Enter/0 за отказ): ");
+            string newName = (reader.ReadLine() ?? "").Trim();
             if (string.IsNullOrWhiteSpace(newName) || newName == "0") return;
 
             string oldFull = Path.GetFullPath(Path.Combine(rootDir, oldRel));
@@ -173,13 +171,13 @@ public static class CrudManager
             {
                 File.Move(oldFull, newFull, overwrite: false);
                 ReplaceFileLinksAcrossLibrary(rootDir, Path.GetFileName(oldFull), newName);
-                LogCrud(stats, $"🔢 [ПРЕИМЕНУВАН ФАЙЛ] {oldRel} -> {newName}");
+                LogCrud(stats, $"🔢 [ПРЕИМЕНУВАН ФАЙЛ] {oldRel} -> {newName}", writer);
             }
             else if (Directory.Exists(oldFull))
             {
                 Directory.Move(oldFull, newFull);
                 ReplaceFileLinksAcrossLibrary(rootDir, Path.GetFileName(oldFull) + "/", newName + "/");
-                LogCrud(stats, $"🔢 [ПРЕИМЕНУВАНА ПАПКА] {oldRel} -> {newName}");
+                LogCrud(stats, $"🔢 [ПРЕИМЕНУВАНА ПАПКА] {oldRel} -> {newName}", writer);
             }
             return;
         }
@@ -193,11 +191,11 @@ public static class CrudManager
 
         if (mode == "5")
         {
-            Console.Write("👉 Стар модулен префикс за замяна (напр. 00-): ");
-            string oldPrefix = (Console.ReadLine() ?? "").Trim();
-            Console.Write("👉 Нов модулен префикс (напр. 02-): ");
-            string newPrefix = (Console.ReadLine() ?? "").Trim();
-                      if (string.IsNullOrWhiteSpace(oldPrefix) || string.IsNullOrWhiteSpace(newPrefix) || oldPrefix == newPrefix) return;
+            writer.Write("👉 Стар модулен префикс за замяна (напр. 00-): ");
+            string oldPrefix = (reader.ReadLine() ?? "").Trim();
+            writer.Write("👉 Нов модулен префикс (напр. 02-): ");
+            string newPrefix = (reader.ReadLine() ?? "").Trim();
+            if (string.IsNullOrWhiteSpace(oldPrefix) || string.IsNullOrWhiteSpace(newPrefix) || oldPrefix == newPrefix) return;
 
             var matchingFiles = Directory.GetFiles(targetDir, "*.md")
                 .Where(f => Path.GetFileName(f).StartsWith(oldPrefix, StringComparison.OrdinalIgnoreCase))
@@ -214,14 +212,14 @@ public static class CrudManager
 
                 File.Move(file, Path.Combine(targetDir, newName), overwrite: false);
                 ReplaceFileLinksAcrossLibrary(rootDir, oldName, newName);
-                LogCrud(stats, $"🔢 [СМЯНА НА ПРЕФИКС {oldPrefix}->{newPrefix}] {oldName} -> {newName}");
+                LogCrud(stats, $"🔢 [СМЯНА НА ПРЕФИКС {oldPrefix}->{newPrefix}] {oldName} -> {newName}", writer);
             }
-            Console.WriteLine($"🎉 Успешно преименувани {matchingFiles.Count} файла!");
+            writer.WriteLine($"🎉 Успешно преименувани {matchingFiles.Count} файла!");
             return;
         }
 
-        Console.Write("👉 Въведи префикс на главата (напр. 01 за 01-01, 01-02...): ");
-        string chapterPrefix = (Console.ReadLine() ?? "").Trim();
+        writer.Write("👉 Въведи префикс на главата (напр. 01 за 01-01, 01-02...): ");
+        string chapterPrefix = (reader.ReadLine() ?? "").Trim();
         if (string.IsNullOrWhiteSpace(chapterPrefix)) chapterPrefix = "01";
 
         var lessonFiles = Directory.GetFiles(targetDir, "*.md")
@@ -233,23 +231,23 @@ public static class CrudManager
         if (mode == "2")
         {
             string readmePath = Path.Combine(targetDir, "README.md");
-            if (!File.Exists(readmePath)) { Console.WriteLine("❌ Липсва README.md."); return; }
+            if (!File.Exists(readmePath)) { writer.WriteLine("❌ Липсва README.md."); return; }
             var ordered = LinkRegex.Matches(File.ReadAllText(readmePath, Encoding.UTF8))
                 .Select(m => Path.Combine(targetDir, Path.GetFileName(m.Groups[2].Value.Split('#')[0])))
                 .Where(p => File.Exists(p) && !Path.GetFileName(p).Equals("README.md", StringComparison.OrdinalIgnoreCase))
                 .Distinct()
                 .ToList();
             ordered.AddRange(lessonFiles.Where(f => !ordered.Contains(f)));
-            ApplySequentialRenumbering(rootDir, ordered, chapterPrefix, stats, "по реда в README.md");
+            ApplySequentialRenumbering(rootDir, ordered, chapterPrefix, stats, "по реда в README.md", writer);
         }
         else if (mode == "3")
         {
-            ApplySequentialRenumbering(rootDir, lessonFiles, chapterPrefix, stats, "по азбучен ред");
+            ApplySequentialRenumbering(rootDir, lessonFiles, chapterPrefix, stats, "по азбучен ред", writer);
         }
         else if (mode == "4")
         {
-            Console.Write("👉 От кой номер нататък да изместя с +1 (напр. 3): ");
-            if (!int.TryParse((Console.ReadLine() ?? "").Trim(), out int startNum)) return;
+            writer.Write("👉 От кой номер нататък да изместя с +1 (напр. 3): ");
+            if (!int.TryParse((reader.ReadLine() ?? "").Trim(), out int startNum)) return;
 
             var toShift = lessonFiles
                 .Select(f => new { Path = f, Match = Regex.Match(Path.GetFileName(f), @"^(\d{2})-(\d{2})-(.+)$") })
@@ -262,12 +260,12 @@ public static class CrudManager
                 string newFileName = $"{item.Match.Groups[1].Value}-{(oldN + 1):D2}-{item.Match.Groups[3].Value}";
                 File.Move(item.Path, Path.Combine(targetDir, newFileName), overwrite: false);
                 ReplaceFileLinksAcrossLibrary(rootDir, Path.GetFileName(item.Path), newFileName);
-                LogCrud(stats, $"🔢 [ИЗМЕСТВАНЕ +1] {Path.GetFileName(item.Path)} -> {newFileName}");
+                LogCrud(stats, $"🔢 [ИЗМЕСТВАНЕ +1] {Path.GetFileName(item.Path)} -> {newFileName}", writer);
             }
         }
     }
 
-    private static void ApplySequentialRenumbering(string rootDir, List<string> orderedFiles, string chapterPrefix, AuditStats stats, string modeLabel)
+    private static void ApplySequentialRenumbering(string rootDir, List<string> orderedFiles, string chapterPrefix, AuditStats stats, string modeLabel, ConsoleWriter writer)
     {
         int seq = 1;
         var tempMoves = new List<(string TempPath, string FinalPath, string OldName, string NewName)>();
@@ -292,7 +290,7 @@ public static class CrudManager
         {
             File.Move(move.TempPath, move.FinalPath, overwrite: true);
             ReplaceFileLinksAcrossLibrary(rootDir, move.OldName, move.NewName);
-            LogCrud(stats, $"🔢 [ПРЕНОМЕРИРАНЕ ({modeLabel})] {move.OldName} -> {move.NewName}");
+            LogCrud(stats, $"🔢 [ПРЕНОМЕРИРАНЕ ({modeLabel})] {move.OldName} -> {move.NewName}", writer);
         }
     }
 
@@ -306,7 +304,7 @@ public static class CrudManager
         }
     }
 
-    private static void DeleteFileOrFolder(string rootDir, AuditStats stats, FolderNode? tree)
+    private static void DeleteFileOrFolder(string rootDir, AuditStats stats, FolderNode? tree, ConsoleReader reader, ConsoleWriter writer)
     {
         string? rel = MapSearchHelper.ResolveTargetFromMap(
             rootDir, tree, MapSearchScope.All,
@@ -316,23 +314,23 @@ public static class CrudManager
         string fullPath = Path.GetFullPath(Path.Combine(rootDir, rel));
         bool isDir = Directory.Exists(fullPath);
 
-        Console.WriteLine($"\n⚠️ ВНИМАНИЕ! На път си да ИЗТРИЕШ БЕЗВЪЗВРАТНО: {fullPath}");
-        Console.Write("👉 Потвърждение 1/2 — Сигурна ли си? (y/n): ");
-        if ((Console.ReadLine() ?? "").Trim().ToLowerInvariant() is not ("y" or "yes" or "д" or "да")) return;
+        writer.WriteLine($"\n⚠️ ВНИМАНИЕ! На път си да ИЗТРИЕШ БЕЗВЪЗВРАТНО: {fullPath}");
+        writer.Write("👉 Потвърждение 1/2 — Сигурна ли си? (y/n): ");
+        if ((reader.ReadLine() ?? "").Trim().ToLowerInvariant() is not ("y" or "yes" or "д" or "да")) return;
 
-        Console.Write("👉 Потвърждение 2/2 — Напиши точно DELETE: ");
-        if ((Console.ReadLine() ?? "").Trim() != "DELETE") return;
+        writer.Write("👉 Потвърждение 2/2 — Напиши точно DELETE: ");
+        if ((reader.ReadLine() ?? "").Trim() != "DELETE") return;
 
         if (isDir) Directory.Delete(fullPath, recursive: true);
         else File.Delete(fullPath);
 
-        LogCrud(stats, $"🗑️ [ИЗТРИТО] {rel}");
+        LogCrud(stats, $"🗑️ [ИЗТРИТО] {rel}", writer);
     }
 
-    private static void LogCrud(AuditStats stats, string message)
+    private static void LogCrud(AuditStats stats, string message, ConsoleWriter writer)
     {
         stats.CrudLog.Add($"[{DateTime.Now:ddd HH:mm:ss}] {message}");
-        Console.WriteLine($"✅ {message}");
+        writer.WriteLine($"✅ {message}");
     }
 
     private static void OpenInVsCode(string file, int line)
@@ -351,3 +349,4 @@ public static class CrudManager
         catch { } */
     }
 }
+

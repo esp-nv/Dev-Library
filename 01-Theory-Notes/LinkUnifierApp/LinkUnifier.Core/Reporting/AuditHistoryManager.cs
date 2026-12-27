@@ -1,8 +1,4 @@
-using System;
-using System.Collections.Generic;
 using System.Diagnostics;
-using System.IO;
-using System.Linq;
 using System.Text;
 
 namespace LinkUnifier;
@@ -12,7 +8,7 @@ public static class AuditHistoryManager
     private static readonly Encoding Utf8NoBom = new UTF8Encoding(false);
     public const string HistoryFileName = "audit-history.md";
 
-    public static void AppendSessionSnapshot(string projectDir, AuditStats stats)
+    public static void AppendSessionSnapshot(string projectDir, AuditStats stats, IWriter? writer = null)
     {
         string historyPath = Path.Combine(projectDir, HistoryFileName);
 
@@ -82,19 +78,24 @@ public static class AuditHistoryManager
             File.WriteAllLines(historyPath, existing, Utf8NoBom);
         }
 
-        Console.WriteLine($"✅ Текущата сесия е записана успешно в: {historyPath}");
+        writer?.WriteLine($"✅ Текущата сесия е записана успешно в: {historyPath}");
     }
 
-    public static void RunInteractiveHistoryMenu(string projectDir, string rootNotesDir, AuditStats stats)
+    public static void RunInteractiveHistoryMenu(
+        string projectDir,
+        string rootNotesDir,
+        AuditStats stats,
+        IReader? reader = null,
+        IWriter? writer = null)
     {
         string historyPath = Path.Combine(projectDir, HistoryFileName);
 
         while (true)
         {
-            Console.WriteLine();
-            Console.WriteLine("================================================================================");
-            Console.WriteLine("📜 ИСТОРИЯ НА ОДИТИТЕ И ПОПРАВКИТЕ ПО ДАТИ (LinkUnifier/audit-history.md)");
-            Console.WriteLine("================================================================================");
+            writer?.WriteLine();
+            writer?.WriteLine("================================================================================");
+            writer?.WriteLine("📜 ИСТОРИЯ НА ОДИТИТЕ И ПОПРАВКИТЕ ПО ДАТИ (LinkUnifier/audit-history.md)");
+            writer?.WriteLine("================================================================================");
 
             if (File.Exists(historyPath))
             {
@@ -104,40 +105,40 @@ public static class AuditHistoryManager
 
                 if (tableRows.Count > 0)
                 {
-                    Console.WriteLine("| Дата и час          | Валидни | Счупени (Л/#) | Общо  | Здраве | Одобр. | Разр. | Изтр. | CRUD |");
-                    Console.WriteLine("----------------------------------------------------------------------------------------------------");
+                    writer?.WriteLine("| Дата и час          | Валидни | Счупени (Л/#) | Общо  | Здраве | Одобр. | Разр. | Изтр. | CRUD |");
+                    writer?.WriteLine("----------------------------------------------------------------------------------------------------");
                     foreach (var row in tableRows.TakeLast(15))
-                        Console.WriteLine(row);
-                    Console.WriteLine("----------------------------------------------------------------------------------------------------");
+                        writer?.WriteLine(row);
+                    writer?.WriteLine("----------------------------------------------------------------------------------------------------");
                 }
             }
             else
             {
-                Console.WriteLine("ℹ️ Файлът audit-history.md все още не съществува. Избери 1, за да запишеш първата точка!");
-                Console.WriteLine("----------------------------------------------------------------------------------------------------");
+                writer?.WriteLine("ℹ️ Файлът audit-history.md все още не съществува. Избери 1, за да запишеш първата точка!");
+                writer?.WriteLine("----------------------------------------------------------------------------------------------------");
             }
 
-            Console.WriteLine("  1. 💾 Запиши текущата сесия и избраните поправки в audit-history.md");
-            Console.WriteLine("  2. 🔎 Търси в историята по дата или вид поправка (напр. 2026-11-29, РЪЧЕН ПЪТ, В ПРОЦЕС, CRUD)");
-            Console.WriteLine("  3. 📝 Покажи последните 25 записани конкретни поправки");
-            Console.WriteLine("  4. 📂 Отвори audit-history.md във VS Code");
-            Console.WriteLine("  0. 🔙 Обратно към Главното меню");
-            Console.Write("👉 Избор (0-4): ");
+            writer?.WriteLine("  1. 💾 Запиши текущата сесия и избраните поправки в audit-history.md");
+            writer?.WriteLine("  2. 🔎 Търси в историята по дата или вид поправка (напр. 2026-11-29, РЪЧЕН ПЪТ, В ПРОЦЕС, CRUD)");
+            writer?.WriteLine("  3. 📝 Покажи последните 25 записани конкретни поправки");
+            writer?.WriteLine("  4. 📂 Отвори audit-history.md във VS Code");
+            writer?.WriteLine("  0. 🔙 Обратно към Главното меню");
+            writer?.Write("👉 Избор (0-4): ");
 
-            string choice = (Console.ReadLine() ?? "").Trim();
+            string choice = (reader?.ReadLine() ?? "0").Trim();
             if (choice == "0") return;
 
             switch (choice)
             {
                 case "1":
                     LinkScanner.ScanAll(rootNotesDir, stats);
-                    AppendSessionSnapshot(projectDir, stats);
+                    AppendSessionSnapshot(projectDir, stats, writer);
                     break;
 
                 case "2":
-                    if (!File.Exists(historyPath)) { Console.WriteLine("⚠️ Няма записана история."); break; }
-                    Console.Write("👉 Въведи дата или дума за търсене (напр. 2026-11-29 или РЪЧЕН ПЪТ): ");
-                    string q = (Console.ReadLine() ?? "").Trim();
+                    if (!File.Exists(historyPath)) { writer?.WriteLine("⚠️ Няма записана история."); break; }
+                    writer?.Write("👉 Въведи дата или дума за търсене (напр. 2026-11-29 или РЪЧЕН ПЪТ): ");
+                    string q = (reader?.ReadLine() ?? "").Trim();
                     if (string.IsNullOrEmpty(q)) break;
 
                     var matches = File.ReadAllLines(historyPath, Encoding.UTF8)
@@ -145,24 +146,24 @@ public static class AuditHistoryManager
                         .Take(40)
                         .ToList();
 
-                    Console.WriteLine($"\n🔎 Намерени {matches.Count} записа за '{q}':");
+                    writer?.WriteLine($"\n🔎 Намерени {matches.Count} записа за '{q}':");
                     foreach (var m in matches)
-                        Console.WriteLine($"   {m}");
+                        writer?.WriteLine($"   {m}");
                     break;
 
                 case "3":
-                    if (!File.Exists(historyPath)) { Console.WriteLine("⚠️ Няма записана история."); break; }
+                    if (!File.Exists(historyPath)) { writer?.WriteLine("⚠️ Няма записана история."); break; }
                     var entries = File.ReadAllLines(historyPath, Encoding.UTF8)
                         .Where(l => l.StartsWith("  - `"))
                         .TakeLast(25)
                         .ToList();
-                    Console.WriteLine($"\n📝 Последни {entries.Count} конкретни действия:");
+                    writer?.WriteLine($"\n📝 Последни {entries.Count} конкретни действия:");
                     foreach (var e in entries)
-                        Console.WriteLine($"   {e}");
+                        writer?.WriteLine($"   {e}");
                     break;
 
                 case "4":
-                    if (!File.Exists(historyPath)) { Console.WriteLine("⚠️ Няма записана история."); break; }
+                    if (!File.Exists(historyPath)) { writer?.WriteLine("⚠️ Няма записана история."); break; }
                     OpenInVsCode(historyPath);
                     break;
             }

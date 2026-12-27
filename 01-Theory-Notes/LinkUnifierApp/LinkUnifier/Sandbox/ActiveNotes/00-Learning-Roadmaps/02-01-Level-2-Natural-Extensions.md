@@ -102,12 +102,12 @@
 
 * **01. QA Automation (C# + Selenium WebDriver + NUnit)**
   * 📄 [01-00. QA Automation And Selenium Basics](00-Full-Stack-And-QA-Automation-Roadmap.md)
-  * 📄 - - - - - - [01-01. DOM Selectors And XPath Strategies](../02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/01-01-00-HTML5-And-CSS3-Basics.md) *(в разработка)*
-  * 📄 - - - - - - [01-02. Advanced QA Traps And Snippets](../03-Backend-Ecosystems/Java-Ecosystem/Module-01-Java-Fundamentals/01-02-00-Data-Types-And-Variables.md) *(в разработка)*
-  * 📄 - - - - - - [01-03. QA Cheat Sheet And Reference Guide](../03-Backend-Ecosystems/C-Sharp-And-ASP-NET/ASP-NET/01-03-Model-Binding-And-Data-Validation.md) *(в разработка)*
+  * 📄 - - - - - - - - [01-01. DOM Selectors And XPath Strategies](../02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/01-01-00-HTML5-And-CSS3-Basics.md) *(в разработка)*
+  * 📄 - - - - - - - - [01-02. Advanced QA Traps And Snippets](../03-Backend-Ecosystems/Java-Ecosystem/Module-01-Java-Fundamentals/01-02-00-Data-Types-And-Variables.md) *(в разработка)*
+  * 📄 - - - - - - - [01-03. QA Cheat Sheet And Reference Guide](../03-Backend-Ecosystems/C-Sharp-And-ASP-NET/ASP-NET/01-03-Model-Binding-And-Data-Validation.md) *(в разработка)*
 * **02. TypeScript Language**
   * 📂 **[Индекс на 02-TypeScript-Language](../02-Frontend-And-UI-UX/TypeScript-Language/README.md)**
-  * 📄 - - - - - [02-00. TypeScript vs JavaScript](../02-Frontend-And-UI-UX/TypeScript-Language/02-00-TypeScript-vs-JavaScript.md) *(в разработка)*
+  * 📄 - - - - - - [02-00. TypeScript vs JavaScript](../02-Frontend-And-UI-UX/TypeScript-Language/02-00-TypeScript-vs-JavaScript.md) *(в разработка)*
   * 📄 - - - - - [02-01. Introduction to TypeScript](../01-Core-Tools-And-Fundamentals/Algorithms-And-Data-Structures/02-01-00-Recursion-And-Backtracking.md) *(в разработка)*
   * 📄 [02-02. Advanced Data Types](../03-Backend-Ecosystems/Java-Ecosystem/Module-02-Java-OOP/02-02-00-Encapsulation.md)
   * 📄 - - - - - [02-03. OOP in TypeScript](../02-Frontend-And-UI-UX/TypeScript-Language/02-03-00-OOP-In-TypeScript.md) *(в разработка)*

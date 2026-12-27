@@ -8,41 +8,43 @@ public static class AuditScopeAndCategoryFilter
         LinkUnifierConfig cfg,
         ref FolderNode? rootTree)
     {
+        var reader = new ConsoleReader();
+        var writer = new ConsoleWriter();
         var snapshot = EnsureFreshSnapshot(paths, stats, cfg, ref rootTree);
 
         while (true)
         {
-            Console.WriteLine();
-            Console.WriteLine("=====================================================================================");
-            Console.WriteLine("🏷️  ОДИТ ПО КАТЕГОРИИ — ИЗБЕРИ КАТЕГОРИЯ ЗА ФИЛТРИРАНЕ");
-            Console.WriteLine("=====================================================================================");
+            writer.WriteLine();
+            writer.WriteLine("=====================================================================================");
+            writer.WriteLine("🏷️  ОДИТ ПО КАТЕГОРИИ — ИЗБЕРИ КАТЕГОРИЯ ЗА ФИЛТРИРАНЕ");
+            writer.WriteLine("=====================================================================================");
             for (int i = 0; i < snapshot.AllCategories.Count; i++)
             {
                 var cat = snapshot.AllCategories[i];
                 string badge = cat.ProblemCount == 0 ? "✅" : "⚠️";
-                Console.WriteLine($"  {i + 1,2}. {badge} {cat.DisplayName,-36} | Проблемни: {cat.ProblemCount,4} | Здраве: {cat.HealthPercent,5:F1}% ({cat.Slug})");
+                writer.WriteLine($"  {i + 1,2}. {badge} {cat.DisplayName,-36} | Проблемни: {cat.ProblemCount,4} | Здраве: {cat.HealthPercent,5:F1}% ({cat.Slug})");
             }
-            Console.WriteLine("-------------------------------------------------------------------------------------");
-            Console.WriteLine("  * Въведи номер (напр. 1), няколко с запетая (напр. 1,3), 'all' за всички или 0 за назад");
-            Console.Write("👉 Избор на категории: ");
+            writer.WriteLine("-------------------------------------------------------------------------------------");
+            writer.WriteLine("  * Въведи номер (напр. 1), няколко с запетая (напр. 1,3), 'all' за всички или 0 за назад");
+            writer.Write("👉 Избор на категории: ");
 
-            string raw = (Console.ReadLine() ?? "").Trim();
+            string raw = (reader.ReadLine() ?? "").Trim();
             if (raw == "0" || string.IsNullOrEmpty(raw)) return;
 
             var selected = ParseCategorySelection(raw, snapshot.AllCategories);
             if (selected.Count == 0)
             {
-                Console.WriteLine("⚠️ Невалиден избор на категории.");
+                writer.WriteLine("⚠️ Невалиден избор на категории.");
                 continue;
             }
 
-            Console.Write("👉 Изглед: [1] Съкратен (по модули/подпапки) | [2] Пълен (всички редове/детайли) [1/2]: ");
-            string mode = (Console.ReadLine() ?? "").Trim();
+            writer.Write("👉 Изглед: [1] Съкратен (по модули/подпапки) | [2] Пълен (всички редове/детайли) [1/2]: ");
+            string mode = (reader.ReadLine() ?? "").Trim();
             bool fullDetail = mode == "2";
 
-            Console.WriteLine();
+            writer.WriteLine();
             foreach (var cat in selected)
-                PrintCategoryFiltered(cat, fullDetail);
+                PrintCategoryFiltered(cat, fullDetail, writer);
         }
     }
 
@@ -52,6 +54,8 @@ public static class AuditScopeAndCategoryFilter
         LinkUnifierConfig cfg,
         ref FolderNode? rootTree)
     {
+        var reader = new ConsoleReader();
+        var writer = new ConsoleWriter();
         var snapshot = EnsureFreshSnapshot(paths, stats, cfg, ref rootTree);
         FolderNode current = rootTree!;
 
@@ -61,11 +65,11 @@ public static class AuditScopeAndCategoryFilter
             string displayScope = string.IsNullOrEmpty(currentRel) ? "(Корен на библиотеката)" : currentRel;
             int scopeProblems = CountScopeProblems(snapshot, currentRel, isExactFile: false);
 
-            Console.WriteLine();
-            Console.WriteLine("=====================================================================================");
-            Console.WriteLine($"📂 НАВИГАЦИЯ ПО ДОМЕЙН / ПАПКА / ФАЙЛ — Текущ обхват: {displayScope}");
-            Console.WriteLine($"   Общо проблеми в този обхват (по всички категории): {scopeProblems}");
-            Console.WriteLine("=====================================================================================");
+            writer.WriteLine();
+            writer.WriteLine("=====================================================================================");
+            writer.WriteLine($"📂 НАВИГАЦИЯ ПО ДОМЕЙН / ПАПКА / ФАЙЛ — Текущ обхват: {displayScope}");
+            writer.WriteLine($"   Общо проблеми в този обхват (по всички категории): {scopeProblems}");
+            writer.WriteLine("=====================================================================================");
 
             var navEntries = new List<(bool IsFolder, FolderNode? Folder, LessonNode? Lesson, string Label, int Problems)>();
 
@@ -87,19 +91,19 @@ public static class AuditScopeAndCategoryFilter
             {
                 var e = navEntries[i];
                 string status = e.Problems == 0 ? "✅ 0 пробл." : $"⚠️ {e.Problems} пробл.";
-                Console.WriteLine($"  {i + 1,2}. {e.Label,-48} | {status}");
+                writer.WriteLine($"  {i + 1,2}. {e.Label,-48} | {status}");
             }
 
-            Console.WriteLine("-------------------------------------------------------------------------------------");
-            Console.WriteLine("  [1..N] -> Влез в папка ИЛИ отвори одит на конкретен .md файл");
-            Console.WriteLine("  [S]    -> Съкратен одит на ТЕКУЩАТА папка/домейн (по категории)");
-            Console.WriteLine("  [F]    -> Пълен одит на ТЕКУЩАТА папка/домейн (всички проблеми по категории)");
+            writer.WriteLine("-------------------------------------------------------------------------------------");
+            writer.WriteLine("  [1..N] -> Влез в папка ИЛИ отвори одит на конкретен .md файл");
+            writer.WriteLine("  [S]    -> Съкратен одит на ТЕКУЩАТА папка/домейн (по категории)");
+            writer.WriteLine("  [F]    -> Пълен одит на ТЕКУЩАТА папка/домейн (всички проблеми по категории)");
             if (current.Parent != null)
-                Console.WriteLine("  [..]   -> Едно ниво нагоре (към родителската папка)");
-            Console.WriteLine("  [0]    -> Назад към менюто");
-            Console.Write("👉 Избор: ");
+                writer.WriteLine("  [..]   -> Едно ниво нагоре (към родителската папка)");
+            writer.WriteLine("  [0]    -> Назад към менюто");
+            writer.Write("👉 Избор: ");
 
-            string input = (Console.ReadLine() ?? "").Trim();
+            string input = (reader.ReadLine() ?? "").Trim();
             if (input == "0" || string.IsNullOrEmpty(input)) return;
 
             if (input == ".." && current.Parent != null)
@@ -110,13 +114,13 @@ public static class AuditScopeAndCategoryFilter
 
             if (input.Equals("s", StringComparison.OrdinalIgnoreCase))
             {
-                PrintScopeReport(snapshot, displayScope, currentRel, isExactFile: false, fullDetail: false);
+                PrintScopeReport(snapshot, displayScope, currentRel, isExactFile: false, fullDetail: false, writer);
                 continue;
             }
 
             if (input.Equals("f", StringComparison.OrdinalIgnoreCase))
             {
-                PrintScopeReport(snapshot, displayScope, currentRel, isExactFile: false, fullDetail: true);
+                PrintScopeReport(snapshot, displayScope, currentRel, isExactFile: false, fullDetail: true, writer);
                 continue;
             }
 
@@ -130,28 +134,28 @@ public static class AuditScopeAndCategoryFilter
                 else if (chosen.Lesson != null)
                 {
                     string fileRel = NormalizeRel(chosen.Lesson.RelativePath);
-                    Console.Write("👉 Изглед за файла: [1] Съкратен (по категории) | [2] Пълен (всички проблеми по категории) [1/2]: ");
-                    bool full = (Console.ReadLine() ?? "").Trim() == "2";
-                    PrintScopeReport(snapshot, fileRel, fileRel, isExactFile: true, fullDetail: full);
+                    writer.Write("👉 Изглед за файла: [1] Съкратен (по категории) | [2] Пълен (всички проблеми по категории) [1/2]: ");
+                    bool full = (reader.ReadLine() ?? "").Trim() == "2";
+                    PrintScopeReport(snapshot, fileRel, fileRel, isExactFile: true, fullDetail: full, writer);
                 }
             }
             else
             {
-                Console.WriteLine("⚠️ Невалиден избор.");
+                writer.WriteLine("⚠️ Невалиден избор.");
             }
         }
     }
 
-    private static void PrintCategoryFiltered(AuditCategoryBase cat, bool fullDetail)
+    private static void PrintCategoryFiltered(AuditCategoryBase cat, bool fullDetail, ConsoleWriter writer)
     {
-        Console.WriteLine(new string('=', 100));
-        Console.WriteLine($"🏷️  КАТЕГОРИЯ: {cat.DisplayName} ({cat.Slug}) | Проблемни: {cat.ProblemCount} / {cat.TotalCount} | Здраве: {cat.HealthPercent:F1}%");
-        Console.WriteLine(new string('=', 100));
+        writer.WriteLine(new string('=', 100));
+        writer.WriteLine($"🏷️  КАТЕГОРИЯ: {cat.DisplayName} ({cat.Slug}) | Проблемни: {cat.ProblemCount} / {cat.TotalCount} | Здраве: {cat.HealthPercent:F1}%");
+        writer.WriteLine(new string('=', 100));
 
         if (cat.DetailRows.Count == 0)
         {
-            Console.WriteLine("  ✅ Няма открити проблеми в тази категория.");
-            Console.WriteLine();
+            writer.WriteLine("  ✅ Няма открити проблеми в тази категория.");
+            writer.WriteLine();
             return;
         }
 
@@ -161,14 +165,14 @@ public static class AuditScopeAndCategoryFilter
                 .GroupBy(r => GetFolderScope(r.Length > 0 ? r[0] : ""))
                 .OrderBy(g => g.Key, StringComparer.OrdinalIgnoreCase);
 
-            Console.WriteLine($"  {"Домейн / Подпапка",-55} | {"Засегнати",10} | {"Проблеми",10}");
-            Console.WriteLine("  " + new string('-', 81));
+            writer.WriteLine($"  {"Домейн / Подпапка",-55} | {"Засегнати",10} | {"Проблеми",10}");
+            writer.WriteLine("  " + new string('-', 81));
             foreach (var g in grouped)
             {
                 int files = g.Select(r => r.Length > 0 ? r[0] : "").Distinct(StringComparer.OrdinalIgnoreCase).Count();
-                Console.WriteLine($"  {Truncate(g.Key, 55),-55} | {files,10} | {g.Count(),10}");
+                writer.WriteLine($"  {Truncate(g.Key, 55),-55} | {files,10} | {g.Count(),10}");
             }
-            Console.WriteLine("  " + new string('-', 81));
+            writer.WriteLine("  " + new string('-', 81));
         }
         else
         {
@@ -178,14 +182,14 @@ public static class AuditScopeAndCategoryFilter
 
             foreach (var fg in byFile)
             {
-                Console.WriteLine($"  📄 {fg.Key} ({fg.Count()} бр.)");
+                writer.WriteLine($"  📄 {fg.Key} ({fg.Count()} бр.)");
                 var subRows = fg
                     .Select(r => r.Length > 1 ? r.Skip(1).ToArray() : new[] { "Засегнат текущият елемент" })
                     .ToList();
-                PrintConsoleSubTable(subRows);
+                PrintConsoleSubTable(subRows, writer);
             }
         }
-        Console.WriteLine();
+        writer.WriteLine();
     }
 
     private static void PrintScopeReport(
@@ -193,31 +197,32 @@ public static class AuditScopeAndCategoryFilter
         string displayScope,
         string scopePrefix,
         bool isExactFile,
-        bool fullDetail)
+        bool fullDetail,
+        ConsoleWriter writer)
     {
-        Console.WriteLine();
-        Console.WriteLine(new string('=', 100));
-        Console.WriteLine($"🎯 ОДИТ ЗА ОБХВАТ: {displayScope} ({(fullDetail ? "ПЪЛЕН ПО КАТЕГОРИИ" : "СЪКРАТЕН ПО КАТЕГОРИИ")})");
-        Console.WriteLine(new string('=', 100));
+        writer.WriteLine();
+        writer.WriteLine(new string('=', 100));
+        writer.WriteLine($"🎯 ОДИТ ЗА ОБХВАТ: {displayScope} ({(fullDetail ? "ПЪЛЕН ПО КАТЕГОРИИ" : "СЪКРАТЕН ПО КАТЕГОРИИ")})");
+        writer.WriteLine(new string('=', 100));
 
         int totalInScope = 0;
 
         if (!fullDetail)
         {
-            Console.WriteLine($"  {"Категория",-44} | {"Код",-26} | {"Проблеми",10}");
-            Console.WriteLine("  " + new string('-', 86));
+            writer.WriteLine($"  {"Категория",-44} | {"Код",-26} | {"Проблеми",10}");
+            writer.WriteLine("  " + new string('-', 86));
 
             foreach (var cat in snapshot.AllCategories)
             {
                 var matching = FilterRowsForScope(cat.DetailRows, scopePrefix, isExactFile);
                 totalInScope += matching.Count;
                 string mark = matching.Count == 0 ? "✅" : "⚠️";
-                Console.WriteLine($"  {mark} {cat.DisplayName,-41} | {cat.Slug,-26} | {matching.Count,10}");
+                writer.WriteLine($"  {mark} {cat.DisplayName,-41} | {cat.Slug,-26} | {matching.Count,10}");
             }
 
-            Console.WriteLine("  " + new string('-', 86));
-            Console.WriteLine($"  {"ОБЩО ПРОБЛЕМИ В ИЗБРАНИЯ ОБХВАТ",-73} | {totalInScope,10}");
-            Console.WriteLine();
+            writer.WriteLine("  " + new string('-', 86));
+            writer.WriteLine($"  {"ОБЩО ПРОБЛЕМИ В ИЗБРАНИЯ ОБХВАТ",-73} | {totalInScope,10}");
+            writer.WriteLine();
             return;
         }
 
@@ -228,16 +233,16 @@ public static class AuditScopeAndCategoryFilter
             if (matching.Count == 0) continue;
 
             totalInScope += matching.Count;
-            Console.WriteLine();
-            Console.WriteLine($"  📌 КАТЕГОРИЯ: {cat.DisplayName} [{cat.Slug}] ({matching.Count} бр.)");
-            Console.WriteLine("  " + new string('=', 96));
+            writer.WriteLine();
+            writer.WriteLine($"  📌 КАТЕГОРИЯ: {cat.DisplayName} [{cat.Slug}] ({matching.Count} бр.)");
+            writer.WriteLine("  " + new string('=', 96));
 
             if (isExactFile)
             {
                 var subRows = matching
                     .Select(r => r.Length > 1 ? r.Skip(1).ToArray() : new[] { "Засегнат текущият файл" })
                     .ToList();
-                PrintConsoleSubTable(subRows);
+                PrintConsoleSubTable(subRows, writer);
             }
             else
             {
@@ -247,22 +252,22 @@ public static class AuditScopeAndCategoryFilter
 
                 foreach (var fg in byFile)
                 {
-                    Console.WriteLine($"     📄 {fg.Key} ({fg.Count()} бр.)");
+                    writer.WriteLine($"     📄 {fg.Key} ({fg.Count()} бр.)");
                     var subRows = fg
                         .Select(r => r.Length > 1 ? r.Skip(1).ToArray() : new[] { "Проблем в папката/файла" })
                         .ToList();
-                    PrintConsoleSubTable(subRows);
+                    PrintConsoleSubTable(subRows, writer);
                 }
             }
         }
 
         if (totalInScope == 0)
-            Console.WriteLine("  ✅ Отлично! Няма открити проблеми в нито една категория за избрания обхват.");
+            writer.WriteLine("  ✅ Отлично! Няма открити проблеми в нито една категория за избрания обхват.");
 
-        Console.WriteLine();
+        writer.WriteLine();
     }
 
-    private static void PrintConsoleSubTable(List<string[]> rows)
+    private static void PrintConsoleSubTable(List<string[]> rows, ConsoleWriter writer)
     {
         if (rows.Count == 0) return;
         int colCount = rows.Max(r => r.Length);
@@ -278,7 +283,7 @@ public static class AuditScopeAndCategoryFilter
             .ToArray();
 
         string sep = "     " + new string('-', widths.Sum() + (widths.Length - 1) * 3);
-        Console.WriteLine(sep);
+        writer.WriteLine(sep);
         foreach (var r in rows)
         {
             var cells = Enumerable.Range(0, colCount).Select(i =>
@@ -287,9 +292,9 @@ public static class AuditScopeAndCategoryFilter
                 if (val.Length > widths[i]) val = val[..(widths[i] - 1)] + "…";
                 return val.PadRight(widths[i]);
             });
-            Console.WriteLine("     " + string.Join(" | ", cells));
+            writer.WriteLine("     " + string.Join(" | ", cells));
         }
-        Console.WriteLine(sep);
+        writer.WriteLine(sep);
     }
 
     private static int CountScopeProblems(UnifiedAuditSnapshot snapshot, string scopePrefix, bool isExactFile)
@@ -313,17 +318,16 @@ public static class AuditScopeAndCategoryFilter
     }
 
     private static UnifiedAuditSnapshot EnsureFreshSnapshot(
-    AppContextPaths paths,
-    AuditStats stats,
-    LinkUnifierConfig cfg,
-    ref FolderNode? rootTree)
+        AppContextPaths paths,
+        AuditStats stats,
+        LinkUnifierConfig cfg,
+        ref FolderNode? rootTree)
     {
         LinkScanner.ScanAll(paths.RootNotesDir, stats, cfg);
         rootTree ??= TreeScanner.BuildAndSaveTree(paths.RootNotesDir, paths.JsonMapPath, paths.MdMapPath, cfg);
         string ts = ConsoleReportPreviewer.GetTimestamp();
         return UnifiedAuditEngine.Run(rootTree, stats, paths.RootNotesDir, paths.ReportsDir, cfg, ts);
     }
-
 
     private static List<AuditCategoryBase> ParseCategorySelection(string raw, IReadOnlyList<AuditCategoryBase> all)
     {

@@ -1,8 +1,3 @@
-using System;
-using System.Collections.Generic;
-using System.IO;
-using System.Linq;
-
 namespace LinkUnifier;
 
 public enum MapSearchScope
@@ -21,13 +16,16 @@ public static class MapSearchHelper
         string prompt,
         bool allowEmptyForAll = false)
     {
+        var reader = new ConsoleReader();
+        var writer = new ConsoleWriter();
+
         var entries = BuildMapIndex(rootDir, tree);
         var exactPathSet = new HashSet<string>(entries.Select(e => e.RelPath), StringComparer.OrdinalIgnoreCase);
 
         while (true)
         {
-            Console.Write(prompt);
-            string query = (Console.ReadLine() ?? "").Trim().Replace('\\', '/');
+            writer.Write(prompt);
+            string query = (reader.ReadLine() ?? "").Trim().Replace('\\', '/');
 
             if (string.IsNullOrEmpty(query))
                 return allowEmptyForAll ? "" : null;
@@ -52,29 +50,29 @@ public static class MapSearchHelper
 
             if (matches.Count == 0)
             {
-                Console.WriteLine($"❌ Няма намерени съвпадения за '{query}'. Опитай с друга дума или въведи 0 за отказ.");
+                writer.WriteLine($"❌ Няма намерени съвпадения за '{query}'. Опитай с друга дума или въведи 0 за отказ.");
                 continue;
             }
 
             if (matches.Count == 1)
             {
-                Console.WriteLine($"   🎯 Намерено: {(matches[0].IsDir ? "📂" : "📄")} {matches[0].RelPath}");
+                writer.WriteLine($"   🎯 Намерено: {(matches[0].IsDir ? "📂" : "📄")} {matches[0].RelPath}");
                 return matches[0].RelPath;
             }
 
-            Console.WriteLine($"\n   🔎 Намерени {matches.Count} съвпадения за '{query}':");
+            writer.WriteLine($"\n   🔎 Намерени {matches.Count} съвпадения за '{query}':");
             int displayLimit = Math.Min(matches.Count, 25);
-                       for (int i = 0; i < displayLimit; i++)
+            for (int i = 0; i < displayLimit; i++)
             {
                 var item = matches[i];
                 string icon = item.IsDir ? "📂" : "📄";
-                Console.WriteLine($"      {i + 1}. {icon} {item.RelPath}");
+                writer.WriteLine($"      {i + 1}. {icon} {item.RelPath}");
             }
             if (matches.Count > displayLimit)
-                Console.WriteLine($"      ... и още {matches.Count - displayLimit} (уточни търсенето за по-тесен списък)");
+                writer.WriteLine($"      ... и още {matches.Count - displayLimit} (уточни търсенето за по-тесен списък)");
 
-            Console.Write($"   👉 Избери номер (1-{displayLimit}) или 0 за ново търсене / отказ: ");
-            string pickStr = (Console.ReadLine() ?? "").Trim();
+            writer.Write($"   👉 Избери номер (1-{displayLimit}) или 0 за ново търсене / отказ: ");
+            string pickStr = (reader.ReadLine() ?? "").Trim();
             if (int.TryParse(pickStr, out int pick) && pick >= 1 && pick <= displayLimit)
                 return matches[pick - 1].RelPath;
         }

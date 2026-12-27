@@ -1,0 +1,130 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 4 0 R 6 0 R ] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 5651 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(OBShtO ODITNO REZYuME  sabota, 2026-12-26 23:30:02) Tj T*
+(===========================================================================================================================================================) Tj T*
+(Obobshtena tablitsa po kategorii + sakrateni razbivki po domeyni i podpapki) Tj T*
+(-----------------------------------------------------------------------------------------------------------------------------------------------------------) Tj T*
+(Kategoriya                             | Broy    | Zdrave | Detaylen otchet          ) Tj T*
+(-------------------------------------------------------------------------------------) Tj T*
+(Domeyni \(osnovni papki\)                | 2 br.   | 100.0% | 00-library-tree-map      ) Tj T*
+(Moduli \(podpapki\)                      | 0 br.   | 100.0% | 00-library-tree-map      ) Tj T*
+(Urotsi \(.md faylove\)                   | 20 br.  | 0.0%   | 00-library-tree-map      ) Tj T*
+(Papki bez README.md                    | 2 br.   | 0.0%   | 05b-missing-readme       ) Tj T*
+(Sinhronizirani Navbar / Footer         | 0 br.   | 100.0% | 07-nav-sync-report       ) Tj T*
+(Opraveni pri tekushtata sesiya         | 0 br.   | 100.0% | 01-approved-links        ) Tj T*
+(Markirani 'v razrabotka' \(novi\)        | 0 br.   |        | 08-in-progress-report    ) Tj T*
+(Linkove kam nesashtestvuvashti faylove | 14 br.  | 97.1%  | 09-missing-target-files  ) Tj T*
+(Linkove s greshen otnositelen pat      | 194 br. | 59.2%  | 04-wrong-relative-paths  ) Tj T*
+(Nevalidni #anchor kotvi                | 9 br.   | 91.5%  | 04b-broken-anchors       ) Tj T*
+(Iztriti ostareli redove                | 0 br.   |        | 02-deleted-lines         ) Tj T*
+(Prazni papki ot DFS obhozhdaneto       | 0 br.   | 100.0% | 05-empty-folders-report  ) Tj T*
+(CRUD operatsii po faylove/papki        | 0 br.   |        | 06-crud-operations-report) Tj T*
+(Neindeksirani urotsi v README.md       | 20 br.  | 0.0%   | 05c-unindexed-lessons    ) Tj T*
+(Struktura \(Nav/Foot//TOC/Map\)          | 1/1/0/0 | 50.0%  | 00-summary-report        ) Tj T*
+() Tj T*
+(-----------------------------------------------------------------------------------------------------------) Tj T*
+( PALNA STATISTIKA ZA LINKOVE, #ANCHOR KOTVI I VANShNI URL PO KATEGORII) Tj T*
+(-----------------------------------------------------------------------------------------------------------) Tj T*
+(Kategoriya             |  Validni |  V razr. | Lipsv. fayl |  Greshen pat | Schup.\(Obshto\) |     Obshto |  Zdrave) Tj T*
+(------------------------------------------------------------------------------------------------------------) Tj T*
+(1/ Linkove            |      267 |        0 |          14 |         194 |         208 |      475 |   56.2%) Tj T*
+(2/ #anchor kotvi      |       97 |        0 |           - |           9 |           9 |      106 |   91.5%) Tj T*
+(3/ Vanshni URL \(http\)  |       22 |        0 |           - |           0 |           0 |       22 |  100.0%) Tj T*
+(------------------------------------------------------------------------------------------------------------) Tj T*
+(OBShtO \(1/ + 2/ + 3/\)   |      386 |        0 |          14 |         203 |         217 |      603 |   64.0%) Tj T*
+() Tj T*
+(-----------------------------------------------------------------------------------------------------------------------) Tj T*
+(PALNA STATISTIKA ZA NAVBAR, FOOTER, COPYRIGHT , SADARZhANIE I KARTA PO KATEGORII) Tj T*
+(-----------------------------------------------------------------------------------------------------------------------) Tj T*
+(Kategoriya              |    Palni |  Lipsvashti |   Prieti | Odobreni |     Obshto |  Zdrave | Preporaki) Tj T*
+(-----------------------------------------------------------------------------------------------------------------------) Tj T*
+(1/ Navbar \(goren\)      |        0 |         0 |        0 |        0 |        0 |  100.0% | Vsichko e nared) Tj T*
+(2/ Footer \(dolen\)      |        0 |         0 |        0 |        0 |        0 |  100.0% | Vsichko e nared) Tj T*
+(3/ Copyright          |        0 |         0 |        0 |        0 |        0 |  100.0% | Vsichko e nared) Tj T*
+(4/ Sadarzhanie \(TOC\)    |        1 |         0 |        0 |        0 |        1 |  100.0% | Vsichko e nared) Tj T*
+(5/ Karta Podmoduli     |        0 |         1 |        0 |        0 |        1 |    0.0% | Optsiya 3 -> 5 \(1 lipsv.\)) Tj T*
+(-----------------------------------------------------------------------------------------------------------------------) Tj T*
+(OBShtO STRUKTURA         |        1 |         1 |        0 |        0 |        2 |   50.0% | 1 elementa iziskvat deystvie) Tj T*
+() Tj T*
+(=============================================================================================================================================) Tj T*
+(RAZBIVKA NA LINKOVE PO DOMEYNI  SAKRATEN \(DOMEYNI I PODPAPKI\) \(VALIDNI | V RAZR. | SChUP. LINK | SChUP. # | VANShNI URL | ZDRAVE %\)) Tj T*
+(=============================================================================================================================================) Tj T*
+(Domeyn / Podpapka \(Modul\)                        | Fayla | Validni | V razr. |  Schup.Link |  Schup. # | Vanshni URL |   Obshto |  Zdrave) Tj T*
+(=============================================================================================================================================) Tj T*
+(00-Learning-Roadmaps                             |     6 |      79 |       0 |        103 |        0 |          0 |    182 |   43.4%) Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 3869 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(HTML5-CSS3-And-SASS                              |    16 |     285 |       0 |        105 |        9 |          0 |    399 |   71.4%) Tj T*
+(\(Koren na bibliotekata\)                          |     1 |       0 |       0 |          0 |        0 |          1 |      1 |  100.0%) Tj T*
+(=============================================================================================================================================) Tj T*
+(OBShtO ZA BIBLIOTEKATA                             |    23 |     364 |       0 |        208 |        9 |          1 |    582 |   62.7%) Tj T*
+(=============================================================================================================================================) Tj T*
+(  *Sakraten Pivot: === Domeyn === ->  Podpapka/ \(Modul\) | Za spisak po faylove vizh detaylniya otchet) Tj T*
+() Tj T*
+(===========================================================================================================================================) Tj T*
+( STRUKTURNA RAZBIVKA PO DOMEYNI  SAKRATEN \(DOMEYNI I PODPAPKI\) \(NAVBAR | FOOTER | COPYRIGHT  | SADARZhANIE | KARTA | ZDRAVE %\)) Tj T*
+(===========================================================================================================================================) Tj T*
+(Domeyn / Podpapka \(Modul\)                        | Urotsi |      Navbar |      Footer | Copyright  |  Sadarzhanie |       Karta |  Zdrave) Tj T*
+(===========================================================================================================================================) Tj T*
+(00-Learning-Roadmaps                             |     0 |     0/0     |     0/0     |     0/0     |     0/0     |     0/0     |  100.0%) Tj T*
+(HTML5-CSS3-And-SASS                              |     0 |     0/0     |     0/0     |     0/0     |     1/0     |     0/1     |   50.0%) Tj T*
+(===========================================================================================================================================) Tj T*
+(OBShtO ZA BIBLIOTEKATA                             |     0 |     0/0     |     0/0     |     0/0     |     1/0     |     0/1     |   50.0%) Tj T*
+(===========================================================================================================================================) Tj T*
+(  *Sakraten Pivot: === Domeyn === ->  Podpapka/ \(Modul\) | Za spisak po faylove vizh detaylniya otchet) Tj T*
+() Tj T*
+(-------------------------------------------------------------------------------------------------------------------) Tj T*
+( OBOBShtENI PREPORAKI PO PAPKI / MODULI \(PIVOT\):) Tj T*
+(-------------------------------------------------------------------------------------------------------------------) Tj T*
+(Papka / Modul                                        | 24ch Pr. |  Nav/Ft |   Bez  |   Schup. |     Obshto) Tj T*
+(-------------------------------------------------------------------------------------------------------) Tj T*
+(00-Learning-Roadmaps                                 |       0 |       0 |       0 |     103 |      103) Tj T*
+(HTML5-CSS3-And-SASS                                  |       0 |       0 |       0 |     114 |      114) Tj T*
+(-------------------------------------------------------------------------------------------------------) Tj T*
+(OBShtO PO VSIChKI MODULI                                |       0 |       0 |       0 |     217 |      217) Tj T*
+(-------------------------------------------------------------------------------------------------------) Tj T*
+( Barzi deystviya: Schupeni linkove/kotvi: 217 \(Optsiya 4\) | Lipsv. README: 2 \(Optsiya 3/8\) | Neval. URL: 0) Tj T*
+(  Palniyat spisak po faylove e zapazen v samostoyatelen otchet: reports/.../10-recommendations-report \(.txt/.md/.csv/.pdf\)) Tj T*
+() Tj T*
+() Tj T*
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000123 00000 n 
+0000000191 00000 n 
+0000000317 00000 n 
+0000006019 00000 n 
+0000006145 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+10065
+%%EOF

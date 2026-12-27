@@ -12,10 +12,10 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
 endobj
 5 0 obj
-<< /Length 3353 >>
+<< /Length 3351 >>
 stream
 BT /F1 6.8 Tf 20 572 Td 9.8 TL
-(KATALOG NA EKSPORTIRANITE OTChETI \(11 aktivni / 20 obshto\)) Tj T*
+(KATALOG NA EKSPORTIRANITE OTChETI \(12 aktivni / 20 obshto\)) Tj T*
 (===========================================================================================================================================================) Tj T*
 (Opisva prednaznachenieto na vseki fayl i nalichnite formati \(txt / md / csv / pdf\)) Tj T*
 (-----------------------------------------------------------------------------------------------------------------------------------------------------------) Tj T*
@@ -23,7 +23,7 @@ BT /F1 6.8 Tf 20 572 Td 9.8 TL
 (---------------------------------------------------------------------------------------------------------------------) Tj T*
 (00-library-tree-map           | Palna darvovidna karta na papkite i urots. | Generiran            | txt, md, csv, pdf) Tj T*
 (00-summary-report             | Glavno obobshtenie: obshto zdrave, katego. | Generiran            | txt, md, csv, pdf) Tj T*
-(01-approved-links             | Odobreni i realno prilozheni popravki po . | Propusnat \(0 zapisa\) |                  ) Tj T*
+(01-approved-links             | Odobreni i realno prilozheni popravki po . | Generiran            | txt, md, csv, pdf) Tj T*
 (02-deleted-lines              | Iztriti redove pri avtomatichno ili inter. | Propusnat \(0 zapisa\) |                  ) Tj T*
 (04-grouped-audit-report       | Vsichki schupeni patishta i #anchor kotvi. | Generiran            | txt, md, csv, pdf) Tj T*
 (04-wrong-relative-paths       | Schupeni ili greshni otnositelni patishta. | Generiran            | txt, md, csv, pdf) Tj T*
@@ -55,5 +55,5 @@ xref
 trailer
 << /Size 6 /Root 1 0 R >>
 startxref
-3715
+3713
 %%EOF

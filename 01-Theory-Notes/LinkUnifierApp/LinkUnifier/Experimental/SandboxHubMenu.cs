@@ -11,7 +11,9 @@ public static class SandboxHubMenu
         ref FolderNode? rootTree,
         string originalRootNotesDir)
     {
-        RunSandboxAuditSubMenu(paths, stats, cfg, originalRootNotesDir, ref rootTree);
+        var reader = new ConsoleReader();
+        var writer = new ConsoleWriter();
+        RunSandboxAuditSubMenu(paths, stats, cfg, originalRootNotesDir, ref rootTree, reader, writer);
     }
 
     private static void RunSandboxAuditSubMenu(
@@ -19,70 +21,90 @@ public static class SandboxHubMenu
         AuditStats stats,
         LinkUnifierConfig cfg,
         string templateDir,
-        ref FolderNode? rootTree)
+        ref FolderNode? rootTree,
+        ConsoleReader reader,
+        ConsoleWriter writer)
     {
+        var hubNode = MainMenu.ById[MenuId.SandboxHub];
+        var backNode = MainMenu.ById[MenuId.Exit];
+
         while (true)
         {
-            Console.WriteLine();
-            Console.WriteLine("=====================================================================================");
-            Console.WriteLine("🔎 ОДИТ НА SANDBOX — ПОДМЕНЮ");
-            Console.WriteLine("=====================================================================================");
-            Console.WriteLine("  1. ⚡ Съкратен одит (бърз преглед на ActiveNotes в 1 компактна таблица)");
-            Console.WriteLine("  2. 📊 Пълен одит (обобщени таблици по домейни/подпапки + отчети в 4 формата)");
-            Console.WriteLine("  3. 🏷️  По категории (филтриране по избрани одитни категории — съкратен/пълен)");
-            Console.WriteLine("  4. 📂 По домейн / папка / файл (навигация + всички проблеми по категории)");
-            Console.WriteLine("  5. 🔄 Ресет (изчистване на кеш/отчети + чисто повторно сканиране)");
-            Console.WriteLine("  0. 🔙 Назад");
-            Console.Write("👉 Избор [0-5]: ");
-
-            string sub = (Console.ReadLine() ?? "").Trim();
-            if (sub == "0") return;
-
-            if (sub == "1")
+            writer.WriteLine();
+            writer.WriteLine("=====================================================================================");
+            writer.WriteLine($"🔎 {hubNode.Label}");
+            writer.WriteLine("=====================================================================================");
+            foreach (var child in hubNode.Children)
             {
-                string activeLabel = Path.GetFileName(paths.RootNotesDir);
-                SandboxAuditPreviewer.PrintSingleDirectoryAudit(paths.RootNotesDir, cfg, $"СЪКРАТЕН ОДИТ НА SANDBOX ({activeLabel})");
+                writer.WriteLine($"  {child.Key}. {child.Label}");
             }
-            else if (sub == "2")
-            {
-                Console.WriteLine("🔄 Сканиране на активните тестови бележки и генериране на обобщени таблици и отчети...");
-                stats.Reset();
-                LinkScanner.ScanAll(paths.RootNotesDir, stats, cfg);
-                rootTree = TreeScanner.BuildAndSaveTree(paths.RootNotesDir, paths.JsonMapPath, paths.MdMapPath, cfg);
-                MenuDispatcher.SaveAll(paths, stats, cfg);
 
-                Encoding enc = TreeScanner.ResolveEncoding(cfg.FileEncoding);
-                string ts = ConsoleReportPreviewer.GetTimestamp();
-                var snapshot = UnifiedAuditEngine.Run(rootTree, stats, paths.RootNotesDir, paths.ReportsDir, cfg, ts);
-                ExternalLinkCollector.CollectAll(paths.RootNotesDir, stats, cfg, enc);
+            writer.WriteLine($"  {backNode.Key}. 🔙 Назад");
 
-                var sb = new StringBuilder();
-                SummaryHeaderSection.Append(sb, $"{paths.ToolFolderName.ToUpperInvariant()} (SANDBOX)", ts, rootTree, stats, snapshot.Health, cfg);
-                LinksCategoryTableBuilder.Append(sb, stats);
-                StructureCategoryTableBuilder.Append(sb, stats, snapshot.Health);
-                DomainBreakdownTableBuilder.Append(sb, rootTree, stats, snapshot.Health, foldersOnly: true);
-                StructureDomainTableBuilder.Append(sb, rootTree, stats, snapshot.Health, paths.RootNotesDir, enc, foldersOnly: true);
-                RecommendationsSectionBuilder.Append(sb, stats, snapshot.Health);
+            var firstKey = hubNode.Children.FirstOrDefault()?.Key ?? "1";
+            var lastKey = hubNode.Children.LastOrDefault()?.Key ?? "5";
+            writer.Write($"👉 Избор [{backNode.Key}, {firstKey}-{lastKey}]: ");
 
-                Console.WriteLine();
-                Console.Write(sb.ToString());
-                Console.WriteLine($"✅ Пълният одит завърши! Отчетите в 4 формата са обновени в: {paths.ReportsDir}");
-            }
-            else if (sub == "3")
+            string sub = (reader.ReadLine() ?? "").Trim();
+            if (sub == backNode.Key) return;
+
+            int selectedIndex = -1;
+            for (int i = 0; i < hubNode.Children.Count; i++)
             {
-                AuditScopeAndCategoryFilter.RunFilterByCategories(paths, stats, cfg, ref rootTree);
+                if (hubNode.Children[i].Key == sub)
+                {
+                    selectedIndex = i;
+                    break;
+                }
             }
-            else if (sub == "4")
+
+            switch (selectedIndex)
             {
-                AuditScopeAndCategoryFilter.RunFilterByScope(paths, stats, cfg, ref rootTree);
-            }
-            else if (sub == "5")
-            {
-                ResetSandboxState(paths, stats, cfg, ref rootTree);
-            }
-            else
-            {
-                Console.WriteLine("⚠️ Невалиден избор.");
+                case 0:
+                    string activeLabel = Path.GetFileName(paths.RootNotesDir);
+                    SandboxAuditPreviewer.PrintSingleDirectoryAudit(paths.RootNotesDir, cfg, $"СЪКРАТЕН ОДИТ НА SANDBOX ({activeLabel})");
+                    break;
+
+                case 1:
+                    writer.WriteLine("🔄 Сканиране на активните тестови бележки и генериране на обобщени таблици и отчети...");
+                    stats.Reset();
+                    LinkScanner.ScanAll(paths.RootNotesDir, stats, cfg);
+                    rootTree = TreeScanner.BuildAndSaveTree(paths.RootNotesDir, paths.JsonMapPath, paths.MdMapPath, cfg);
+                    MenuDispatcher.SaveAll(paths, stats, cfg);
+
+                    Encoding enc = TreeScanner.ResolveEncoding(cfg.FileEncoding);
+                    string ts = ConsoleReportPreviewer.GetTimestamp();
+                    var snapshot = UnifiedAuditEngine.Run(rootTree, stats, paths.RootNotesDir, paths.ReportsDir, cfg, ts);
+                    ExternalLinkCollector.CollectAll(paths.RootNotesDir, stats, cfg, enc);
+
+                    var sb = new StringBuilder();
+                    SummaryHeaderSection.Append(sb, $"{paths.ToolFolderName.ToUpperInvariant()} (SANDBOX)", ts, rootTree, stats, snapshot.Health, cfg);
+                    LinksCategoryTableBuilder.Append(sb, stats);
+                    StructureCategoryTableBuilder.Append(sb, stats, snapshot.Health);
+                    DomainBreakdownTableBuilder.Append(sb, rootTree, stats, snapshot.Health, foldersOnly: true);
+                    StructureDomainTableBuilder.Append(sb, rootTree, stats, snapshot.Health, paths.RootNotesDir, enc, foldersOnly: true);
+                    RecommendationsSectionBuilder.Append(sb, stats, snapshot.Health);
+
+                    writer.WriteLine();
+                    writer.Write(sb.ToString());
+                    writer.WriteLine($"✅ Пълният одит завърши! Отчетите в 4 формата са обновени в: {paths.ReportsDir}");
+                    break;
+
+                case 2:
+                    AuditScopeAndCategoryFilter.RunFilterByCategories(paths, stats, cfg, ref rootTree);
+                    break;
+
+                case 3:
+                    AuditScopeAndCategoryFilter.RunFilterByScope(paths, stats, cfg, ref rootTree);
+                    break;
+
+                case 4:
+                    ResetSandboxState(paths, stats, cfg, ref rootTree, reader, writer);
+                    break;
+
+                default:
+                    writer.WriteLine("⚠️ Невалиден избор.");
+                    break;
             }
         }
     }
@@ -91,15 +113,17 @@ public static class SandboxHubMenu
         AppContextPaths paths,
         AuditStats stats,
         LinkUnifierConfig cfg,
-        ref FolderNode? rootTree)
+        ref FolderNode? rootTree,
+        ConsoleReader reader,
+        ConsoleWriter writer)
     {
-        Console.Write("Сигурен ли си, че искаш да изчистиш кеша и генерираните отчети в Sandbox? [y/N]: ");
-        string confirm = (Console.ReadLine() ?? "").Trim();
+        writer.Write("Сигурен ли си, че искаш да изчистиш кеша и генерираните отчети в Sandbox? [y/n]: ");
+        string confirm = (reader.ReadLine() ?? "").Trim();
         if (!confirm.Equals("y", StringComparison.OrdinalIgnoreCase) &&
             !confirm.Equals("yes", StringComparison.OrdinalIgnoreCase) &&
             !confirm.Equals("д", StringComparison.OrdinalIgnoreCase))
         {
-            Console.WriteLine("↩️ Ресетът е отменен.");
+            writer.WriteLine("↩️ Ресетът е отменен.");
             return;
         }
 
@@ -127,6 +151,6 @@ public static class SandboxHubMenu
         rootTree = TreeScanner.BuildAndSaveTree(paths.RootNotesDir, paths.JsonMapPath, paths.MdMapPath, cfg);
         MenuDispatcher.SaveAll(paths, stats, cfg);
 
-        Console.WriteLine("✅ Ресетът завърши: старите отчети са изчистени, а статистиката и дървото са презаредени на чисто.");
+        writer.WriteLine("✅ Ресетът завърши: старите отчети са изчистени, а статистиката и дървото са презаредени на чисто.");
     }
 }

@@ -1,0 +1,75 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 4 0 R ] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 3599 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(ODOBRENI I PRILOZhENI PROMENI  nedelya, 2026-12-27 00:50:17 \(4 br.\)) Tj T*
+(===========================================================================================================================================================) Tj T*
+(Kategoriya: 01/ Odobreni promeni | Obshto zapisi: 4) Tj T*
+(-----------------------------------------------------------------------------------------------------------------------------------------------------------) Tj T*
+(Modul \(Domeyn\) / Podpapka | Faylove | Zapisi | Dyal  ) Tj T*
+(-----------------------------------------------------) Tj T*
+(00-Learning-Roadmaps      | 1 br.   | 4      | 100.0%) Tj T*
+(OBShtO                    | 1 br.   | 4      | 100.0%) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
+(MODUL \(DOMEYN\): 00-Learning-Roadmaps \(4 br.\)) Tj T*
+(=========================================================================================================) Tj T*
+() Tj T*
+(  PAPKA: \(Osnovna papka\) \(4 br.\)) Tj T*
+(  -------------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(    Fayl: 02-01-Level-2-Natural-Extensions.md \(4 br.\)) Tj T*
+(    ---------------------------------------------------------------------------------------------------) Tj T*
+(    Red 105 [ODOBREN]) Tj T*
+(      Predi: *  - - - - - - - [01-01. DOM Selectors And XPath Strategies]\(../02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/01-01-00-HTML5-And-CSS3-Basics.md\) *\(v razrabo) Tj T*
+(tka\)*) Tj T*
+(      Sled:  *  - - - - - - - - [01-01. DOM Selectors And XPath Strategies]\(../02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/01-01-00-HTML5-And-CSS3-Basics.md\) *\(v razra) Tj T*
+(botka\)*) Tj T*
+(    ---------------------------------------------------------------------------------------------------) Tj T*
+(    Red 106 [ODOBREN]) Tj T*
+(      Predi: *  - - - - - - - [01-02. Advanced QA Traps And Snippets]\(../03-Backend-Ecosystems/Java-Ecosystem/Module-01-Java-Fundamentals/01-02-00-Data-Types-And-Var) Tj T*
+(iables.md\) *\(v razrabotka\)*) Tj T*
+(      Sled:  *  - - - - - - - - [01-02. Advanced QA Traps And Snippets]\(../03-Backend-Ecosystems/Java-Ecosystem/Module-01-Java-Fundamentals/01-02-00-Data-Types-And-V) Tj T*
+(ariables.md\) *\(v razrabotka\)*) Tj T*
+(    ---------------------------------------------------------------------------------------------------) Tj T*
+(    Red 107 [ODOBREN]) Tj T*
+(      Predi: *  - - - - - - [01-03. QA Cheat Sheet And Reference Guide]\(../03-Backend-Ecosystems/C-Sharp-And-ASP-NET/ASP-NET/01-03-Model-Binding-And-Data-Validation.) Tj T*
+(md\) *\(v razrabotka\)*) Tj T*
+(      Sled:  *  - - - - - - - [01-03. QA Cheat Sheet And Reference Guide]\(../03-Backend-Ecosystems/C-Sharp-And-ASP-NET/ASP-NET/01-03-Model-Binding-And-Data-Validatio) Tj T*
+(n.md\) *\(v razrabotka\)*) Tj T*
+(    ---------------------------------------------------------------------------------------------------) Tj T*
+(    Red 110 [ODOBREN]) Tj T*
+(      Predi: *  - - - - - [02-00. TypeScript vs JavaScript]\(../02-Frontend-And-UI-UX/TypeScript-Language/02-00-TypeScript-vs-JavaScript.md\) *\(v razrabotka\)*) Tj T*
+(      Sled:  *  - - - - - - [02-00. TypeScript vs JavaScript]\(../02-Frontend-And-UI-UX/TypeScript-Language/02-00-TypeScript-vs-JavaScript.md\) *\(v razrabotka\)*) Tj T*
+(    ---------------------------------------------------------------------------------------------------) Tj T*
+() Tj T*
+() Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000117 00000 n 
+0000000185 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+3961
+%%EOF

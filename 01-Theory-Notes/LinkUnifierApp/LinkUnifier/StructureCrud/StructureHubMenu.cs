@@ -1,4 +1,3 @@
-using System;
 using System.Text;
 
 namespace LinkUnifier;
@@ -12,34 +11,38 @@ public static class StructureHubMenu
         FolderNode? rootTree,
         Encoding enc)
     {
+        var writer = new ConsoleWriter();
+        var hubNode = MainMenu.ById[MenuId.TemplatesAndSync];
+        var exitNode = MainMenu.ById[MenuId.Exit];
+
         while (true)
         {
-            Console.WriteLine();
-            Console.WriteLine("=====================================================================================");
-            Console.WriteLine("🧭 ОПЦИЯ 3: ЦЕНТЪР ЗА СТРУКТУРА И ШАБЛОНИ (NAVBAR / FOOTER / © / TOC / MAP)");
-            Console.WriteLine("=====================================================================================");
-            Console.WriteLine("  1. 📊 Одит (Read-Only):");
-            Console.WriteLine("       • [10]         -> Пълен + Съкратен заедно (и двете таблици)");
-            Console.WriteLine("       • [1 или 11] -> Съкратен одит по категории (Navbar, Footer, ©, TOC, Карта)");
-            Console.WriteLine("       • [12]         -> Пълен одит по домейни (подробна разбивка по папки)");
-            Console.WriteLine("  2. ⚡ Бърза авто-синхронизация на цялата библиотека (с преглед на параметри и потвърждение)");
-            Console.WriteLine("  3. 🧭 Интерактивен CRUD: Navbar + Footer (избор на файл/папка/домейн, изглед, одит, изтриване)");
-            Console.WriteLine("  4. 📑 Интерактивен CRUD: Съдържание на темата (TOC)");
-            Console.WriteLine("  5. 🗺️  Интерактивен CRUD: Карта на Подмодулите (MAP)");
-            Console.WriteLine("  6. ©️  Интерактивен CRUD: Copyright © подпис");
-            Console.WriteLine();
-            ConsolePromptHelper.PrintGlobalCommands();
-            Console.WriteLine("  0. 🔙 Изход към главното меню");
-            Console.WriteLine("=====================================================================================");
+            writer.WriteLine();
+            writer.WriteLine("=====================================================================================");
+            writer.WriteLine($"🧭 ОПЦИЯ {hubNode.Key}: {hubNode.Label}");
+            writer.WriteLine("=====================================================================================");
+            foreach (var child in hubNode.Children)
+            {
+                writer.WriteLine($"  {child.Key}. {child.Label}");
+                foreach (var sub in child.Children)
+                {
+                    writer.WriteLine($"       • [{sub.Key}] -> {sub.Label}");
+                }
+            }
 
-            string choice = ConsolePromptHelper.ReadChoice("👉 Избери опция (10, 11, 12 или 2-6 / 0): ", paths, stats, cfg);
+            writer.WriteLine();
+            ConsolePromptHelper.PrintGlobalCommands();
+            writer.WriteLine($"  {exitNode.Key}. 🔙 Изход към главното меню");
+            writer.WriteLine("=====================================================================================");
+
+            string choice = ConsolePromptHelper.ReadChoice($"👉 Избери опция (10, 11, 12 или 2-6 / {exitNode.Key}): ", paths, stats, cfg);
             if (choice == "__CLEAR__") continue;
+
+            if (choice == exitNode.Key)
+                return;
 
             switch (choice)
             {
-                case "0":
-                    return;
-
                 case "1":
                 case "11":
                     SectionMapAuditService.RunAuditAndGenerateReport(paths.RootNotesDir, cfg, stats);
@@ -85,7 +88,7 @@ public static class StructureHubMenu
                     break;
 
                 default:
-                    Console.WriteLine("⚠️ Невалиден избор. Въведи 10, 11, 12, 2, 3, 4, 5, 6 или 0.");
+                    writer.WriteLine($"⚠️ Невалиден избор. Въведи 10, 11, 12, 2, 3, 4, 5, 6 или {exitNode.Key}.");
                     break;
             }
         }

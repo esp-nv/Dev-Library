@@ -1,0 +1,61 @@
+=========================================================================================================
+ПЪЛЕН СПИСЪК С ПРЕПОРЪКИ И ДЕЙСТВИЯ — събота, 2026-12-26 23:30:02
+Детайлен одитен план по категории, папки и променени файлове
+=========================================================================================================
+Категория               | Статус / Брой      | Засегнат елемент / Папка                   | Препоръчано действие                      
+--------------------------------------------------------------------------------------------------------------------------------------
+Папки без README.md     | 2 бр.              | 00-Learning-Roadmaps/                      | Пусни Опция 3 или Опция 8                 
+Папки без README.md     | 2 бр.              | HTML5-CSS3-And-SASS/                       | Пусни Опция 3 или Опция 8                 
+Индексиране в README.md | 20 бр.             | 00-Learning-Roadmaps/00-Full-Stack-And-QA- | Пусни Опция 3 -> 2                        
+                        |                    | Automation-Roadmap.md:1                    |                                           
+Индексиране в README.md | 20 бр.             | 00-Learning-Roadmaps/01-01-Level-1-The-Qui | Пусни Опция 3 -> 2                        
+                        |                    | ck-Wins.md:1                               |                                           
+Индексиране в README.md | 20 бр.             | 00-Learning-Roadmaps/02-01-Level-2-Natural | Пусни Опция 3 -> 2                        
+                        |                    | -Extensions.md:1                           |                                           
+Индексиране в README.md | 20 бр.             | 00-Learning-Roadmaps/FRAMEWORK-AND-TECH-SE | Пусни Опция 3 -> 2                        
+                        |                    | LECTION-GUIDE.md:1                         |                                           
+Индексиране в README.md | 20 бр.             | 00-Learning-Roadmaps/TECH-STACK-COMPARISON | Пусни Опция 3 -> 2                        
+                        |                    | S.md:1                                     |                                           
+Индексиране в README.md | 20 бр.             | HTML5-CSS3-And-SASS/01-00-Intro.md:1       | Пусни Опция 3 -> 2                        
+Индексиране в README.md | 20 бр.             | HTML5-CSS3-And-SASS/01-01-00-HTML5-And-CSS | Пусни Опция 3 -> 2                        
+                        |                    | 3-Basics.md:1                              |                                           
+Индексиране в README.md | 20 бр.             | HTML5-CSS3-And-SASS/01-01-01-Syntax-HTML5- | Пусни Опция 3 -> 2                        
+                        |                    | And-CSS3-Basics.md:1                       |                                           
+Индексиране в README.md | 20 бр.             | HTML5-CSS3-And-SASS/01-02-00-CSS-Box-Model | Пусни Опция 3 -> 2                        
+                        |                    | -And-Typography.md:1                       |                                           
+Индексиране в README.md | 20 бр.             | HTML5-CSS3-And-SASS/01-02-01-Syntax-CSS-Bo | Пусни Опция 3 -> 2                        
+                        |                    | x-Model-And-Typography.md:1                |                                           
+Индексиране в README.md | 20 бр.             | HTML5-CSS3-And-SASS/01-03-00-CSS-Layout-Fl | Пусни Опция 3 -> 2                        
+                        |                    | exbox.md:1                                 |                                           
+Индексиране в README.md | 20 бр.             | HTML5-CSS3-And-SASS/01-03-01-Syntax-CSS-La | Пусни Опция 3 -> 2                        
+                        |                    | yout-Flexbox.md:1                          |                                           
+Индексиране в README.md | 20 бр.             | HTML5-CSS3-And-SASS/01-04-00-Sass-And-SCSS | Пусни Опция 3 -> 2                        
+                        |                    | -Architecture.md:1                         |                                           
+Индексиране в README.md | 20 бр.             | HTML5-CSS3-And-SASS/01-04-01-Syntax-Sass-A | Пусни Опция 3 -> 2                        
+                        |                    | nd-SCSS-Architecture.md:1                  |                                           
+Индексиране в README.md | 20 бр.             | HTML5-CSS3-And-SASS/01-05-CSS-Methodologie | Пусни Опция 3 -> 2                        
+                        |                    | s-And-Frameworks-Comparison.md:1           |                                           
+Индексиране в README.md | 20 бр.             | HTML5-CSS3-And-SASS/01-95-Exam-Preparation | Пусни Опция 3 -> 2                        
+                        |                    | -And-Templates.md:1                        |                                           
+Индексиране в README.md | 20 бр.             | HTML5-CSS3-And-SASS/01-96-Performance-And- | Пусни Опция 3 -> 2                        
+                        |                    | Optimizations.md:1                         |                                           
+Индексиране в README.md | 20 бр.             | HTML5-CSS3-And-SASS/01-97-Category-Cheat-S | Пусни Опция 3 -> 2                        
+                        |                    | heet.md:1                                  |                                           
+Индексиране в README.md | 20 бр.             | HTML5-CSS3-And-SASS/01-98-Common-Errors-An | Пусни Опция 3 -> 2                        
+                        |                    | d-Fixes.md:1                               |                                           
+Индексиране в README.md | 20 бр.             | HTML5-CSS3-And-SASS/01-99-Interview-QA-Tra | Пусни Опция 3 -> 2                        
+                        |                    | ps-And-Debugging.md:1                      |                                           
+Navbar (горен)          | ОК (0/0)           | —                                          | Всички уроци имат валиден Navbar.         
+Footer (долен)          | ОК (0/0)           | —                                          | Всички уроци имат валиден Footer.         
+Copyright © подпис      | ОК (0/0)           | —                                          | Всички уроци имат валиден Copyright ©.    
+Външни URL (http/https) | ОК (22 / 11 уник.) | —                                          | Всички външни URL са синтактично валидни. 
+Счупени линкове и котви | 217 бр.            | Липсв. файлове: 14 | Грешни пътища: 194 |  | Опция 4 -> 2 / 3 / 4                      
+                        |                    | #котви: 9                                  |                                           
+Домейни под 95% здраве  | 2 бр.              | 00-Learning-Roadmaps (43.4% здраве — 103 с | Изисква профилактика на линковете         
+                        |                    | чупени препратки)                          |                                           
+Домейни под 95% здраве  | 2 бр.              | HTML5-CSS3-And-SASS (71.4% здраве — 114 сч | Изисква профилактика на линковете         
+                        |                    | упени препратки)                           |                                           
+Променени файлове (24ч) | 0 бр.              | —                                          | Няма променени файлове през последните 24ч
+                        |                    |                                            | .                                         
+CRUD операции (сесия)   | 0 бр.              | —                                          | Няма извършени CRUD операции в тази сесия.
+--------------------------------------------------------------------------------------------------------------------------------------

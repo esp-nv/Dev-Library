@@ -4,10 +4,10 @@ namespace LinkUnifier;
 
 public sealed class DetailReportsWriter : BaseReportWriter
 {
-    public static void WriteAll(FolderNode rootTree, AuditStats stats, string reportsDir, LinkUnifierConfig? cfg = null)
-        => new DetailReportsWriter().GenerateAll(rootTree, stats, reportsDir, cfg ?? new LinkUnifierConfig());
+    public static void WriteAll(FolderNode rootTree, AuditStats stats, string reportsDir, LinkUnifierConfig? cfg = null, IWriter? writer = null)
+        => new DetailReportsWriter().GenerateAll(rootTree, stats, reportsDir, cfg ?? new LinkUnifierConfig(), writer);
 
-    public void GenerateAll(FolderNode rootTree, AuditStats stats, string reportsDir, LinkUnifierConfig cfg)
+    public void GenerateAll(FolderNode rootTree, AuditStats stats, string reportsDir, LinkUnifierConfig cfg, IWriter? writer = null)
     {
         Directory.CreateDirectory(reportsDir);
 
@@ -22,9 +22,8 @@ public sealed class DetailReportsWriter : BaseReportWriter
         Encoding enc = TreeScanner.ResolveEncoding(cfg.FileEncoding);
         string toolDir = Directory.GetParent(reportsDir)?.FullName ?? "";
         string rootNotesDir = !string.IsNullOrWhiteSpace(rootTree.FullPath) && Directory.Exists(rootTree.FullPath)
-    ? rootTree.FullPath
-    : (Directory.GetParent(toolDir)?.FullName ?? Directory.GetCurrentDirectory());
-
+            ? rootTree.FullPath
+            : (Directory.GetParent(toolDir)?.FullName ?? Directory.GetCurrentDirectory());
 
         string ts = GetBulgarianTimestamp();
 
@@ -33,7 +32,7 @@ public sealed class DetailReportsWriter : BaseReportWriter
         ExternalLinkCollector.CollectAll(rootNotesDir, stats, cfg, enc);
 
         foreach (var warning in snapshot.QaConsistencyWarnings)
-            Console.WriteLine($"⚠️ {warning}");
+            writer?.WriteLine($"⚠️ {warning}");
 
         var inProgressList = stats.RejectedLog
             .Where(r => r.Contains(LibraryConstants.InProgressMarkerUpper))

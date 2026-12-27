@@ -1,21 +1,19 @@
-﻿using System;
-using System.Collections.Generic;
-using System.IO;
-using System.Linq;
-
-namespace LinkUnifier;
+﻿namespace LinkUnifier;
 
 public static class SandboxDeleteSelector
 {
     public static bool BrowseAndDelete(AppContextPaths paths, AuditStats stats, LinkUnifierConfig cfg)
     {
+        var reader = new ConsoleReader();
+        var writer = new ConsoleWriter();
+
         string templateDir = Path.Combine(paths.ProjectDir, cfg.SandboxFolderName, "TemplateBrokenNotes");
         Directory.CreateDirectory(templateDir);
 
         if (!Directory.EnumerateFileSystemEntries(templateDir).Any())
         {
-            Console.WriteLine();
-            Console.WriteLine("ℹ️ Sandbox (TemplateBrokenNotes) е празен — няма какво да се изтрие.");
+            writer.WriteLine();
+            writer.WriteLine("ℹ️ Sandbox (TemplateBrokenNotes) е празен — няма какво да се изтрие.");
             return false;
         }
 
@@ -45,48 +43,48 @@ public static class SandboxDeleteSelector
                 var subDirs = Directory.GetDirectories(currentFull).Select(Path.GetFileName).OrderBy(n => n).ToList()!;
                 var files = Directory.GetFiles(currentFull, "*.md").Select(Path.GetFileName).OrderBy(n => n).ToList()!;
 
-                Console.WriteLine();
-                Console.WriteLine("=====================================================================================");
-                Console.WriteLine($"🗑️  ИЗТРИВАНЕ ОТ SANDBOX | Текуща папка: /{(string.IsNullOrEmpty(currentRel) ? "(корен)" : currentRel)}");
-                Console.WriteLine($"   📊 Оставащи в Sandbox (предварителен изглед): Домейни: {remSnap.Domains} бр. | Папки: {remSnap.Folders} бр. | Файлове: {remSnap.MdFiles} бр.");
-                Console.WriteLine("=====================================================================================");
-                Console.WriteLine($"🗑️  СПИСЪК 2 — Маркирани за изтриване в тази сесия ({sessionDeleted.Count} бр.):");
+                writer.WriteLine();
+                writer.WriteLine("=====================================================================================");
+                writer.WriteLine($"🗑️  ИЗТРИВАНЕ ОТ SANDBOX | Текуща папка: /{(string.IsNullOrEmpty(currentRel) ? "(корен)" : currentRel)}");
+                writer.WriteLine($"   📊 Оставащи в Sandbox (предварителен изглед): Домейни: {remSnap.Domains} бр. | Папки: {remSnap.Folders} бр. | Файлове: {remSnap.MdFiles} бр.");
+                writer.WriteLine("=====================================================================================");
+                writer.WriteLine($"🗑️  СПИСЪК 2 — Маркирани за изтриване в тази сесия ({sessionDeleted.Count} бр.):");
                 if (sessionDeleted.Count == 0)
-                    Console.WriteLine("   (все още няма изтрити елементи)");
+                    writer.WriteLine("   (все още няма изтрити елементи)");
                 else
                     for (int i = 0; i < sessionDeleted.Count; i++)
-                        Console.WriteLine($"   {i + 1,2}. ❌ {sessionDeleted[i]}");
+                        writer.WriteLine($"   {i + 1,2}. ❌ {sessionDeleted[i]}");
 
-                Console.WriteLine();
-                Console.WriteLine("📋 СПИСЪК 1 — Налични в Sandbox за избор:");
+                writer.WriteLine();
+                writer.WriteLine("📋 СПИСЪК 1 — Налични в Sandbox за избор:");
                 int idx = 1;
                 var map = new Dictionary<int, (bool IsDir, string Name)>();
                 foreach (var d in subDirs)
                 {
-                    Console.WriteLine($"   {idx,2}. 📁 {d}/");
+                    writer.WriteLine($"   {idx,2}. 📁 {d}/");
                     map[idx++] = (true, d!);
                 }
                 foreach (var f in files)
                 {
-                    Console.WriteLine($"   {idx,2}. 📄 {f}");
+                    writer.WriteLine($"   {idx,2}. 📄 {f}");
                     map[idx++] = (false, f!);
                 }
 
-                Console.WriteLine();
-                Console.WriteLine("-------------------------------------------------------------------------------------");
-                Console.WriteLine("  • Въведи НОМЕР на папка (напр. 2), за да влезеш в нея");
-                Console.WriteLine("  • Въведи НОМЕР на файл (напр. 10) или -номер на папка/файл (напр. -2 или 1, 3, 10), за да го изтриеш");
+                writer.WriteLine();
+                writer.WriteLine("-------------------------------------------------------------------------------------");
+                writer.WriteLine("  • Въведи НОМЕР на папка (напр. 2), за да влезеш в нея");
+                writer.WriteLine("  • Въведи НОМЕР на файл (напр. 10) или -номер на папка/файл (напр. -2 или 1, 3, 10), за да го изтриеш");
                 if (!string.IsNullOrEmpty(currentRel))
-                    Console.WriteLine("  B.  ⬆️  Нагоре с една папка");
-                Console.WriteLine("  R.  🧹 Маркирай ВСИЧКО за изтриване");
-                Console.WriteLine("  0.  🔙 Готово (към предварителен одит и потвърждение)");
-                Console.WriteLine("-------------------------------------------------------------------------------------");
-                Console.Write("👉 Избор: ");
+                    writer.WriteLine("  B.  ⬆️  Нагоре с една папка");
+                writer.WriteLine("  R.  🧹 Маркирай ВСИЧКО за изтриване");
+                writer.WriteLine("  0.  🔙 Готово (към предварителен одит и потвърждение)");
+                writer.WriteLine("-------------------------------------------------------------------------------------");
+                writer.Write("👉 Избор: ");
 
-                string input = (Console.ReadLine() ?? "").Trim();
+                string input = (reader.ReadLine() ?? "").Trim();
                 if (input == "0")
                 {
-                    if (CommitDelete(paths, stats, cfg, templateDir, stagingRemainingDir, stagingDeletedDir, sessionDeleted, out bool committed))
+                    if (CommitDelete(paths, stats, cfg, templateDir, stagingRemainingDir, stagingDeletedDir, sessionDeleted, reader, writer, out bool committed))
                         return committed;
                     continue;
                 }
@@ -105,7 +103,7 @@ public static class SandboxDeleteSelector
                     Directory.CreateDirectory(stagingRemainingDir);
                     sessionDeleted.Add("(ВСИЧКИ ПАПКИ И ФАЙЛОВЕ В SANDBOX)");
                     currentRel = "";
-                    Console.WriteLine("🧹 Всичко е маркирано за изтриване!");
+                    writer.WriteLine("🧹 Всичко е маркирано за изтриване!");
                     continue;
                 }
 
@@ -146,19 +144,19 @@ public static class SandboxDeleteSelector
                             File.Delete(target);
                             sessionDeleted.Add(relPath);
                         }
-                        Console.WriteLine($"  ❌ Маркирано за изтриване: {relPath}");
+                        writer.WriteLine($"  ❌ Маркирано за изтриване: {relPath}");
                     }
 
-                    Console.Write("👉 Искаш ли да изтриеш още папки или файлове? (1 -> Да / 0 -> Не, към завършване): ");
-                    if ((Console.ReadLine() ?? "").Trim() != "1")
+                    writer.Write("👉 Искаш ли да изтриеш още папки или файлове? (1 -> Да / 0 -> Не, към завършване): ");
+                    if ((reader.ReadLine() ?? "").Trim() != "1")
                     {
-                        if (CommitDelete(paths, stats, cfg, templateDir, stagingRemainingDir, stagingDeletedDir, sessionDeleted, out bool committed))
+                        if (CommitDelete(paths, stats, cfg, templateDir, stagingRemainingDir, stagingDeletedDir, sessionDeleted, reader, writer, out bool committed))
                             return committed;
                     }
                     continue;
                 }
 
-                Console.WriteLine("⚠️ Невалиден избор. Въведи номер на папка за влизане или номер на файл / '-номер' за изтриване.");
+                writer.WriteLine("⚠️ Невалиден избор. Въведи номер на папка за влизане или номер на файл / '-номер' за изтриване.");
             }
         }
         finally
@@ -176,12 +174,14 @@ public static class SandboxDeleteSelector
         string stagingRemainingDir,
         string stagingDeletedDir,
         List<string> sessionDeleted,
+        ConsoleReader reader,
+        ConsoleWriter writer,
         out bool committed)
     {
         committed = false;
         if (sessionDeleted.Count == 0)
         {
-            Console.WriteLine("ℹ️ Няма изтрити елементи в сесията. Изход.");
+            writer.WriteLine("ℹ️ Няма изтрити елементи в сесията. Изход.");
             return true;
         }
 
@@ -196,17 +196,17 @@ public static class SandboxDeleteSelector
             "За изтриване (бр/здраве)",
             $"Маркирани за изтриване: {sessionDeleted.Count} бр.");
 
-        Console.WriteLine("⚠️ ЗАДЪЛЖИТЕЛНО ПРЕДУПРЕЖДЕНИЕ ЗА ИЗТРИВАНЕ:");
+        writer.WriteLine("⚠️ ЗАДЪЛЖИТЕЛНО ПРЕДУПРЕЖДЕНИЕ ЗА ИЗТРИВАНЕ:");
         foreach (var d in sessionDeleted)
-            Console.WriteLine($"   - {d}");
-        Console.Write("👉 Потвърждаваш ли изтриването? (1 -> Да, изтрий и запази / 2 -> Върни ме в сесията / 0 -> Не, отхвърли и върни старото): ");
+            writer.WriteLine($"   - {d}");
+        writer.Write("👉 Потвърждаваш ли изтриването? (1 -> Да, изтрий и запази / 2 -> Върни ме в сесията / 0 -> Не, отхвърли и върни старото): ");
 
-        string decision = (Console.ReadLine() ?? "").Trim();
+        string decision = (reader.ReadLine() ?? "").Trim();
         if (decision == "2") return false;
 
         if (decision != "1")
         {
-            Console.WriteLine("↩️ Изтриването е отменено! Старите папки и файлове са запазени.");
+            writer.WriteLine("↩️ Изтриването е отменено! Старите папки и файлове са запазени.");
             return true;
         }
 
@@ -217,7 +217,7 @@ public static class SandboxDeleteSelector
         stats.Reset();
         LinkScanner.ScanAll(paths.RootNotesDir, stats, cfg);
         MenuDispatcher.SaveAll(paths, stats, cfg);
-        Console.WriteLine("✅ Изтриването е приложено и цялостният одит в Sandbox/reports/ е обновен!");
+        writer.WriteLine("✅ Изтриването е приложено и цялостният одит в Sandbox/reports/ е обновен!");
         committed = true;
         return true;
     }

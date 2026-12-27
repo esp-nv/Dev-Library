@@ -1,0 +1,60 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 4 0 R ] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 2052 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(PAPKI BEZ README.MD  sabota, 2026-12-26 23:30:02) Tj T*
+(===========================================================================================================================================================) Tj T*
+(Kategoriya: Papki bez README.md | Problemni: 2 / Obshto: 2 | Zdrave: 0.0%) Tj T*
+(-----------------------------------------------------------------------------------------------------------------------------------------------------------) Tj T*
+(Modul \(Domeyn\) / Podpapka | Zasegnati elementi | Problemi | Dyal ot problemite | Status      ) Tj T*
+(---------------------------------------------------------------------------------------------) Tj T*
+(00-Learning-Roadmaps      | 1 br.              | 1        | 50.0%              | Zasegnat    ) Tj T*
+(HTML5-CSS3-And-SASS       | 1 br.              | 1        | 50.0%              | Zasegnat    ) Tj T*
+(OBShtO ZA KATEGORIYaTA    | 2 br.              | 2        | 100.0%             | Zdrave: 0.0%) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
+(MODUL \(DOMEYN\): 00-Learning-Roadmaps \(1 br.\)) Tj T*
+(=========================================================================================================) Tj T*
+() Tj T*
+(Papka: \(Koren\) -> Podpapka: nyama \(1 br.\)) Tj T*
+(-----------------------------------------------------------------------------------------------) Tj T*
+(    1. 00-Learning-Roadmaps) Tj T*
+() Tj T*
+(=========================================================================================================) Tj T*
+(MODUL \(DOMEYN\): HTML5-CSS3-And-SASS \(1 br.\)) Tj T*
+(=========================================================================================================) Tj T*
+() Tj T*
+(Papka: \(Koren\) -> Podpapka: nyama \(1 br.\)) Tj T*
+(-----------------------------------------------------------------------------------------------) Tj T*
+(    1. HTML5-CSS3-And-SASS) Tj T*
+() Tj T*
+() Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000117 00000 n 
+0000000185 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2414
+%%EOF

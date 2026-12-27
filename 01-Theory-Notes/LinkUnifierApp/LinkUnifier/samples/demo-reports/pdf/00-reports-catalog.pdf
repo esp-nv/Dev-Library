@@ -1,0 +1,59 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 4 0 R ] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 3353 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(KATALOG NA EKSPORTIRANITE OTChETI \(11 aktivni / 20 obshto\)) Tj T*
+(===========================================================================================================================================================) Tj T*
+(Opisva prednaznachenieto na vseki fayl i nalichnite formati \(txt / md / csv / pdf\)) Tj T*
+(-----------------------------------------------------------------------------------------------------------------------------------------------------------) Tj T*
+(Fayl \(slug\)                   | Kakva informatsiya sadarzha                | Status               | Formati          ) Tj T*
+(---------------------------------------------------------------------------------------------------------------------) Tj T*
+(00-library-tree-map           | Palna darvovidna karta na papkite i urots. | Generiran            | txt, md, csv, pdf) Tj T*
+(00-summary-report             | Glavno obobshtenie: obshto zdrave, katego. | Generiran            | txt, md, csv, pdf) Tj T*
+(01-approved-links             | Odobreni i realno prilozheni popravki po . | Propusnat \(0 zapisa\) |                  ) Tj T*
+(02-deleted-lines              | Iztriti redove pri avtomatichno ili inter. | Propusnat \(0 zapisa\) |                  ) Tj T*
+(04-grouped-audit-report       | Vsichki schupeni patishta i #anchor kotvi. | Generiran            | txt, md, csv, pdf) Tj T*
+(04-wrong-relative-paths       | Schupeni ili greshni otnositelni patishta. | Generiran            | txt, md, csv, pdf) Tj T*
+(04b-broken-anchors            | Nevalidni vatreshni #anchor kotvi spryamo. | Generiran            | txt, md, csv, pdf) Tj T*
+(05-empty-folders-report       | Prazni papki bez urotsi ili podmoduli      | Propusnat \(0 zapisa\) |                  ) Tj T*
+(05b-missing-readme            | Papki, v koito lipsva indeksen fayl READM. | Generiran            | txt, md, csv, pdf) Tj T*
+(05c-unindexed-lessons         | Urotsi \(.md\), koito ne sa opisani v READM. | Generiran            | txt, md, csv, pdf) Tj T*
+(06-crud-operations-report     | Zhurnal na izvarshenite CRUD operatsii pr. | Propusnat \(0 zapisa\) |                  ) Tj T*
+(07-nav-sync-report            | 07/ Navbar i Footer                        | Propusnat \(0 zapisa\) |                  ) Tj T*
+(07a-missing-navbar            | Urotsi bez navigatsionna lenta \(Navbar\)    | Propusnat \(0 zapisa\) |                  ) Tj T*
+(07b-missing-footer            | Urotsi bez dolen kolontitul \(Footer\)       | Propusnat \(0 zapisa\) |                  ) Tj T*
+(07c-missing-copyright         | Urotsi bez Copyright \(\) red                | Propusnat \(0 zapisa\) |                  ) Tj T*
+(08-in-progress-report         | 08/ V razrabotka                           | Propusnat \(0 zapisa\) |                  ) Tj T*
+(09-missing-target-files       | Linkove kam nesashtestvuvashti tselevi fa. | Generiran            | txt, md, csv, pdf) Tj T*
+(10-recommendations-report     | Preporaki za popravka, grupirani po papki. | Generiran            | txt, md, csv, pdf) Tj T*
+(11-links-domain-breakdown     | 11/ Razbivka na linkove po domeyni         | Generiran            | txt, md, csv, pdf) Tj T*
+(12-structure-domain-breakdown | Strukturna razbivka po domeyni \(Navbar, F. | Generiran            | txt, md, csv, pdf) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000117 00000 n 
+0000000185 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+3715
+%%EOF

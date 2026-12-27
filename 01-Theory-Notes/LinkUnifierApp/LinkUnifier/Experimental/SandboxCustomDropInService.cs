@@ -7,6 +7,9 @@ public static class SandboxCustomDropInService
 
     public static void RescanAuditAndInclude(string projectDir, LinkUnifierConfig cfg)
     {
+        var reader = new ConsoleReader();
+        var writer = new ConsoleWriter();
+
         string customDir = GetCustomDropInDir(projectDir, cfg);
         string templateDir = Path.Combine(projectDir, cfg.SandboxFolderName, "TemplateBrokenNotes");
         Directory.CreateDirectory(customDir);
@@ -14,10 +17,10 @@ public static class SandboxCustomDropInService
 
         if (!Directory.EnumerateFileSystemEntries(customDir).Any())
         {
-            Console.WriteLine();
-            Console.WriteLine("⚠️ Папката CustomDropIn все още е празна!");
-            Console.WriteLine($"👉 Сложи вътре твоите папки или .md файлове в: {customDir}");
-            Console.WriteLine("   След това пусни тази опция отново, за да ги сканирам и включа в теста.");
+            writer.WriteLine();
+            writer.WriteLine("⚠️ Папката CustomDropIn все още е празна!");
+            writer.WriteLine($"👉 Сложи вътре твоите папки или .md файлове в: {customDir}");
+            writer.WriteLine("   След това пусни тази опция отново, за да ги сканирам и включа в теста.");
             return;
         }
 
@@ -67,20 +70,20 @@ public static class SandboxCustomDropInService
                     .OrderBy(n => n, StringComparer.OrdinalIgnoreCase)
                     .ToList()!;
 
-                Console.WriteLine();
-                Console.WriteLine("=========================================================================================================");
-                Console.WriteLine($"📥 CUSTOM DROP-IN МЕНИДЖЪР | Текуща папка: /{(string.IsNullOrEmpty(currentRel) ? "(корен)" : currentRel)}");
-                Console.WriteLine($"   📄 JSON история: {SandboxStagingRegistry.GetRegistryPath(projectDir, cfg)}");
-                Console.WriteLine("=========================================================================================================");
-                Console.WriteLine($"✅ СПИСЪК 2 — Избрани за добавяне към Sandbox ({acceptedDisplay.Count} бр.):");
+                writer.WriteLine();
+                writer.WriteLine("=========================================================================================================");
+                writer.WriteLine($"📥 CUSTOM DROP-IN МЕНИДЖЪР | Текуща папка: /{(string.IsNullOrEmpty(currentRel) ? "(корен)" : currentRel)}");
+                writer.WriteLine($"   📄 JSON история: {SandboxStagingRegistry.GetRegistryPath(projectDir, cfg)}");
+                writer.WriteLine("=========================================================================================================");
+                writer.WriteLine($"✅ СПИСЪК 2 — Избрани за добавяне към Sandbox ({acceptedDisplay.Count} бр.):");
                 if (acceptedDisplay.Count == 0)
-                    Console.WriteLine("   (все още няма избрани файлове/папки)");
+                    writer.WriteLine("   (все още няма избрани файлове/папки)");
                 else
                     for (int i = 0; i < acceptedDisplay.Count; i++)
-                        Console.WriteLine($"   {i + 1,2}. {acceptedDisplay[i]}");
+                        writer.WriteLine($"   {i + 1,2}. {acceptedDisplay[i]}");
 
-                Console.WriteLine();
-                Console.WriteLine("📋 СПИСЪК 1 — Налични в CustomDropIn (със статус и метаданни):");
+                writer.WriteLine();
+                writer.WriteLine("📋 СПИСЪК 1 — Налични в CustomDropIn (със статус и метаданни):");
 
                 int idx = 1;
                 var map = new Dictionary<int, (bool IsDir, string Name, string RelPath, StagingItemRecord Info)>();
@@ -90,8 +93,8 @@ public static class SandboxCustomDropInService
                     string rel = string.IsNullOrEmpty(currentRel) ? d! : $"{currentRel}/{d}";
                     var info = SandboxStagingRegistry.InspectItem(Path.Combine(currentFull, d!), rel, templateDir, history);
                     string mark = acceptedSourceRelPaths.Contains(rel) ? " [ИЗБРАН]" : "";
-                    Console.WriteLine($"   {idx,2}. 📁 {d}/ — [{info.Status}]{mark}");
-                    Console.WriteLine($"       🕒 Създ: {info.CreatedAt} | Пром: {info.ModifiedAt} | Размер: {info.SizeFormatted}");
+                    writer.WriteLine($"   {idx,2}. 📁 {d}/ — [{info.Status}]{mark}");
+                    writer.WriteLine($"       🕒 Създ: {info.CreatedAt} | Пром: {info.ModifiedAt} | Размер: {info.SizeFormatted}");
                     map[idx++] = (true, d!, rel, info);
                 }
 
@@ -101,22 +104,22 @@ public static class SandboxCustomDropInService
                     var info = SandboxStagingRegistry.InspectItem(Path.Combine(currentFull, f!), rel, templateDir, history);
                     string mark = acceptedSourceRelPaths.Contains(rel) ? " [ИЗБРАН]" : "";
                     string rejNote = !string.IsNullOrEmpty(info.RejectedAt) ? $" (отхв. на {info.RejectedAt})" : "";
-                    Console.WriteLine($"   {idx,2}. 📄 {f} — [{info.Status}]{rejNote}{mark}");
-                    Console.WriteLine($"       🕒 Създ: {info.CreatedAt} | Пром: {info.ModifiedAt} | Размер: {info.SizeFormatted}");
+                    writer.WriteLine($"   {idx,2}. 📄 {f} — [{info.Status}]{rejNote}{mark}");
+                    writer.WriteLine($"       🕒 Създ: {info.CreatedAt} | Пром: {info.ModifiedAt} | Размер: {info.SizeFormatted}");
                     map[idx++] = (false, f!, rel, info);
                 }
 
-                Console.WriteLine();
-                Console.WriteLine("---------------------------------------------------------------------------------------------------------");
-                Console.WriteLine("  • Въведи НОМЕР на папка (напр. 1), за да влезеш в нея");
-                Console.WriteLine("  • Въведи + и номера (напр. +2 или +1,3 или +ALL), за да избереш за добавяне");
+                writer.WriteLine();
+                writer.WriteLine("---------------------------------------------------------------------------------------------------------");
+                writer.WriteLine("  • Въведи НОМЕР на папка (напр. 1), за да влезеш в нея");
+                writer.WriteLine("  • Въведи + и номера (напр. +2 или +1,3 или +ALL), за да избереш за добавяне");
                 if (!string.IsNullOrEmpty(currentRel))
-                    Console.WriteLine("  B.  ⬆️  Нагоре с една папка");
-                Console.WriteLine("  0.  🔙 Готово (към предварителен одит, запис и почистване на CustomDropIn)");
-                Console.WriteLine("---------------------------------------------------------------------------------------------------------");
-                Console.Write("👉 Избор: ");
+                    writer.WriteLine("  B.  ⬆️  Нагоре с една папка");
+                writer.WriteLine("  0.  🔙 Готово (към предварителен одит, запис и почистване на CustomDropIn)");
+                writer.WriteLine("---------------------------------------------------------------------------------------------------------");
+                writer.Write("👉 Избор: ");
 
-                string input = (Console.ReadLine() ?? "").Trim();
+                string input = (reader.ReadLine() ?? "").Trim();
                 if (input == "0")
                     break;
 
@@ -141,7 +144,7 @@ public static class SandboxCustomDropInService
                     {
                         var item = map[n];
                         string srcFull = Path.Combine(currentFull, item.Name);
-                        StageCustomItem(srcFull, item.RelPath, item.IsDir, item.Info, stagingNewOnlyDir, stagingMergedDir, acceptedSourceRelPaths, acceptedDisplay, history);
+                        StageCustomItem(srcFull, item.RelPath, item.IsDir, item.Info, stagingNewOnlyDir, stagingMergedDir, acceptedSourceRelPaths, acceptedDisplay, history, reader, writer);
                     }
                     SandboxStagingRegistry.Save(projectDir, cfg, history);
                     continue;
@@ -150,7 +153,7 @@ public static class SandboxCustomDropInService
                 if (int.TryParse(input, out int navIdx) && map.TryGetValue(navIdx, out var navItem) && navItem.IsDir)
                     currentRel = navItem.RelPath;
                 else
-                    Console.WriteLine("⚠️ Въведи номер на папка за влизане или '+номер' за избор.");
+                    writer.WriteLine("⚠️ Въведи номер на папка за влизане или '+номер' за избор.");
             }
 
             // Финализиране: ако има избрани елементи -> сравнителен одит и запис
@@ -172,7 +175,7 @@ public static class SandboxCustomDropInService
                     if (Directory.Exists(templateDir)) Directory.Delete(templateDir, true);
                     SandboxFolderCopier.CopyDirectoryRecursive(stagingMergedDir, templateDir);
                     SandboxFolderCopier.ResetActiveNotesFromTemplate(projectDir, cfg, silent: false);
-                    Console.WriteLine("✅ Избраните файлове и папки са добавени в активния тест!");
+                    writer.WriteLine("✅ Избраните файлове и папки са добавени в активния тест!");
 
                     // Обновяваме статуса в JSON журнала веднага след записа (вече са ЕДНАКЪВ спрямо TemplateBrokenNotes)
                     foreach (var rel in acceptedSourceRelPaths)
@@ -191,7 +194,7 @@ public static class SandboxCustomDropInService
                             else if (Directory.Exists(p) && !Directory.EnumerateFileSystemEntries(p).Any()) Directory.Delete(p);
                         }
                         CleanupEmptySubdirs(customDir);
-                        Console.WriteLine("🧹 Добавените елементи са изчистени от CustomDropIn.");
+                        writer.WriteLine("🧹 Добавените елементи са изчистени от CustomDropIn.");
                     }
                 }
                 else
@@ -215,8 +218,8 @@ public static class SandboxCustomDropInService
 
             if (remainingEntries.Count > 0)
             {
-                Console.WriteLine();
-                Console.WriteLine($"ℹ️ В CustomDropIn остават {remainingEntries.Count} неизбрани елемента.");
+                writer.WriteLine();
+                writer.WriteLine($"ℹ️ В CustomDropIn остават {remainingEntries.Count} неизбрани елемента.");
                 if (UserConfirmHelper.AskYesNo("🗑️ Да изтрия ли останалите елементи от CustomDropIn (0 = Запази ги със статус 'Отхвърлен при предишна проверка')?") == ConfirmAnswer.Yes)
                 {
                     foreach (var entry in remainingEntries)
@@ -235,7 +238,7 @@ public static class SandboxCustomDropInService
                         Directory.Delete(dir, true);
 
                     Directory.CreateDirectory(customDir);
-                    Console.WriteLine("🧹 Всички файлове и подпапки в CustomDropIn са изтрити (папката остава празна).");
+                    writer.WriteLine("🧹 Всички файлове и подпапки в CustomDropIn са изтрити (папката остава празна).");
                 }
                 else
                 {
@@ -248,9 +251,8 @@ public static class SandboxCustomDropInService
                             rec.Status = "ОТХВЪРЛЕН ПРИ ПРЕДИШНА ПРОВЕРКА";
                         }
                     }
-                    Console.WriteLine("📝 Останалите елементи са запазени в CustomDropIn и маркирани като [ОТХВЪРЛЕН ПРИ ПРЕДИШНА ПРОВЕРКА].");
+                    writer.WriteLine("📝 Останалите елементи са запазени в CustomDropIn и маркирани като [ОТХВЪРЛЕН ПРИ ПРЕДИШНА ПРОВЕРКА].");
                 }
-
             }
 
             SandboxStagingRegistry.Save(projectDir, cfg, history);
@@ -271,7 +273,9 @@ public static class SandboxCustomDropInService
         string stagingMergedDir,
         HashSet<string> acceptedSourceRelPaths,
         List<string> acceptedDisplay,
-        Dictionary<string, StagingItemRecord> history)
+        Dictionary<string, StagingItemRecord> history,
+        ConsoleReader reader,
+        ConsoleWriter writer)
     {
         string now = DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss");
 
@@ -294,13 +298,13 @@ public static class SandboxCustomDropInService
 
         if (info.Status is "ЕДНАКЪВ" or "РАЗЛИЧЕН")
         {
-            Console.WriteLine();
-            Console.WriteLine($"⚠️ Файлът '{relPath}' вече съществува в Sandbox със статус [{info.Status}]!");
-            Console.WriteLine("   1. Запази и двата варианта (добавя автоматичен номер, напр. file (2).md)");
-            Console.WriteLine("   2. Презапиши съществуващия файл в Sandbox");
-            Console.WriteLine("   0. Пропусни този файл");
-            Console.Write("👉 Избор [0-2]: ");
-            string mode = (Console.ReadLine() ?? "").Trim();
+            writer.WriteLine();
+            writer.WriteLine($"⚠️ Файлът '{relPath}' вече съществува в Sandbox със статус [{info.Status}]!");
+            writer.WriteLine("   1. Запази и двата варианта (добавя автоматичен номер, напр. file (2).md)");
+            writer.WriteLine("   2. Презапиши съществуващия файл в Sandbox");
+            writer.WriteLine("   0. Пропусни този файл");
+            writer.Write("👉 Избор [0-2]: ");
+            string mode = (reader.ReadLine() ?? "").Trim();
 
             if (mode == "1")
             {
@@ -332,7 +336,7 @@ public static class SandboxCustomDropInService
             {
                 info.RejectedAt = now;
                 info.Status = "ОТХВЪРЛЕН ПРИ ПРЕДИШНА ПРОВЕРКА";
-                Console.WriteLine($"   ⏭️ Пропуснат: {relPath}");
+                writer.WriteLine($"   ⏭️ Пропуснат: {relPath}");
             }
         }
         else

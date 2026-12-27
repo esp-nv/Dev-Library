@@ -1,7 +1,4 @@
-﻿using System;
-using System.IO;
-using System.Linq;
-using System.Text;
+﻿using System.Text;
 
 namespace LinkUnifier;
 
@@ -62,6 +59,7 @@ public static class SandboxAuditPreviewer
 
     public static void PrintSingleDirectoryAudit(string dir, LinkUnifierConfig cfg, string title)
     {
+        var writer = new ConsoleWriter();
         var s = MeasureDirectory(dir, cfg);
         int emptyFolders = Directory.Exists(dir)
             ? Directory.GetDirectories(dir, "*", SearchOption.AllDirectories)
@@ -73,24 +71,24 @@ public static class SandboxAuditPreviewer
                 .Count(d => !File.Exists(Path.Combine(d, "README.md")))
             : 0;
 
-        Console.WriteLine();
-        Console.WriteLine("========================================================================================================");
-        Console.WriteLine($"🔎 {title}");
-        Console.WriteLine("========================================================================================================");
-        Console.WriteLine($"  Домейни: {s.Domains} бр. | Папки: {s.Folders} бр. | Файлове (.md): {s.MdFiles} бр.");
-        Console.WriteLine($"  Празни папки: {emptyFolders} бр. | Папки без README.md: {missingReadmes} бр.");
-        Console.WriteLine("--------------------------------------------------------------------------------------------------------");
-        PrintRow("Файлове (.md)", s.MdFiles, 100.0);
-        PrintRow("Валидни линкове", s.ValidLinks, s.LinkHealthPct);
-        PrintRow("В разработка (WIP)", s.WipLinks, Pct(s.WipLinks, s.TotalTrackedLinks));
-        PrintRow("Счупени линкове", s.BrokenLinks, Pct(s.BrokenLinks, s.TotalTrackedLinks));
-        PrintRow("Счупени #anchor котви", s.BrokenAnchors, Pct(s.BrokenAnchors, s.TotalTrackedLinks));
-        PrintRow("Без ## 📑 Съдържание", s.MissingToc, HealthyPct(s.MissingToc, s.MdFiles));
-        PrintRow("README без ## 🗺️ Карта", s.MissingMap, HealthyPct(s.MissingMap, s.ReadmeFiles));
-        PrintRow("Без Copyright (©)", s.MissingCopyright, HealthyPct(s.MissingCopyright, s.MdFiles));
-        Console.WriteLine("--------------------------------------------------------------------------------------------------------");
-        PrintRow("ОБЩО ЗДРАВЕ НА ЛИНКОВЕТЕ", s.ValidLinks, s.LinkHealthPct);
-        Console.WriteLine("========================================================================================================");
+        writer.WriteLine();
+        writer.WriteLine("========================================================================================================");
+        writer.WriteLine($"🔎 {title}");
+        writer.WriteLine("========================================================================================================");
+        writer.WriteLine($"  Домейни: {s.Domains} бр. | Папки: {s.Folders} бр. | Файлове (.md): {s.MdFiles} бр.");
+        writer.WriteLine($"  Празни папки: {emptyFolders} бр. | Папки без README.md: {missingReadmes} бр.");
+        writer.WriteLine("--------------------------------------------------------------------------------------------------------");
+        PrintRow(writer, "Файлове (.md)", s.MdFiles, 100.0);
+        PrintRow(writer, "Валидни линкове", s.ValidLinks, s.LinkHealthPct);
+        PrintRow(writer, "В разработка (WIP)", s.WipLinks, Pct(s.WipLinks, s.TotalTrackedLinks));
+        PrintRow(writer, "Счупени линкове", s.BrokenLinks, Pct(s.BrokenLinks, s.TotalTrackedLinks));
+        PrintRow(writer, "Счупени #anchor котви", s.BrokenAnchors, Pct(s.BrokenAnchors, s.TotalTrackedLinks));
+        PrintRow(writer, "Без ## 📑 Съдържание", s.MissingToc, HealthyPct(s.MissingToc, s.MdFiles));
+        PrintRow(writer, "README без ## 🗺️ Карта", s.MissingMap, HealthyPct(s.MissingMap, s.ReadmeFiles));
+        PrintRow(writer, "Без Copyright (©)", s.MissingCopyright, HealthyPct(s.MissingCopyright, s.MdFiles));
+        writer.WriteLine("--------------------------------------------------------------------------------------------------------");
+        PrintRow(writer, "ОБЩО ЗДРАВЕ НА ЛИНКОВЕТЕ", s.ValidLinks, s.LinkHealthPct);
+        writer.WriteLine("========================================================================================================");
     }
 
     public static void PrintComparisonTable(
@@ -100,73 +98,75 @@ public static class SandboxAuditPreviewer
         string middleColumnTitle,
         string headerSubtitle)
     {
-        Console.WriteLine();
-        Console.WriteLine("========================================================================================================");
-        Console.WriteLine($"🔬 ПРЕДВАРИТЕЛЕН ОДИТ (БЕЗ ЗАПИС) — {headerSubtitle}");
-        Console.WriteLine("========================================================================================================");
-        Console.WriteLine($"{"Категория",-27} | {"Налични (бр/здраве)",-21} | {middleColumnTitle,-24} | {"Общо след запис (бр/здраве)",-26}");
-        Console.WriteLine("--------------------------------------------------------------------------------------------------------");
+        var writer = new ConsoleWriter();
 
-        PrintCompRow("Файлове (.md)",
+        writer.WriteLine();
+        writer.WriteLine("========================================================================================================");
+        writer.WriteLine($"🔬 ПРЕДВАРИТЕЛЕН ОДИТ (БЕЗ ЗАПИС) — {headerSubtitle}");
+        writer.WriteLine("========================================================================================================");
+        writer.WriteLine($"{"Категория",-27} | {"Налични (бр/здраве)",-21} | {middleColumnTitle,-24} | {"Общо след запис (бр/здраве)",-26}");
+        writer.WriteLine("--------------------------------------------------------------------------------------------------------");
+
+        PrintCompRow(writer, "Файлове (.md)",
             current.MdFiles, 100.0,
             delta.MdFiles, 100.0,
             projected.MdFiles, 100.0);
 
-        PrintCompRow("Валидни линкове",
+        PrintCompRow(writer, "Валидни линкове",
             current.ValidLinks, current.LinkHealthPct,
             delta.ValidLinks, delta.LinkHealthPct,
             projected.ValidLinks, projected.LinkHealthPct);
 
-        PrintCompRow("В разработка (WIP)",
+        PrintCompRow(writer, "В разработка (WIP)",
             current.WipLinks, Pct(current.WipLinks, current.TotalTrackedLinks),
             delta.WipLinks, Pct(delta.WipLinks, delta.TotalTrackedLinks),
             projected.WipLinks, Pct(projected.WipLinks, projected.TotalTrackedLinks));
 
-        PrintCompRow("Счупени линкове",
+        PrintCompRow(writer, "Счупени линкове",
             current.BrokenLinks, Pct(current.BrokenLinks, current.TotalTrackedLinks),
             delta.BrokenLinks, Pct(delta.BrokenLinks, delta.TotalTrackedLinks),
             projected.BrokenLinks, Pct(projected.BrokenLinks, projected.TotalTrackedLinks));
 
-        PrintCompRow("Счупени #anchor котви",
+        PrintCompRow(writer, "Счупени #anchor котви",
             current.BrokenAnchors, Pct(current.BrokenAnchors, current.TotalTrackedLinks),
             delta.BrokenAnchors, Pct(delta.BrokenAnchors, delta.TotalTrackedLinks),
             projected.BrokenAnchors, Pct(projected.BrokenAnchors, projected.TotalTrackedLinks));
 
-        PrintCompRow("Без ## 📑 Съдържание",
+        PrintCompRow(writer, "Без ## 📑 Съдържание",
             current.MissingToc, HealthyPct(current.MissingToc, current.MdFiles),
             delta.MissingToc, HealthyPct(delta.MissingToc, delta.MdFiles),
             projected.MissingToc, HealthyPct(projected.MissingToc, projected.MdFiles));
 
-        PrintCompRow("README без ## 🗺️ Карта",
+        PrintCompRow(writer, "README без ## 🗺️ Карта",
             current.MissingMap, HealthyPct(current.MissingMap, current.ReadmeFiles),
             delta.MissingMap, HealthyPct(delta.MissingMap, delta.ReadmeFiles),
             projected.MissingMap, HealthyPct(projected.MissingMap, projected.ReadmeFiles));
 
-        PrintCompRow("Без Copyright (©)",
+        PrintCompRow(writer, "Без Copyright (©)",
             current.MissingCopyright, HealthyPct(current.MissingCopyright, current.MdFiles),
             delta.MissingCopyright, HealthyPct(delta.MissingCopyright, delta.MdFiles),
             projected.MissingCopyright, HealthyPct(projected.MissingCopyright, projected.MdFiles));
 
-        Console.WriteLine("--------------------------------------------------------------------------------------------------------");
-        PrintCompRow("ОБЩО ЗДРАВЕ НА ЛИНКОВЕТЕ",
+        writer.WriteLine("--------------------------------------------------------------------------------------------------------");
+        PrintCompRow(writer, "ОБЩО ЗДРАВЕ НА ЛИНКОВЕТЕ",
             current.ValidLinks, current.LinkHealthPct,
             delta.ValidLinks, delta.LinkHealthPct,
             projected.ValidLinks, projected.LinkHealthPct);
-        Console.WriteLine("========================================================================================================");
-        Console.WriteLine("ℹ️ Легенда: Числото вляво е точният брой за категорията, а процентът вдясно (/) показва ЗДРАВЕТО в %");
-        Console.WriteLine("   (при редовете „Без ...“ числото вляво е броят проблемни файлове, а % вдясно е делът на изрядните).");
-        Console.WriteLine("--------------------------------------------------------------------------------------------------------");
+        writer.WriteLine("========================================================================================================");
+        writer.WriteLine("ℹ️ Легенда: Числото вляво е точният брой за категорията, а процентът вдясно (/) показва ЗДРАВЕТО в %");
+        writer.WriteLine("   (при редовете „Без ...“ числото вляво е броят проблемни файлове, а % вдясно е делът на изрядните).");
+        writer.WriteLine("--------------------------------------------------------------------------------------------------------");
     }
 
-    private static void PrintRow(string label, int count, double pct) =>
-        Console.WriteLine($"  {label,-27} | {count,5} / {pct,6:F1}%");
+    private static void PrintRow(ConsoleWriter writer, string label, int count, double pct) =>
+        writer.WriteLine($"  {label,-27} | {count,5} / {pct,6:F1}%");
 
-    private static void PrintCompRow(string label, int c1, double p1, int c2, double p2, int c3, double p3)
+    private static void PrintCompRow(ConsoleWriter writer, string label, int c1, double p1, int c2, double p2, int c3, double p3)
     {
         string col1 = $"{c1,4} / {p1,5:F1}%";
         string col2 = $"{c2,4} / {p2,5:F1}%";
         string col3 = $"{c3,4} / {p3,5:F1}%";
-        Console.WriteLine($"{label,-27} | {col1,21} | {col2,24} | {col3,26}");
+        writer.WriteLine($"{label,-27} | {col1,21} | {col2,24} | {col3,26}");
     }
 
     private static double Pct(int part, int total) => total == 0 ? 0.0 : (part * 100.0 / total);

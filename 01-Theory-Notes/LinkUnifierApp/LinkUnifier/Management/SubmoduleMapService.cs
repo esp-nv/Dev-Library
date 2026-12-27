@@ -1,7 +1,3 @@
-using System;
-using System.Collections.Generic;
-using System.IO;
-using System.Linq;
 using System.Text;
 using System.Text.RegularExpressions;
 
@@ -28,22 +24,24 @@ internal static class SubmoduleMapService
 
     public static void AddItemsInteractive(string currentFilePath, string rootNotesDir, LinkUnifierConfig cfg, List<SectionLinkItem> workingItems)
     {
+        var reader = new ConsoleReader();
+        var writer = new ConsoleWriter();
         var existingLinks = new HashSet<string>(workingItems.Select(x => x.Link), StringComparer.OrdinalIgnoreCase);
         var excluded = new HashSet<string>(cfg.IgnoredFolders, StringComparer.OrdinalIgnoreCase);
         string currentDir = Path.GetDirectoryName(currentFilePath)!;
 
         while (true)
         {
-            Console.WriteLine("\n📂 Избери обхват за търсене на файлове за Карта на Подмодулите:");
-            Console.WriteLine("  31. Същата директория (текущата папка)");
-            Console.WriteLine("  32. Поддиректория вътре в текущата папка (./подпапка/...)");
-            Console.WriteLine("  33. 1 директория назад (../)");
-            Console.WriteLine("  34. 2 директории назад (../../)");
-            Console.WriteLine("  35. 3 директории назад (../../../)");
-            Console.WriteLine("   0. Край с добавянето (назад)");
-            Console.Write("👉 Въведи код (31, 32, 33, 34, 35 или 0): ");
+            writer.WriteLine("\n📂 Избери обхват за търсене на файлове за Карта на Подмодулите:");
+            writer.WriteLine("  31. Същата директория (текущата папка)");
+            writer.WriteLine("  32. Поддиректория вътре в текущата папка (./подпапка/...)");
+            writer.WriteLine("  33. 1 директория назад (../)");
+            writer.WriteLine("  34. 2 директории назад (../../)");
+            writer.WriteLine("  35. 3 директории назад (../../../)");
+            writer.WriteLine("   0. Край с добавянето (назад)");
+            writer.Write("👉 Въведи код (31, 32, 33, 34, 35 или 0): ");
 
-            string scope = (Console.ReadLine() ?? "").Trim();
+            string scope = (reader.ReadLine() ?? "").Trim();
             if (scope == "0") break;
 
             string searchDir = currentDir;
@@ -71,13 +69,13 @@ internal static class SubmoduleMapService
             }
             else
             {
-                Console.WriteLine("⚠️ Невалиден код. Използвай 31, 32, 33, 34, 35 или 0.");
+                writer.WriteLine("⚠️ Невалиден код. Използвай 31, 32, 33, 34, 35 или 0.");
                 continue;
             }
 
             if (!Directory.Exists(searchDir))
             {
-                Console.WriteLine("⚠️ Директорията не съществува.");
+                writer.WriteLine("⚠️ Директорията не съществува.");
                 continue;
             }
 
@@ -99,20 +97,20 @@ internal static class SubmoduleMapService
 
             if (available.Count == 0)
             {
-                Console.WriteLine("ℹ️ Няма нови недобавени файлове в избрания обхват.");
+                writer.WriteLine("ℹ️ Няма нови недобавени файлове в избрания обхват.");
                 continue;
             }
 
             while (available.Count > 0)
             {
-                Console.WriteLine($"\n📄 Налични файлове (обхват {scope}):");
+                writer.WriteLine($"\n📄 Налични файлове (обхват {scope}):");
                 for (int i = 0; i < available.Count; i++)
-                    Console.WriteLine($"  {i + 1}. {available[i].Link}");
-                Console.WriteLine("  A. Добави ВСИЧКИ от този списък");
-                Console.WriteLine("  0. Назад към избор на директория (31/32/33...)");
-                Console.Write($"👉 Избери номер (1-{available.Count}), A или 0: ");
+                    writer.WriteLine($"  {i + 1}. {available[i].Link}");
+                writer.WriteLine("  A. Добави ВСИЧКИ от този списък");
+                writer.WriteLine("  0. Назад към избор на директория (31/32/33...)");
+                writer.Write($"👉 Избери номер (1-{available.Count}), A или 0: ");
 
-                string pickInput = (Console.ReadLine() ?? "").Trim();
+                string pickInput = (reader.ReadLine() ?? "").Trim();
                 if (pickInput == "0") break;
 
                 if (pickInput.Equals("a", StringComparison.OrdinalIgnoreCase))
@@ -122,7 +120,7 @@ internal static class SubmoduleMapService
                         if (existingLinks.Add(item.Link))
                             workingItems.Add(item);
                     }
-                    Console.WriteLine($"✅ Добавени всички ({available.Count}) файла.");
+                    writer.WriteLine($"✅ Добавени всички ({available.Count}) файла.");
                     available.Clear();
                     break;
                 }
@@ -130,8 +128,8 @@ internal static class SubmoduleMapService
                 if (int.TryParse(pickInput, out int idx) && idx >= 1 && idx <= available.Count)
                 {
                     var picked = available[idx - 1];
-                    Console.Write($"✏️ Име на връзката в списъка [Enter за '{picked.Title}']: ");
-                    string customName = (Console.ReadLine() ?? "").Trim();
+                    writer.Write($"✏️ Име на връзката в списъка [Enter за '{picked.Title}']: ");
+                    string customName = (reader.ReadLine() ?? "").Trim();
                     if (!string.IsNullOrEmpty(customName))
                         picked.Title = customName;
 
@@ -139,11 +137,11 @@ internal static class SubmoduleMapService
                         workingItems.Add(picked);
 
                     available.RemoveAt(idx - 1);
-                    Console.WriteLine($"✅ Добавено: [{picked.Title}]({picked.Link}) — остават {available.Count} в списъка.");
+                    writer.WriteLine($"✅ Добавено: [{picked.Title}]({picked.Link}) — остават {available.Count} в списъка.");
                 }
                 else
                 {
-                    Console.WriteLine("⚠️ Невалиден избор.");
+                    writer.WriteLine("⚠️ Невалиден избор.");
                 }
             }
         }
@@ -158,6 +156,7 @@ internal static class SubmoduleMapService
         Encoding enc,
         AuditStats stats)
     {
+        var writer = new ConsoleWriter();
         var lines = new List<string>(originalLines);
         var bullets = items.Select(x => $"* [{x.Title}]({x.Link})").ToList();
 
@@ -217,11 +216,13 @@ internal static class SubmoduleMapService
 
         File.WriteAllLines(filePath, lines, enc);
         stats.CrudLog.Add($"🗺️ Обновено 'Карта на Подмодулите' ({items.Count} елемента) в {relFile}");
-        Console.WriteLine($"💾 Промените в 'Карта на Подмодулите' са записани успешно в {relFile}!");
+        writer.WriteLine($"💾 Промените в 'Карта на Подмодулите' са записани успешно в {relFile}!");
     }
+
     public static void RemoveSection(string filePath, string relFile, List<string> originalLines, int headerIdx, Encoding enc, AuditStats stats)
     {
         if (headerIdx < 0) return;
+        var writer = new ConsoleWriter();
         var lines = new List<string>(originalLines);
 
         string removedTitle = lines[headerIdx].Trim().TrimStart('#').Trim();
@@ -250,7 +251,7 @@ internal static class SubmoduleMapService
 
         File.WriteAllLines(filePath, lines, enc);
         stats.CrudLog.Add($"🗑️ Изтрита секция '{removedTitle}' от {relFile}");
-        Console.WriteLine($"🗑️ Секцията '{removedTitle}' (и връзката към нея в Съдържанието) беше изтрита от {relFile}!");
+        writer.WriteLine($"🗑️ Секцията '{removedTitle}' (и връзката към нея в Съдържанието) беше изтрита от {relFile}!");
     }
-
 }
+

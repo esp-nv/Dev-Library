@@ -1,8 +1,4 @@
-using System;
-using System.Collections.Generic;
 using System.Globalization;
-using System.IO;
-using System.Linq;
 using System.Text;
 
 namespace LinkUnifier;
@@ -93,29 +89,31 @@ public sealed class SectionMapAuditService : BaseAuditService
 
     public static void ToggleSkipInteractive(string rootNotesDir, LinkUnifierConfig cfg, AuditStats? stats = null)
     {
+        var reader = new ConsoleReader();
+        var writer = new ConsoleWriter();
         var service = new SectionMapAuditService();
         string reportsDir = service.ResolveReportsDirectory(rootNotesDir, cfg);
 
-        Console.Write("👉 Избери тип (1 = Съдържание TOC, 2 = Карта на Подмодулите MAP): ");
-        string typeChoice = (Console.ReadLine() ?? "").Trim();
+        writer.Write("👉 Избери тип (1 = Съдържание TOC, 2 = Карта на Подмодулите MAP): ");
+        string typeChoice = (reader.ReadLine() ?? "").Trim();
         string skipFile = typeChoice == "2"
             ? Path.Combine(reportsDir, SkippedMapFileName)
             : Path.Combine(reportsDir, SkippedTocFileName);
 
         var set = LoadLineSet(skipFile);
-        Console.Write("👉 Въведи относителен път до *-00-Intro.md (за добавяне/премахване от пропуснати): ");
-        string rel = (Console.ReadLine() ?? "").Trim().Replace('\\', '/');
+        writer.Write("👉 Въведи относителен път до *-00-Intro.md (за добавяне/премахване от пропуснати): ");
+        string rel = (reader.ReadLine() ?? "").Trim().Replace('\\', '/');
         if (string.IsNullOrEmpty(rel)) return;
 
         if (set.Contains(rel))
         {
             set.Remove(rel);
-            Console.WriteLine($"➖ Премахнат от пропуснати: {rel}");
+            writer.WriteLine($"➖ Премахнат от пропуснати: {rel}");
         }
         else
         {
             set.Add(rel);
-            Console.WriteLine($"✅ Маркиран като одобрен/пропуснат: {rel}");
+            writer.WriteLine($"✅ Маркиран като одобрен/пропуснат: {rel}");
         }
 
         SaveLineSet(skipFile, set);

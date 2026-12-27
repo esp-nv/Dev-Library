@@ -1,20 +1,17 @@
-﻿using System;
-using System.IO;
-using System.Linq;
-
-namespace LinkUnifier;
+﻿namespace LinkUnifier;
 
 public static class SandboxFolderCopier
 {
     public static void ResetActiveNotesFromTemplate(string projectDir, LinkUnifierConfig cfg, bool silent = false)
     {
+        var writer = new ConsoleWriter();
         string sandboxRoot = Path.Combine(projectDir, cfg.SandboxFolderName);
         string templateDir = Path.Combine(sandboxRoot, "TemplateBrokenNotes");
         string activeDir = Path.Combine(sandboxRoot, "ActiveNotes");
 
         if (!Directory.Exists(templateDir))
         {
-            Console.WriteLine($"⚠️ Липсва шаблонната папка: {templateDir}");
+            writer.WriteLine($"⚠️ Липсва шаблонната папка: {templateDir}");
             return;
         }
 
@@ -24,7 +21,7 @@ public static class SandboxFolderCopier
         CopyDirectoryRecursive(templateDir, activeDir);
 
         if (!silent)
-            Console.WriteLine("🔄 ActiveNotes са възстановени 1:1 от TemplateBrokenNotes!");
+            writer.WriteLine("🔄 ActiveNotes са възстановени 1:1 от TemplateBrokenNotes!");
     }
 
     public static void SeedDefaultFolders(string sourceRoot, string targetTemplateDir, string toolFolderName)

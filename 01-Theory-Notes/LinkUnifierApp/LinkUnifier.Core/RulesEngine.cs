@@ -14,7 +14,7 @@ public static class RulesEngine
 
     public static LinkUnifierRulesRoot Current { get; private set; } = new();
 
-    public static void LoadAndValidate(string projectDir)
+    public static void LoadAndValidate(string projectDir, IWriter? writer = null)
     {
         string path = Path.Combine(projectDir, "linkunifier.rules.json");
         if (!File.Exists(path))
@@ -31,7 +31,7 @@ public static class RulesEngine
             }
             catch (Exception ex)
             {
-                Console.WriteLine($"⚠️ Грешка при четене на linkunifier.rules.json ({ex.Message}). Ползват се вградените правила.");
+                writer?.WriteLine($"⚠️ Грешка при четене на linkunifier.rules.json ({ex.Message}). Ползват се вградените правила.");
                 Current = new LinkUnifierRulesRoot();
             }
         }
@@ -39,11 +39,11 @@ public static class RulesEngine
         var conflicts = DetectConflicts(Current);
         if (conflicts.Count > 0)
         {
-            Console.WriteLine();
-            Console.WriteLine("🚨 ОТКРИТИ СА СБЛЪСЪЦИ В linkunifier.rules.json:");
+            writer?.WriteLine();
+            writer?.WriteLine("🚨 ОТКРИТИ СА СБЛЪСЪЦИ В linkunifier.rules.json:");
             foreach (var c in conflicts)
-                Console.WriteLine($"   ❌ {c}");
-            Console.WriteLine();
+                writer?.WriteLine($"   ❌ {c}");
+            writer?.WriteLine();
         }
     }
 
@@ -123,7 +123,7 @@ public static class RulesEngine
         }
     }
 
-    public static void EnsureMenuNoGlobalConflict(string menuName, params string[] menuCommands)
+    public static void EnsureMenuNoGlobalConflict(string menuName, IWriter? writer = null, params string[] menuCommands)
     {
         var g = Current.Commands.Global;
         var globalAll = new HashSet<string>(
@@ -133,8 +133,7 @@ public static class RulesEngine
         foreach (var cmd in menuCommands)
         {
             if (globalAll.Contains(cmd))
-                Console.WriteLine($"🚨 СБЛЪСЪК В МЕНЮ '{menuName}': Командата '{cmd}' е резервирана в commands.global!");
+                writer?.WriteLine($"🚨 СБЛЪСЪК В МЕНЮ '{menuName}': Командата '{cmd}' е резервирана в commands.global!");
         }
     }
-
 }

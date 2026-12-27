@@ -1,0 +1,70 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 4 0 R ] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 5316 >>
+stream
+BT /F1 6.8 Tf 20 572 Td 9.8 TL
+(PALEN SPISAK S PREPORAKI I DEYSTVIYa  sabota, 2026-12-26 23:30:02) Tj T*
+(===========================================================================================================================================================) Tj T*
+(Detaylen oditen plan po kategorii, papki i promeneni faylove) Tj T*
+(-----------------------------------------------------------------------------------------------------------------------------------------------------------) Tj T*
+(Kategoriya               | Status / Broy      | Zasegnat element / Papka                   | Preporachano deystvie                     ) Tj T*
+(---------------------------------------------------------------------------------------------------------------------------------------) Tj T*
+(Papki bez README.md      | 2 br.              | 00-Learning-Roadmaps/                      | Pusni Optsiya 3 ili Optsiya 8             ) Tj T*
+(Papki bez README.md      | 2 br.              | HTML5-CSS3-And-SASS/                       | Pusni Optsiya 3 ili Optsiya 8             ) Tj T*
+(Indeksirane v README.md  | 20 br.             | 00-Learning-Roadmaps/00-Full-Stack-And-QA. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 20 br.             | 00-Learning-Roadmaps/01-01-Level-1-The-Qu. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 20 br.             | 00-Learning-Roadmaps/02-01-Level-2-Natura. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 20 br.             | 00-Learning-Roadmaps/FRAMEWORK-AND-TECH-S. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 20 br.             | 00-Learning-Roadmaps/TECH-STACK-COMPARISO. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 20 br.             | HTML5-CSS3-And-SASS/01-00-Intro.md:1       | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 20 br.             | HTML5-CSS3-And-SASS/01-01-00-HTML5-And-CS. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 20 br.             | HTML5-CSS3-And-SASS/01-01-01-Syntax-HTML5. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 20 br.             | HTML5-CSS3-And-SASS/01-02-00-CSS-Box-Mode. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 20 br.             | HTML5-CSS3-And-SASS/01-02-01-Syntax-CSS-B. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 20 br.             | HTML5-CSS3-And-SASS/01-03-00-CSS-Layout-F. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 20 br.             | HTML5-CSS3-And-SASS/01-03-01-Syntax-CSS-L. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 20 br.             | HTML5-CSS3-And-SASS/01-04-00-Sass-And-SCS. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 20 br.             | HTML5-CSS3-And-SASS/01-04-01-Syntax-Sass-. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 20 br.             | HTML5-CSS3-And-SASS/01-05-CSS-Methodologi. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 20 br.             | HTML5-CSS3-And-SASS/01-95-Exam-Preparatio. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 20 br.             | HTML5-CSS3-And-SASS/01-96-Performance-And. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 20 br.             | HTML5-CSS3-And-SASS/01-97-Category-Cheat-. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 20 br.             | HTML5-CSS3-And-SASS/01-98-Common-Errors-A. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Indeksirane v README.md  | 20 br.             | HTML5-CSS3-And-SASS/01-99-Interview-QA-Tr. | Pusni Optsiya 3 -> 2                      ) Tj T*
+(Navbar \(goren\)           | OK \(0/0\)           |                                            | Vsichki urotsi imat validen Navbar.       ) Tj T*
+(Footer \(dolen\)           | OK \(0/0\)           |                                            | Vsichki urotsi imat validen Footer.       ) Tj T*
+(Copyright  podpis        | OK \(0/0\)           |                                            | Vsichki urotsi imat validen Copyright .   ) Tj T*
+(Vanshni URL \(http/https\) | OK \(22 / 11 unik.\) |                                            | Vsichki vanshni URL sa sintaktichno valid.) Tj T*
+(Schupeni linkove i kotvi | 217 br.            | Lipsv. faylove: 14 | Greshni patishta: 19. | Optsiya 4 -> 2 / 3 / 4                    ) Tj T*
+(Domeyni pod 95% zdrave   | 2 br.              | 00-Learning-Roadmaps \(43.4% zdrave  103 s. | Iziskva profilaktika na linkovete         ) Tj T*
+(Domeyni pod 95% zdrave   | 2 br.              | HTML5-CSS3-And-SASS \(71.4% zdrave  114 sc. | Iziskva profilaktika na linkovete         ) Tj T*
+(Promeneni faylove \(24ch\) | 0 br.              |                                            | Nyama promeneni faylove prez poslednite 2.) Tj T*
+(CRUD operatsii \(sesiya\)  | 0 br.              |                                            | Nyama izvarsheni CRUD operatsii v tazi se.) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000117 00000 n 
+0000000185 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+5678
+%%EOF

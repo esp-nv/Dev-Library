@@ -1,6 +1,4 @@
-﻿using System;
-using System.Diagnostics;
-using System.IO;
+﻿using System.Diagnostics;
 using System.Text;
 
 namespace LinkUnifier;
@@ -11,6 +9,9 @@ internal static class Program
     {
         Console.OutputEncoding = Encoding.UTF8;
         Console.InputEncoding = Encoding.UTF8;
+
+        var reader = new ConsoleReader();
+        var writer = new ConsoleWriter();
 
         string projectDir = ResolveProjectDirectory();
         string rootNotesDir = Directory.GetParent(projectDir)?.FullName ?? Directory.GetCurrentDirectory();
@@ -25,13 +26,13 @@ internal static class Program
         Console.CancelKeyPress += (_, e) =>
         {
             e.Cancel = false;
-            Console.WriteLine("\n🛑 Прекъсване от потребителя (Ctrl+C). Изход от LinkUnifier...");
+            writer.WriteLine("\n🛑 Прекъсване от потребителя (Ctrl+C). Изход от LinkUnifier...");
         };
 
-        Console.WriteLine("=====================================================================================");
-        Console.WriteLine($"🚀 {toolFolderName.ToUpperInvariant()} — Инструмент за одит, навигация и структура на знания");
-        Console.WriteLine($"📂 Библиотека: {paths.RootNotesDir}");
-        Console.WriteLine("=====================================================================================");
+        writer.WriteLine("=====================================================================================");
+        writer.WriteLine($"🚀 {toolFolderName.ToUpperInvariant()} — Инструмент за одит, навигация и структура на знания");
+        writer.WriteLine($"📂 Библиотека: {paths.RootNotesDir}");
+        writer.WriteLine("=====================================================================================");
 
         try
         {
@@ -39,12 +40,10 @@ internal static class Program
         }
         catch (Exception ex)
         {
-            Console.ForegroundColor = ConsoleColor.Red;
-            Console.WriteLine($"\n💥 Възникна неочаквана грешка (забиване): {ex.Message}");
-            Console.ResetColor();
-            Console.Write("👉 Въведи 00 за прекомпилиране и рестарт (или Enter за изход): ");
+            writer.WriteLine($"\n💥 Възникна неочаквана грешка (забиване): {ex.Message}");
+            writer.Write("👉 Въведи 00 за прекомпилиране и рестарт (или Enter за изход): ");
 
-            if ((Console.ReadLine() ?? "").Trim() == "00")
+            if ((reader.ReadLine() ?? "").Trim() == "00")
             {
                 RestartProject(projectDir);
             }
@@ -53,15 +52,15 @@ internal static class Program
 
     public static void RestartProject(string projectDir)
     {
-        Console.WriteLine();
-        Console.WriteLine();
-        Console.ForegroundColor = ConsoleColor.Cyan;
-        Console.WriteLine("╔═════════════════════════════════════════════════════════════════════════╗");
-        Console.WriteLine("║        🔄 ПРЕКОМПИЛИРАНЕ И РЕСТАРТИРАНЕ НА LINKUNIFIER...               ║");
-        Console.WriteLine("╚═════════════════════════════════════════════════════════════════════════╝");
-        Console.ResetColor();
-        Console.WriteLine();
-        Console.WriteLine();
+        var writer = new ConsoleWriter();
+
+        writer.WriteLine();
+        writer.WriteLine();
+        writer.WriteLine("╔═════════════════════════════════════════════════════════════════════════╗");
+        writer.WriteLine("║        🔄 ПРЕКОМПИЛИРАНЕ И РЕСТАРТИРАНЕ НА LINKUNIFIER...               ║");
+        writer.WriteLine("╚═════════════════════════════════════════════════════════════════════════╝");
+        writer.WriteLine();
+        writer.WriteLine();
 
         var psi = new ProcessStartInfo
         {

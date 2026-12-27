@@ -1,7 +1,3 @@
-using System;
-using System.Collections.Generic;
-using System.IO;
-using System.Linq;
 using System.Text;
 using System.Text.RegularExpressions;
 
@@ -28,6 +24,8 @@ internal static class TocSectionService
 
     public static void AddItemsInteractive(List<string> lines, List<SectionLinkItem> workingItems)
     {
+        var reader = new ConsoleReader();
+        var writer = new ConsoleWriter();
         var existingLinks = new HashSet<string>(workingItems.Select(x => x.Link), StringComparer.OrdinalIgnoreCase);
         var available = new List<SectionLinkItem>();
         bool inCode = false;
@@ -53,20 +51,20 @@ internal static class TocSectionService
 
         if (available.Count == 0)
         {
-            Console.WriteLine("ℹ️ Всички налични заглавия във файла вече са добавени в Съдържанието.");
+            writer.WriteLine("ℹ️ Всички налични заглавия във файла вече са добавени в Съдържанието.");
             return;
         }
 
         while (available.Count > 0)
         {
-            Console.WriteLine("\n📌 Налични заглавия / котви във файла (недобавени):");
+            writer.WriteLine("\n📌 Налични заглавия / котви във файла (недобавени):");
             for (int i = 0; i < available.Count; i++)
-                Console.WriteLine($"  {i + 1}. {available[i].Title}  ({available[i].Link})");
-            Console.WriteLine("  A. Добави ВСИЧКИ");
-            Console.WriteLine("  0. Край с добавянето (назад)");
-            Console.Write($"👉 Избери номер (1-{available.Count}), A или 0: ");
+                writer.WriteLine($"  {i + 1}. {available[i].Title}  ({available[i].Link})");
+            writer.WriteLine("  A. Добави ВСИЧКИ");
+            writer.WriteLine("  0. Край с добавянето (назад)");
+            writer.Write($"👉 Избери номер (1-{available.Count}), A или 0: ");
 
-            string input = (Console.ReadLine() ?? "").Trim();
+            string input = (reader.ReadLine() ?? "").Trim();
             if (input == "0") break;
 
             if (input.Equals("a", StringComparison.OrdinalIgnoreCase))
@@ -76,7 +74,7 @@ internal static class TocSectionService
                     if (existingLinks.Add(item.Link))
                         workingItems.Add(item);
                 }
-                Console.WriteLine($"✅ Добавени всички ({available.Count}) котви.");
+                writer.WriteLine($"✅ Добавени всички ({available.Count}) котви.");
                 available.Clear();
                 break;
             }
@@ -84,8 +82,8 @@ internal static class TocSectionService
             if (int.TryParse(input, out int idx) && idx >= 1 && idx <= available.Count)
             {
                 var picked = available[idx - 1];
-                Console.Write($"✏️ Текст за показване [Enter за '{picked.Title}']: ");
-                string customTitle = (Console.ReadLine() ?? "").Trim();
+                writer.Write($"✏️ Текст за показване [Enter за '{picked.Title}']: ");
+                string customTitle = (reader.ReadLine() ?? "").Trim();
                 if (!string.IsNullOrEmpty(customTitle))
                     picked.Title = customTitle;
 
@@ -93,11 +91,11 @@ internal static class TocSectionService
                     workingItems.Add(picked);
 
                 available.RemoveAt(idx - 1);
-                Console.WriteLine($"✅ Добавено: [{picked.Title}]({picked.Link}) — остават {available.Count} предложения.");
+                writer.WriteLine($"✅ Добавено: [{picked.Title}]({picked.Link}) — остават {available.Count} предложения.");
             }
             else
             {
-                Console.WriteLine("⚠️ Невалиден избор.");
+                writer.WriteLine("⚠️ Невалиден избор.");
             }
         }
     }
@@ -111,6 +109,7 @@ internal static class TocSectionService
         Encoding enc,
         AuditStats stats)
     {
+        var writer = new ConsoleWriter();
         var lines = new List<string>(originalLines);
         var bullets = items.Select(x => $"* [{x.Title}]({x.Link})").ToList();
 
@@ -136,12 +135,13 @@ internal static class TocSectionService
 
         File.WriteAllLines(filePath, lines, enc);
         stats.CrudLog.Add($"🧭 Обновено 'Съдържание на темата' ({items.Count} елемента) в {relFile}");
-        Console.WriteLine($"💾 Промените в 'Съдържание на темата' са записани успешно в {relFile}!");
+        writer.WriteLine($"💾 Промените в 'Съдържание на темата' са записани успешно в {relFile}!");
     }
 
-        public static void RemoveSection(string filePath, string relFile, List<string> originalLines, int headerIdx, Encoding enc, AuditStats stats)
+    public static void RemoveSection(string filePath, string relFile, List<string> originalLines, int headerIdx, Encoding enc, AuditStats stats)
     {
         if (headerIdx < 0) return;
+        var writer = new ConsoleWriter();
         var lines = new List<string>(originalLines);
 
         int endIdx = headerIdx + 1;
@@ -157,7 +157,6 @@ internal static class TocSectionService
         File.WriteAllLines(filePath, lines, enc);
 
         stats.CrudLog.Add($"🗑️ Изтрита секция 'Съдържание на темата' от {relFile}");
-        Console.WriteLine($"🗑️ Секцията 'Съдържание на темата' беше изтрита изцяло от {relFile}!");
+        writer.WriteLine($"🗑️ Секцията 'Съдържание на темата' беше изтрита изцяло от {relFile}!");
     }
-
 }

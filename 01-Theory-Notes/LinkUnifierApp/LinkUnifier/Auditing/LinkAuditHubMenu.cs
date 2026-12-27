@@ -14,24 +14,28 @@ public static class LinkAuditHubMenu
 
         while (true)
         {
-            Console.WriteLine();
-            Console.WriteLine("=====================================================================================");
-            Console.WriteLine("🔍 ОПЦИЯ 4: ЦЕНТЪР ЗА ОДИТ И ПОПРАВКА НА ЛИНКОВЕ, #ANCHOR КОТВИ И ВЪНШНИ URL");
-            Console.WriteLine("=====================================================================================");
-            Console.WriteLine("  1. 📊 Одит на линкове и котви (Read-Only):");
-            Console.WriteLine("       • [10]         -> Пълен + Съкратен заедно (и двете таблици)");
-            Console.WriteLine("       • [1 или 11] -> Съкратен одит по категории (1/ Линкове, 2/ #anchor, 3/ Външни URL)");
-            Console.WriteLine("       • [12]         -> Пълен одит по домейни (подробна разбивка по папки)");
-            Console.WriteLine("  2. 🔍 Поправка на ВСИЧКИ счупени линкове + #anchor котви (пълен интерактивен одит)");
-            Console.WriteLine("  3. ⚓ Поправка САМО на вътрешни котви (#anchors)");
-            Console.WriteLine("  4. 🧩 Поправка САМО на линкове към несъществуващи файлове (текст + път)");
-            Console.WriteLine("  5. 🌐 Външни URL линкове (http/https — преглед на списъка + проверка за невалидни)");
-            Console.WriteLine("  6. 🏷️  Одит по категории (филтриране по избрани одитни категории — съкратен/пълен)");
-            Console.WriteLine("  7. 📂 Одит по домейн / папка / файл (навигация + всички проблеми по категории)");
-            Console.WriteLine();
+            var writer = new ConsoleWriter();
+            var menu = MainMenu.ById[MenuId.LinkAuditHub];
+            var backItem = menu.Children.FirstOrDefault(x => x.Id == MenuId.LinkAuditBack);
+
+            writer.WriteLine();
+            writer.WriteLine("========================================================================");
+            writer.WriteLine($"🔍 ОПЦИЯ {menu.Key}: {menu.Label}");
+            writer.WriteLine("========================================================================");
+            foreach (var item in menu.Children)
+            {
+                if (item.Id == MenuId.LinkAuditBack)
+                    continue;
+
+                writer.WriteLine($" {item.Key,2}. {item.Label}");
+                foreach (var child in item.Children)
+                    writer.WriteLine($"       • [{child.Key}] -> {child.Label}");
+            }
+            writer.WriteLine();
             ConsolePromptHelper.PrintGlobalCommands();
-            Console.WriteLine("  0. 🔙 Изход към главното меню");
-            Console.WriteLine("=====================================================================================");
+            if (backItem is not null)
+                writer.WriteLine($"  {backItem.Key}. 🔙 {backItem.Label}");
+            writer.WriteLine("========================================================================");
 
             string choice = ConsolePromptHelper.ReadChoice("👉 Избери опция (10, 11, 12 или 2-7 / 0): ", paths, stats, cfg);
             if (choice == "__CLEAR__") continue;
@@ -62,7 +66,7 @@ public static class LinkAuditHubMenu
                     break;
 
                 case "2":
-                    InteractiveAuditRunner.Run(paths.RootNotesDir, stats, cfg, anchorsOnly: false);
+                    InteractiveAuditRunner.Run(paths.RootNotesDir, stats, cfg, new ConsoleReader(), new ConsoleWriter(), anchorsOnly: false);
                     LinkScanner.ScanAll(paths.RootNotesDir, stats, cfg);
                     MenuDispatcher.SaveAll(paths, stats, cfg);
                     cachedTree = null;
@@ -70,7 +74,7 @@ public static class LinkAuditHubMenu
                     break;
 
                 case "3":
-                    InteractiveAuditRunner.Run(paths.RootNotesDir, stats, cfg, anchorsOnly: true);
+                    InteractiveAuditRunner.Run(paths.RootNotesDir, stats, cfg, new ConsoleReader(), new ConsoleWriter(), anchorsOnly: true);
                     LinkScanner.ScanAll(paths.RootNotesDir, stats, cfg);
                     MenuDispatcher.SaveAll(paths, stats, cfg);
                     cachedTree = null;
@@ -78,7 +82,7 @@ public static class LinkAuditHubMenu
                     break;
 
                 case "4":
-                    InteractiveAuditRunner.Run(paths.RootNotesDir, stats, cfg, anchorsOnly: false, missingFilesOnly: true);
+                    InteractiveAuditRunner.Run(paths.RootNotesDir, stats, cfg, new ConsoleReader(), new ConsoleWriter(), anchorsOnly: false, missingFilesOnly: true);
                     LinkScanner.ScanAll(paths.RootNotesDir, stats, cfg);
                     MenuDispatcher.SaveAll(paths, stats, cfg);
                     cachedTree = null;
@@ -88,7 +92,7 @@ public static class LinkAuditHubMenu
                 case "5":
                     LinkScanner.ScanAll(paths.RootNotesDir, stats, cfg);
                     ExternalLinkCollector.CollectAll(paths.RootNotesDir, stats, cfg, enc);
-                    PrintExternalLinksOverview(stats);
+                    PrintExternalLinksOverview(stats, writer);
                     break;
 
                 case "6":
@@ -100,27 +104,27 @@ public static class LinkAuditHubMenu
                     break;
 
                 default:
-                    Console.WriteLine("⚠️ Невалиден избор. Въведи 10, 11, 12, 2, 3, 4, 5, 6, 7 или 0.");
+                    writer.WriteLine("⚠️ Невалиден избор. Въведи 10, 11, 12, 2, 3, 4, 5, 6, 7 или 0.");
                     break;
             }
         }
     }
 
-    private static void PrintExternalLinksOverview(AuditStats stats)
+    private static void PrintExternalLinksOverview(AuditStats stats, ConsoleWriter writer)
     {
         int uniqueCount = stats.ExternalLinks.Select(e => e.Url).Distinct(StringComparer.OrdinalIgnoreCase).Count();
         var invalid = stats.ExternalLinks.Where(e => !e.IsValidSyntax).ToList();
 
-        Console.WriteLine();
-        Console.WriteLine($"🕒 Генериран: {ConsoleReportPreviewer.GetTimestamp()}");
-        Console.WriteLine($"🌐 ВЪНШНИ URL ЛИНКОВЕ: {stats.ExternalLinks.Count} общо | {uniqueCount} уникални | {invalid.Count} с невалиден синтаксис");
-        Console.WriteLine(new string('-', 95));
+        writer.WriteLine();
+        writer.WriteLine($"🕒 Генериран: {ConsoleReportPreviewer.GetTimestamp()}");
+        writer.WriteLine($"🌐 ВЪНШНИ URL ЛИНКОВЕ: {stats.ExternalLinks.Count} общо | {uniqueCount} уникални | {invalid.Count} с невалиден синтаксис");
+        writer.WriteLine(new string('-', 95));
 
         foreach (var item in stats.ExternalLinks)
         {
             string status = item.IsValidSyntax ? "[OK]" : "[НЕВАЛИДЕН]";
-            Console.WriteLine($"  {status} {item.RelativeFile}:{item.LineNumber} -> {item.Url}");
+            writer.WriteLine($"  {status} {item.RelativeFile}:{item.LineNumber} -> {item.Url}");
         }
-        Console.WriteLine(new string('-', 95));
+        writer.WriteLine(new string('-', 95));
     }
 }

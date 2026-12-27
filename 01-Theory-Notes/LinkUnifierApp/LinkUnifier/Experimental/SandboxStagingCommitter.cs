@@ -1,9 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.IO;
-using System.Linq;
-
-namespace LinkUnifier;
+﻿namespace LinkUnifier;
 
 public static class SandboxStagingCommitter
 {
@@ -17,6 +12,7 @@ public static class SandboxStagingCommitter
         string stagingMergedDir,
         List<string> sessionAdded)
     {
+        var writer = new ConsoleWriter();
         var chosen = raw.Equals("ALL", StringComparison.OrdinalIgnoreCase)
             ? map.Keys.ToList()
             : raw.Split(new[] { ',', ' ', ';' }, StringSplitOptions.RemoveEmptyEntries)
@@ -26,7 +22,7 @@ public static class SandboxStagingCommitter
 
         if (chosen.Count == 0)
         {
-            Console.WriteLine("⚠️ Невалидни номера за добавяне.");
+            writer.WriteLine("⚠️ Невалидни номера за добавяне.");
             return;
         }
 
@@ -55,7 +51,7 @@ public static class SandboxStagingCommitter
                 File.Copy(src, dst2, true);
                 sessionAdded.Add(relPath);
             }
-            Console.WriteLine($"  ✅ Добавено в сесията: {relPath}");
+            writer.WriteLine($"  ✅ Добавено в сесията: {relPath}");
         }
     }
 
@@ -98,10 +94,13 @@ public static class SandboxStagingCommitter
         bool clearExisting,
         out bool committed)
     {
+        var reader = new ConsoleReader();
+        var writer = new ConsoleWriter();
+
         committed = false;
         if (sessionAdded.Count == 0 && !clearExisting)
         {
-            Console.WriteLine("ℹ️ Няма направени нови промени в сесията. Изход.");
+            writer.WriteLine("ℹ️ Няма направени нови промени в сесията. Изход.");
             return true;
         }
 
@@ -120,22 +119,22 @@ public static class SandboxStagingCommitter
             "Новодобавени (бр/здраве)",
             subtitle);
 
-        Console.WriteLine("👉 Полезни ли са тези файлове за теста — да ги приемем и запишем?");
-        Console.Write("   (1 -> Да, приеми и запиши / 2 -> Върни ме да добавя/махна още / 0 -> Не, отхвърли промените): ");
-        string decision = (Console.ReadLine() ?? "").Trim();
+        writer.WriteLine("👉 Полезни ли са тези файлове за теста — да ги приемем и запишем?");
+        writer.Write("   (1 -> Да, приеми и запиши / 2 -> Върни ме да добавя/махна още / 0 -> Не, отхвърли промените): ");
+        string decision = (reader.ReadLine() ?? "").Trim();
 
         if (decision == "2") return false;
 
         if (decision != "1")
         {
-            Console.WriteLine("↩️ Промените са отхвърлени! Старото съдържание на Sandbox е запазено непокътнато.");
+            writer.WriteLine("↩️ Промените са отхвърлени! Старото съдържание на Sandbox е запазено непокътнато.");
             return true;
         }
 
-        Console.Write("⚠️ ПРЕДУПРЕЖДЕНИЕ: Потвърждаваш ли окончателния запис в TemplateBrokenNotes и ActiveNotes? (1 -> Да, запази / 0 -> Не, отказ): ");
-        if ((Console.ReadLine() ?? "").Trim() != "1")
+        writer.Write("⚠️ ПРЕДУПРЕЖДЕНИЕ: Потвърждаваш ли окончателния запис в TemplateBrokenNotes и ActiveNotes? (1 -> Да, запази / 0 -> Не, отказ): ");
+        if ((reader.ReadLine() ?? "").Trim() != "1")
         {
-            Console.WriteLine("↩️ Записът е отменен! Старото съдържание остава.");
+            writer.WriteLine("↩️ Записът е отменен! Старото съдържание остава.");
             return true;
         }
 
@@ -143,11 +142,11 @@ public static class SandboxStagingCommitter
         SandboxFolderCopier.CopyDirectoryRecursive(stagingMergedDir, templateDir);
         SandboxFolderCopier.ResetActiveNotesFromTemplate(paths.ProjectDir, cfg, silent: false);
 
-        Console.WriteLine("🔄 Стартиране на цялостен одит и обновяване на отчетите в Sandbox/reports/...");
+        writer.WriteLine("🔄 Стартиране на цялостен одит и обновяване на отчетите в Sandbox/reports/...");
         stats.Reset();
         LinkScanner.ScanAll(paths.RootNotesDir, stats, cfg);
         MenuDispatcher.SaveAll(paths, stats, cfg);
-        Console.WriteLine("✅ Готово! Всички файлове са записани и цялостният одит в Sandbox/reports/ е обновен.");
+        writer.WriteLine("✅ Готово! Всички файлове са записани и цялостният одит в Sandbox/reports/ е обновен.");
         committed = true;
         return true;
     }

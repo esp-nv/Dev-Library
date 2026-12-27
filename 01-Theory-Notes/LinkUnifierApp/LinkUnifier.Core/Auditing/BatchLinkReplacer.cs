@@ -9,7 +9,9 @@ public static class BatchLinkReplacer
         IReadOnlyList<LinkIssue> allIssues,
         Dictionary<string, List<string>> fileLinesCache,
         HashSet<string> modifiedFiles,
-        HashSet<int> handledIds)
+        HashSet<int> handledIds,
+        IReader? reader = null,
+        IWriter? writer = null)
     {
         string currentRel = NormalizeRel(currentIssue.RelativeFile);
         string currentFolder = GetParentFolder(currentRel);
@@ -25,41 +27,41 @@ public static class BatchLinkReplacer
         int inFolder = candidates.Count(i => IsInsideScope(i.RelativeFile, currentFolder));
         int inDomain = candidates.Count(i => IsInsideScope(i.RelativeFile, currentDomain));
 
-        Console.WriteLine();
-        Console.WriteLine("=====================================================================================");
-        Console.WriteLine($"   Счупен линк:   {currentIssue.OriginalLink}");
-        Console.WriteLine($"   Правилен линк: {currentIssue.ProposedReplacement}");
-        Console.WriteLine("   Отнася се за:");
-        Console.WriteLine($"     • Текуща папка ({DisplayScope(currentFolder)}): {inFolder} съвпадения");
-        Console.WriteLine($"     • Текущ домейн ({DisplayScope(currentDomain)}): {inDomain} съвпадения");
-        Console.WriteLine($"     • Цялата библиотека: {candidates.Count} съвпадения");
-        Console.WriteLine("-------------------------------------------------------------------------------------");
-        Console.WriteLine("   Засегнати файлове:");
+        writer?.WriteLine();
+        writer?.WriteLine("=====================================================================================");
+        writer?.WriteLine($"   Счупен линк:   {currentIssue.OriginalLink}");
+        writer?.WriteLine($"   Правилен линк: {currentIssue.ProposedReplacement}");
+        writer?.WriteLine("   Отнася се за:");
+        writer?.WriteLine($"     • Текуща папка ({DisplayScope(currentFolder)}): {inFolder} съвпадения");
+        writer?.WriteLine($"     • Текущ домейн ({DisplayScope(currentDomain)}): {inDomain} съвпадения");
+        writer?.WriteLine($"     • Цялата библиотека: {candidates.Count} съвпадения");
+        writer?.WriteLine("-------------------------------------------------------------------------------------");
+        writer?.WriteLine("   Засегнати файлове:");
 
         foreach (var fg in candidates
             .GroupBy(i => NormalizeRel(i.RelativeFile), StringComparer.OrdinalIgnoreCase)
             .OrderBy(g => g.Key, StringComparer.OrdinalIgnoreCase))
         {
             string lineNums = string.Join(", ", fg.Select(x => x.LineNumber).Distinct().OrderBy(n => n));
-            Console.WriteLine($"     • {fg.Key} (редове: {lineNums})");
+            writer?.WriteLine($"     • {fg.Key} (редове: {lineNums})");
         }
 
-        Console.WriteLine("-------------------------------------------------------------------------------------");
-        Console.WriteLine("   Как искаш да приложиш замяната?");
-        Console.WriteLine("     1. Масово навсякъде (всички показани файлове наведнъж)");
-        Console.WriteLine("     2. Файл по файл (пита за всеки файл поотделно)");
-        Console.WriteLine("     3. Папка по папка (пита за всяка папка поотделно)");
-        Console.WriteLine("     4. Домейн по домейн (пита за всеки домейн поотделно)");
-        Console.WriteLine("     0. Отказ");
-        Console.Write("   ?? Избор [0-4]: ");
+        writer?.WriteLine("-------------------------------------------------------------------------------------");
+        writer?.WriteLine("   Как искаш да приложиш замяната?");
+        writer?.WriteLine("     1. Масово навсякъде (всички показани файлове наведнъж)");
+        writer?.WriteLine("     2. Файл по файл (пита за всеки файл поотделно)");
+        writer?.WriteLine("     3. Папка по папка (пита за всяка папка поотделно)");
+        writer?.WriteLine("     4. Домейн по домейн (пита за всеки домейн поотделно)");
+        writer?.WriteLine("     0. Отказ");
+        writer?.Write("   ?? Избор [0-4]: ");
 
-        string choice = Console.ReadLine()?.Trim() ?? "0";
+        string choice = reader?.ReadLine()?.Trim() ?? "0";
         if (choice == "0" || string.IsNullOrEmpty(choice))
             return 0;
 
         return choice switch
         {
-            "1" => ApplyIssueBatch(rootNotesDir, stats, candidates, allIssues, fileLinesCache, modifiedFiles, handledIds),
+            "1" => ApplyIssueBatch(rootNotesDir, stats, candidates, allIssues, fileLinesCache, modifiedFiles, handledIds, writer),
             "2" => ApplyGroupedWithPrompt(
                 rootNotesDir,
                 stats,
@@ -69,7 +71,9 @@ public static class BatchLinkReplacer
                 "Файл",
                 fileLinesCache,
                 modifiedFiles,
-                handledIds),
+                handledIds,
+                reader,
+                writer),
             "3" => ApplyGroupedWithPrompt(
                 rootNotesDir,
                 stats,
@@ -79,7 +83,9 @@ public static class BatchLinkReplacer
                 "Папка",
                 fileLinesCache,
                 modifiedFiles,
-                handledIds),
+                handledIds,
+                reader,
+                writer),
             "4" => ApplyGroupedWithPrompt(
                 rootNotesDir,
                 stats,
@@ -89,7 +95,9 @@ public static class BatchLinkReplacer
                 "Домейн",
                 fileLinesCache,
                 modifiedFiles,
-                handledIds),
+                handledIds,
+                reader,
+                writer),
             _ => 0
         };
     }
@@ -103,7 +111,9 @@ public static class BatchLinkReplacer
         string groupLabel,
         Dictionary<string, List<string>> fileLinesCache,
         HashSet<string> modifiedFiles,
-        HashSet<int> handledIds)
+        HashSet<int> handledIds,
+        IReader? reader,
+        IWriter? writer)
     {
         int totalUpdated = 0;
 
@@ -118,19 +128,19 @@ public static class BatchLinkReplacer
                 .OrderBy(f => f, StringComparer.OrdinalIgnoreCase)
                 .ToList();
 
-            Console.WriteLine();
-            Console.WriteLine($"   {groupLabel}: {grp.Key} ({groupItems.Count} съвпадения в {filesInGroup.Count} файла)");
+            writer?.WriteLine();
+            writer?.WriteLine($"   {groupLabel}: {grp.Key} ({groupItems.Count} съвпадения в {filesInGroup.Count} файла)");
             foreach (var f in filesInGroup)
-                Console.WriteLine($"     - {f}");
+                writer?.WriteLine($"     - {f}");
 
-            Console.Write("   ?? Да приложа ли замяната тук? [y = да / n = пропусни / q = спри]: ");
-            string answer = (Console.ReadLine() ?? "").Trim().ToLowerInvariant();
+            writer?.Write("   ?? Да приложа ли замяната тук? [y = да / n = пропусни / q = спри]: ");
+            string answer = (reader?.ReadLine() ?? "").Trim().ToLowerInvariant();
 
             if (answer == "q")
                 break;
 
             if (answer is "y" or "yes" or "д" or "да")
-                totalUpdated += ApplyIssueBatch(rootNotesDir, stats, groupItems, allIssues, fileLinesCache, modifiedFiles, handledIds);
+                totalUpdated += ApplyIssueBatch(rootNotesDir, stats, groupItems, allIssues, fileLinesCache, modifiedFiles, handledIds, writer);
         }
 
         return totalUpdated;
@@ -143,7 +153,8 @@ public static class BatchLinkReplacer
         IReadOnlyList<LinkIssue> allIssues,
         Dictionary<string, List<string>> fileLinesCache,
         HashSet<string> modifiedFiles,
-        HashSet<int> handledIds)
+        HashSet<int> handledIds,
+        IWriter? writer)
     {
         int updated = 0;
 
@@ -185,7 +196,7 @@ public static class BatchLinkReplacer
             updated++;
         }
 
-        Console.WriteLine($"   ? Приложени замени: {updated}");
+        writer?.WriteLine($"   ? Приложени замени: {updated}");
         return updated;
     }
 

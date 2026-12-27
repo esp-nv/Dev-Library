@@ -1,8 +1,4 @@
-using System;
-using System.Collections.Generic;
 using System.Diagnostics;
-using System.IO;
-using System.Linq;
 using System.Text;
 using System.Text.RegularExpressions;
 
@@ -15,13 +11,16 @@ public static class ScaffoldGenerator
 
     public static void RunInteractiveScaffolding(string rootDir, string mapJsonPath, AuditStats stats, ref FolderNode? currentTree)
     {
-        Console.WriteLine();
-        Console.WriteLine("================================================================================");
-        Console.WriteLine("🏗️ ИНТЕРАКТИВЕН ГЕНЕРАТОР НА СЕКЦИИ И ФАЙЛОВЕ (SCAFFOLDING)");
-        Console.WriteLine("================================================================================");
-        Console.Write("👉 Въведи относителен път до README.md или Intro файл (напр. 02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/01-00-Intro.md) или [m] за меню: ");
+        var reader = new ConsoleReader();
+        var writer = new ConsoleWriter();
 
-        string inputPath = (Console.ReadLine() ?? "").Trim().Replace('\\', '/');
+        writer.WriteLine();
+        writer.WriteLine("================================================================================");
+        writer.WriteLine("🏗️ ИНТЕРАКТИВЕН ГЕНЕРАТОР НА СЕКЦИИ И ФАЙЛОВЕ (SCAFFOLDING)");
+        writer.WriteLine("================================================================================");
+        writer.Write("👉 Въведи относителен път до README.md или Intro файл (напр. 02-Frontend-And-UI-UX/HTML5-CSS3-And-SASS/01-00-Intro.md) или [m] за меню: ");
+
+        string inputPath = (reader.ReadLine() ?? "").Trim().Replace('\\', '/');
         if (string.IsNullOrWhiteSpace(inputPath) || inputPath.Equals("m", StringComparison.OrdinalIgnoreCase))
             return;
 
@@ -31,15 +30,15 @@ public static class ScaffoldGenerator
 
         if (!File.Exists(targetMdPath))
         {
-            Console.WriteLine($"❌ Файлът не съществува: {targetMdPath}");
+            writer.WriteLine($"❌ Файлът не съществува: {targetMdPath}");
             return;
         }
 
         string targetDir = Path.GetDirectoryName(targetMdPath)!;
         var lines = File.ReadAllLines(targetMdPath, Encoding.UTF8).ToList();
 
-        Console.Write("👉 Име на секцията за търсене (Enter за \"ДЕТАЙЛНИ ПОДМОДУЛИ КЪМ ГЛАВА 01\"): ");
-        string sectionQuery = (Console.ReadLine() ?? "").Trim();
+        writer.Write("👉 Име на секцията за търсене (Enter за \"ДЕТАЙЛНИ ПОДМОДУЛИ КЪМ ГЛАВА 01\"): ");
+        string sectionQuery = (reader.ReadLine() ?? "").Trim();
         if (string.IsNullOrWhiteSpace(sectionQuery))
             sectionQuery = "ДЕТАЙЛНИ ПОДМОДУЛИ КЪМ ГЛАВА 01";
 
@@ -72,13 +71,13 @@ public static class ScaffoldGenerator
             string newHeading = $"## {nextNum}. {cleanQuery}";
             string anchorSlug = ToGitHubAnchorSlug($"{nextNum}. {cleanQuery}");
 
-            Console.WriteLine();
-            Console.WriteLine($"🔎 Секция \"{cleanQuery}\" НЕ беше открита във файла.");
-            Console.WriteLine($"   💡 Предложено заглавие: {newHeading}");
-            Console.WriteLine($"   ⚓ Генерирана котва:    #{anchorSlug}");
-            Console.Write("   👉 Нужно ли е да създам тази секция във файла? [y/n]: ");
+            writer.WriteLine();
+            writer.WriteLine($"🔎 Секция \"{cleanQuery}\" НЕ беше открита във файла.");
+            writer.WriteLine($"   💡 Предложено заглавие: {newHeading}");
+            writer.WriteLine($"   ⚓ Генерирана котва:    #{anchorSlug}");
+            writer.Write("   👉 Нужно ли е да създам тази секция във файла? [y/n]: ");
 
-            string ans = (Console.ReadLine() ?? "").Trim().ToLowerInvariant();
+            string ans = (reader.ReadLine() ?? "").Trim().ToLowerInvariant();
             if (ans is "y" or "yes" or "д" or "да")
             {
                 int insertIdx = FindInsertBeforeFooterIndex(lines);
@@ -90,17 +89,17 @@ public static class ScaffoldGenerator
 
                 foundSectionIdx = insertIdx + 1;
                 File.WriteAllText(targetMdPath, string.Join(Environment.NewLine, lines) + Environment.NewLine, Utf8NoBom);
-                Console.WriteLine($"✅ Секцията \"{newHeading}\" е създадена успешно (котва: #{anchorSlug})!");
+                writer.WriteLine($"✅ Секцията \"{newHeading}\" е създадена успешно (котва: #{anchorSlug})!");
             }
             else
             {
-                Console.WriteLine("⏭️ Създаването на секцията е пропуснато.");
+                writer.WriteLine("⏭️ Създаването на секцията е пропуснато.");
                 return;
             }
         }
         else
         {
-            Console.WriteLine($"✅ Секцията е открита на ред {foundSectionIdx + 1}: {lines[foundSectionIdx]}");
+            writer.WriteLine($"✅ Секцията е открита на ред {foundSectionIdx + 1}: {lines[foundSectionIdx]}");
         }
 
         int sectionEndIdx = lines.Count;
@@ -131,9 +130,9 @@ public static class ScaffoldGenerator
             }
         }
 
-        Console.WriteLine();
-        Console.Write("👉 Искаш ли да добавиш нови файлове в тази секция сега? (въведи имена разделени със запетая, напр. 01-06-00-CSS-Grid.md, 01-06-01-Syntax-CSS-Grid.md или Enter за пропуск): ");
-        string newFilesInput = (Console.ReadLine() ?? "").Trim();
+        writer.WriteLine();
+        writer.Write("👉 Искаш ли да добавиш нови файлове в тази секция сега? (въведи имена разделени със запетая, напр. 01-06-00-CSS-Grid.md, 01-06-01-Syntax-CSS-Grid.md или Enter за пропуск): ");
+        string newFilesInput = (reader.ReadLine() ?? "").Trim();
         if (!string.IsNullOrWhiteSpace(newFilesInput))
         {
             var newNames = newFilesInput.Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
@@ -162,17 +161,17 @@ public static class ScaffoldGenerator
 
         if (missingFilesToCreate.Count == 0)
         {
-            Console.WriteLine("🎉 Всички описани файлове в тази секция вече съществуват на диска!");
+            writer.WriteLine("🎉 Всички описани файлове в тази секция вече съществуват на диска!");
         }
         else
         {
-            Console.WriteLine();
-            Console.WriteLine($"📄 Открити са {missingFilesToCreate.Count} липсващи .md файла за генериране:");
+            writer.WriteLine();
+            writer.WriteLine($"📄 Открити са {missingFilesToCreate.Count} липсващи .md файла за генериране:");
             foreach (var item in missingFilesToCreate)
-                Console.WriteLine($"   • {Path.GetFileName(item.FullPath)}  ({item.LinkText})");
+                writer.WriteLine($"   • {Path.GetFileName(item.FullPath)}  ({item.LinkText})");
 
-            Console.Write("👉 Да ги създам ли автоматично на диска с готов шаблон и Navbar/Footer? [y/n]: ");
-            string createAns = (Console.ReadLine() ?? "").Trim().ToLowerInvariant();
+            writer.Write("👉 Да ги създам ли автоматично на диска с готов шаблон и Navbar/Footer? [y/n]: ");
+            string createAns = (reader.ReadLine() ?? "").Trim().ToLowerInvariant();
             if (createAns is "y" or "yes" or "д" or "да")
             {
                 foreach (var item in missingFilesToCreate)
@@ -181,12 +180,12 @@ public static class ScaffoldGenerator
                     string cleanTitle = Regex.Replace(item.LinkText, @"\*+", "").Trim();
                     string skeleton = BuildMarkdownSkeleton(cleanTitle);
                     File.WriteAllText(item.FullPath, skeleton, Utf8NoBom);
-                    Console.WriteLine($"   ✅ Създаден: {Path.GetRelativePath(rootDir, item.FullPath).Replace('\\', '/')}");
+                    writer.WriteLine($"   ✅ Създаден: {Path.GetRelativePath(rootDir, item.FullPath).Replace('\\', '/')}");
                 }
 
                 currentTree = TreeScanner.BuildAndSaveTree(rootDir, mapJsonPath);
                 NavigationSyncer.SyncAll(currentTree, rootDir, stats);
-                Console.WriteLine("🧭 Navbar и Footer са синхронизирани автоматично за всички новосъздадени файлове!");
+                writer.WriteLine("🧭 Navbar и Footer са синхронизирани автоматично за всички новосъздадени файлове!");
             }
         }
 
@@ -211,6 +210,7 @@ public static class ScaffoldGenerator
             return $"{m.Groups[1].Value}. {m.Groups[2].Value.Replace('-', ' ')}";
         return noExt.Replace('-', ' ');
     }
+
     private static string BuildMarkdownSkeleton(string title)
     {
         var sb = new StringBuilder();
@@ -264,4 +264,3 @@ public static class ScaffoldGenerator
         catch { }
     }
 }
-

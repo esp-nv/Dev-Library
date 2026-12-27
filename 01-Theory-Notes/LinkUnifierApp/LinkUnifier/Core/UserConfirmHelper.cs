@@ -29,8 +29,11 @@ public static class UserConfirmHelper
 
     public static ConfirmAnswer AskYesNo(string question, bool defaultNo = true)
     {
-        Console.Write($"{question} {YesNoHint}: ");
-        string raw = (Console.ReadLine() ?? "").Trim();
+        var reader = new ConsoleReader();
+        var writer = new ConsoleWriter();
+
+        writer.Write($"{question} {YesNoHint}: ");
+        string raw = (reader.ReadLine() ?? "").Trim();
         var c = RulesEngine.Current.Commands.Confirmations;
 
         if (c.Yes.Contains(raw, StringComparer.OrdinalIgnoreCase)) return ConfirmAnswer.Yes;
@@ -40,9 +43,12 @@ public static class UserConfirmHelper
 
     public static ConfirmAnswer AskYesBackNo(string question)
     {
-        Console.WriteLine(question);
-        Console.Write($"   {YesBackNoHint}: ");
-        string raw = (Console.ReadLine() ?? "").Trim();
+        var reader = new ConsoleReader();
+        var writer = new ConsoleWriter();
+
+        writer.WriteLine(question);
+        writer.Write($"   {YesBackNoHint}: ");
+        string raw = (reader.ReadLine() ?? "").Trim();
         var c = RulesEngine.Current.Commands.Confirmations;
 
         if (c.Yes.Contains(raw, StringComparer.OrdinalIgnoreCase)) return ConfirmAnswer.Yes;

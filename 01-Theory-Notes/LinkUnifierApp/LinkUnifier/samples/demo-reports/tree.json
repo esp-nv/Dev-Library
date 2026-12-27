@@ -1,0 +1,208 @@
+{
+  "FullPath": "",
+  "RelativePath": "",
+  "FolderName": "demo-library",
+  "Title": "demo-library",
+  "DisplayTitle": "demo-library",
+  "Depth": 0,
+  "HasReadme": false,
+  "Parent": null,
+  "PrevSiblingFolder": null,
+  "NextSiblingFolder": null,
+  "SubFolders": [
+    {
+      "FullPath": "",
+      "RelativePath": "00-Learning-Roadmaps",
+      "FolderName": "00-Learning-Roadmaps",
+      "Title": "\uD83E\uDDED Примерни Пътеки за Учене и Инженерни Сравнения (`00-Learning-Roadmaps`)",
+      "DisplayTitle": "\uD83E\uDDED Примерни Пътеки за Учене и Инженерни Сравнения (`00-Learning-Roadmaps`)",
+      "Depth": 1,
+      "HasReadme": true,
+      "Parent": null,
+      "PrevSiblingFolder": null,
+      "NextSiblingFolder": null,
+      "SubFolders": [],
+      "Lessons": [
+        {
+          "FullPath": "",
+          "RelativePath": "00-Learning-Roadmaps/00-Full-Stack-And-QA-Automation-Roadmap.md",
+          "FileName": "00-Full-Stack-And-QA-Automation-Roadmap.md",
+          "Title": "01-00. Глобален уеб атлас и Път за учене (Roadmap) за C# разработчици",
+          "PrevLessonFile": null,
+          "NextLessonFile": "01-01-Level-1-The-Quick-Wins.md"
+        },
+        {
+          "FullPath": "",
+          "RelativePath": "00-Learning-Roadmaps/01-01-Level-1-The-Quick-Wins.md",
+          "FileName": "01-01-Level-1-The-Quick-Wins.md",
+          "Title": "01-01. Ниво 1: Бързите победи",
+          "PrevLessonFile": "00-Full-Stack-And-QA-Automation-Roadmap.md",
+          "NextLessonFile": "02-01-Level-2-Natural-Extensions.md"
+        },
+        {
+          "FullPath": "",
+          "RelativePath": "00-Learning-Roadmaps/02-01-Level-2-Natural-Extensions.md",
+          "FileName": "02-01-Level-2-Natural-Extensions.md",
+          "Title": "02-01. Ниво 2: Естествени разширения (QA Automation, TypeScript, Python, Java & Spring Boot)",
+          "PrevLessonFile": "01-01-Level-1-The-Quick-Wins.md",
+          "NextLessonFile": "FRAMEWORK-AND-TECH-SELECTION-GUIDE.md"
+        },
+        {
+          "FullPath": "",
+          "RelativePath": "00-Learning-Roadmaps/FRAMEWORK-AND-TECH-SELECTION-GUIDE.md",
+          "FileName": "FRAMEWORK-AND-TECH-SELECTION-GUIDE.md",
+          "Title": "\uD83E\uDDED Инженерен Наръчник: Как да изберем правилния Език, Технология или Framework",
+          "PrevLessonFile": "02-01-Level-2-Natural-Extensions.md",
+          "NextLessonFile": "TECH-STACK-COMPARISONS.md"
+        },
+        {
+          "FullPath": "",
+          "RelativePath": "00-Learning-Roadmaps/TECH-STACK-COMPARISONS.md",
+          "FileName": "TECH-STACK-COMPARISONS.md",
+          "Title": "\uD83E\uDDED Бързо Сравнение на Модерния Tech Stack (Разлики за Лесно Разбиране)",
+          "PrevLessonFile": "FRAMEWORK-AND-TECH-SELECTION-GUIDE.md",
+          "NextLessonFile": null
+        }
+      ],
+      "IsEmpty": false
+    },
+    {
+      "FullPath": "",
+      "RelativePath": "HTML5-CSS3-And-SASS",
+      "FolderName": "HTML5-CSS3-And-SASS",
+      "Title": "01. HTML5 & CSS3 Foundations",
+      "DisplayTitle": "01. HTML5 & CSS3 Foundations",
+      "Depth": 1,
+      "HasReadme": true,
+      "Parent": null,
+      "PrevSiblingFolder": null,
+      "NextSiblingFolder": null,
+      "SubFolders": [],
+      "Lessons": [
+        {
+          "FullPath": "",
+          "RelativePath": "HTML5-CSS3-And-SASS/01-00-Intro.md",
+          "FileName": "01-00-Intro.md",
+          "Title": "01-00. Intro to HTML5 & CSS3 Architecture",
+          "PrevLessonFile": null,
+          "NextLessonFile": "01-01-00-HTML5-And-CSS3-Basics.md"
+        },
+        {
+          "FullPath": "",
+          "RelativePath": "HTML5-CSS3-And-SASS/01-01-00-HTML5-And-CSS3-Basics.md",
+          "FileName": "01-01-00-HTML5-And-CSS3-Basics.md",
+          "Title": "01-01-00. Въведение в HTML5 и CSS3 (Теория, Упражнения и Изпитни Тактики)",
+          "PrevLessonFile": "01-00-Intro.md",
+          "NextLessonFile": "01-01-01-Syntax-HTML5-And-CSS3-Basics.md"
+        },
+        {
+          "FullPath": "",
+          "RelativePath": "HTML5-CSS3-And-SASS/01-01-01-Syntax-HTML5-And-CSS3-Basics.md",
+          "FileName": "01-01-01-Syntax-HTML5-And-CSS3-Basics.md",
+          "Title": "01-01-01. Syntax-From-Scratch & Semantic Cheat Sheet (HTML5 & CSS3 Основи)",
+          "PrevLessonFile": "01-01-00-HTML5-And-CSS3-Basics.md",
+          "NextLessonFile": "01-02-00-CSS-Box-Model-And-Typography.md"
+        },
+        {
+          "FullPath": "",
+          "RelativePath": "HTML5-CSS3-And-SASS/01-02-00-CSS-Box-Model-And-Typography.md",
+          "FileName": "01-02-00-CSS-Box-Model-And-Typography.md",
+          "Title": "01-02-00. CSS Box Model и Типография (Теория, Упражнения и Диагностика)",
+          "PrevLessonFile": "01-01-01-Syntax-HTML5-And-CSS3-Basics.md",
+          "NextLessonFile": "01-02-01-Syntax-CSS-Box-Model-And-Typography.md"
+        },
+        {
+          "FullPath": "",
+          "RelativePath": "HTML5-CSS3-And-SASS/01-02-01-Syntax-CSS-Box-Model-And-Typography.md",
+          "FileName": "01-02-01-Syntax-CSS-Box-Model-And-Typography.md",
+          "Title": "01-02-01. Syntax-From-Scratch & UI Card Snippets (CSS Box Model и Типография)",
+          "PrevLessonFile": "01-02-00-CSS-Box-Model-And-Typography.md",
+          "NextLessonFile": "01-03-00-CSS-Layout-Flexbox.md"
+        },
+        {
+          "FullPath": "",
+          "RelativePath": "HTML5-CSS3-And-SASS/01-03-00-CSS-Layout-Flexbox.md",
+          "FileName": "01-03-00-CSS-Layout-Flexbox.md",
+          "Title": "01-03-00. CSS Layout — Flexbox Архитектура (Теория, Оси и Капани)",
+          "PrevLessonFile": "01-02-01-Syntax-CSS-Box-Model-And-Typography.md",
+          "NextLessonFile": "01-03-01-Syntax-CSS-Layout-Flexbox.md"
+        },
+        {
+          "FullPath": "",
+          "RelativePath": "HTML5-CSS3-And-SASS/01-03-01-Syntax-CSS-Layout-Flexbox.md",
+          "FileName": "01-03-01-Syntax-CSS-Layout-Flexbox.md",
+          "Title": "01-03-01. Syntax-From-Scratch & Flexbox Cheat Sheet (Адаптивни подредби и Navbar Snippets)",
+          "PrevLessonFile": "01-03-00-CSS-Layout-Flexbox.md",
+          "NextLessonFile": "01-04-00-Sass-And-SCSS-Architecture.md"
+        },
+        {
+          "FullPath": "",
+          "RelativePath": "HTML5-CSS3-And-SASS/01-04-00-Sass-And-SCSS-Architecture.md",
+          "FileName": "01-04-00-Sass-And-SCSS-Architecture.md",
+          "Title": "01-04-00. Sass и SCSS Архитектура (Препроцесори, Модули и Капани)",
+          "PrevLessonFile": "01-03-01-Syntax-CSS-Layout-Flexbox.md",
+          "NextLessonFile": "01-04-01-Syntax-Sass-And-SCSS-Architecture.md"
+        },
+        {
+          "FullPath": "",
+          "RelativePath": "HTML5-CSS3-And-SASS/01-04-01-Syntax-Sass-And-SCSS-Architecture.md",
+          "FileName": "01-04-01-Syntax-Sass-And-SCSS-Architecture.md",
+          "Title": "01-04-01. Syntax-From-Scratch & SCSS Cheat Sheet (Променливи, Mixins и Цикли)",
+          "PrevLessonFile": "01-04-00-Sass-And-SCSS-Architecture.md",
+          "NextLessonFile": "01-05-CSS-Methodologies-And-Frameworks-Comparison.md"
+        },
+        {
+          "FullPath": "",
+          "RelativePath": "HTML5-CSS3-And-SASS/01-05-CSS-Methodologies-And-Frameworks-Comparison.md",
+          "FileName": "01-05-CSS-Methodologies-And-Frameworks-Comparison.md",
+          "Title": "01-05. Архитектурно и Хардуерно Сравнение на Стиловете (CSS3, SCSS, Tailwind, Bootstrap 5, CSS-in-JS)",
+          "PrevLessonFile": "01-04-01-Syntax-Sass-And-SCSS-Architecture.md",
+          "NextLessonFile": "01-95-Exam-Preparation-And-Templates.md"
+        },
+        {
+          "FullPath": "",
+          "RelativePath": "HTML5-CSS3-And-SASS/01-95-Exam-Preparation-And-Templates.md",
+          "FileName": "01-95-Exam-Preparation-And-Templates.md",
+          "Title": "04-00. Пълен Изпитен Наръчник, Стратегия за Judge & Готови Шаблони",
+          "PrevLessonFile": "01-05-CSS-Methodologies-And-Frameworks-Comparison.md",
+          "NextLessonFile": "01-96-Performance-And-Optimizations.md"
+        },
+        {
+          "FullPath": "",
+          "RelativePath": "HTML5-CSS3-And-SASS/01-96-Performance-And-Optimizations.md",
+          "FileName": "01-96-Performance-And-Optimizations.md",
+          "Title": "01-96. Performance & Optimizations (HTML5, CSS3, Core Web Vitals & Redis)",
+          "PrevLessonFile": "01-95-Exam-Preparation-And-Templates.md",
+          "NextLessonFile": "01-97-Category-Cheat-Sheet.md"
+        },
+        {
+          "FullPath": "",
+          "RelativePath": "HTML5-CSS3-And-SASS/01-97-Category-Cheat-Sheet.md",
+          "FileName": "01-97-Category-Cheat-Sheet.md",
+          "Title": "01-97. Category Cheat Sheet (Пълен Справочник на Ниво 1 по Категории)",
+          "PrevLessonFile": "01-96-Performance-And-Optimizations.md",
+          "NextLessonFile": "01-98-Common-Errors-And-Fixes.md"
+        },
+        {
+          "FullPath": "",
+          "RelativePath": "HTML5-CSS3-And-SASS/01-98-Common-Errors-And-Fixes.md",
+          "FileName": "01-98-Common-Errors-And-Fixes.md",
+          "Title": "01-98. Common Errors & Fixes (Каталог на Грешките, Edge Cases и Решения)",
+          "PrevLessonFile": "01-97-Category-Cheat-Sheet.md",
+          "NextLessonFile": "01-99-Interview-QA-Traps-And-Debugging.md"
+        },
+        {
+          "FullPath": "",
+          "RelativePath": "HTML5-CSS3-And-SASS/01-99-Interview-QA-Traps-And-Debugging.md",
+          "FileName": "01-99-Interview-QA-Traps-And-Debugging.md",
+          "Title": "01-99. Interview Q&A, Traps & Debugging (HTML5, CSS3, SEO & Redis)",
+          "PrevLessonFile": "01-98-Common-Errors-And-Fixes.md",
+          "NextLessonFile": null
+        }
+      ],
+      "IsEmpty": false
+    }
+  ],
+  "Lessons": [],
+  "IsEmpty": false
+}

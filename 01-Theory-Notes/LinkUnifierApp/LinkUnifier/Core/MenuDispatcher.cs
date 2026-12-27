@@ -1,5 +1,3 @@
-using System;
-using System.IO;
 using System.Text;
 
 namespace LinkUnifier;
@@ -18,62 +16,65 @@ public static class MenuDispatcher
 {
     public static void RunLoop(AppContextPaths paths, AuditStats stats, LinkUnifierConfig cfg, FolderNode? rootTree, string originalRootNotesDir)
     {
+        var reader = new ConsoleReader();
+        var writer = new ConsoleWriter();
+
         while (true)
         {
-            PrintMenu(paths, cfg);
-            string prompt = "\n👉 Избери опция [0-12]: ";
+            PrintMenu(paths, cfg, writer);
+            var exitKey = MainMenu.ById[MenuId.Exit].Key;
+            var visibleKeys = MainMenu.Root.Children
+                .Where(item => item.Id is not (MenuId.ClearScreen or MenuId.RebuildAndRestart or MenuId.Exit))
+                .Where(item => item.Id != MenuId.ResetTestFiles || cfg.ExperimentMode)
+                .Select(item => item.Key)
+                .ToList();
+
+            string prompt = $"\n👉 Избери опция [{exitKey}, {visibleKeys.FirstOrDefault()}-{visibleKeys.LastOrDefault()}]: ";
             string choice = ConsolePromptHelper.ReadChoice(prompt, paths, stats, cfg);
 
             if (choice == "__CLEAR__")
                 continue;
 
-            if (choice == "0")
+            if (choice == exitKey)
             {
                 SaveAll(paths, stats, cfg);
-                Console.WriteLine($"\n👋 Довиждане! Всички отчети са запазени в: {paths.ReportsDir}");
+                writer.WriteLine($"\n👋 Довиждане! Всички отчети са запазени в: {paths.ReportsDir}");
                 return;
             }
 
-            ExecuteOption(choice, ref paths, stats, ref cfg, ref rootTree, originalRootNotesDir);
+            ExecuteOption(choice, ref paths, stats, ref cfg, ref rootTree, originalRootNotesDir, reader, writer);
         }
     }
 
-    private static void PrintMenu(AppContextPaths paths, LinkUnifierConfig cfg)
+    private static void PrintMenu(AppContextPaths paths, LinkUnifierConfig cfg, ConsoleWriter writer)
     {
-        Console.WriteLine();
+        writer.WriteLine();
         if (cfg.ExperimentMode)
-        {
-            Console.ForegroundColor = ConsoleColor.Yellow;
-            Console.WriteLine($"  🧪 АКТИВЕН РЕЖИМ: EXPERIMENTAL (SANDBOX) -> {paths.RootNotesDir}");
-            Console.ResetColor();
-        }
+            writer.WriteLine($"  🧪 АКТИВЕН РЕЖИМ: EXPERIMENTAL (SANDBOX) -> {paths.RootNotesDir}");
         else
+            writer.WriteLine($"  🟢 АКТИВЕН РЕЖИМ: ORIGINAL -> {paths.RootNotesDir}");
+
+        writer.WriteLine();
+        foreach (var item in MainMenu.Root.Children)
         {
-            Console.ForegroundColor = ConsoleColor.Green;
-            Console.WriteLine($"  🟢 АКТИВЕН РЕЖИМ: ORIGINAL -> {paths.RootNotesDir}");
-            Console.ResetColor();
+            if (item.Id is MenuId.ClearScreen or MenuId.RebuildAndRestart or MenuId.Exit)
+                continue;
+
+            if (item.Id == MenuId.ResetTestFiles && !cfg.ExperimentMode)
+                continue;
+
+            if (item.Id == MenuId.AuditHistory)
+                writer.WriteLine();
+
+            writer.WriteLine($" {item.Key,2}. {item.Label}");
         }
 
-        Console.WriteLine();
-        Console.WriteLine($"  1. 🌲 Пълен одит на структурата ({cfg.JsonMapFileName} + визуална таблица/йерархия .md)");
-        Console.WriteLine("  2. 🛠️  CRUD управление на файлове и папки (подменю: одит, създаване, редакция, преименуване, изтриване)");
-        Console.WriteLine("  3. 🧭 Управление на структура и шаблони (Navbar, Footer, Copyright ©, TOC, Карта + авто-синхронизация)");
-        Console.WriteLine("  4. 🔍 Одит и поправка на линкове, #anchor котви и външни URL (всички, само котви, липсващи файлове, http)");
-        Console.WriteLine($"  5. 📊 Генериране на всички отделни отчети в папка {cfg.ReportsFolderName}/");
-        Console.WriteLine("  6. 🚀 Пълен разширен цикъл (1 -> 2 -> 3 -> 4 -> 5 -> 8 с избор на всяка стъпка)");
-        Console.WriteLine("  7. ⚡ Пълен съкратен цикъл (САМО одит на всичко + генериране на всички отчети)");
-        Console.WriteLine("  8. 📑 Допълнителни README.md / # 01-00. Intro подмодули с авто-номер и котва");
-        Console.WriteLine("  9. 🧹 Изчистване на историята и отчетите (Reset за нова библиотека / чист старт)");
-        Console.WriteLine(" 10. 🧪 Демо режим (сканиране на samples/demo-library -> samples/demo-reports)");
-        Console.WriteLine();
-        Console.WriteLine(" 11. 📜 История на одитите и поправките по дати (преглед, търсене и прогрес във времето)");
-        Console.WriteLine($" 12. 🧪 Sandbox & Experimental център (текущ: {(cfg.ExperimentMode ? "EXPERIMENTAL" : "ORIGINAL")})");
-        if (cfg.ExperimentMode)
-            Console.WriteLine(" 13. 🔄 Нулирай тестовите файлове (ActiveNotes <- TemplateBrokenNotes)");
-        Console.WriteLine();
+        writer.WriteLine();
         ConsolePromptHelper.PrintGlobalCommands();
-        Console.WriteLine("  0. ❌ Изход");
-        Console.WriteLine("=====================================================================================");
+
+        var exitItem = MainMenu.ById[MenuId.Exit];
+        writer.WriteLine($"  {exitItem.Key}. ❌ {exitItem.Label}");
+        writer.WriteLine("=====================================================================================");
     }
 
     private static void ExecuteOption(
@@ -82,103 +83,123 @@ public static class MenuDispatcher
         AuditStats stats,
         ref LinkUnifierConfig cfg,
         ref FolderNode? rootTree,
-        string originalRootNotesDir)
+        string originalRootNotesDir,
+        ConsoleReader reader,
+        ConsoleWriter writer)
     {
-        switch (choice)
+        var selected = MainMenu.Root.Children.FirstOrDefault(x => x.Key == choice);
+        if (selected is null)
         {
-            case "1":
+            writer.WriteLine("⚠️ Невалиден избор. Моля, въведи опция от менюто.");
+            return;
+        }
+
+        switch (selected.Id)
+        {
+            case MenuId.StructureAudit:
                 rootTree = TreeScanner.BuildAndSaveTree(paths.RootNotesDir, paths.JsonMapPath, paths.MdMapPath, cfg);
-                Console.WriteLine("✅ Дървото и картата са обновени!");
+                writer.WriteLine("✅ Дървото и картата са обновени!");
                 break;
 
-            case "2":
+            case MenuId.StructureCrud:
                 CrudManager.RunCrudSubmenu(paths.RootNotesDir, paths.JsonMapPath, paths.MdMapPath, stats, ref rootTree);
                 SaveAll(paths, stats, cfg);
                 break;
 
-            case "3":
+            case MenuId.TemplatesAndSync:
                 StructureHubMenu.Show(paths, stats, cfg, rootTree, Encoding.UTF8);
                 break;
 
-            case "4":
+            case MenuId.LinkAuditHub:
                 LinkAuditHubMenu.Show(paths, stats, cfg, Encoding.UTF8);
                 break;
 
-            case "5":
+            case MenuId.GenerateAllReports:
                 LinkScanner.ScanAll(paths.RootNotesDir, stats, cfg);
                 SaveAll(paths, stats, cfg);
-                Console.WriteLine($"✅ Всички отчети са генерирани в {paths.ToolFolderName}/{cfg.ReportsFolderName}/!");
+                writer.WriteLine($"✅ Всички отчети са генерирани в {paths.ToolFolderName}/{cfg.ReportsFolderName}/!");
                 break;
 
-            case "6":
-                RunGuidedFullCycle(paths, stats, cfg, ref rootTree);
+            case MenuId.FullExtendedCycle:
+                RunGuidedFullCycle(paths, stats, cfg, ref rootTree, reader, writer);
                 break;
 
-            case "7":
-                Console.WriteLine("⚡ Стартиране на пълен САМО-ОДИТ цикъл (Read-Only — без промяна на файлове)...");
+            case MenuId.FullShortCycle:
+                writer.WriteLine("⚡ Стартиране на пълен САМО-ОДИТ цикъл (Read-Only — без промяна на файлове)...");
                 LinkScanner.ScanAll(paths.RootNotesDir, stats, cfg);
                 SaveAll(paths, stats, cfg);
                 ConsoleReportPreviewer.PrintGeneralSummary(paths, stats, cfg, Encoding.UTF8);
-                Console.WriteLine("✅ Съкратеният Read-Only одит завърши! Нито един файл в библиотеката не е променен.");
+                writer.WriteLine("✅ Съкратеният Read-Only одит завърши! Нито един файл в библиотеката не е променен.");
                 break;
 
-            case "8":
+            case MenuId.ExtraReadmes:
                 ScaffoldGenerator.RunInteractiveScaffolding(paths.RootNotesDir, paths.JsonMapPath, stats, ref rootTree);
                 SaveAll(paths, stats, cfg);
                 break;
 
-            case "9":
-                ResetReportsAndHistory(paths, stats, cfg, ref rootTree);
+            case MenuId.ResetHistoryAndReports:
+                ResetReportsAndHistory(paths, stats, cfg, ref rootTree, reader, writer);
                 break;
 
-            case "10":
-                RunDemoAudit(paths, cfg);
+            case MenuId.DemoMode:
+                RunDemoAudit(paths, cfg, writer);
                 break;
 
-            case "11":
+            case MenuId.AuditHistory:
                 AuditHistoryManager.RunInteractiveHistoryMenu(paths.ProjectDir, paths.RootNotesDir, stats);
                 break;
 
-            case "12":
+            case MenuId.SandboxHub:
                 SandboxHubMenu.Show(ref paths, stats, ref cfg, ref rootTree, originalRootNotesDir);
                 break;
-         
 
             default:
-                Console.WriteLine("⚠️ Невалиден избор. Моля, въведи опция от менюто.");
+                writer.WriteLine("⚠️ Невалиден избор. Моля, въведи опция от менюто.");
                 break;
         }
     }
 
-    private static void RunGuidedFullCycle(AppContextPaths paths, AuditStats stats, LinkUnifierConfig cfg, ref FolderNode? rootTree)
+    private static void RunGuidedFullCycle(
+        AppContextPaths paths,
+        AuditStats stats,
+        LinkUnifierConfig cfg,
+        ref FolderNode? rootTree,
+        ConsoleReader reader,
+        ConsoleWriter writer)
     {
         rootTree = TreeScanner.BuildAndSaveTree(paths.RootNotesDir, paths.JsonMapPath, paths.MdMapPath, cfg);
 
-        Console.Write("👉 Стъпка 2/5: Да стартирам ли CRUD управление (Опция 2)? (y/n): ");
-        if ((Console.ReadLine()?.Trim().ToLowerInvariant() ?? "n") == "y")
+        writer.Write($"👉 Стъпка 2/5: Да стартирам ли CRUD управление (Опция {MainMenu.ById[MenuId.StructureCrud].Key})? (y/n): ");
+        if ((reader.ReadLine()?.Trim().ToLowerInvariant() ?? "n") == "y")
             CrudManager.RunCrudSubmenu(paths.RootNotesDir, paths.JsonMapPath, paths.MdMapPath, stats, ref rootTree);
 
-        Console.Write("👉 Стъпка 3/5: Да синхронизирам ли Navbar и Footer (Опция 3)? (y/n): ");
-        if ((Console.ReadLine()?.Trim().ToLowerInvariant() ?? "n") == "y")
+        writer.Write($"👉 Стъпка 3/5: Да синхронизирам ли Navbar и Footer (Опция {MainMenu.ById[MenuId.TemplatesAndSync].Key})? (y/n): ");
+        if ((reader.ReadLine()?.Trim().ToLowerInvariant() ?? "n") == "y")
             NavigationSyncer.SyncAll(rootTree!, paths.RootNotesDir, stats);
 
-        Console.Write("👉 Стъпка 4/5: Да пусна ли интерактивен одит на счупени линкове и котви (Опция 4)? (y/n): ");
-        if ((Console.ReadLine()?.Trim().ToLowerInvariant() ?? "n") == "y")
-            InteractiveAuditRunner.Run(paths.RootNotesDir, stats, cfg, anchorsOnly: false);
+        writer.Write($"👉 Стъпка 4/5: Да пусна ли интерактивен одит на счупени линкове и котви (Опция {MainMenu.ById[MenuId.LinkAuditHub].Key})? (y/n): ");
+        if ((reader.ReadLine()?.Trim().ToLowerInvariant() ?? "n") == "y")
+            InteractiveAuditRunner.Run(paths.RootNotesDir, stats, cfg, reader, writer, anchorsOnly: false);
 
-        Console.Write("👉 Стъпка 5/5: Да отворя ли генератора за нови секции/файлове Scaffolding (Опция 8)? (y/n): ");
-        if ((Console.ReadLine()?.Trim().ToLowerInvariant() ?? "n") == "y")
+        writer.Write($"👉 Стъпка 5/5: Да отворя ли генератора за нови секции/файлове Scaffolding (Опция {MainMenu.ById[MenuId.ExtraReadmes].Key})? (y/n): ");
+        if ((reader.ReadLine()?.Trim().ToLowerInvariant() ?? "n") == "y")
             ScaffoldGenerator.RunInteractiveScaffolding(paths.RootNotesDir, paths.JsonMapPath, stats, ref rootTree);
 
         SaveAll(paths, stats, cfg);
     }
 
-    private static void ResetReportsAndHistory(AppContextPaths paths, AuditStats stats, LinkUnifierConfig cfg, ref FolderNode? rootTree)
+    private static void ResetReportsAndHistory(
+        AppContextPaths paths,
+        AuditStats stats,
+        LinkUnifierConfig cfg,
+        ref FolderNode? rootTree,
+        ConsoleReader reader,
+        ConsoleWriter writer)
     {
-        Console.Write("⚠️ Сигурен ли си, че искаш да изтриеш всички отчети, логове и картата? (y/n): ");
-        if ((Console.ReadLine()?.Trim().ToLowerInvariant() ?? "n") != "y")
+        writer.Write("⚠️ Сигурен ли си, че искаш да изтриеш всички отчети, логове и картата? (y/n): ");
+        if ((reader.ReadLine()?.Trim().ToLowerInvariant() ?? "n") != "y")
         {
-            Console.WriteLine("ℹ️ Операцията е отменена.");
+            writer.WriteLine("ℹ️ Операцията е отменена.");
             return;
         }
 
@@ -196,17 +217,17 @@ public static class MenuDispatcher
         Directory.CreateDirectory(paths.ReportsDir);
         rootTree = TreeScanner.BuildAndSaveTree(paths.RootNotesDir, paths.JsonMapPath, paths.MdMapPath, cfg);
         DetailReportsWriter.WriteAll(rootTree, stats, paths.ReportsDir, cfg);
-        Console.WriteLine("✅ Историята е изчистена! Генерирана е чиста начална структура за текущата директория.");
+        writer.WriteLine("✅ Историята е изчистена! Генерирана е чиста начална структура за текущата директория.");
     }
 
-        private static void RunDemoAudit(AppContextPaths paths, LinkUnifierConfig cfg)
+    private static void RunDemoAudit(AppContextPaths paths, LinkUnifierConfig cfg, ConsoleWriter writer)
     {
         string demoRoot = Path.Combine(paths.ProjectDir, "samples", "demo-library");
         string demoReports = Path.Combine(paths.ProjectDir, "samples", "demo-reports");
 
         if (!Directory.Exists(demoRoot))
         {
-            Console.WriteLine($"⚠️ Демо папката не съществува: {demoRoot}");
+            writer.WriteLine($"⚠️ Демо папката не съществува: {demoRoot}");
             return;
         }
 
@@ -223,7 +244,7 @@ public static class MenuDispatcher
         var demoStats = new AuditStats();
         LinkScanner.ScanAll(demoRoot, demoStats, cfg);
         SaveAll(demoPaths, demoStats, cfg);
-        Console.WriteLine($"✅ Демо одитът приключи! Виж генерираните примери в: {demoReports}");
+        writer.WriteLine($"✅ Демо одитът приключи! Виж генерираните примери в: {demoReports}");
     }
 
     public static void SaveAll(AppContextPaths paths, AuditStats stats, LinkUnifierConfig cfg)

@@ -1,8 +1,138 @@
-﻿@{
-    ViewData["Title"] = "Home Page";
+﻿@model LinkUnifier.MenuLevel
+@{
+    ViewData["Title"] = "LinkUnifier";
+    var issues = ViewBag.AuditIssues as IReadOnlyList<LinkUnifier.LinkIssue>;
+    var step = ViewBag.Step is int s ? s : 0;
+    dynamic? summary = ViewBag.AuditSummary;
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="container mt-4">
+    <h1 class="display-5 mb-3">LinkUnifier</h1>
+
+    @if (Model.Current != null)
+    {
+        <h2 class="h5 mb-3">@Model.Current.Key. @Model.Current.Label</h2>
+    }
+
+    @if (summary != null)
+    {
+        <div class="alert alert-success mb-3">
+            <div><strong>Обновени файлове:</strong> @summary.ModifiedCount (общо одобрени записи в сесията: @summary.ApprovedCount)</div>
+            <div class="mt-2 small">
+                <div><strong>Активна папка на бележките:</strong> <code>@summary.RootNotesDir</code></div>
+                @foreach (var f in summary.Files)
+                {
+                    <div class="mt-1">
+                        <div><strong>@f.Relative</strong></div>
+                        <div>Пълен път: <code>@f.Full</code></div>
+                    </div>
+                }
+            </div>
+        </div>
+
+        <div class="small text-muted mb-1">Генериран: @summary.GeneratedAt</div>
+        <h3 class="h6 fw-bold mb-2">ПЪЛНА СТАТИСТИКА ЗА ЛИНКОВЕ, #ANCHOR КОТВИ И ВЪНШНИ URL ПО КАТЕГОРИИ</h3>
+        <table class="table table-sm table-bordered table-striped">
+            <thead>
+                <tr>
+                    <th>Категория</th>
+                    <th class="text-end">Валидни</th>
+                    <th class="text-end">В разр.</th>
+                    <th class="text-end">Липсв. файл</th>
+                    <th class="text-end">Грешен път</th>
+                    <th class="text-end">Счуп.(Общо)</th>
+                    <th class="text-end">Общо</th>
+                    <th class="text-end">Здраве</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var r in summary.Rows)
+                {
+                    <tr>
+                        <td>@r.Name</td>
+                        <td class="text-end">@r.Valid</td>
+                        <td class="text-end">@r.InDev</td>
+                        <td class="text-end">@r.Missing</td>
+                        <td class="text-end">@r.WrongPath</td>
+                        <td class="text-end">@r.Broken</td>
+                        <td class="text-end">@r.Total</td>
+                        <td class="text-end">@r.Health</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        <p class="small mb-3">Отчетите са обновени и запазени в: <code>@summary.ReportPath</code></p>
+
+        <a asp-action="Index"
+           asp-route-path="@(string.IsNullOrEmpty(Model.ParentPath) ? null : Model.ParentPath)"
+           class="btn btn-outline-secondary btn-sm">
+            0. Обратно към менюто
+        </a>
+    }
+    else
+    {
+        @if (issues != null)
+        {
+            <div class="alert alert-secondary mb-3">
+                <strong>Намерени проблеми:</strong> @issues.Count
+                @if (issues.Count > 0)
+                {
+                    var current = issues[step];
+                    <span class="ms-2 text-muted">(@(step + 1) / @issues.Count)</span>
+                    <div class="mt-2 small">
+                        <div><strong>Файл:</strong> @current.RelativeFile (ред @current.LineNumber)</div>
+                        <div><strong>Причина:</strong> @current.Reason</div>
+                        <div><strong>Преди:</strong> <code>@current.OriginalLink</code></div>
+                        <div><strong>Предложение:</strong> <code>@current.ProposedReplacement</code></div>
+                    </div>
+                }
+            </div>
+        }
+
+        <div class="list-group">
+            @foreach (var item in Model.Items)
+            {
+                if (item.Key == "0" && issues != null)
+                {
+                    <a asp-action="Index"
+                       asp-route-path="@Model.Path"
+                       asp-route-step="@step"
+                       asp-route-stop="true"
+                       class="list-group-item list-group-item-action">
+                        <strong>@item.Key.</strong> @item.Label
+                    </a>
+                }
+                else if (item.Key == "0" && Model.ParentPath != null)
+                {
+                    <a asp-action="Index"
+                       asp-route-path="@(Model.ParentPath == "" ? null : Model.ParentPath)"
+                       class="list-group-item list-group-item-action">
+                        <strong>@item.Key.</strong> @item.Label
+                    </a>
+                }
+                else
+                {
+                    var nextPath = string.IsNullOrEmpty(Model.Path) ? item.Key : $"{Model.Path}/{item.Key}";
+                    <a asp-action="Index"
+                       asp-route-path="@nextPath"
+                       asp-route-step="@(issues != null ? step : null)"
+                       class="list-group-item list-group-item-action">
+                        <strong>@item.Key.</strong> @item.Label
+                    </a>
+                }
+            }
+        </div>
+
+        @if (Model.ParentPath != null && !Model.Items.Any(i => i.Key == "0"))
+        {
+            <div class="mt-3">
+                <a asp-action="Index"
+                   asp-route-path="@(Model.ParentPath == "" ? null : Model.ParentPath)"
+                   class="btn btn-outline-secondary btn-sm">
+                    0. Назад
+                </a>
+            </div>
+        }
+    }
 </div>

@@ -10,6 +10,8 @@ public static class InteractiveAuditRunner
         string rootNotesDir,
         AuditStats stats,
         LinkUnifierConfig cfg,
+        IReader reader,
+        IWriter writer,
         bool anchorsOnly = false,
         bool missingFilesOnly = false)
     {
@@ -33,7 +35,7 @@ public static class InteractiveAuditRunner
                 i.Reason.Contains("missing", StringComparison.OrdinalIgnoreCase));
         }
 
-        Run(rootNotesDir, stats, filtered.ToList(), cfg);
+        Run(rootNotesDir, stats, filtered.ToList(), reader, writer, cfg);
     }
 
     private static IEnumerable<LinkIssue> ReadIssuesFromStats(AuditStats stats)
@@ -55,12 +57,12 @@ public static class InteractiveAuditRunner
         return Array.Empty<LinkIssue>();
     }
 
-
-
     public static void Run(
         string rootNotesDir,
         AuditStats stats,
         IReadOnlyList<LinkIssue> allIssues,
+        IReader reader,
+        IWriter writer,
         LinkUnifierConfig? cfg = null)
     {
         var fileLinesCache = new Dictionary<string, List<string>>(StringComparer.OrdinalIgnoreCase);
@@ -112,14 +114,14 @@ public static class InteractiveAuditRunner
 
             while (true)
             {
-                Console.WriteLine();
-                Console.WriteLine("================================================================================");
-                Console.WriteLine($"📄 Файл: {issue.RelativeFile} (ред {issue.LineNumber})");
-                Console.WriteLine($"   Причина:       {issue.Reason}");
-                Console.WriteLine("--------------------------------------------------------------------------------");
+                writer.WriteLine();
+                writer.WriteLine("================================================================================");
+                writer.WriteLine($"📄 Файл: {issue.RelativeFile} (ред {issue.LineNumber})");
+                writer.WriteLine($"   Причина:       {issue.Reason}");
+                writer.WriteLine("--------------------------------------------------------------------------------");
 
-                Console.WriteLine($"   Преди: {currentLine.Trim()}");
-                Console.WriteLine("   - - - - - - - - - - - - - - - - - - - -");
+                writer.WriteLine($"   Преди: {currentLine.Trim()}");
+                writer.WriteLine("   - - - - - - - - - - - - - - - - - - - -");
 
                 var linkPairs = NavigationLineHelper.GetLineLinkPairs(
                     currentLine,
@@ -131,34 +133,26 @@ public static class InteractiveAuditRunner
                 for (int p = 0; p < linkPairs.Count; p++)
                 {
                     if (p > 0)
-                        Console.WriteLine("   - - - - - - - - - - - - - - - - - - - -");
+                        writer.WriteLine("   - - - - - - - - - - - - - - - - - - - -");
 
                     var pair = linkPairs[p];
                     string cleanFixed = pair.FixedLink
                         .Replace(" *(в разработка)*", "", StringComparison.Ordinal)
                         .Trim();
 
-                    Console.WriteLine($"   {p + 1}. Счупен линк:   {pair.BrokenLink}");
-                    Console.WriteLine($"   -> Правилен линк: {cleanFixed}");
+                    writer.WriteLine($"   {p + 1}. Счупен линк:   {pair.BrokenLink}");
+                    writer.WriteLine($"   -> Правилен линк: {cleanFixed}");
                 }
 
+                writer.WriteLine("--------------------------------------------------------------------------------");
+                foreach (var opt in MainMenu.InteractiveAuditActions)
+                    writer.WriteLine($"   {opt.Key}. {opt.Label}");
+                writer.Write("   👉 Избор (0-9): ");
 
-
-                Console.WriteLine("--------------------------------------------------------------------------------");
-                Console.WriteLine("   1. Одобри предложението");
-                Console.WriteLine("   2. Пропусни");
-                Console.WriteLine("   3. Маркирай *(в разработка)* (без линк)");
-                Console.WriteLine("   4. Промени САМО пътя (избор от топ 5 файла или свой път)");
-                Console.WriteLine("   5. Промени И текста [текст], И пътя (път)");
-                Console.WriteLine("   6. Изтрий целия ред");
-                Console.WriteLine("   7. Одобри всички останали до края");
-                Console.WriteLine("   8. Отвори отново файла във VS Code на този ред");
-                Console.WriteLine("   9. Поправи САМО този линк в други файлове (масово / файл / папка / домейн)");
-                Console.WriteLine("   0. Спри одита");
-                Console.Write("   👉 Избор (0-9): ");
-
-                string choice = Console.ReadLine()?.Trim() ?? "2";
-                Console.WriteLine("--------------------------------------------------------------------------------");
+                string choice = reader.ReadLine().Trim();
+                if (string.IsNullOrEmpty(choice))
+                    choice = "2";
+                writer.WriteLine("--------------------------------------------------------------------------------");
 
                 switch (choice)
                 {
@@ -173,7 +167,7 @@ public static class InteractiveAuditRunner
                             NavigationLineHelper.MarkSameLineHandled(allIssues, issue, handledIds);
 
                         stats.ApprovedLog.Add($"[ОДОБРЕН] [{issue.RelativeFile}:{issue.LineNumber}] {currentLine.Trim()} -> {proposedLine.Trim()}");
-                        Console.WriteLine($"   ✅ Приложено: {lines[idx].Trim()}");
+                        writer.WriteLine($"   ✅ Приложено: {lines[idx].Trim()}");
                         break;
 
                     case "2":
@@ -188,7 +182,7 @@ public static class InteractiveAuditRunner
                             modifiedFiles.Add(fullPath);
                             handledIds.Add(issue.Id);
                             stats.ApprovedLog.Add($"[В РАЗРАБОТКА] [{issue.RelativeFile}:{issue.LineNumber}] {issue.OriginalLink} -> {markerLink}");
-                            Console.WriteLine($"   ✅ Приложено: {lines[idx].Trim()}");
+                            writer.WriteLine($"   ✅ Приложено: {lines[idx].Trim()}");
                             break;
                         }
 
@@ -202,16 +196,16 @@ public static class InteractiveAuditRunner
                                 modifiedFiles.Add(fullPath);
                                 handledIds.Add(issue.Id);
                                 stats.ApprovedLog.Add($"[ПЪТ] [{issue.RelativeFile}:{issue.LineNumber}] {issue.OriginalLink} -> {customLink}");
-                                Console.WriteLine($"   ✅ Приложено: {lines[idx].Trim()}");
+                                writer.WriteLine($"   ✅ Приложено: {lines[idx].Trim()}");
                             }
                             break;
                         }
 
                     case "5":
                         {
-                            Console.WriteLine($"   💡 Пример за префикс + текст: '02-00. Intro to Big O' (Enter запазва '{issue.LinkText}')");
-                            Console.Write("   ✏️ Нов текст: ");
-                            string newText = Console.ReadLine()?.Trim() ?? "";
+                            writer.WriteLine($"   💡 Пример за префикс + текст: '02-00. Intro to Big O' (Enter запазва '{issue.LinkText}')");
+                            writer.Write("   ✏️ Нов текст: ");
+                            string newText = reader.ReadLine().Trim();
                             if (string.IsNullOrEmpty(newText))
                                 newText = issue.LinkText;
 
@@ -223,7 +217,7 @@ public static class InteractiveAuditRunner
                                 modifiedFiles.Add(fullPath);
                                 handledIds.Add(issue.Id);
                                 stats.ApprovedLog.Add($"[ТЕКСТ+ПЪТ] [{issue.RelativeFile}:{issue.LineNumber}] {issue.OriginalLink} -> {customLink}");
-                                Console.WriteLine($"   ✅ Приложено: {lines[idx].Trim()}");
+                                writer.WriteLine($"   ✅ Приложено: {lines[idx].Trim()}");
                             }
                             break;
                         }
@@ -233,7 +227,7 @@ public static class InteractiveAuditRunner
                         lines[idx] = "__DELETE_LINE__";
                         modifiedFiles.Add(fullPath);
                         handledIds.Add(issue.Id);
-                        Console.WriteLine("   🗑️ Редът е маркиран за изтриване.");
+                        writer.WriteLine("   🗑️ Редът е маркиран за изтриване.");
                         break;
 
                     case "7":
@@ -245,7 +239,7 @@ public static class InteractiveAuditRunner
                             NavigationLineHelper.MarkSameLineHandled(allIssues, issue, handledIds);
 
                         stats.ApprovedLog.Add($"[АВТО] [{issue.RelativeFile}:{issue.LineNumber}] {currentLine.Trim()} -> {proposedLine.Trim()}");
-                        Console.WriteLine($"   ✅ Приложено: {lines[idx].Trim()}");
+                        writer.WriteLine($"   ✅ Приложено: {lines[idx].Trim()}");
                         break;
 
                     case "8":
@@ -271,7 +265,6 @@ public static class InteractiveAuditRunner
 
                 break;
             }
-
         }
 
     FinishAudit:
@@ -284,19 +277,19 @@ public static class InteractiveAuditRunner
         if (cfg != null)
             LinkScanner.ScanAll(rootNotesDir, stats, cfg);
 
-        Console.WriteLine($"\n✅ Обновени файлове: {modifiedFiles.Count} (общо одобрени записи в сесията: {stats.ApprovedLog.Count})");
+        writer.WriteLine($"\n✅ Обновени файлове: {modifiedFiles.Count} (общо одобрени записи в сесията: {stats.ApprovedLog.Count})");
 
         if (modifiedFiles.Count > 0)
         {
-            Console.WriteLine($"   📂 Активна папка на бележките: {Path.GetFullPath(rootNotesDir)}");
+            writer.WriteLine($"   📂 Активна папка на бележките: {Path.GetFullPath(rootNotesDir)}");
             foreach (var f in modifiedFiles)
             {
-                Console.WriteLine($"   📝 {Path.GetRelativePath(rootNotesDir, f).Replace('\\', '/')}");
-                Console.WriteLine($"      Пълен път: {Path.GetFullPath(f)}");
+                writer.WriteLine($"   📝 {Path.GetRelativePath(rootNotesDir, f).Replace('\\', '/')}");
+                writer.WriteLine($"      Пълен път: {Path.GetFullPath(f)}");
             }
 
-            Console.Write("👉 Искаш ли да отворя променените файлове във VS Code за преглед? (y/n): ");
-            if ((Console.ReadLine()?.Trim().ToLowerInvariant() ?? "n") == "y")
+            writer.Write("👉 Искаш ли да отворя променените файлове във VS Code за преглед? (y/n): ");
+            if (reader.ReadLine().Trim().ToLowerInvariant() == "y")
             {
                 foreach (var f in modifiedFiles)
                     AuditLineTextHelper.OpenInVsCode(f, 1);
@@ -304,3 +297,4 @@ public static class InteractiveAuditRunner
         }
     }
 }
+

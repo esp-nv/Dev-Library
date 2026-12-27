@@ -1,7 +1,3 @@
-using System;
-using System.Collections.Generic;
-using System.IO;
-using System.Linq;
 using System.Text;
 
 namespace LinkUnifier;
@@ -28,20 +24,23 @@ public static class StructureScopeFilter
 
     public static StructureScopeSelection? PromptScope(string rootNotesDir, string reportsDir)
     {
-        Console.WriteLine();
-        Console.WriteLine("-------------------------------------------------------------------------------------");
-        Console.WriteLine("🎯 ИЗБОР НА ОБХВАТ И УСЛОВИЯ ЗА ОБРАБОТКА:");
-        Console.WriteLine("-------------------------------------------------------------------------------------");
-        Console.WriteLine("  1. 📚 Всички уроци (без README.md)");
-        Console.WriteLine("  2. 🌐 По конкретен Домейн (основна папка)");
-        Console.WriteLine("  3. 📁 По конкретна Папка / Модул (относителeн път)");
-        Console.WriteLine("  4. 📄 По конкретен Файл (относителeн път)");
-        Console.WriteLine("  5. 🏠 Само README.md хъбове (специфични файлове)");
-        Console.WriteLine("  6. 🏷️  Отбележи специфичен файл за последваща обработка (в reports/)");
-        Console.WriteLine("  0. 🔙 Назад");
-        Console.Write("👉 Избери условие [0-6]: ");
+        var reader = new ConsoleReader();
+        var writer = new ConsoleWriter();
 
-        string choice = (Console.ReadLine() ?? "").Trim();
+        writer.WriteLine();
+        writer.WriteLine("-------------------------------------------------------------------------------------");
+        writer.WriteLine("🎯 ИЗБОР НА ОБХВАТ И УСЛОВИЯ ЗА ОБРАБОТКА:");
+        writer.WriteLine("-------------------------------------------------------------------------------------");
+        writer.WriteLine("  1. 📚 Всички уроци (без README.md)");
+        writer.WriteLine("  2. 🌐 По конкретен Домейн (основна папка)");
+        writer.WriteLine("  3. 📁 По конкретна Папка / Модул (относителeн път)");
+        writer.WriteLine("  4. 📄 По конкретен Файл (относителeн път)");
+        writer.WriteLine("  5. 🏠 Само README.md хъбове (специфични файлове)");
+        writer.WriteLine("  6. 🏷️  Отбележи специфичен файл за последваща обработка (в reports/)");
+        writer.WriteLine("  0. 🔙 Назад");
+        writer.Write("👉 Избери условие [0-6]: ");
+
+        string choice = (reader.ReadLine() ?? "").Trim();
         switch (choice)
         {
             case "0":
@@ -55,8 +54,8 @@ public static class StructureScopeFilter
                 };
 
             case "2":
-                Console.Write("   Въведи име или префикс на домейн (напр. 03-Backend-Ecosystems): ");
-                string dom = (Console.ReadLine() ?? "").Trim();
+                writer.Write("   Въведи име или префикс на домейн (напр. 03-Backend-Ecosystems): ");
+                string dom = (reader.ReadLine() ?? "").Trim();
                 if (string.IsNullOrEmpty(dom)) return null;
                 return new StructureScopeSelection
                 {
@@ -66,8 +65,8 @@ public static class StructureScopeFilter
                 };
 
             case "3":
-                Console.Write("   Въведи относителен път до папка (напр. 03-Backend-Ecosystems/C-Sharp-And-ASP-NET): ");
-                string fld = (Console.ReadLine() ?? "").Trim();
+                writer.Write("   Въведи относителен път до папка (напр. 03-Backend-Ecosystems/C-Sharp-And-ASP-NET): ");
+                string fld = (reader.ReadLine() ?? "").Trim();
                 if (string.IsNullOrEmpty(fld)) return null;
                 return new StructureScopeSelection
                 {
@@ -77,8 +76,8 @@ public static class StructureScopeFilter
                 };
 
             case "4":
-                Console.Write("   Въведи относителен път до файл: ");
-                string file = (Console.ReadLine() ?? "").Trim();
+                writer.Write("   Въведи относителен път до файл: ");
+                string file = (reader.ReadLine() ?? "").Trim();
                 if (string.IsNullOrEmpty(file)) return null;
                 return new StructureScopeSelection
                 {
@@ -95,11 +94,11 @@ public static class StructureScopeFilter
                 };
 
             case "6":
-                MarkSpecificFileForLaterReview(reportsDir);
+                MarkSpecificFileForLaterReview(reportsDir, reader, writer);
                 return PromptScope(rootNotesDir, reportsDir);
 
             default:
-                Console.WriteLine("⚠️ Невалиден избор.");
+                writer.WriteLine("⚠️ Невалиден избор.");
                 return null;
         }
     }
@@ -145,20 +144,20 @@ public static class StructureScopeFilter
         };
     }
 
-    private static void MarkSpecificFileForLaterReview(string reportsDir)
+    private static void MarkSpecificFileForLaterReview(string reportsDir, ConsoleReader reader, ConsoleWriter writer)
     {
-        Console.Write("   Въведи относителен път на специфичен файл за последваща обработка: ");
-        string rel = (Console.ReadLine() ?? "").Trim().Replace('\\', '/');
+        writer.Write("   Въведи относителен път на специфичен файл за последваща обработка: ");
+        string rel = (reader.ReadLine() ?? "").Trim().Replace('\\', '/');
         if (string.IsNullOrEmpty(rel)) return;
 
-        Console.Write("   Причина / бележка (по избор): ");
-        string note = (Console.ReadLine() ?? "").Trim();
+        writer.Write("   Причина / бележка (по избор): ");
+        string note = (reader.ReadLine() ?? "").Trim();
 
         string queuePath = Path.Combine(reportsDir, SpecificFilesQueueName);
         string entry = string.IsNullOrEmpty(note) ? rel : $"{rel} # {note}";
         File.AppendAllLines(queuePath, new[] { entry }, Encoding.UTF8);
 
-        Console.WriteLine($"✅ Отбелязано в reports/{SpecificFilesQueueName}: {entry}");
+        writer.WriteLine($"✅ Отбелязано в reports/{SpecificFilesQueueName}: {entry}");
     }
 
     private static bool IsIgnored(string relPath, LinkUnifierConfig cfg)

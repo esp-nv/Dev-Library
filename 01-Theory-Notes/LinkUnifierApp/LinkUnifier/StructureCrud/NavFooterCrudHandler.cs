@@ -1,7 +1,3 @@
-using System;
-using System.Collections.Generic;
-using System.IO;
-using System.Linq;
 using System.Text;
 
 namespace LinkUnifier;
@@ -12,28 +8,31 @@ public static class NavFooterCrudHandler
 {
     public static void Run(StructuralTargetType type, AppContextPaths paths, AuditStats stats, LinkUnifierConfig cfg, Encoding enc)
     {
+        var reader = new ConsoleReader();
+        var writer = new ConsoleWriter();
+
         var scope = StructureScopeFilter.PromptScope(paths.RootNotesDir, paths.ReportsDir);
         if (scope == null) return;
 
         var files = StructureScopeFilter.ResolveTargetFiles(paths.RootNotesDir, cfg, scope);
-        if (files.Count == 0) { Console.WriteLine("⚠️ Няма намерени файлове."); return; }
+        if (files.Count == 0) { writer.WriteLine("⚠️ Няма намерени файлове."); return; }
 
         while (true)
         {
-            Console.WriteLine($"\n🧭 {(type == StructuralTargetType.NavbarAndFooter ? "NAVBAR & FOOTER" : "COPYRIGHT ©")} | {scope.Description} ({files.Count} файла)");
-            Console.WriteLine("  1. 📊 Одит | 2. ✏️ (E) Създай/Редактирай | 3. 🗑️ (D) Изтрий | 4. ⏭️ (S) Пропусни/Отмаркирай | 0. 🔙 Назад");
-            Console.Write("👉 Избор: ");
-            string act = (Console.ReadLine() ?? "").Trim().ToUpperInvariant();
+            writer.WriteLine($"\n🧭 {(type == StructuralTargetType.NavbarAndFooter ? "NAVBAR & FOOTER" : "COPYRIGHT ©")} | {scope.Description} ({files.Count} файла)");
+            writer.WriteLine("  1. 📊 Одит | 2. ✏️ (E) Създай/Редактирай | 3. 🗑️ (D) Изтрий | 4. ⏭️ (S) Пропусни/Отмаркирай | 0. 🔙 Назад");
+            writer.Write("👉 Избор: ");
+            string act = (reader.ReadLine() ?? "").Trim().ToUpperInvariant();
             if (act == "0" || act == "N") return;
 
-            if (act == "1") RunAudit(type, files, paths, enc);
-            else if (act == "2" || act == "E") RunUpdate(type, files, paths, stats, enc);
-            else if (act == "3" || act == "D") RunDelete(type, files, paths, stats, enc);
-            else if (act == "4" || act == "S") ToggleSkip(type, paths.ReportsDir);
+            if (act == "1") RunAudit(type, files, paths, enc, writer);
+            else if (act == "2" || act == "E") RunUpdate(type, files, paths, stats, enc, reader, writer);
+            else if (act == "3" || act == "D") RunDelete(type, files, paths, stats, enc, reader, writer);
+            else if (act == "4" || act == "S") ToggleSkip(type, paths.ReportsDir, reader, writer);
         }
     }
 
-    private static void RunAudit(StructuralTargetType type, List<string> files, AppContextPaths paths, Encoding enc)
+    private static void RunAudit(StructuralTargetType type, List<string> files, AppContextPaths paths, Encoding enc, ConsoleWriter writer)
     {
         var skip = LoadSkips(type, paths.ReportsDir);
         int full = 0, miss = 0, skipped = 0;
@@ -55,14 +54,14 @@ public static class NavFooterCrudHandler
 
         string outFile = Path.Combine(paths.ReportsDir, type == StructuralTargetType.NavbarAndFooter ? "nav-footer-audit.txt" : "copyright-audit.txt");
         File.WriteAllLines(outFile, log, enc);
-        Console.WriteLine($"✅ Пълни: {full} | Липсващи: {miss} | Пропуснати: {skipped} -> {outFile}");
+        writer.WriteLine($"✅ Пълни: {full} | Липсващи: {miss} | Пропуснати: {skipped} -> {outFile}");
     }
 
-    private static void RunUpdate(StructuralTargetType type, List<string> files, AppContextPaths paths, AuditStats stats, Encoding enc)
+    private static void RunUpdate(StructuralTargetType type, List<string> files, AppContextPaths paths, AuditStats stats, Encoding enc, ConsoleReader reader, ConsoleWriter writer)
     {
-        string preset = PromptPreset(type);
+        string preset = PromptPreset(type, reader, writer);
         if (string.IsNullOrEmpty(preset)) return;
-        int mode = PromptApplyMode();
+        int mode = PromptApplyMode(reader, writer);
         if (mode == 0) return;
 
         var skip = LoadSkips(type, paths.ReportsDir);
@@ -86,19 +85,19 @@ public static class NavFooterCrudHandler
             bool ok = mode == 1;
             if (mode == 2)
             {
-                Console.Write($"📄 Обнови {rel}? [Y/N/Q]: ");
-                string a = (Console.ReadLine() ?? "").Trim().ToUpperInvariant();
+                writer.Write($"📄 Обнови {rel}? [Y/N/Q]: ");
+                string a = (reader.ReadLine() ?? "").Trim().ToUpperInvariant();
                 if (a == "Q") break;
                 ok = a == "Y";
             }
             if (ok) { File.WriteAllText(p, next, enc); changed++; stats.UpdatedNavFiles++; stats.CrudLog.Add($"[UPDATE {type}] {rel}"); }
         }
-        Console.WriteLine($"✅ Открити разлики: {found} | Обновени файлове: {changed}");
+        writer.WriteLine($"✅ Открити разлики: {found} | Обновени файлове: {changed}");
     }
 
-    private static void RunDelete(StructuralTargetType type, List<string> files, AppContextPaths paths, AuditStats stats, Encoding enc)
+    private static void RunDelete(StructuralTargetType type, List<string> files, AppContextPaths paths, AuditStats stats, Encoding enc, ConsoleReader reader, ConsoleWriter writer)
     {
-        int mode = PromptApplyMode();
+        int mode = PromptApplyMode(reader, writer);
         if (mode == 0) return;
         int deleted = 0;
 
@@ -113,51 +112,51 @@ public static class NavFooterCrudHandler
 
             if (next.Count == lines.Count || mode == 3) continue;
             bool ok = mode == 1;
-            if (mode == 2) { Console.Write($"🗑️ Изтрий от {rel}? [Y/N/Q]: "); string a = (Console.ReadLine() ?? "").Trim().ToUpperInvariant(); if (a == "Q") break; ok = a == "Y"; }
+            if (mode == 2) { writer.Write($"🗑️ Изтрий от {rel}? [Y/N/Q]: "); string a = (reader.ReadLine() ?? "").Trim().ToUpperInvariant(); if (a == "Q") break; ok = a == "Y"; }
             if (ok) { File.WriteAllLines(p, next, enc); deleted++; stats.CrudLog.Add($"[DELETE {type}] {rel}"); }
         }
-        Console.WriteLine($"✅ Изтрито от {deleted} файла.");
+        writer.WriteLine($"✅ Изтрито от {deleted} файла.");
     }
 
-    private static string PromptPreset(StructuralTargetType type)
+    private static string PromptPreset(StructuralTargetType type, ConsoleReader reader, ConsoleWriter writer)
     {
         if (type == StructuralTargetType.NavbarAndFooter)
         {
-            Console.Write("🎨 Изглед [1=Класически | | 2=Компактен • | 3=Различни горе/долу | 0=Отказ]: ");
-            return (Console.ReadLine() ?? "").Trim() switch { "1" => "CLASSIC_PIPE", "2" => "COMPACT_DOT", "3" => "SPLIT_MINIMAL_TOP", _ => "" };
+            writer.Write("🎨 Изглед [1=Класически | | 2=Компактен • | 3=Различни горе/долу | 0=Отказ]: ");
+            return (reader.ReadLine() ?? "").Trim() switch { "1" => "CLASSIC_PIPE", "2" => "COMPACT_DOT", "3" => "SPLIT_MINIMAL_TOP", _ => "" };
         }
-        Console.Write($"©️ Формат [1=Стандартен ({LibraryConstants.CopyrightMarker}) | 2=Кратък | 3=Свой текст | 0=Отказ]: ");
-        return (Console.ReadLine() ?? "").Trim() switch
+        writer.Write($"©️ Формат [1=Стандартен ({LibraryConstants.CopyrightMarker}) | 2=Кратък | 3=Свой текст | 0=Отказ]: ");
+        return (reader.ReadLine() ?? "").Trim() switch
         {
             "1" => $"{LibraryConstants.CopyrightMarker} — Всички права запазени.",
             "2" => "© 2026 Dev-Library",
-            "3" => PromptCustomText(),
+            "3" => PromptCustomText(reader, writer),
             _ => ""
         };
     }
 
-    private static string PromptCustomText() { Console.Write("   Въведи текст: "); return (Console.ReadLine() ?? "").Trim(); }
+    private static string PromptCustomText(ConsoleReader reader, ConsoleWriter writer) { writer.Write("   Въведи текст: "); return (reader.ReadLine() ?? "").Trim(); }
 
-    private static int PromptApplyMode()
+    private static int PromptApplyMode(ConsoleReader reader, ConsoleWriter writer)
     {
-        Console.WriteLine("  1. Одобри всички | 2. Прегледай един по един | 3. Само запис в отчетите | 0. Отказ");
-        Console.Write("👉 Избор (0-3): ");
-        return int.TryParse((Console.ReadLine() ?? "").Trim(), out int m) && m >= 0 && m <= 3 ? m : 0;
+        writer.WriteLine("  1. Одобри всички | 2. Прегледай един по един | 3. Само запис в отчетите | 0. Отказ");
+        writer.Write("👉 Избор (0-3): ");
+        return int.TryParse((reader.ReadLine() ?? "").Trim(), out int m) && m >= 0 && m <= 3 ? m : 0;
     }
 
-    private static void ToggleSkip(StructuralTargetType type, string reportsDir)
+    private static void ToggleSkip(StructuralTargetType type, string reportsDir, ConsoleReader reader, ConsoleWriter writer)
     {
         string file = type == StructuralTargetType.NavbarAndFooter ? LibraryConstants.SkippedNavbarFileName : LibraryConstants.SkippedCopyrightFileName;
         string path = Path.Combine(reportsDir, file);
-        Console.Write("   Относителен път до файл: ");
-        string rel = (Console.ReadLine() ?? "").Trim().Replace('\\', '/');
+        writer.Write("   Относителен път до файл: ");
+        string rel = (reader.ReadLine() ?? "").Trim().Replace('\\', '/');
         if (string.IsNullOrEmpty(rel)) return;
 
         var list = File.Exists(path) ? File.ReadAllLines(path, Encoding.UTF8).ToList() : new List<string>();
         int idx = list.FindIndex(x => x.Trim().Equals(rel, StringComparison.OrdinalIgnoreCase));
         if (idx >= 0) list.RemoveAt(idx); else list.Add(rel);
         File.WriteAllLines(path, list, Encoding.UTF8);
-        Console.WriteLine($"✅ Обновен списък {file}");
+        writer.WriteLine($"✅ Обновен списък {file}");
     }
 
     private static HashSet<string> LoadSkips(StructuralTargetType type, string reportsDir)

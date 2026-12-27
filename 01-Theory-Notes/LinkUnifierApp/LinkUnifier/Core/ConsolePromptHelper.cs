@@ -6,9 +6,10 @@ public static class ConsolePromptHelper
 {
     public static void PrintGlobalCommands()
     {
+        var writer = new ConsoleWriter();
         var g = RulesEngine.Current.Commands.Global;
-        Console.WriteLine($"  {string.Join(" / ", g.ClearScreen).ToUpperInvariant()}. 🧹 Изчисти екрана");
-        Console.WriteLine($"  {string.Join(" / ", g.RestartApp).ToUpperInvariant()}. 🔄 Прекомпилирай и рестартирай LinkUnifier");
+        writer.WriteLine($"  {string.Join(" / ", g.ClearScreen).ToUpperInvariant()}. 🧹 Изчисти екрана");
+        writer.WriteLine($"  {string.Join(" / ", g.RestartApp).ToUpperInvariant()}. 🔄 Прекомпилирай и рестартирай LinkUnifier");
     }
 
     public static string ReadChoice(
@@ -18,19 +19,19 @@ public static class ConsolePromptHelper
         LinkUnifierConfig cfg,
         params string[] allowedOptions)
     {
-        Console.Write(prompt);
-        string raw = (Console.ReadLine() ?? "").Trim();
+        var reader = new ConsoleReader();
+        var writer = new ConsoleWriter();
+
+        writer.Write(prompt);
+        string raw = (reader.ReadLine() ?? "").Trim();
         var global = RulesEngine.Current.Commands.Global;
 
         if (global.ClearScreen.Contains(raw, StringComparer.OrdinalIgnoreCase))
-        {
-            Console.Clear();
             return "__CLEAR__";
-        }
 
         if (global.RestartApp.Contains(raw, StringComparer.OrdinalIgnoreCase))
         {
-            Console.WriteLine("🔄 Рестартиране на LinkUnifier...");
+            writer.WriteLine("🔄 Рестартиране на LinkUnifier...");
             string? exePath = Environment.ProcessPath;
             if (!string.IsNullOrEmpty(exePath))
             {
@@ -51,7 +52,7 @@ public static class ConsolePromptHelper
         if (allowedOptions is { Length: > 0 } &&
             !allowedOptions.Contains(raw, StringComparer.OrdinalIgnoreCase))
         {
-            Console.WriteLine($"⚠️ Невалиден избор '{raw}'. Валидни опции за това меню: [{string.Join(", ", allowedOptions)}]");
+            writer.WriteLine($"⚠️ Невалиден избор '{raw}'. Валидни опции за това меню: [{string.Join(", ", allowedOptions)}]");
             return "__INVALID__";
         }
 
